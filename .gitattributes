@@ -1,0 +1,8 @@
+/.gitattributes text eol=lf
+data/raw/services/*.html text eol=lf
+data/raw/services/*.csv text eol=lf
+.github/ISSUE_TEMPLATE/*.yml text eol=lf
+public/data/mca-catalog/*.json text eol=lf
+public/data/mca-catalog/details/*.json text eol=lf
+public/data/guangzhou-*.json text eol=lf
+content/institution-articles/*.json text eol=lf

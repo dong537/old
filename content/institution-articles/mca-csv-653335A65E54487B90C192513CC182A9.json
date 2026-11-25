@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "slug": "csv-snapshot-review",
+  "institutionId": "653335A65E54487B90C192513CC182A9",
+  "status": "published",
+  "title": "北安市东方红老年公寓：2026-11-24 历史快照资料说明",
+  "summary": "依据全国养老服务信息平台 2026-11-24 的采集记录整理的历史快照；机构当前在营、空床、服务与收费仍需核实。",
+  "authorLabel": "本站资料整理",
+  "publishedAt": "2026-11-25",
+  "updatedAt": "2026-11-25",
+  "evidenceAsOf": "2026-11-24",
+  "sections": [
+    {
+      "heading": "机构与来源时点",
+      "paragraphs": [
+        {
+          "text": "全国养老服务信息平台的采集快照将“北安市东方红老年公寓”列在黑龙江省黑河市北安市。来源列示机构类型为“养老机构”。来源列示地址为“庆华A区9号楼60、62、64、66号”。采集器记录时间为 2026-11-24T08:24:49（本地时间，时区未注明），不是来源发布日期。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "床位与月费怎样读",
+      "paragraphs": [
+        {
+          "text": "来源列示总床位 38 张。这是列示床位，不是实时空床。来源另列示护理型床位 19 张；该数值也不是实时可入住床位。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        },
+        {
+          "text": "来源列示月费为 700 元至 2,200 元。这不是当前报价，具体费用和包含项目应向机构核实。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "服务类别与来源说明",
+      "paragraphs": [
+        {
+          "text": "来源列示的服务类别包括：机构服务、喘息服务。类别标签不能证明服务当前可约或具有相应资质。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        },
+        {
+          "text": "来源的服务时间字段记录：“生活照料、基础健康监测、膳食供应等日常服务：全天 24 小时不间断提供”。这是历史快照中的文字，当前安排请向机构核实。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        },
+        {
+          "text": "来源文字涉及的主题有：生活照料。这只概括原文主题，不证明相关设施、服务或资质目前存在；请查看原页核对。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "仍需核对",
+      "paragraphs": [
+        {
+          "text": "采集状态为 ok，仅表示采集记录状态，不代表机构当前在营。当前可入住床位、收费及服务内容均须另行核实。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mca-csv",
+      "title": "全国养老服务信息平台机构详情采集快照",
+      "url": "https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=653335A65E54487B90C192513CC182A9&parentRoute=institutionList&tagValue=3",
+      "observedAt": "2026-11-24"
+    }
+  ]
+}

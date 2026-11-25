@@ -45,7 +45,7 @@ function fixture() {
   const oldRecord = { ...old, sourceKind: 'observed', collectorStatus: null, csvUpdatedAtLocal: null };
   const manifest = { schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId,
     observedSnapshotId: observedManifest.snapshotId, sourceCsvSha256: sourceSha,
-    csvExportDate: '2026-11-23', generatedAtUtc: '2026-11-23T12:00:00Z',
+    csvExportDate: '2026-11-25', generatedAtUtc: '2026-11-23T12:00:00Z',
     csvRowCount: 1, csvStaleCount: 0, observedRecordCount: 1, overlapCount: 0,
     recordCount: 2, detailCount: 1 + Number(old.detailPath !== null),
     nationalComplete: false, currentStatusVerified: false };
@@ -129,9 +129,9 @@ test('published catalog projects every locked CSV row into one typed detail', ()
   walk('public/data/mca-observed', observed);
   validateMcaCatalogOutput(files, observed, MCA_CATALOG_SOURCE_LOCK);
   const manifest = JSON.parse(files.get(root + 'manifest.v1.json')!);
-  assert.equal(manifest.csvRowCount, 3497);
-  assert.equal(manifest.recordCount, 6520);
-  assert.equal(manifest.detailCount, 3597);
+  assert.equal(manifest.csvRowCount, 9436);
+  assert.equal(manifest.recordCount, 11771);
+  assert.equal(manifest.detailCount, 9493);
 });
 
 test('public scan permits source prose about registration authority only in the reviewed introduction', async () => {

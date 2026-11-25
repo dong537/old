@@ -41,7 +41,7 @@ export interface InstitutionArticlePath { id: string; slug: string }
 
 const defaultRoot = path.join(process.cwd(), 'content', 'institution-articles');
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const institutionIdPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6})$/;
+const institutionIdPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
 const sourceIdPattern = /^[a-zA-Z0-9]+(?:[-_][a-zA-Z0-9]+)*$/;
 const placeholderPattern = /\b(?:TODO|TBD|FIXME|PLACEHOLDER|LOREM IPSUM)\b|\[(?:NEED|TODO|TBD)\s*[:：]|待补(?:充|全|写)?|待填写|此处填写|示例来源/i;
 const articleFields = ['schemaVersion', 'slug', 'institutionId', 'status', 'title', 'summary',

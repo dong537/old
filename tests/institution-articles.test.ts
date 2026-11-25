@@ -81,5 +81,8 @@ test('empty article directory has no published articles', () => {
 test('article URL preserves institution and article slugs without a deployment base path', () => {
   assert.equal(institutionArticleHref(institutionId, 'source-note'),
     '/quanguo/pingtai/' + institutionId + '/wenzhang/source-note/');
+  assert.equal(institutionArticleHref('aq177', 'source-note'),
+    '/quanguo/pingtai/aq177/wenzhang/source-note/');
+  assert.throws(() => institutionArticleHref('xx177', 'source-note'), /路由/);
   assert.throws(() => institutionArticleHref(institutionId, '../draft'), /路由/);
 });

@@ -88,7 +88,7 @@ export interface McaCatalogManifest {
   snapshotId: string;
   observedSnapshotId: string;
   sourceCsvSha256: string;
-  csvExportDate: '2026-11-23';
+  csvExportDate: '2026-11-25';
   generatedAtUtc: string;
   csvRowCount: number;
   csvStaleCount: number;

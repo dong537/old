@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "slug": "csv-snapshot-review",
+  "institutionId": "BDAEB4A9D1BC49ACB303AA197E7A7453",
+  "status": "draft",
+  "title": "通化市东昌区盛世花都养老院：2026-11-23 历史快照资料说明（资料待审）",
+  "summary": "依据全国养老服务信息平台 2026-11-23 的采集记录整理的历史快照；机构当前在营、空床、服务与收费仍需核实。 本次可核实的详情维度不足，暂不公开。",
+  "authorLabel": "",
+  "publishedAt": "",
+  "updatedAt": "",
+  "evidenceAsOf": "2026-11-23",
+  "sections": [
+    {
+      "heading": "机构与来源时点",
+      "paragraphs": [
+        {
+          "text": "全国养老服务信息平台的采集快照将“通化市东昌区盛世花都养老院”列在吉林省通化市东昌区。来源列示机构类型为“养老机构”。来源列示地址为“通化市东昌区盛世花都12号楼”。采集器记录时间为 2026-11-23T19:56:04（本地时间，时区未注明），不是来源发布日期。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "床位与月费怎样读",
+      "paragraphs": [
+        {
+          "text": "本次快照未列示总床位数，不能把缺项理解为 0 床。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        },
+        {
+          "text": "本次快照未列示月费区间，不能从缺项推断免费或价格。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "服务类别与来源说明",
+      "paragraphs": [
+        {
+          "text": "来源列示的服务类别包括：居家养老上门服务、社区养老服务。类别标签不能证明服务当前可约或具有相应资质。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        },
+        {
+          "text": "本次快照未列示机构介绍或服务说明；本站不据此推断服务质量、资质或医疗能力。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "仍需核对",
+      "paragraphs": [
+        {
+          "text": "采集状态为 ok，仅表示采集记录状态，不代表机构当前在营。当前可入住床位、收费及服务内容均须另行核实。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mca-csv",
+      "title": "全国养老服务信息平台机构详情采集快照",
+      "url": "https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=BDAEB4A9D1BC49ACB303AA197E7A7453&parentRoute=institutionList&tagValue=3",
+      "observedAt": "2026-11-23"
+    }
+  ]
+}

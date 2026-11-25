@@ -1,4 +1,4 @@
-/** Import the locked 2026-11-23 institutional detail CSV into a reviewed public projection. */
+/** Import the institutional detail CSV exported on 2026-11-25 from the pinned scraper snapshot. */
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -13,9 +13,9 @@ import type { McaPublicIndex, McaPublicManifest } from '../lib/mca-public-types'
 const PROJECT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const OBSERVED = path.join(PROJECT, 'public/data/mca-observed');
 export const MCA_CATALOG_PUBLIC_DIR = path.join(PROJECT, 'public/data/mca-catalog');
-export const MCA_CATALOG_SOURCE_SHA256 = 'd11c1916f5020a9cb2ea69a2f92ec7e4c881a1247cb4a744a4d968d8b8d4330a';
-const CSV_ROW_COUNT = 3497;
-const ID_PATTERN = /^(?:[a-fA-F0-9]{32}|[0-9]{18})$/;
+export const MCA_CATALOG_SOURCE_SHA256 = 'b0bdc2daf4d9b03c92bc400d75bb4b3f06bf517230691e27b3579b22f55c4cb6';
+const CSV_ROW_COUNT = 9436;
+const ID_PATTERN = /^(?:[a-fA-F0-9]{32}|[0-9]{18}|(?:ch|aq)[A-Za-z0-9]{3,8})$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 const LOCAL_TIMESTAMP_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/;
 
@@ -219,11 +219,12 @@ function resolved<T>(value: T | null): McaPreviewResolved<T> {
 }
 
 function regionPath(area: string): string {
-  const province = ['内蒙古自治区', '北京市', '天津市', '河北省', '山西省'].find(name => area.startsWith(name));
+  const province = ['内蒙古自治区', '北京市', '天津市', '河北省', '山西省', '辽宁省',
+    '吉林省', '黑龙江省', '上海市', '江苏省'].find(name => area.startsWith(name));
   if (!province) throw new Error('Unsupported province in CSV area: ' + area);
   const remainder = area.slice(province.length);
   if (!remainder) return province;
-  if (province === '北京市' || province === '天津市') return province + '/' + remainder;
+  if (province === '北京市' || province === '天津市' || province === '上海市') return province + '/' + remainder;
   if (remainder.startsWith('雄安新区')) return province + '/雄安新区' +
     (remainder.length > 4 ? '/' + remainder.slice(4) : '');
   const city = remainder.match(/^(.*?(?:市|盟|自治州|地区))(.*)$/);
@@ -293,7 +294,7 @@ export function buildMcaCatalogProjection(source: Buffer, observedManifest: McaP
     manifest: {
       schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId,
       observedSnapshotId: observedManifest.snapshotId, sourceCsvSha256,
-      csvExportDate: '2026-11-23', generatedAtUtc, csvRowCount: fields.length,
+      csvExportDate: '2026-11-25', generatedAtUtc, csvRowCount: fields.length,
       csvStaleCount: fields.filter(item => item.status === 'stale').length,
       observedRecordCount: observedIndex.records.length, overlapCount,
       recordCount: indexRecords.length, detailCount: indexRecords.filter(item => item.hasDetail).length,
@@ -358,8 +359,8 @@ function cli(): void {
   const observedIndex = JSON.parse(readFileSync(path.join(OBSERVED, 'index.v1.json'), 'utf8')) as McaPublicIndex;
   const projection = buildMcaCatalogProjection(source, observedManifest, observedIndex, new Date().toISOString());
   if (projection.manifest.csvRowCount !== CSV_ROW_COUNT || projection.manifest.csvStaleCount !== 3 ||
-    projection.manifest.observedRecordCount !== 3726 || projection.manifest.overlapCount !== 703 ||
-    projection.manifest.recordCount !== 6520 || projection.manifest.detailCount !== 3597) {
+    projection.manifest.observedRecordCount !== 3726 || projection.manifest.overlapCount !== 1391 ||
+    projection.manifest.recordCount !== 11771 || projection.manifest.detailCount !== 9493) {
     throw new Error('Catalog release counts differ from reviewed source');
   }
   publishMcaCatalogProjection(projection, MCA_CATALOG_PUBLIC_DIR);

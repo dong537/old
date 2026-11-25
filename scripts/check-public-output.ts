@@ -34,7 +34,7 @@ const mcaPrivateMarkers = [
 ];
 const mcaCatalogFile = /^data\/mca-catalog\/(?:manifest\.v1\.json|index\.v1\.json|details\/[a-f0-9]{64}\.v1\.json)$/;
 const mcaCatalogDetailFile = /^data\/mca-catalog\/details\/[a-f0-9]{64}\.v1\.json$/;
-const mcaCatalogRenderedDetail = /^quanguo\/pingtai\/([A-Za-z0-9_-]{7,64}|[0-9]{4,6})\/index\.(?:html|txt)$/;
+const mcaCatalogRenderedDetail = /^quanguo\/pingtai\/([A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})\/index\.(?:html|txt)$/;
 /** Only source prose in the typed, SHA-locked catalog may use this ordinary Chinese phrase.
  * All other markers, fields, identifiers and withheld phones remain in the scan. */
 function mcaCatalogMarkerScanText(relative: string, content: string): string {

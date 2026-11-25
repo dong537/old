@@ -9,7 +9,7 @@ export interface ComparePick {
   observedAt: string | null;
 }
 export const compareLimit = 3;
-const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6})$/;
+const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
 const detailPattern = /^details\/[a-f0-9]{64}\.v1\.json$/;
 
 function validPick(value: unknown): value is ComparePick {

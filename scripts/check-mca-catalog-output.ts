@@ -5,7 +5,7 @@ import { mcaPreviewFields } from '../lib/mca-preview-types';
 const root = 'data/mca-catalog/';
 const detailFile = /^data\/mca-catalog\/details\/([a-f0-9]{64})\.v1\.json$/;
 const sha256 = /^[a-f0-9]{64}$/;
-const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6})$/;
+const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
 const localTime = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/;
 const day = /^\d{4}-\d{2}-\d{2}$/;
 const privateToken = /(?:\bBearer\s+[A-Za-z0-9._~-]{12,}|qy_live_[A-Za-z0-9]{12,})/i;
@@ -42,8 +42,8 @@ export interface McaCatalogSourceLock {
 
 /** The source bytes and row count authorized for this release; future batches require a new review. */
 export const MCA_CATALOG_SOURCE_LOCK: McaCatalogSourceLock = {
-  sourceCsvSha256: 'd11c1916f5020a9cb2ea69a2f92ec7e4c881a1247cb4a744a4d968d8b8d4330a',
-  csvRowCount: 3497,
+  sourceCsvSha256: 'b0bdc2daf4d9b03c92bc400d75bb4b3f06bf517230691e27b3579b22f55c4cb6',
+  csvRowCount: 9436,
   csvStaleCount: 3,
 };
 
@@ -156,7 +156,7 @@ export function validateMcaCatalogOutput(files: ReadonlyMap<string, string>,
   if (manifest.schemaVersion !== 1 || manifest.scope !== 'partial_mca_csv_catalog' ||
     typeof manifest.sourceCsvSha256 !== 'string' || !sha256.test(manifest.sourceCsvSha256) ||
     manifest.snapshotId !== 'catalog-' + sha(manifest.sourceCsvSha256 + ':' + observedManifest.snapshotId).slice(0, 24) ||
-    manifest.observedSnapshotId !== observedManifest.snapshotId || manifest.csvExportDate !== '2026-11-23' ||
+    manifest.observedSnapshotId !== observedManifest.snapshotId || manifest.csvExportDate !== '2026-11-25' ||
     !utcTime(manifest.generatedAtUtc) || !integer(manifest.csvRowCount) || manifest.csvRowCount === 0 ||
     !integer(manifest.csvStaleCount) || manifest.csvStaleCount > manifest.csvRowCount ||
     !integer(manifest.observedRecordCount) || manifest.observedRecordCount !== observedIndex.records.length ||

@@ -6,11 +6,11 @@ import { buildPriceReference, filterPriceReference, priceReferenceHref, priceRan
 test('价格参考只投影 CSV 完整月总费，不从历史观察或缺失值补零', () => {
   const index = mcaCatalogLoader.getIndex();
   const data = buildPriceReference(index.records);
-  assert.equal(data.csvRecordCount, 3497);
-  assert.equal(data.records.length, 2328);
-  assert.equal(data.unavailableCount, 1169);
-  assert.equal(data.zeroRangeCount, 28);
-  assert.equal(data.provinces.length, 5);
+  assert.equal(data.csvRecordCount, 9436);
+  assert.equal(data.records.length, 6937);
+  assert.equal(data.unavailableCount, 2499);
+  assert.equal(data.zeroRangeCount, 72);
+  assert.equal(data.provinces.length, 10);
   assert.equal(data.provinces.reduce((sum, item) => sum + item.count, 0), data.records.length);
   for (const record of data.records) {
     const source = index.records.find(item => item.mcaId === record.id);

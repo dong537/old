@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "slug": "csv-snapshot-review",
+  "institutionId": "chushi122",
+  "status": "published",
+  "title": "南京市秦淮区福乐老年公寓：2026-11-24 历史快照资料说明",
+  "summary": "依据全国养老服务信息平台 2026-11-24 的采集记录整理的历史快照；机构当前在营、空床、服务与收费仍需核实。",
+  "authorLabel": "本站资料整理",
+  "publishedAt": "2026-11-25",
+  "updatedAt": "2026-11-25",
+  "evidenceAsOf": "2026-11-24",
+  "sections": [
+    {
+      "heading": "机构与来源时点",
+      "paragraphs": [
+        {
+          "text": "全国养老服务信息平台的采集快照将“南京市秦淮区福乐老年公寓”列在江苏省南京市秦淮区。来源列示机构类型为“养老机构”。来源列示地址为“江苏省南京市秦淮区夫子庙社区转龙车18号”。采集器记录时间为 2026-11-24T13:28:51（本地时间，时区未注明），不是来源发布日期。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "床位与月费怎样读",
+      "paragraphs": [
+        {
+          "text": "来源列示总床位 65 张。这是列示床位，不是实时空床。来源另列示护理型床位 0 张；该数值也不是实时可入住床位。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        },
+        {
+          "text": "本次快照未列示月费区间，不能从缺项推断免费或价格。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "服务类别与来源说明",
+      "paragraphs": [
+        {
+          "text": "来源列示的服务类别包括：社区养老服务、机构服务。类别标签不能证明服务当前可约或具有相应资质。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        },
+        {
+          "text": "本次快照未列示机构介绍或服务说明；本站不据此推断服务质量、资质或医疗能力。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "仍需核对",
+      "paragraphs": [
+        {
+          "text": "采集状态为 ok，仅表示采集记录状态，不代表机构当前在营。当前可入住床位、收费及服务内容均须另行核实。",
+          "sourceIds": [
+            "mca-csv"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mca-csv",
+      "title": "全国养老服务信息平台机构详情采集快照",
+      "url": "https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=chushi122&parentRoute=institutionList&tagValue=3",
+      "observedAt": "2026-11-24"
+    }
+  ]
+}

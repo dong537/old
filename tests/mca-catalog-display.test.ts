@@ -14,8 +14,8 @@ assert.ok(original);
 const record: McaCatalogIndexRecord = { ...original, sourceKind: 'csv', collectorStatus: 'stale',
   csvUpdatedAtLocal: '2026-11-22T19:57:39', detailPath: 'details/test.v1.json', hasDetail: true };
 const manifest: McaCatalogManifest = { schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId: 'csv-test',
-  observedSnapshotId: 'observed-test', sourceCsvSha256: 'a'.repeat(64), csvExportDate: '2026-11-23',
-  generatedAtUtc: '2026-11-23T01:00:00Z', csvRowCount: 3497, csvStaleCount: 3, observedRecordCount: 231,
+  observedSnapshotId: 'observed-test', sourceCsvSha256: 'a'.repeat(64), csvExportDate: '2026-11-25',
+  generatedAtUtc: '2026-11-25T01:00:00Z', csvRowCount: 3497, csvStaleCount: 3, observedRecordCount: 231,
   overlapCount: 131, recordCount: 3597, detailCount: 3597, nationalComplete: false, currentStatusVerified: false };
 
 function csvFields(): McaCatalogCsvFields {

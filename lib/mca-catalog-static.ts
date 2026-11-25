@@ -5,7 +5,7 @@ import { MCA_CATALOG_CSV_FIELDS, type McaCatalogCsvDetail, type McaCatalogIndex,
 import { mcaPublicLoader } from './mca-public-static';
 
 const defaultRoot = path.join(process.cwd(), 'public', 'data', 'mca-catalog');
-const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6})$/;
+const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
 const shaPattern = /^[a-f0-9]{64}$/;
 
 function object(value: unknown): value is Record<string, unknown> {
@@ -48,7 +48,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
       typeof value.snapshotId !== 'string' || !/^catalog-[a-f0-9]{24}$/.test(value.snapshotId) ||
       typeof value.observedSnapshotId !== 'string' || !/^observed-[a-f0-9]{24}$/.test(value.observedSnapshotId) ||
       typeof value.sourceCsvSha256 !== 'string' || !shaPattern.test(value.sourceCsvSha256) ||
-      value.csvExportDate !== '2026-11-23' || typeof value.generatedAtUtc !== 'string' ||
+      value.csvExportDate !== '2026-11-25' || typeof value.generatedAtUtc !== 'string' ||
       !/^\d{4}-\d{2}-\d{2}T.*Z$/.test(value.generatedAtUtc) ||
       !count(value.csvRowCount) || value.csvRowCount === 0 || !count(value.csvStaleCount) ||
       !count(value.observedRecordCount) || !count(value.overlapCount) || !count(value.recordCount) ||

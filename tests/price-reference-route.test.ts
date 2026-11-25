@@ -12,10 +12,11 @@ Object.assign(globalThis, { React });
 test('价格路由用真实样本输出可读正文、方法与机构详情出口', () => {
   const html = renderToStaticMarkup(PriceReferencePage());
   assert.match(html, /全国养老机构价格参考/);
-  assert.match(html, /2,328/);
+  assert.match(html, /6,937/);
   assert.match(html, /月总费用/);
   assert.match(html, /不是成交价/);
   assert.match(html, /数据来源与计算方法/);
+  assert.match(html, /导出日期只是文件生成日期，不代表机构资料截至日/);
   assert.match(html, /\/quanguo\/pingtai\//);
   assert.doesNotMatch(html, /失能档位|按老人情况分档|月费中位数|虚构|seed\.ts/);
 });
