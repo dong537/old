@@ -54,7 +54,7 @@
 - [x] 完成全国文章目录、详情、主体详情入口和读取错误恢复。
 - [x] 生成全部文章并核对有效代码覆盖和源记录对应。
 - [x] 完成 typecheck、测试、带前缀构建、公开输出检查与真实浏览器自测。
-- [ ] 仅提交相关文件，推送并触发 CD，核对线上版本和正文。
+- [x] 仅提交相关文件，推送并触发 CD，核对线上版本和正文。CD 的慢速传输已取消，使用同一次已验证 CI 产物完成恢复发布，详见发布记录。
 
 ## Skill 适配与限制
 
@@ -79,3 +79,5 @@
 - 桌面、手机和缩放截图保存在 `output/playwright/enterprise-local-*.png`，结构化自测结果位于 `output/enterprise-browser-local.log`。本次为工程自测和截图 self-review，没有真人用户验收。
 - 独立 agent 只读复核未发现本次新增 P1/P2，文章专项 18/18 通过。未跟踪的私有主体映射脚本、测试和研究文件继续保留，不纳入提交。
 - 发布仍需推送本次 commit、触发 `deploy-preview.yml` 并核对线上 marker 和正文。实际发布结果以 GitHub Actions run、线上 `release.txt` 及本地 `output/enterprise-release-result.json` 回执为准，不以本节的本地验收替代。
+
+最终发布已于 2026-11-30 完成，发布 commit `0936a0334bd33873f089782dd472db5f00b4bd7b`。公网文章清单及抽查分块逐字节一致，线上 Playwright 自测通过。完整过程与传输恢复边界见 `docs/research/2026-11-30-enterprise-articles-release.md`。
