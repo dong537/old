@@ -10,6 +10,7 @@ import { QCC_SOURCE_FIELD_NAMES } from '../lib/qcc-types';
 import { REFERENCE_SOURCE_FIELD_NAMES } from '../lib/institution-reference-types';
 import { validateMcaObservedOutput } from './check-mca-observed-output';
 import { MCA_CATALOG_SOURCE_LOCK, validateMcaCatalogOutput } from './check-mca-catalog-output';
+import { checkEnterpriseArticlesOutput } from './check-enterprise-articles-output';
 
 // These belong only to the local ChaQiGO preview, even when QCC registration fields are published.
 const privateMarkers = [
@@ -90,6 +91,7 @@ const qccLinkFields = ['sourceRecordId', 'subjectIds'];
 const nationalManifestPath = 'data/qcc-national/manifest.v1.json';
 const nationalIndexPath = /^data\/qcc-national\/(p-[a-f0-9]{12})\/(c-[a-f0-9]{12})\/index\.v1\.json$/;
 const nationalChunkPath = /^data\/qcc-national\/(p-[a-f0-9]{12})\/(c-[a-f0-9]{12})\/(chunk-\d{3}\.v1\.json)$/;
+const enterpriseArticleFile = /^data\/enterprise-articles\/(?:manifest\.v1\.json|p-[a-f0-9]{12}\/c-[a-f0-9]{12}\/(?:index|chunk-\d{3,})\.v1\.json)$/;
 const nationalIndexFields = [
   'id', 'rowNumber', 'sourceId', 'name', 'province', 'city', 'district',
   'subjectType', 'registrationStatus', 'chunk',
@@ -646,8 +648,9 @@ function validateQccProjection(relative: string, text: string): void {
   }
 }
 
-export async function scanPublicOutput(directory: string, privateIdentifiers: string[] = [], withheldMobileNumbers: string[] = [], requireNational = false, sourceLock?: NationalSourceLock, requireOfficial = false, officialLock?: OfficialSourceLock, requireInstitutionReference = false, institutionReferenceLock?: InstitutionReferenceLock, requireInstitutionLinks = false, requireInstitutionRegistryLinks = false, requireMcaCatalog = false): Promise<{filesScanned: number}> {
+export async function scanPublicOutput(directory: string, privateIdentifiers: string[] = [], withheldMobileNumbers: string[] = [], requireNational = false, sourceLock?: NationalSourceLock, requireOfficial = false, officialLock?: OfficialSourceLock, requireInstitutionReference = false, institutionReferenceLock?: InstitutionReferenceLock, requireInstitutionLinks = false, requireInstitutionRegistryLinks = false, requireMcaCatalog = false, requireEnterpriseArticles = false): Promise<{filesScanned: number}> {
   let filesScanned = 0;
+  let hasEnterpriseArticles = false;
   let nationalManifest: NationalManifest | null = null;
   const nationalIndexes = new Map<string, NationalIndexSummary>();
   const nationalChunks = new Map<string, NationalChunkSummary>();
@@ -708,6 +711,11 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
           throw new Error('公开输出含未经批准的MCA目录路径或私有字段：' + relative);
         }
         mcaCatalogFiles.set(relative, fileContent);
+      } else if (relative.startsWith('data/enterprise-articles/')) {
+        if (!enterpriseArticleFile.test(relative)) throw new Error('登记主体文章含未经批准的路径：' + relative);
+        // Every article is rebuilt from this export's approved QCC data below.
+        // This narrow exception does not permit arbitrary registration payloads.
+        hasEnterpriseArticles = true;
       } else if (relative.startsWith('data/qcc/')) {
         if (!qccPath.test(relative)) throw new Error('QCC投影目录含未经批准文件：' + relative);
         validateQccProjection(relative, content);
@@ -771,6 +779,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
     }
   }
   await walk(directory);
+  if (hasEnterpriseArticles || requireEnterpriseArticles) await checkEnterpriseArticlesOutput(directory);
   validateMcaObservedOutput(mcaObservedFiles);
   if (mcaCatalogFiles.size > 0 || requireMcaCatalog) {
     validateMcaCatalogOutput(mcaCatalogFiles, mcaObservedFiles,
@@ -975,7 +984,7 @@ async function main() {
   }
   const officialLock = JSON.parse(await readFile('data/raw/national-official-source-manifest.json', 'utf8')) as OfficialSourceLock;
   const institutionReferenceLock = JSON.parse(await readFile('data/raw/qcc-institutions-source-manifest.json', 'utf8')) as InstitutionReferenceLock;
-  const result = await scanPublicOutput(outputDir, identifiers, withheldMobileNumbers, true, sourceLock, true, officialLock, true, institutionReferenceLock, true, true, true);
+  const result = await scanPublicOutput(outputDir, identifiers, withheldMobileNumbers, true, sourceLock, true, officialLock, true, institutionReferenceLock, true, true, true, true);
   console.log('公开隔离扫描通过：' + result.filesScanned + '个文件；' + (identifiers.length ? '包含本机已知标识检查' : '无私有输入，已检查工商字段特征') + '。');
 }
 

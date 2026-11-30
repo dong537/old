@@ -163,17 +163,29 @@ jobs:
           catalog="$export_dir/quanguo/pingtai/index.html"
           detail="$(find "$export_dir/quanguo/pingtai" -mindepth 2 -maxdepth 2 -type f -name index.html -print -quit)"
           article="$(find "$export_dir/quanguo/pingtai" -mindepth 4 -maxdepth 4 -type f -name index.html -print -quit)"
-          if [[ ! -s "$catalog" || -z "$detail" || -z "$article" ]]; then
+          enterprise_directory="$export_dir/quanguo/zhuti/wenzhang/index.html"
+          enterprise_detail="$export_dir/quanguo/zhuti/wenzhang/detail/index.html"
+          enterprise_manifest="$export_dir/data/enterprise-articles/manifest.v1.json"
+          enterprise_index="$(find "$export_dir/data/enterprise-articles" -name index.v1.json -type f -print -quit)"
+          enterprise_chunk="$(find "$export_dir/data/enterprise-articles" -name 'chunk-*.v1.json' -type f -print -quit)"
+          if [[ ! -s "$catalog" || -z "$detail" || -z "$article" || ! -s "$enterprise_directory" || ! -s "$enterprise_detail" || ! -s "$enterprise_manifest" || -z "$enterprise_index" || -z "$enterprise_chunk" ]]; then
             echo 'The export needs a catalog, institution detail and article for the public smoke check.' >&2
             exit 1
           fi
           for attempt in 1 2 3; do
             if marker="$(curl -fsS --max-time 20 "$PUBLIC_BASE/release.txt")" && [[ "$marker" == "$GITHUB_SHA" ]] && curl -fsS --max-time 20 -o /dev/null "$PUBLIC_BASE/"; then
               pages_ok=true
-              for page in "$catalog" "$detail" "$article"; do
+              for page in "$catalog" "$detail" "$article" "$enterprise_directory" "$enterprise_detail"; do
                 relative="${page#"$export_dir/"}"
                 route="${relative%index.html}"
                 if ! curl -fsS --max-time 20 -o /dev/null "$PUBLIC_BASE/$route"; then
+                  pages_ok=false
+                  break
+                fi
+              done
+              for asset in "$enterprise_manifest" "$enterprise_index" "$enterprise_chunk"; do
+                relative="${asset#"$export_dir/"}"
+                if ! curl -fsS --max-time 30 -o "$RUNNER_TEMP/enterprise-smoke.json" "$PUBLIC_BASE/$relative" || ! cmp -s "$asset" "$RUNNER_TEMP/enterprise-smoke.json"; then
                   pages_ok=false
                   break
                 fi

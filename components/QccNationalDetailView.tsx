@@ -9,6 +9,7 @@ import { isQccStatusCaution } from '@/lib/qcc-search';
 import { QCC_SOURCE_FIELD_NAMES } from '@/lib/qcc-types';
 import type { QccNationalDetailRecord, QccNationalManifest } from '@/lib/qcc-national-types';
 import { sitePath } from '@/lib/site-path';
+import { enterpriseArticleHref } from '@/lib/enterprise-article-search';
 
 type DetailState =
   | { status: 'loading' }
@@ -38,6 +39,10 @@ export function QccNationalDetailContent({ manifest, record, from }: { manifest:
   const listHref = safeNationalReturnPath(from);
   if (!source) return <div className="notice" role="alert">详情来源文件与快照清单不一致。<a href={sitePath(listHref)} className="underlink ml-2">返回候选目录</a></div>;
   const caution = isQccStatusCaution(record.registrationStatus);
+  const articleProvince = manifest.provinces.find(province => province.name === record.province);
+  const articleCity = articleProvince?.cities.find(city => city.name === record.city);
+  const articleHref = record.codeValidity === 'valid' && /^qcc-n-[a-f0-9]{20}$/.test(record.id) && articleProvince && articleCity
+    ? enterpriseArticleHref(articleProvince.slug, articleCity.slug, record.id) : null;
   const toc: ProfileTocItem[] = [
     { id: 'overview', label: '概况' }, { id: 'fields', label: '登记信息' },
     { id: 'industry', label: '行业与经营' }, { id: 'identifiers', label: '登记标识' },
@@ -105,6 +110,7 @@ export function QccNationalDetailContent({ manifest, record, from }: { manifest:
     ]} /></section>
     <section id="official" tabIndex={-1} className="section"><SectionTitle title="官方机构来源核对" /><p className="m-0 text-[14px] text-body">本站收录广东及部分其他省市的官方养老服务来源行；当前这条登记主体与官方来源尚未自动关联。未出现关联不代表该主体未备案或不是养老机构，请向当地民政部门核对。</p><p className="mb-0 mt-3 text-[14px]"><a href={sitePath('/quanguo/laiyuan/')} className="mr-5">查看全国官方来源记录 →</a><a href="https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html" target="_blank" rel="noopener noreferrer">前往民政部全国养老机构信息查询 ↗</a></p><p className="mb-0 mt-2 text-[13px] text-sub">请按地区、名称自行核对；查询结果不自动关联本条登记主体。</p></section>
     <section id="sources" tabIndex={-1} className="section"><SectionTitle title="来源与时间" /><p className="m-0 text-[14px] text-body">来源：企查查高级搜索导出快照；源文件“{source.filename}”，原始文件第 {record.rowNumber} 行；导出时间 <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time>。来源文件包含 {source.rowCount.toLocaleString('zh-CN')} 行候选记录。</p><p className="mb-0 mt-2 break-all text-[13px] text-sub">来源文件 SHA-256：<span className="font-mono">{source.sha256}</span></p><p className="mb-0 mt-2 text-[13px] text-sub">来源 ID：<span className="font-mono">{record.sourceId}</span>；公开主体 ID：<span className="font-mono">{record.id}</span>。两者仅用于定位本次快照。</p><p className="mb-0 mt-2 text-[13px] text-sub">登记地址空值可能为原件缺失或公开投影脱敏。代码校验仅检查号码格式与校验位，不代表已核实登记真实性、运营关系或当前在营。</p></section>
+    {articleHref && <section className="section" aria-labelledby="registry-article-heading"><SectionTitle id="registry-article-heading" title="登记资料说明" /><p className="mb-0 mt-2 text-sm leading-6 text-body">依据本条登记快照整理，保留来源时间和仍需核对的事项。</p><a href={sitePath(articleHref)} className="mt-3 inline-flex min-h-11 max-w-full items-center break-words font-semibold text-brand">阅读登记资料说明 →</a></section>}
     <section id="original" tabIndex={-1} className="section"><SectionTitle title="企查查导出字段（37 列）" extra="联系方式及含联系信息的字段已遮蔽；其余为导出快照，不代表当前状态" /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2">{QCC_SOURCE_FIELD_NAMES.map(label => {
       const value = record.sourceFields[label];
       return <div key={label}><dt className="text-sub">{label}</dt><dd className="m-0 whitespace-pre-wrap break-all">{value === null ? '原表空值（null）' : value === '' ? '原表空字符串' : String(value)}</dd></div>;
