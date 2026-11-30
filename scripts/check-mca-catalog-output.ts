@@ -1,11 +1,13 @@
 import { createHash } from 'node:crypto';
 import { MCA_CATALOG_CSV_FIELDS } from '../lib/mca-catalog-types';
 import { mcaPreviewFields } from '../lib/mca-preview-types';
+import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from '../lib/mca-catalog-release-source';
+import type { McaCatalogCsvFields } from '../lib/mca-catalog-types';
+import { redactMcaPublicPersonalIdentifiers } from '../lib/mca-public-text';
 
 const root = 'data/mca-catalog/';
 const detailFile = /^data\/mca-catalog\/details\/([a-f0-9]{64})\.v1\.json$/;
 const sha256 = /^[a-f0-9]{64}$/;
-const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
 const localTime = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/;
 const day = /^\d{4}-\d{2}-\d{2}$/;
 const privateToken = /(?:\bBearer\s+[A-Za-z0-9._~-]{12,}|qy_live_[A-Za-z0-9]{12,})/i;
@@ -42,9 +44,9 @@ export interface McaCatalogSourceLock {
 
 /** The source bytes and row count authorized for this release; future batches require a new review. */
 export const MCA_CATALOG_SOURCE_LOCK: McaCatalogSourceLock = {
-  sourceCsvSha256: 'b0bdc2daf4d9b03c92bc400d75bb4b3f06bf517230691e27b3579b22f55c4cb6',
-  csvRowCount: 9436,
-  csvStaleCount: 3,
+  sourceCsvSha256: MCA_CATALOG_RELEASE_SOURCE.sourceCsvSha256,
+  csvRowCount: MCA_CATALOG_RELEASE_SOURCE.csvRowCount,
+  csvStaleCount: MCA_CATALOG_RELEASE_SOURCE.csvStaleCount,
 };
 
 function fail(reason: string): never { throw new Error('MCA目录投影' + reason); }
@@ -92,7 +94,7 @@ function observedTime(value: unknown): boolean {
 }
 function validateIndexRecord(item: Record<string, unknown>): void {
   exact(item, indexKeys, '索引');
-  if (!text(item.mcaId) || !idPattern.test(item.mcaId) ||
+  if (!text(item.mcaId) || !MCA_CATALOG_ID_PATTERN.test(item.mcaId) ||
     (item.detailPath !== null && (typeof item.detailPath !== 'string' || item.detailPath !== 'details/' + sha(item.mcaId) + '.v1.json')) ||
     item.hasDetail !== (item.detailPath !== null) || !integer(item.listObservationCount) ||
     !integer(item.detailObservationCount) ||
@@ -156,7 +158,7 @@ export function validateMcaCatalogOutput(files: ReadonlyMap<string, string>,
   if (manifest.schemaVersion !== 1 || manifest.scope !== 'partial_mca_csv_catalog' ||
     typeof manifest.sourceCsvSha256 !== 'string' || !sha256.test(manifest.sourceCsvSha256) ||
     manifest.snapshotId !== 'catalog-' + sha(manifest.sourceCsvSha256 + ':' + observedManifest.snapshotId).slice(0, 24) ||
-    manifest.observedSnapshotId !== observedManifest.snapshotId || manifest.csvExportDate !== '2026-11-25' ||
+    manifest.observedSnapshotId !== observedManifest.snapshotId || manifest.csvExportDate !== MCA_CATALOG_RELEASE_SOURCE.csvExportDate ||
     !utcTime(manifest.generatedAtUtc) || !integer(manifest.csvRowCount) || manifest.csvRowCount === 0 ||
     !integer(manifest.csvStaleCount) || manifest.csvStaleCount > manifest.csvRowCount ||
     !integer(manifest.observedRecordCount) || manifest.observedRecordCount !== observedIndex.records.length ||
@@ -217,6 +219,10 @@ export function validateMcaCatalogOutput(files: ReadonlyMap<string, string>,
     if (!row || row.sourceKind !== 'csv' || detail.schemaVersion !== 1 ||
       detail.snapshotId !== manifest.snapshotId || detail.sourceKind !== 'csv' ||
       root + row.detailPath !== file) fail('CSV详情身份、来源或快照不一致：' + file);
-    validateCsvFields(object(detail.fields, 'CSV详情字段'), detail.mcaId as string, row);
+    const fields = object(detail.fields, 'CSV详情字段');
+    validateCsvFields(fields, detail.mcaId as string, row);
+    if (JSON.stringify(redactMcaPublicPersonalIdentifiers(fields as unknown as McaCatalogCsvFields)) !== JSON.stringify(fields)) {
+      fail('详情含未隐藏的个人证件号码：' + file);
+    }
   }
 }

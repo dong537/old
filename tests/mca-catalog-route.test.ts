@@ -5,22 +5,22 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import McaDetailPage, { generateStaticParams } from '../app/quanguo/pingtai/[id]/page';
 import { mcaCatalogLoader } from '../lib/mca-catalog-static';
 
-test('全国目录按平台 ID 合并原有索引与 9,436 条 CSV，并给所有 CSV 行生成详情', () => {
+test('全国目录按平台 ID 合并原有索引与 30,789 条可用 CSV，并给所有可用行生成详情', () => {
   const manifest = mcaCatalogLoader.getManifest();
   const index = mcaCatalogLoader.getIndex();
   const ids = generateStaticParams().map(item => item.id);
-  assert.equal(manifest.csvExportDate, '2026-11-25');
-  assert.equal(manifest.csvRowCount, 9436);
+  assert.equal(manifest.csvExportDate, '2026-11-30');
+  assert.equal(manifest.csvRowCount, 30789);
   assert.equal(manifest.csvStaleCount, 3);
   assert.equal(manifest.observedRecordCount, 3726);
-  assert.equal(manifest.overlapCount, 1391);
-  assert.equal(manifest.recordCount, 11771);
-  assert.equal(manifest.detailCount, 9493);
-  assert.equal(index.records.length, 11771);
-  assert.equal(new Set(index.records.map(item => item.mcaId)).size, 11771);
-  assert.equal(ids.length, 9493);
+  assert.equal(manifest.overlapCount, 2933);
+  assert.equal(manifest.recordCount, 31582);
+  assert.equal(manifest.detailCount, 30814);
+  assert.equal(index.records.length, 31582);
+  assert.equal(new Set(index.records.map(item => item.mcaId)).size, 31582);
+  assert.equal(ids.length, 30814);
   assert.equal(new Set(ids).size, ids.length);
-  assert.equal(index.records.filter(item => item.sourceKind === 'csv').length, 9436);
+  assert.equal(index.records.filter(item => item.sourceKind === 'csv').length, 30789);
   assert.equal(index.records.filter(item => item.collectorStatus === 'stale').length, 3);
 });
 

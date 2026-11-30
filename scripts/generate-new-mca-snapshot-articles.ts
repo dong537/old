@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import type { InstitutionArticle, InstitutionArticleParagraph } from '../lib/institution-articles';
 import { mcaCatalogLoader } from '../lib/mca-catalog-static';
 import type { McaCatalogCsvDetail, McaCatalogCsvFields } from '../lib/mca-catalog-types';
+import { MCA_CATALOG_ID_PATTERN } from '../lib/mca-catalog-release-source';
 
 /** Only new platform IDs receive a new article. Existing articles remain historical evidence. */
 export interface NewSnapshotRow {
@@ -17,7 +18,7 @@ const sourceId = 'mca-csv';
 const byline = '本站资料整理';
 const publicationDate = '2026-11-25';
 const articleRoot = path.join(process.cwd(), 'content', 'institution-articles');
-const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|(?:aq|ch)[0-9]{3,4})$/;
+const idPattern = MCA_CATALOG_ID_PATTERN;
 const localTimePattern = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
 const directContactPattern = /(?:1[3-9]\d{9}|0\d{2,3}[-\s]?\d{7,8}|400[-\s]?\d{3}[-\s]?\d{4}|\d{7,}|@|微信|二维码|联系电话|联系方式)/;
 const timeSignalPattern = /(?:24\s*(?:小时|h)|全天|每日|每天|全年无休|周[一二三四五六日天]|星期[一二三四五六日天]|(?:[01]?\d|2[0-3])[:：][0-5]\d|上午|下午|夜间|工作日)/i;

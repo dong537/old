@@ -1,4 +1,5 @@
 import { publicDirectoryReturnHref } from './mca-public-directory-filters';
+import { MCA_CATALOG_ID_PATTERN } from '../lib/mca-catalog-release-source';
 
 export type CompareSource = 'csv' | 'observed';
 export interface ComparePick {
@@ -9,13 +10,12 @@ export interface ComparePick {
   observedAt: string | null;
 }
 export const compareLimit = 3;
-const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
 const detailPattern = /^details\/[a-f0-9]{64}\.v1\.json$/;
 
 function validPick(value: unknown): value is ComparePick {
   if (!value || typeof value !== 'object') return false;
   const p = value as Partial<ComparePick>;
-  return typeof p.id === 'string' && idPattern.test(p.id) &&
+  return typeof p.id === 'string' && MCA_CATALOG_ID_PATTERN.test(p.id) &&
     typeof p.name === 'string' && p.name.length > 0 && p.name.length <= 250 &&
     (p.source === 'csv' || p.source === 'observed') &&
     (p.detailPath === null || typeof p.detailPath === 'string' && detailPattern.test(p.detailPath)) &&

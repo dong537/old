@@ -10,6 +10,10 @@ import { QCC_SOURCE_FIELD_NAMES } from '../lib/qcc-types';
 import { REFERENCE_SOURCE_FIELD_NAMES } from '../lib/institution-reference-types';
 import { validateMcaObservedOutput } from './check-mca-observed-output';
 import { MCA_CATALOG_SOURCE_LOCK, validateMcaCatalogOutput } from './check-mca-catalog-output';
+import { MCA_CATALOG_ID_PATTERN } from '../lib/mca-catalog-release-source';
+import type { McaCatalogCsvDetail } from '../lib/mca-catalog-types';
+import { redactMcaPublicText } from '../lib/mca-public-text';
+import { catalogPrivateMarkerScanText, reviewedMcaCatalogProse } from './mca-catalog-reviewed-prose';
 import { checkEnterpriseArticlesOutput } from './check-enterprise-articles-output';
 
 // These belong only to the local ChaQiGO preview, even when QCC registration fields are published.
@@ -17,6 +21,7 @@ const privateMarkers = [
   'companyCreditCode', 'paidInCapital', 'enterpriseType', 'candidateName',
   'relationshipVerified', 'institutionStatuses', '实缴资本', '登记机关',
 ];
+const privateCredential = /(?:\bBearer\s+[A-Za-z0-9._~-]{12,}|qy_live_[A-Za-z0-9]{12,})/i;
 // These exact phrases occur in reviewed public policy prose, including its static HTML/TXT output.
 // Do not exempt an entire file: any other occurrence of 登记机关 still blocks publication.
 const policyProsePath = /^(?:data\/policy-content\/(?:zhengce|zixun)\.v1\.json|(?:zhengce|zixun)\/(?:[a-f0-9]{32}\/)?index\.(?:html|txt))$/;
@@ -35,28 +40,21 @@ const mcaPrivateMarkers = [
 ];
 const mcaCatalogFile = /^data\/mca-catalog\/(?:manifest\.v1\.json|index\.v1\.json|details\/[a-f0-9]{64}\.v1\.json)$/;
 const mcaCatalogDetailFile = /^data\/mca-catalog\/details\/[a-f0-9]{64}\.v1\.json$/;
-const mcaCatalogRenderedDetail = /^quanguo\/pingtai\/([A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})\/index\.(?:html|txt)$/;
-/** Only source prose in the typed, SHA-locked catalog may use this ordinary Chinese phrase.
- * All other markers, fields, identifiers and withheld phones remain in the scan. */
-function mcaCatalogMarkerScanText(relative: string, content: string): string {
-  if (!mcaCatalogDetailFile.test(relative)) return content;
-  let parsed: unknown;
-  try { parsed = JSON.parse(content); } catch { return content; }
-  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return content;
-  const detail = parsed as Record<string, unknown>;
-  if (!detail.fields || typeof detail.fields !== 'object' || Array.isArray(detail.fields)) return content;
-  const fields = detail.fields as Record<string, unknown>;
-  if (typeof fields.intro !== 'string') return content;
-  return JSON.stringify({ ...detail, fields: { ...fields, intro: fields.intro.replaceAll('登记机关', '') } });
+function mcaCatalogRenderedDetailId(relative: string): string | null {
+  const id = relative.match(/^quanguo\/pingtai\/([^/]+)\/index\.(?:html|txt)$/)?.[1];
+  return id && MCA_CATALOG_ID_PATTERN.test(id) ? id : null;
 }
-
-function removeReviewedCatalogIntro(content: string, intro: string): string {
-  const escaped = intro.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
-  const representations = [intro, escaped, JSON.stringify(intro).slice(1, -1),
-    JSON.stringify(escaped).slice(1, -1)];
-  const stripReviewedIntro = (text: string) =>
-    representations.reduce((remaining, value) => remaining.replaceAll(value, ''), text);
+function removeReviewedCatalogProse(content: string, paragraphs: readonly string[]): string {
+  const representations = paragraphs.flatMap(paragraph => {
+    const escaped = paragraph.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
+    return [paragraph, escaped, JSON.stringify(paragraph).slice(1, -1),
+      JSON.stringify(escaped).slice(1, -1)];
+  });
+  const stripReviewedProse = (text: string) => representations.reduce(
+    (remaining, value) => remaining.replaceAll(value, ''),
+    text.replace(/\\u([\da-f]{4})/gi, (_, hex: string) => String.fromCharCode(Number.parseInt(hex, 16))),
+  );
   // Next's Flight stream can split a single source intro between adjacent script pushes.
   // Decode and join only recognized data chunks, then scan the complete stream too. Other
   // script content remains in the ordinary scan and cannot borrow this exemption.
@@ -72,7 +70,7 @@ function removeReviewedCatalogIntro(content: string, intro: string): string {
       } catch { return script; }
     },
   );
-  return stripReviewedIntro(ordinaryContent) + stripReviewedIntro(flightChunks.join(''));
+  return stripReviewedProse(ordinaryContent) + '\n' + stripReviewedProse(flightChunks.join(''));
 }
 const allowedMcaPreviewFiles = new Set([
   'quanguo/mca-preview/index.html', 'quanguo/mca-preview/index.txt',
@@ -664,7 +662,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
   const officialReferenceFiles = new Map<string, string>();
   const mcaObservedFiles = new Map<string, string>();
   const mcaCatalogFiles = new Map<string, string>();
-  const renderedCatalogIntros = new Map<string, string>();
+  const renderedCatalogProse = new Map<string, string>();
   let guangdongReferenceContent: string | undefined;
   const officialRawHashes = new Set(officialLock?.sources.map(source => source.sha256) ?? []);
   async function walk(folder: string): Promise<void> {
@@ -695,7 +693,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
       // Keep JSON bytes intact for structural validation; decoded control escapes are invalid JSON.
       const fileContent = await readFile(file, 'utf8');
       const content = fileContent.replace(/\\u([\da-f]{4})/gi, (_, hex: string) => String.fromCharCode(Number.parseInt(hex, 16)));
-      const privateScanContent = mcaCatalogMarkerScanText(relative, privateMarkerScanText(relative, content));
+      const privateScanContent = privateMarkerScanText(relative, content);
       if (mcaPrivateMarkers.some(marker => content.includes(marker))) {
         throw new Error('公开输出发现MCA私有快照标记，停止发布：' + relative);
       }
@@ -703,10 +701,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
       if (relative.startsWith('data/mca-observed/')) {
         mcaObservedFiles.set(relative, content);
       } else if (relative.startsWith('data/mca-catalog/')) {
-        const catalogScanText = mcaCatalogMarkerScanText(relative, fileContent)
-          .replace(/\\u([\da-f]{4})/gi, (_, hex: string) => String.fromCharCode(Number.parseInt(hex, 16)));
         if (!mcaCatalogFile.test(relative) ||
-          privateMarkers.some(marker => catalogScanText.includes(marker)) ||
           privateIdentifiers.some(identifier => identifier.length > 0 && content.includes(identifier))) {
           throw new Error('公开输出含未经批准的MCA目录路径或私有字段：' + relative);
         }
@@ -756,15 +751,17 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
         institutionRegistryLinkFiles.set(relative, content);
       } else {
         if ((relative.endsWith('.json') && /"(?:creditCode|legalRepresentative|registeredCapital|businessScope)"\s*:/.test(content)) ||
-          privateMarkers.some((marker) => marker !== '登记机关' && privateScanContent.includes(marker)) ||
           privateIdentifiers.some((identifier) => identifier.length > 0 && content.includes(identifier))) {
           throw new Error('公开输出发现私有工商字段或标识，停止发布：' + relative);
         }
-        if (privateScanContent.includes('登记机关')) {
-          if (!mcaCatalogRenderedDetail.test(relative)) {
+        const renderedId = mcaCatalogRenderedDetailId(relative);
+        const renderedScanText = renderedId ? removeReviewedCatalogProse(fileContent, []) : privateScanContent;
+        if (privateMarkers.some(marker => renderedScanText.includes(marker)) || privateCredential.test(renderedScanText) ||
+          (renderedId && redactMcaPublicText(renderedScanText) !== renderedScanText)) {
+          if (!renderedId) {
             throw new Error('公开输出发现私有工商字段或标识，停止发布：' + relative);
           }
-          renderedCatalogIntros.set(relative, privateScanContent);
+          renderedCatalogProse.set(relative, fileContent);
         }
       }
       const rawFieldSet = /^data\/qcc\/chunk-\d{3}\.v1\.json$/.test(relative) || nationalChunkPath.test(relative)
@@ -785,15 +782,26 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
     validateMcaCatalogOutput(mcaCatalogFiles, mcaObservedFiles,
       requireMcaCatalog ? MCA_CATALOG_SOURCE_LOCK : undefined);
   }
-  for (const [relative, content] of renderedCatalogIntros) {
-    const id = relative.match(mcaCatalogRenderedDetail)?.[1];
+  // Apply prose allowances only after the entire catalog has passed typed source validation.
+  for (const [relative, content] of mcaCatalogFiles) {
+    const scanText = (mcaCatalogDetailFile.test(relative)
+      ? catalogPrivateMarkerScanText(JSON.parse(content) as McaCatalogCsvDetail) : content)
+      .replace(/\\u([\da-f]{4})/gi, (_, hex: string) => String.fromCharCode(Number.parseInt(hex, 16)));
+    if (privateMarkers.some(marker => scanText.includes(marker)) || privateCredential.test(scanText)) {
+      throw new Error('公开输出含未经批准的MCA目录私有字段：' + relative);
+    }
+  }
+  for (const [relative, content] of renderedCatalogProse) {
+    const id = mcaCatalogRenderedDetailId(relative);
     const detailFile = id && 'data/mca-catalog/details/' + createHash('sha256').update(id).digest('hex') + '.v1.json';
     const raw = detailFile && mcaCatalogFiles.get(detailFile);
     if (!raw) throw new Error('公开详情缺少已校验的 CSV 来源：' + relative);
-    const detail = JSON.parse(raw) as { mcaId: string; sourceKind: string; fields: { intro: string | null } };
-    const intro = detail.fields.intro;
-    if (detail.mcaId !== id || detail.sourceKind !== 'csv' || !intro?.includes('登记机关') ||
-      removeReviewedCatalogIntro(content, intro).includes('登记机关')) {
+    const detail = JSON.parse(raw) as McaCatalogCsvDetail;
+    const remaining = removeReviewedCatalogProse(content,
+      [...new Set(reviewedMcaCatalogProse(detail).map(item => item.text))]);
+    if (detail.mcaId !== id || detail.sourceKind !== 'csv' ||
+      privateMarkers.some(marker => remaining.includes(marker)) || privateCredential.test(remaining) ||
+      redactMcaPublicText(remaining) !== remaining) {
       throw new Error('公开详情含来源介绍以外的私有工商标记：' + relative);
     }
   }

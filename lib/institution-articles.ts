@@ -1,6 +1,7 @@
 import { existsSync, lstatSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { mcaCatalogLoader } from './mca-catalog-static';
+import { MCA_CATALOG_ID_PATTERN } from './mca-catalog-release-source';
 
 export interface InstitutionArticleSource {
   id: string;
@@ -41,7 +42,7 @@ export interface InstitutionArticlePath { id: string; slug: string }
 
 const defaultRoot = path.join(process.cwd(), 'content', 'institution-articles');
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const institutionIdPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
+const institutionIdPattern = MCA_CATALOG_ID_PATTERN;
 const sourceIdPattern = /^[a-zA-Z0-9]+(?:[-_][a-zA-Z0-9]+)*$/;
 const placeholderPattern = /\b(?:TODO|TBD|FIXME|PLACEHOLDER|LOREM IPSUM)\b|\[(?:NEED|TODO|TBD)\s*[:：]|待补(?:充|全|写)?|待填写|此处填写|示例来源/i;
 const articleFields = ['schemaVersion', 'slug', 'institutionId', 'status', 'title', 'summary',

@@ -1,4 +1,5 @@
 import type { McaPublicIndexRecord } from './mca-public-types';
+import type { MCA_CATALOG_RELEASE_SOURCE } from './mca-catalog-release-source';
 
 /** The locked input layout; images_json stays private until image URLs can be reviewed. */
 export const MCA_CSV_COLUMNS = [
@@ -88,7 +89,7 @@ export interface McaCatalogManifest {
   snapshotId: string;
   observedSnapshotId: string;
   sourceCsvSha256: string;
-  csvExportDate: '2026-11-25';
+  csvExportDate: typeof MCA_CATALOG_RELEASE_SOURCE.csvExportDate;
   generatedAtUtc: string;
   csvRowCount: number;
   csvStaleCount: number;

@@ -32,7 +32,8 @@ COLUMNS = (
     "rt_fee_detail_json", "home_fee_time_min", "home_fee_time_max",
     "home_service_project", "assess_fee_home", "assess_fee_site",
 )
-ID_PATTERN = re.compile(r"(?:[0-9a-fA-F]{32}|[0-9]{18}|(?:ch|aq)[A-Za-z0-9]{3,8})\Z")
+# 官网 ID 是不透明来源键，不能按信用代码或固定十六进制长度改写。
+ID_PATTERN = re.compile(r"[A-Za-z0-9_]{4,32}\Z")
 
 
 def sha256(path: Path) -> str:

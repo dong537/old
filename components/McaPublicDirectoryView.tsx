@@ -12,6 +12,7 @@ import { mcaOfficialDetailHref } from '@/lib/mca-preview-ui';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
 import { directoryBudgets, directoryConditions, directoryFilterLabel, directoryResultsId, directoryServices, filterPublicDirectory, publicDirectoryHref, removeDirectoryFilter, serviceLabels } from './mca-public-directory-filters';
 import type { McaCatalogIndex, McaCatalogIndexRecord, McaCatalogManifest } from '@/lib/mca-catalog-types';
+import { MCA_CATALOG_ID_PATTERN } from '@/lib/mca-catalog-release-source';
 import { summarizeMcaCatalog } from '@/lib/mca-catalog-scope';
 import { CatalogSnapshotMismatchError, claimCatalogReload, requireMatchingCatalogSnapshot } from '@/lib/mca-catalog-release';
 import type { McaPublicIndexRecord, McaPublicManifest } from '@/lib/mca-public-types';
@@ -65,7 +66,7 @@ function parseIndex(value: unknown, manifest: McaCatalogManifest): McaCatalogInd
   let staleCount = 0;
   for (const record of index.records) {
     if (!record || typeof record !== 'object' || typeof record.mcaId !== 'string' ||
-        !/^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/.test(record.mcaId) || ids.has(record.mcaId) ||
+        !MCA_CATALOG_ID_PATTERN.test(record.mcaId) || ids.has(record.mcaId) ||
         (record.detailPath !== null && (typeof record.detailPath !== 'string' || !/^details\/[a-f0-9]{64}\.v1\.json$/.test(record.detailPath))) ||
         record.hasDetail !== (record.detailPath !== null) ||
         !Number.isSafeInteger(record.listObservationCount) || record.listObservationCount < 0 ||

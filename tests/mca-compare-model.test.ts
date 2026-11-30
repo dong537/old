@@ -32,10 +32,21 @@ test('monthly, daily and per-visit fee labels keep zero, incomplete and conflict
 test('comparison fetches only approved public detail paths and tolerates index-only selections', () => {
   assert.match(compareDetailUrl(pick('0001'))!, /^\/data\/mca-catalog\/details\/[a-f0-9]{64}\.v1\.json$/);
   assert.match(compareDetailUrl(pick('aq177'))!, /^\/data\/mca-catalog\/details\/[a-f0-9]{64}\.v1\.json$/);
-  assert.equal(compareDetailUrl(pick('xx177')), null);
+  assert.equal(compareDetailUrl(pick('x-177')), null);
   assert.match(compareDetailUrl({...pick('0001'),source:'observed'})!, /^\/data\/mca-observed\//);
   assert.equal(compareDetailUrl({...pick('0001'),detailPath:'../private.json'}),null);
   assert.equal(compareDetailUrl({...pick('0001'),detailPath:null}),null);
+});
+
+test('comparison keeps nationwide short and underscore IDs across saved selections', () => {
+  for (const id of ['ch123', 'Abc4', '123_456', '1'.repeat(31)]) {
+    assert.deepEqual(parseComparePicks(JSON.stringify([pick(id)])).map(item => item.id), [id]);
+    assert.match(compareDetailUrl(pick(id))!, /^\/data\/mca-catalog\/details\/[a-f0-9]{64}\.v1\.json$/);
+  }
+  for (const id of ['abc', 'a'.repeat(33), '../private', 'abcd\n']) {
+    assert.deepEqual(parseComparePicks(JSON.stringify([pick(id)])), []);
+    assert.equal(compareDetailUrl(pick(id)), null);
+  }
 });
 
 

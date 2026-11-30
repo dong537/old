@@ -75,6 +75,15 @@ class ExportSnapshotTests(unittest.TestCase):
             MODULE.export(self.database, self.output, self.failed, MODULE.sha256(self.database))
         self.assertFalse(self.output.exists())
 
+    def test_national_source_ids_are_opaque_and_preserved(self) -> None:
+        identifiers = ["7451", "1047902766593441792", "1199939680383406080xk_",
+                       "DJswir00000000000003ADlsdfjADEFo", "500109001014_fwz"]
+        for identifier in identifiers:
+            self.add(identifier, "ok")
+        result = MODULE.export(self.database, self.output, self.failed, MODULE.sha256(self.database))
+        self.assertEqual(result["acceptedRows"], len(identifiers))
+        self.assertEqual({row["org_id"] for row in self.records(self.output)}, set(identifiers))
+
 
 if __name__ == "__main__":
     unittest.main()

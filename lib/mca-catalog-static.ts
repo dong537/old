@@ -3,9 +3,9 @@ import { lstatSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { MCA_CATALOG_CSV_FIELDS, type McaCatalogCsvDetail, type McaCatalogIndex, type McaCatalogIndexRecord, type McaCatalogManifest } from './mca-catalog-types';
 import { mcaPublicLoader } from './mca-public-static';
+import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from './mca-catalog-release-source';
 
 const defaultRoot = path.join(process.cwd(), 'public', 'data', 'mca-catalog');
-const idPattern = /^(?:[A-Za-z0-9_-]{7,64}|[0-9]{4,6}|aq[0-9]{3,8})$/;
 const shaPattern = /^[a-f0-9]{64}$/;
 
 function object(value: unknown): value is Record<string, unknown> {
@@ -48,7 +48,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
       typeof value.snapshotId !== 'string' || !/^catalog-[a-f0-9]{24}$/.test(value.snapshotId) ||
       typeof value.observedSnapshotId !== 'string' || !/^observed-[a-f0-9]{24}$/.test(value.observedSnapshotId) ||
       typeof value.sourceCsvSha256 !== 'string' || !shaPattern.test(value.sourceCsvSha256) ||
-      value.csvExportDate !== '2026-11-25' || typeof value.generatedAtUtc !== 'string' ||
+      value.csvExportDate !== MCA_CATALOG_RELEASE_SOURCE.csvExportDate || typeof value.generatedAtUtc !== 'string' ||
       !/^\d{4}-\d{2}-\d{2}T.*Z$/.test(value.generatedAtUtc) ||
       !count(value.csvRowCount) || value.csvRowCount === 0 || !count(value.csvStaleCount) ||
       !count(value.observedRecordCount) || !count(value.overlapCount) || !count(value.recordCount) ||
@@ -78,7 +78,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
     let stale = 0;
     let details = 0;
     for (const item of records) {
-      if (!object(item) || typeof item.mcaId !== 'string' || !idPattern.test(item.mcaId) || map.has(item.mcaId) ||
+      if (!object(item) || typeof item.mcaId !== 'string' || !MCA_CATALOG_ID_PATTERN.test(item.mcaId) || map.has(item.mcaId) ||
         !('hasDetail' in item) || item.hasDetail !== (item.detailPath !== null) ||
         (item.detailPath !== null && item.detailPath !== detailPath(item.mcaId))) {
         throw new Error('机构目录索引 ID 或详情路径无效。');
@@ -105,7 +105,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
   }
 
   function getRecord(id: string): McaCatalogIndexRecord | null {
-    if (!idPattern.test(id)) return null;
+    if (!MCA_CATALOG_ID_PATTERN.test(id)) return null;
     getIndex();
     return recordMap?.get(id) ?? null;
   }

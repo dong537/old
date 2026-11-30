@@ -83,6 +83,16 @@ test('article URL preserves institution and article slugs without a deployment b
     '/quanguo/pingtai/' + institutionId + '/wenzhang/source-note/');
   assert.equal(institutionArticleHref('aq177', 'source-note'),
     '/quanguo/pingtai/aq177/wenzhang/source-note/');
-  assert.throws(() => institutionArticleHref('xx177', 'source-note'), /路由/);
+  assert.throws(() => institutionArticleHref('x-177', 'source-note'), /路由/);
   assert.throws(() => institutionArticleHref(institutionId, '../draft'), /路由/);
+});
+
+test('article URLs preserve actual nationwide short and underscore IDs and reject unsafe IDs', () => {
+  for (const id of ['ch123', 'Abc4', '123_456', '1'.repeat(31)]) {
+    assert.equal(institutionArticleHref(id, 'source-note'),
+      '/quanguo/pingtai/' + id + '/wenzhang/source-note/');
+  }
+  for (const id of ['abc', 'a'.repeat(33), '../private', 'abcd\n']) {
+    assert.throws(() => institutionArticleHref(id, 'source-note'), /路由/);
+  }
 });

@@ -1,10 +1,12 @@
-/** Import the institutional detail CSV exported on 2026-11-25 from the pinned scraper snapshot. */
+/** Import the reviewed national detail CSV from the pinned 2026-11-30 scraper snapshot. */
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'csv-parse/sync';
 import { MCA_CSV_COLUMNS } from '../lib/mca-catalog-types';
+import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from '../lib/mca-catalog-release-source';
+import { redactMcaPublicPersonalIdentifiers } from '../lib/mca-public-text';
 import type { McaCatalogChargeItem, McaCatalogCsvDetail, McaCatalogCsvFields,
   McaCatalogIndex, McaCatalogIndexRecord, McaCatalogManifest } from '../lib/mca-catalog-types';
 import type { McaPreviewResolved } from '../lib/mca-preview-dto';
@@ -13,9 +15,7 @@ import type { McaPublicIndex, McaPublicManifest } from '../lib/mca-public-types'
 const PROJECT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const OBSERVED = path.join(PROJECT, 'public/data/mca-observed');
 export const MCA_CATALOG_PUBLIC_DIR = path.join(PROJECT, 'public/data/mca-catalog');
-export const MCA_CATALOG_SOURCE_SHA256 = 'b0bdc2daf4d9b03c92bc400d75bb4b3f06bf517230691e27b3579b22f55c4cb6';
-const CSV_ROW_COUNT = 9436;
-const ID_PATTERN = /^(?:[a-fA-F0-9]{32}|[0-9]{18}|(?:ch|aq)[A-Za-z0-9]{3,8})$/;
+export const MCA_CATALOG_SOURCE_SHA256 = MCA_CATALOG_RELEASE_SOURCE.sourceCsvSha256;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 const LOCAL_TIMESTAMP_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/;
 
@@ -62,8 +62,9 @@ function list(raw: string): string[] | null {
 function date(raw: string, row: number): string | null {
   const value = text(raw);
   if (value === null) return null;
-  const normalized = value.endsWith(' 00:00:00') ? value.slice(0, 10) : value;
-  if (!DATE_PATTERN.test(normalized) || Number.isNaN(Date.parse(normalized + 'T00:00:00Z')) ||
+  const parts = /^(\d{4}-\d{2}-\d{2})(?: ([01]\d|2[0-3]):([0-5]\d):([0-5]\d))?$/.exec(value);
+  const normalized = parts?.[1];
+  if (!normalized || !DATE_PATTERN.test(normalized) || Number.isNaN(Date.parse(normalized + 'T00:00:00Z')) ||
     new Date(normalized + 'T00:00:00Z').toISOString().slice(0, 10) !== normalized) {
     throw new Error('CSV row ' + row + ' invalid found_date');
   }
@@ -126,7 +127,7 @@ function range(fields: McaCatalogCsvFields, min: keyof McaCatalogCsvFields,
 
 function parseFields(rowData: Record<string, string>, row: number): McaCatalogCsvFields {
   const id = required(rowData.org_id, 'org_id', row);
-  if (!ID_PATTERN.test(id)) throw new Error('CSV row ' + row + ' malformed ID');
+  if (id !== rowData.org_id || !MCA_CATALOG_ID_PATTERN.test(id)) throw new Error('CSV row ' + row + ' malformed ID');
   const status = required(rowData.status, 'status', row);
   if (status !== 'ok' && status !== 'stale') throw new Error('CSV row ' + row + ' invalid collector status');
   const areaCode = required(rowData.area_code, 'area_code', row);
@@ -191,7 +192,7 @@ function parseFields(rowData: Record<string, string>, row: number): McaCatalogCs
     ['cx_fee_day_min', 'cx_fee_day_max'], ['rt_fee_day_min', 'rt_fee_day_max'],
     ['home_fee_time_min', 'home_fee_time_max'],
   ] as const) range(fields, min, max, row);
-  return fields;
+  return redactMcaPublicPersonalIdentifiers(fields);
 }
 
 function parseCsv(source: Buffer): McaCatalogCsvFields[] {
@@ -218,13 +219,19 @@ function resolved<T>(value: T | null): McaPreviewResolved<T> {
     { state: 'observed', value, observationCount: 1 };
 }
 
-function regionPath(area: string): string {
+function regionPath(area: string): string | null {
   const province = ['内蒙古自治区', '北京市', '天津市', '河北省', '山西省', '辽宁省',
-    '吉林省', '黑龙江省', '上海市', '江苏省'].find(name => area.startsWith(name));
-  if (!province) throw new Error('Unsupported province in CSV area: ' + area);
+    '吉林省', '黑龙江省', '上海市', '江苏省', '浙江省', '安徽省', '福建省', '江西省',
+    '山东省', '河南省', '湖北省', '湖南省', '广东省', '广西壮族自治区', '海南省',
+    '重庆市', '四川省', '贵州省', '云南省', '西藏自治区', '陕西省', '甘肃省',
+    '青海省', '宁夏回族自治区', '新疆维吾尔自治区', '新疆生产建设兵团']
+    .find(name => area.startsWith(name));
+  if (!province) return null;
   const remainder = area.slice(province.length);
   if (!remainder) return province;
-  if (province === '北京市' || province === '天津市' || province === '上海市') return province + '/' + remainder;
+  if (['北京市', '天津市', '上海市', '重庆市', '新疆生产建设兵团'].includes(province)) {
+    return province + '/' + remainder;
+  }
   if (remainder.startsWith('雄安新区')) return province + '/雄安新区' +
     (remainder.length > 4 ? '/' + remainder.slice(4) : '');
   const city = remainder.match(/^(.*?(?:市|盟|自治州|地区))(.*)$/);
@@ -294,7 +301,7 @@ export function buildMcaCatalogProjection(source: Buffer, observedManifest: McaP
     manifest: {
       schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId,
       observedSnapshotId: observedManifest.snapshotId, sourceCsvSha256,
-      csvExportDate: '2026-11-25', generatedAtUtc, csvRowCount: fields.length,
+      csvExportDate: MCA_CATALOG_RELEASE_SOURCE.csvExportDate, generatedAtUtc, csvRowCount: fields.length,
       csvStaleCount: fields.filter(item => item.status === 'stale').length,
       observedRecordCount: observedIndex.records.length, overlapCount,
       recordCount: indexRecords.length, detailCount: indexRecords.filter(item => item.hasDetail).length,
@@ -358,9 +365,10 @@ function cli(): void {
   const observedManifest = JSON.parse(readFileSync(path.join(OBSERVED, 'manifest.v1.json'), 'utf8')) as McaPublicManifest;
   const observedIndex = JSON.parse(readFileSync(path.join(OBSERVED, 'index.v1.json'), 'utf8')) as McaPublicIndex;
   const projection = buildMcaCatalogProjection(source, observedManifest, observedIndex, new Date().toISOString());
-  if (projection.manifest.csvRowCount !== CSV_ROW_COUNT || projection.manifest.csvStaleCount !== 3 ||
-    projection.manifest.observedRecordCount !== 3726 || projection.manifest.overlapCount !== 1391 ||
-    projection.manifest.recordCount !== 11771 || projection.manifest.detailCount !== 9493) {
+  const expected = MCA_CATALOG_RELEASE_SOURCE;
+  if (projection.manifest.csvRowCount !== expected.csvRowCount || projection.manifest.csvStaleCount !== expected.csvStaleCount ||
+    projection.manifest.observedRecordCount !== expected.observedRecordCount || projection.manifest.overlapCount !== expected.overlapCount ||
+    projection.manifest.recordCount !== expected.recordCount || projection.manifest.detailCount !== expected.detailCount) {
     throw new Error('Catalog release counts differ from reviewed source');
   }
   publishMcaCatalogProjection(projection, MCA_CATALOG_PUBLIC_DIR);

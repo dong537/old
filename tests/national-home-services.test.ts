@@ -46,11 +46,14 @@ test('home service filtering retains URL state, combines criteria, and clamps pa
 
 test('real home service projection is complete within the locked CSV and links unique platform IDs', () => {
   const catalog = getNationalHomeServices();
-  assert.equal(catalog.records.length, 2773);
-  assert.equal(new Set(catalog.records.map(record => record.id)).size, 2773);
-  assert.deepEqual(catalog.provinces, ['北京市', '天津市', '河北省', '山西省', '内蒙古自治区',
-    '辽宁省', '吉林省', '黑龙江省', '上海市', '江苏省'].sort((a, b) => a.localeCompare(b, 'zh-CN')));
-  assert.equal(catalog.exportDate, '2026-11-25');
+  assert.equal(catalog.records.length, 9956);
+  assert.equal(new Set(catalog.records.map(record => record.id)).size, 9956);
+  assert.deepEqual(catalog.provinces, ['安徽省', '北京市', '重庆市', '福建省', '甘肃省', '广东省',
+    '广西壮族自治区', '贵州省', '海南省', '河北省', '河南省', '黑龙江省', '湖北省', '湖南省',
+    '吉林省', '江苏省', '江西省', '辽宁省', '内蒙古自治区', '宁夏回族自治区', '青海省',
+    '山东省', '山西省', '陕西省', '上海市', '四川省', '天津市', '西藏自治区',
+    '新疆生产建设兵团', '新疆维吾尔自治区', '云南省', '浙江省'].sort((a, b) => a.localeCompare(b, 'zh-CN')));
+  assert.equal(catalog.exportDate, '2026-11-30');
   for (const record of catalog.records) assert.ok(record.evidence.length > 0);
 });
 

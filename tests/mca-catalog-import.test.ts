@@ -127,3 +127,62 @@ test('rejects altered headers, duplicate or malformed IDs, malformed JSON, negat
   assert.throws(() => build([csvRow({ fee_month_min: '4000', fee_month_max: '3000' })]), /range/i);
   assert.throws(() => build([csvRow({ total_beds: 'twelve' })]), /number/i);
 });
+
+test('retains the collected national ID formats verbatim and rejects unsafe route characters', () => {
+  const ids = ['7451', '1047902766593441792', '1199939680383406080xk_',
+    'DJswir00000000000003ADlsdfjADEFo', '4201002021082019402786599023422', '500109001014_fwz'];
+  const output = buildMcaCatalogProjection(csv(ids.map(org_id => csvRow({ org_id }))),
+    observedManifest, observedIndex, generatedAtUtc);
+  assert.deepEqual(output.details.map(item => item.mcaId), ids);
+  for (const org_id of ['abc', 'a'.repeat(33), '../escape', 'abcd/route', 'abcd\\route', 'abcd%2f', 'abcd\n']) {
+    assert.throws(() => buildMcaCatalogProjection(csv([csvRow({ org_id })]),
+      observedManifest, observedIndex, generatedAtUtc), /ID/i);
+  }
+});
+
+test('national areas preserve all province labels, municipality districts, XPCC and unknown source text', () => {
+  const fixtures = [
+    ['浙江省丽水市莲都区', '331102000000', '浙江省/丽水市/莲都区'],
+    ['湖北省恩施土家族苗族自治州恩施市', '422801000000', '湖北省/恩施土家族苗族自治州/恩施市'],
+    ['重庆市江北区', '500105000000', '重庆市/江北区'],
+    ['新疆维吾尔自治区伊犁哈萨克自治州伊宁市', '654002000000', '新疆维吾尔自治区/伊犁哈萨克自治州/伊宁市'],
+    ['新疆生产建设兵团第一师阿拉尔市', '669901000000', '新疆生产建设兵团/第一师阿拉尔市'],
+    ['新疆生产建设兵团', '660000000000', '新疆生产建设兵团'],
+    ['吉林省', '220000000000', '吉林省'],
+    ['地区未提供', '000000000000', null],
+  ];
+  for (const [area, area_code, regionPath] of fixtures) {
+    const output = buildMcaCatalogProjection(csv([csvRow({ area: area!, area_code: area_code! })]),
+      observedManifest, observedIndex, generatedAtUtc);
+    const record = output.index.records.find(item => item.sourceKind === 'csv');
+    assert.equal(record?.regionLabel, area);
+    assert.equal(record?.regionPath, regionPath);
+  }
+});
+
+test('source calendar dates accept a valid local time without converting it to another timezone', () => {
+  const buildDate = (found_date: string) => buildMcaCatalogProjection(csv([csvRow({ found_date })]),
+    observedManifest, observedIndex, generatedAtUtc);
+  assert.equal(buildDate('1940-06-01 01:00:00').details[0].fields.found_date, '1940-06-01');
+  for (const invalid of ['1940-06-01 24:00:00', '2026-02-30 01:00:00', '2026-01-01 01:99:00']) {
+    assert.throws(() => buildDate(invalid), /found_date/i);
+  }
+});
+
+test('public projection hides personal identity values while retaining private source bytes and platform identity', () => {
+  const first17 = '11010120000229001';
+  const weights = [7, 9, 10, 5, 8, 4, 2, 1, 6, 3, 7, 9, 10, 5, 8, 4, 2];
+  const identity = first17 + '10X98765432'[weights.reduce((sum, weight, index) => sum + Number(first17[index]) * weight, 0) % 11];
+  const original = csv([csvRow({ contact: identity, service_team: '护理员 ' + identity,
+    tags: '机构服务,身份证号：' + identity, phone: '13800138000',
+    fee_detail_json: JSON.stringify([{ 服务类型: '机构服务', 项目: identity, 价格区间: '0元/月' }]) })]);
+  const before = Buffer.from(original);
+  const output = buildMcaCatalogProjection(original, observedManifest, observedIndex, generatedAtUtc);
+  assert.ok(!JSON.stringify(output).includes(identity), '公开投影仍包含测试证件值');
+  assert.equal(output.details[0].fields.contact, '[证件号码已隐藏]');
+  assert.equal(output.details[0].fields.phone, '13800138000');
+  assert.equal(output.details[0].fields.org_id, 'AD3777D91F431D21E053E897A6C077E1');
+  assert.equal(output.manifest.sourceCsvSha256, createHash('sha256').update(original).digest('hex'));
+  assert.equal(output.manifest.csvRowCount, 1);
+  assert.ok(original.equals(before));
+});

@@ -12,7 +12,7 @@ Object.assign(globalThis, { React });
 test('价格路由用真实样本输出可读正文、方法与机构详情出口', () => {
   const html = renderToStaticMarkup(PriceReferencePage());
   assert.match(html, /全国养老机构价格参考/);
-  assert.match(html, /6,937/);
+  assert.match(html, /23,133/);
   assert.match(html, /月总费用/);
   assert.match(html, /不是成交价/);
   assert.match(html, /数据来源与计算方法/);

@@ -116,13 +116,15 @@ test('existing institution articles are skipped; mismatched source and dates fai
   assert.throws(() => planNewSnapshotArticles([row, row], new Set(), '2026-11-25'), /重复/);
 });
 
-test('accepts documented short aq and ch platform IDs', () => {
-  for (const shortId of ['aq177', 'aq1000', 'ch123', 'ch1234']) {
+test('accepts documented short and underscore nationwide platform IDs', () => {
+  for (const shortId of ['aq177', 'aq1000', 'ch123', 'ch1234', 'Abc4', '123_45', '1'.repeat(31)]) {
     const source = detail({ org_id: shortId });
     assert.equal(buildNewSnapshotArticle(source, observedAt, '2026-11-25').institutionId, shortId);
   }
-  assert.throws(() => buildNewSnapshotArticle(detail({ org_id: 'a/../b' }),
-    observedAt, '2026-11-25'), /机构 ID/);
+  for (const invalidId of ['a/../b', 'abc', 'a'.repeat(33), 'abcd\n']) {
+    assert.throws(() => buildNewSnapshotArticle(detail({ org_id: invalidId }),
+      observedAt, '2026-11-25'), /机构 ID/);
+  }
 });
 
 test('same-name institutions retain distinct article titles', () => {
