@@ -45,7 +45,7 @@ function fixture(id = mcaId) {
 
 function run(root: string, assertion: string, env: Record<string, string> = {}) {
   return spawnSync(process.execPath, ['--conditions=react-server', '--import=tsx', '--input-type=module', '-e',
-    'const assert=(await import("node:assert/strict")).default; const mod=await import(process.env.MCA_MODULE_URL); ' + assertion], {
+    'const assert=(await import("node:assert/strict")).default; const imported=await import(process.env.MCA_MODULE_URL); const mod=typeof imported.createMcaPreviewLoader==="function"?imported:imported.default; ' + assertion], {
     cwd: project, encoding: 'utf8', timeout: 20_000,
     env: { ...process.env, NODE_ENV: 'development', ELDERCARE_PRIVATE_PREVIEW: '1',
       MCA_MODULE_URL: moduleUrl, MCA_FIXTURE_ROOT: root, ...env },
