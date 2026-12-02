@@ -32,6 +32,9 @@ function update(next: ComparePick[]) {
 export function removeComparePick(id: string) {
   update(current.filter(item => item.id !== id));
 }
+export function clearComparePicks() {
+  update([]);
+}
 
 export function CompareToggle({ pick }: { pick: ComparePick }) {
   const picks = useComparePicks();

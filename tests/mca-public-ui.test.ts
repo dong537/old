@@ -87,6 +87,12 @@ test('公开目录区分已采详情和仅列表观察，后者不产生本地�
   assert.match(html, /平台评价：暂无平台评价/);
   assert.match(html, /时效待核/);
   assert.match(html, /该机构列表最晚采集/);
+  assert.match(html, /data-filter-layout="horizontal"/);
+  assert.match(html, /aria-label="省份筛选"/);
+  assert.match(html, /aria-label="城市筛选"/);
+  assert.match(html, /data-result-layout="horizontal-list"/);
+  assert.match(html, /data-photo-state="missing"/);
+  assert.match(html, /暂无公开图片/);
 });
 
 test('新增列表字段保留未知和冲突状态，不填造电话或床位', () => {

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { PageTitle } from '@/components/DirectoryUi';
+import { GuidePortal } from '@/components/GuidePortal';
 import { personGuides, personGuideSnapshot, type PersonGuideItem } from '@/lib/person-guide';
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ const badgeTone = (type: string) => {
 
 function GuideCard({ item }: { item: PersonGuideItem }) {
   return (
-    <li className="card flex min-w-0 flex-col gap-4 p-5">
+    <li className="guide-document-row">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
@@ -32,15 +32,7 @@ function GuideCard({ item }: { item: PersonGuideItem }) {
 
           {item.online ? (
             <>
-              <div className="mt-2 flex flex-wrap items-center gap-1.5">
-                {item.handleType && <span className={`rounded-md px-2 py-0.5 text-[12px] ${badgeTone(item.handleType)}`}>{item.handleType}</span>}
-                {item.itemType && <span className={`rounded-md px-2 py-0.5 text-[12px] ${badgeTone(item.itemType)}`}>{item.itemType}</span>}
-                {item.level && <span className={`rounded-md px-2 py-0.5 text-[12px] ${badgeTone(item.level)}`}>{item.level}</span>}
-                <span className="rounded-md bg-page px-2 py-0.5 text-[12px] text-ink-2">{item.free ? '不收费' : '收费（以受理窗口为准）'}</span>
-              </div>
-              <p className="m-0 mt-2 text-[13px] text-sub">
-                实施主体：{item.mainBody} · 发布时间：<time dateTime={item.publishedAt}>{item.publishedAt}</time>
-              </p>
+              <dl className="guide-meta"><div><dt>办理类型</dt><dd>{[item.handleType,item.itemType,item.level].filter(Boolean).join(' · ') || '官方未说明'}</dd></div><div><dt>费用</dt><dd>{item.free ? '不收费' : '收费（以受理窗口为准）'}</dd></div><div><dt>实施主体</dt><dd>{item.mainBody}</dd></div><div><dt>发布时间</dt><dd><time dateTime={item.publishedAt}>{item.publishedAt}</time></dd></div></dl>
             </>
           ) : (
             <p className="m-0 mt-2 text-[13px] text-sub">实施主体：{item.mainBody}</p>
@@ -74,38 +66,29 @@ export default function PersonGuidePage() {
   const personalItems = personGuides.filter((i) => i.category === '个人事项');
 
   return (
-    <div className="flex flex-col gap-8">
-      <PageTitle
-        title="办事指南"
-        lead={
+    <GuidePortal title="办事指南" lead={
           <>
             收录全国养老服务信息平台「在线办理」栏目的机构事项与个人事项。
             事项名称、实施主体、事项类型、办件类型、行使层级、是否收费与发布时间均来自官方接口（{personGuideSnapshot.capturedAt} 快照）。
             官方原页面未刊载办理流程、材料、时限与收费标准，本页「办理口径」一栏是本站按可核验政策常识补充的说明，不代替官方受理窗口的一次性告知。
           </>
-        }
-        extra={
-          <a className="text-[13px] text-sub underline-offset-4 hover:underline" href={personGuideSnapshot.sourceUrl} target="_blank" rel="noopener noreferrer">
-            查看平台原栏目 ↗
-          </a>
-        }
-      />
+        } scope={<a href={personGuideSnapshot.sourceUrl} target="_blank" rel="noopener noreferrer">查看全国养老服务信息平台原栏目 ↗</a>} toc={[{id:'org-items',label:'机构事项'},{id:'personal-items',label:'个人事项'},{id:'guide-method',label:'来源与口径'}]}>
 
       <section aria-labelledby="org-items" className="flex flex-col gap-4">
         <h2 id="org-items" className="m-0 text-[19px] font-semibold">机构事项</h2>
-        <ol className="m-0 flex list-none flex-col gap-4 p-0" aria-label="机构事项列表">
+        <ol className="guide-document-list" aria-label="机构事项列表">
           {orgItems.map((item) => <GuideCard key={item.code} item={item} />)}
         </ol>
       </section>
 
       <section aria-labelledby="personal-items" className="flex flex-col gap-4">
         <h2 id="personal-items" className="m-0 text-[19px] font-semibold">个人事项</h2>
-        <ol className="m-0 flex list-none flex-col gap-4 p-0" aria-label="个人事项列表">
+        <ol className="guide-document-list" aria-label="个人事项列表">
           {personalItems.map((item) => <GuideCard key={item.code} item={item} />)}
         </ol>
       </section>
 
-      <section className="card flex flex-col gap-2 p-5" aria-label="来源与口径说明">
+      <section id="guide-method" className="guide-evidence" aria-label="来源与口径说明">
         <h2 className="m-0 text-[14px] font-semibold">来源与口径</h2>
         <p className="m-0 text-[13px] leading-6 text-sub">{personGuideSnapshot.note}</p>
         <p className="m-0 text-[12px] text-sub">
@@ -113,6 +96,6 @@ export default function PersonGuidePage() {
           事项是否仍可办理、办理口径是否变更，以民政部门最新公布为准。
         </p>
       </section>
-    </div>
+    </GuidePortal>
   );
 }

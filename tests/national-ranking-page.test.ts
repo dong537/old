@@ -6,10 +6,10 @@ import NationalRankingPage from '../app/quanguo/bangdan/page';
 import { NationalRankingView } from '../components/NationalRankingView';
 import { mcaCatalogLoader } from '../lib/mca-catalog-static';
 
-test('榜单页沿用分类与单项卡片，但不把快照数据编成质量排名', () => {
+test('榜单发布说明保留分类与指标，但不把快照数据编成质量排名', () => {
   const page = NationalRankingPage();
   const [title, content] = React.Children.toArray(page.props.children) as React.ReactElement<{ title?: string }>[];
-  assert.equal(title.props.title, '榜单');
+  assert.equal(title.props.title, '榜单发布说明');
   const html = renderToStaticMarkup(content);
   const manifest = mcaCatalogLoader.getManifest();
   assert.match(html, /榜单/);

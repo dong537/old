@@ -74,7 +74,7 @@ export function EnterpriseArticleDirectoryContent({ manifest, index, query }: {
           })}</ul>}
         {result.total > 0 && <DirectoryPager label="企业资料文章分页" page={result.page} pageCount={result.pageCount} hint="每页 20 篇" hrefFor={page => sitePath(enterpriseArticleListHref({ province: query.province, city: query.city, q: result.q, page }))} />}
       </>}
-      <div className="border-t border-line pt-4 text-[13px] leading-6 text-sub"><p className="m-0">来源：企查查高级搜索导出快照 · {manifest.sourceRowCount.toLocaleString('zh-CN')} 行原始记录。缺少有效信用代码的记录继续保留在登记主体候选库，本批未据此生成文章。</p><a href={sitePath('/data/enterprise-articles/manifest.v1.json')} className="underlink mt-2 inline-flex min-h-11 items-center">查看文章快照清单 →</a></div>
+      <div className="technical-trace"><p>来源：企查查高级搜索导出快照 · {manifest.sourceRowCount.toLocaleString('zh-CN')} 行原始记录。缺少有效信用代码的记录继续保留在登记主体候选库，本批未据此生成文章。</p><details><summary>技术追溯</summary><a href={sitePath('/data/enterprise-articles/manifest.v1.json')}>查看文章快照清单 →</a></details></div>
     </div>
   </div>;
 }

@@ -20,7 +20,7 @@ const TOC = [
 ] as const;
 
 function Sec({ id, title, children }: { id: string; title: string; children: ReactNode }) {
-  return <section id={id} className="section">
+  return <section id={id} className="method-section">
     <h2 className="m-0 text-lg font-semibold">{title}</h2>
     {children}
   </section>;
@@ -28,11 +28,11 @@ function Sec({ id, title, children }: { id: string; title: string; children: Rea
 
 export default function RulesPage() {
   const platform = summarizeMcaCatalog(mcaCatalogLoader.getManifest());
-  return <>
+  return <main className="methods-page">
     <PageTitle title="方法论" lead="养老信源怎么收数据、怎样标明来源，以及哪些资料目前还不知道。这里说明当前目录的实际范围和使用方式。" />
-    <nav aria-label="方法论目录" className="card flex flex-wrap gap-x-5 gap-y-2 p-4 text-[14px]">
-      {TOC.map(([id, label]) => <a key={id} href={sitePath(`#${id}`)}>{label}</a>)}
-    </nav>
+    <div className="methods-layout">
+    <aside className="methods-toc"><nav aria-label="来源与方法目录"><b>段落目录</b>{TOC.map(([id, label]) => <a key={id} href={sitePath(`#${id}`)}>{label}</a>)}</nav></aside>
+    <article className="methods-article">
 
     <Sec id="commitments" title="我们不卖什么">
       <ul className="m-0 flex flex-col gap-1.5 pl-5 text-body">
@@ -185,5 +185,6 @@ export default function RulesPage() {
       <p className="m-0 text-[13px] text-sub">公开 JSON 保留来源与快照标识。引用时请同时保留原始来源和发布日期，不把本地副本称为实时官方数据。</p>
       <div className="flex flex-wrap gap-3"><a href={sitePath("/data/guangzhou-institutions.v1.json")} className="btn-outline btn-sm">查看广州名单 JSON</a><Link href="/quanguo/cankao/" className="btn-primary btn-sm">返回查找养老机构</Link></div>
     </Sec>
-  </>;
+    </article></div>
+  </main>;
 }

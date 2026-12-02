@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { PageTitle } from '@/components/DirectoryUi';
+import { GuidePortal } from '@/components/GuidePortal';
 
 export const metadata: Metadata = {
   title: '养老人才 · 养老护理员职业技能等级',
@@ -16,13 +16,9 @@ const levels = [
 
 export default function TalentPage() {
   return (
-    <div className="flex flex-col gap-6">
-      <PageTitle
-        title="养老人才 · 养老护理员"
-        lead="说明养老护理员的定义与职业技能等级，依据《养老护理员国家职业技能标准（2019版）》。本站不提供护理员个人查询，只整理公开的职业标准口径。"
-      />
+    <GuidePortal title="养老人才 · 养老护理员" lead="说明养老护理员的定义与职业技能等级，依据《养老护理员国家职业技能标准（2019版）》。本站不提供护理员个人查询，只整理公开的职业标准口径。" scope="标准版本：2019版；等级认定与证书信息以主管部门现行规定为准。" toc={[{id:'talent-definition',label:'职业定义'},{id:'talent-levels',label:'技能等级'},{id:'talent-source',label:'来源口径'}]}>
 
-      <section className="card flex flex-col gap-4 p-6">
+      <section id="talent-definition" className="guide-reading">
         <h2 className="m-0 text-[16px] font-semibold">什么是养老护理员</h2>
         <p className="m-0 text-[14px] leading-7 text-body">
           养老护理员是指从事老年人生活照料、护理服务工作的人员。根据《养老护理员国家职业技能标准（2019版）》，
@@ -33,11 +29,11 @@ export default function TalentPage() {
         </p>
       </section>
 
-      <section className="flex flex-col gap-4">
+      <section id="talent-levels" className="flex flex-col gap-4">
         <h2 className="m-0 text-[16px] font-semibold">职业技能等级</h2>
-        <ol className="m-0 flex list-none flex-col gap-3 p-0">
+        <ol className="skill-ladder">
           {levels.map((level, index) => (
-            <li key={level.name} className="card flex items-start gap-4 p-4">
+            <li key={level.name}>
               <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-tint text-[13px] font-semibold text-brand-ink">
                 {index + 1}
               </span>
@@ -50,13 +46,13 @@ export default function TalentPage() {
         </ol>
       </section>
 
-      <section className="card flex flex-col gap-2 p-5" aria-label="来源与口径">
+      <section id="talent-source" className="guide-evidence" aria-label="来源与口径">
         <h2 className="m-0 text-[14px] font-semibold">来源与口径</h2>
         <p className="m-0 text-[13px] leading-6 text-sub">
           依据《养老护理员国家职业技能标准（2019版）》。具体等级认定、证书与考核，以人力资源社会保障部门和民政部门的规定为准。
           本站不提供护理员个人资质查询，也不对任何个人或机构的持证情况作背书。
         </p>
       </section>
-    </div>
+    </GuidePortal>
   );
 }

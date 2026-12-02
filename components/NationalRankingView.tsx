@@ -63,7 +63,7 @@ export function NationalRankingView({ snapshotDate, recordCount, csvRowCount }: 
   const [category, setCategory] = useState<Category>('institution');
   const label = category === 'institution' ? '养老机构' : '上门服务';
 
-  return <div className="flex flex-col gap-6">
+  return <div className="ranking-publication flex flex-col gap-6">
     <div className="flex flex-wrap gap-2" role="group" aria-label="榜单类别">
       {([['institution', '养老机构'], ['homeService', '上门服务']] as const).map(([value, text]) =>
         <button
@@ -83,17 +83,17 @@ export function NationalRankingView({ snapshotDate, recordCount, csvRowCount }: 
       <span className="mt-1 block text-[13px]">现有机构目录共收录 {recordCount.toLocaleString('zh-CN')} 条记录，其中 {csvRowCount.toLocaleString('zh-CN')} 条来自 {snapshotDate} 的 CSV 导出快照。该快照不是全国全量或实时营业名单。</span>
     </div>
 
-    <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-      {metrics[category].map(metric => <section key={metric.title} className="card flex min-w-0 flex-col gap-4 p-5 sm:p-6" aria-label={label + metric.title + '榜'}>
-        <div>
+    <div className="ranking-metrics" aria-label={label + '榜单发布条件'}>
+      {metrics[category].map(metric => <section key={metric.title} aria-label={label + metric.title + '榜'}>
+        <div className="ranking-metric-name">
           <h2 className="m-0 text-[18px] font-semibold text-ink">{metric.title}</h2>
           <p className="m-0 mt-1 text-[14px] leading-6 text-body">{metric.question}</p>
         </div>
-        <div className="rounded-lg border border-line bg-page px-4 py-5 text-center">
+        <div className="ranking-state">
           <strong className="block text-[17px] text-ink">本期未发布</strong>
           <p className="m-0 mt-2 text-[13px] leading-5 text-sub">{metric.missing}</p>
         </div>
-        <details className="mt-auto border-t border-hair pt-3 text-[13px]">
+        <details className="ranking-method">
           <summary className="min-h-11 cursor-pointer py-2 font-medium text-brand-ink">怎么算的</summary>
           <p className="m-0 pb-1 leading-6 text-body">{metric.method}</p>
           <p className="m-0 pb-1 leading-6 text-sub">目前没有可发布的参与样本与统计时段，因此不生成名次或分数。</p>

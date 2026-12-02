@@ -1,12 +1,11 @@
 import Link from 'next/link';
 import type { AnchorHTMLAttributes, ReactNode } from 'react';
+import { sitePath } from '@/lib/site-path';
 
 export function Logo() {
-  return <Link href="/" className="flex min-w-0 items-center gap-2.5 no-underline sm:gap-3" aria-label="养老信源，首页">
-    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand text-white sm:h-12 sm:w-12">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7" /><path d="M5 10v10h14V10" /><path d="M10 20v-6h4v6" /></svg>
-    </span>
-    <span className="flex flex-col leading-tight"><span className="whitespace-nowrap text-[21px] font-bold tracking-[1px] text-brand sm:text-[24px]">养老信源<span className="ml-1.5 hidden align-middle text-[11px] font-normal tracking-normal text-sub sm:inline">（暂名）</span></span><span className="hidden text-xs text-sub sm:block">替爸妈选养老，先看可核验的事实</span></span>
+  return <Link href="/" className="site-brand flex min-w-0 items-center gap-3 no-underline" aria-label="养老信源，首页">
+    <img src={sitePath('/images/source-seal.svg')} alt="" width="68" height="68" />
+    <span className="site-brand-wordmark"><span className="site-brand-name">养老信源<small>暂名</small></span><span className="site-brand-caption">养老机构与服务信息查询</span></span>
   </Link>;
 }
 

@@ -5,9 +5,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        // 养老机构主流程采用参考站的绿白信息门户视觉；状态色仍独立表达来源和风险。
-        brand: { DEFAULT: '#2E861F', dark: '#246719', tint: '#F1F8EE', line: '#C8E2C2', ink: '#1E591C' },
-        ink: '#202A23', body: '#445148', sub: '#657268', page: '#F4F5F7', line: '#E3E9E1', hair: '#ECF0EA',
+        // 红白门户主题；证据等级与风险状态保持各自语义。
+        brand: { DEFAULT: '#CF1322', dark: '#A80F1C', tint: '#FCF3F1', line: '#EBC8CB', ink: '#8F1923' },
+        ink: '#333333', body: '#555555', sub: '#707070', page: '#FFFFFF', line: '#E5E2DF', hair: '#EFECEA',
         gradeA: { DEFAULT: '#1B6E4E', bg: '#E6F4EC' },
         gradeB: { DEFAULT: '#24589E', bg: '#E9F0FA' },
         gradeC: { DEFAULT: '#4A5560', bg: '#EDF0F2' },
@@ -17,12 +17,12 @@ export default {
         caution: { DEFAULT: '#8A5410', bg: '#FFF8EA', line: '#E9C794' },
       },
       fontFamily: { sans: ['-apple-system', 'BlinkMacSystemFont', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'sans-serif'] },
-      maxWidth: { site: '1180px' },
+      maxWidth: { site: '1280px' },
       boxShadow: {
-        card: '0 1px 3px rgba(24, 47, 28, 0.05)',
-        lift: '0 5px 16px rgba(24, 47, 28, 0.10)',
+        card: 'none',
+        lift: 'none',
       },
-      borderRadius: { card: '4px' },
+      borderRadius: { card: '2px' },
     },
   },
   plugins: [],

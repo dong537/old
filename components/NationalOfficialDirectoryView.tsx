@@ -79,7 +79,7 @@ function GuangdongOfficialDirectoryContent({ catalog, manifest, query }: { catal
       </article></li>;
     })}</ul>}
     {result.total > 0 && <DirectoryPager label="广东官方来源记录分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(guangdongOfficialListHref({ ...result, page: next }))} />}
-    <p className="m-0 text-[13px] text-sub">本站于 <time dateTime={catalog.archivedAt}>{catalog.archivedAt}</time> 归档广东来源批次；归档日期不等于每条记录的资料期。<a href={sitePath('/data/guangdong-source-records.v1.json')} className="underlink ml-2">查看公开记录 JSON</a></p>
+    <div className="technical-trace"><p>本站于 <time dateTime={catalog.archivedAt}>{catalog.archivedAt}</time> 归档广东来源批次；归档日期不等于每条记录的资料期。</p><details><summary>技术追溯</summary><a href={sitePath('/data/guangdong-source-records.v1.json')}>查看公开记录 JSON</a></details></div>
     </div>
     </div>
   </div>;
@@ -146,7 +146,7 @@ export function NationalOfficialDirectoryContent({ manifest, index, guangdongCat
       })}</ul>}
       {result.total > 0 && <DirectoryPager label="官方来源记录分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(officialListHref({ ...result, page: next }))} />}
     </>}
-    <p className="m-0 text-[13px] text-sub">按省份查看官方来源：当前跨省来源 {manifest.rowCount.toLocaleString('zh-CN')} 条；广东公开来源另有独立批次，不合并为机构总数。本地归档于 <time dateTime={manifest.archivedAt}>{manifest.archivedAt}</time>，不是逐条核验日期。<a href={sitePath('/data/national-official/manifest.v1.json')} className="underlink ml-2">查看来源清单 JSON</a></p>
+    <div className="technical-trace"><p>按省份查看官方来源：当前跨省来源 {manifest.rowCount.toLocaleString('zh-CN')} 条；广东公开来源另有独立批次，不合并为机构总数。本地归档于 <time dateTime={manifest.archivedAt}>{manifest.archivedAt}</time>，不是逐条核验日期。</p><details><summary>技术追溯</summary><a href={sitePath('/data/national-official/manifest.v1.json')}>查看来源清单 JSON</a></details></div>
     </div>
     </div>
   </div>;

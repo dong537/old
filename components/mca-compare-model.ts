@@ -55,7 +55,7 @@ export function compareDetailUrl(pick: ComparePick): string | null {
 
 type FeeUnit = '元/月' | '元/天' | '元/次';
 type FeeBound = number | null;
-export const unknownValue = '采集快照未提供';
+export const unknownValue = '未公开或暂无资料';
 const noFullRange = '采集快照未提供完整区间';
 export function compareFee(range: readonly [FeeBound, FeeBound] | null, unit: FeeUnit, state?: string): string {
   if (state === 'conflict') return '多次观察值冲突，待核对';

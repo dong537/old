@@ -11,9 +11,10 @@ export const metadata = {
 
 export default function McaPublicDirectoryPage() {
   const manifest = mcaCatalogLoader.getManifest();
-  return <div className="flex min-w-0 flex-col gap-5">
+  return <div className="directory-page flex min-w-0 flex-col gap-5">
     <nav aria-label="当前位置" className="flex flex-wrap items-center gap-2 text-[13px] text-sub"><span>当前位置：</span><Link href="/" className="no-underline hover:underline">首页</Link><span aria-hidden="true">›</span><span>全国养老机构查询</span></nav>
-    <div className="min-w-0"><h1 className="m-0 text-[clamp(25px,2.7vw,32px)] font-semibold leading-snug text-ink">全国养老机构查询</h1><p className="m-0 mt-2 max-w-[900px] text-[14px] leading-6 text-body">先按地区或名称找机构，再用月费上限和平台列示服务缩小范围。每条记录标明资料来源与采集时间。收费、床位和服务请联系机构及官网核对。</p></div>
+    <section className="directory-hero"><div><p>全国养老服务信息平台资料快照</p><h1>全国养老机构查询</h1><span>按地区、名称、费用与服务筛选，每条记录均标明来源与采集时间。</span></div></section>
+    <nav className="directory-service-tabs" aria-label="养老服务分类"><Link href="/quanguo/pingtai/" aria-current="page">养老机构</Link><Link href="/quanguo/shangmen/">上门服务</Link><Link href="/quanguo/cankao/">机构线索</Link><Link href="/quanguo/jiage/">费用对比</Link></nav>
     <Suspense fallback={<div className="notice" role="status">正在载入平台采集记录…</div>}>
       <McaPublicDirectoryView manifest={manifest} />
     </Suspense>

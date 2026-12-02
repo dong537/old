@@ -1,6 +1,7 @@
 import { Suspense } from 'react';
 import { EnterpriseArticleView } from '@/components/EnterpriseArticleView';
 import { sitePath } from '@/lib/site-path';
+import { SourcePortalFallback } from '@/components/SourcePortalShell';
 
 export const metadata = {
   title: '企业登记资料说明正文 · 企查查导出快照',
@@ -8,5 +9,5 @@ export const metadata = {
 };
 
 export default function EnterpriseArticlePage() {
-  return <Suspense fallback={<div className="notice" role="status">正在载入企业登记资料说明。<a href={sitePath('/quanguo/zhuti/wenzhang/')} className="underlink ml-2">返回文章列表</a></div>}><EnterpriseArticleView /></Suspense>;
+  return <div className="source-detail source-detail-article"><Suspense fallback={<SourcePortalFallback detail label="企业登记资料说明正文" backHref={sitePath('/quanguo/zhuti/wenzhang/')} />}><EnterpriseArticleView /></Suspense></div>;
 }
