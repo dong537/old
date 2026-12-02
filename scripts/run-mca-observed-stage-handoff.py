@@ -32,6 +32,9 @@ FOLLOWUP_AUTO = runpy.run_path(
 DETAIL_AUTO = runpy.run_path(
     str(PROJECT / 'scripts' / 'run-mca-observed-details-auto.py'),
     run_name='mca_stage_detail_auto')
+BASELINE = runpy.run_path(
+    str(PROJECT / 'scripts' / 'build-mca-detail-promotion-baseline.py'),
+    run_name='mca_stage_detail_promotion')
 PROBE = runpy.run_path(
     str(PROJECT / 'scripts' / 'probe-mca-level3-children.py'),
     run_name='mca_stage_level3_probe')
@@ -41,12 +44,39 @@ OVERLAY = runpy.run_path(
 NORMALIZER = runpy.run_path(
     str(PROJECT / 'scripts' / 'normalize-mca-observed-private.py'),
     run_name='mca_stage_private_normalizer')
+LOSSLESS = runpy.run_path(
+    str(PROJECT / 'scripts' / 'build-mca-lossless-private-details.py'),
+    run_name='mca_stage_lossless_private_details')
+PRIVATE_FIELD_NAMES = frozenset(
+    name for mapping in (NORMALIZER['LIST_FIELDS'], NORMALIZER['BASE_FIELDS'],
+                         NORMALIZER['CARE_FIELDS'])
+    for name, _key, _kind in mapping)
 FETCHER = FOLLOWUP_AUTO['COLLECTOR']['FETCHER']
 RUNS = ROOT / 'batch-runs'
 STATUS_NAME = 'observed-stage-handoff.status.json'
 STOP_NAME = 'observed-stage-handoff.stop'
 TREE_FAILURE_REASON = 'upstream area tree failed or rate limited'
+LEGACY_RACE_REASON = 'prior running or blocked stage requires manual audit'
+LEGACY_RACE_SIDECAR = 'observed-first-page-race.recovery.json'
+OBSERVED_0005_PROOF = 'batch-runs/observed-firstpage-0005.recovery.json'
+OBSERVED_0005_BLOCKED_SHA256 = '8c4c699fa047a37e8894d562b478925ccc5706e068e1c7d69dfb70e3612afdf7'
+DOWNSTREAM_PATHS = (
+    'area-level3-probe-20261119',
+    'national-area-level4-overlay-seeds.v1.json',
+    'national-level4-first-pages-v1',
+    'national-level4-followup-pages-v1',
+    'national-level4-large-pages-v1',
+    'national-level4-observed-details-v1',
+    'national-area-followup-pages-20261119',
+    'national-area-large-pages-20261119',
+    'national-observed-details-20261119',
+    NORMALIZER['OUTPUT_NAME'], LOSSLESS['OUTPUT_NAME'],
+)
 next_available_utc = PROBE['TREE_AUTO']['next_available_utc']
+
+
+class RecoveryAttestationError(RuntimeError):
+    """A reviewed Observed recovery no longer has its immutable evidence."""
 
 
 def now_utc():
@@ -54,6 +84,13 @@ def now_utc():
 
 
 def save_status(root, value):
+    prior = read_status(root)
+    recovery = verify_observed_0005_recovery(root, prior)
+    if recovery is not None:
+        if ('observed0005Recovery' in value
+                and value['observed0005Recovery'] != recovery):
+            raise RecoveryAttestationError('Observed -0005 recovery pointer differs')
+        value = {**value, 'observed0005Recovery': recovery}
     runs = root / 'batch-runs'
     runs.mkdir(parents=True, exist_ok=True)
     path = runs / STATUS_NAME
@@ -89,8 +126,176 @@ def tree_failure_state(root):
     return None, True
 
 
+def no_observed_downstream_trace(root):
+    """A first-page race cannot have launched any observed-stage child."""
+    runs = root / 'batch-runs'
+    return (not any((root / name).exists() for name in DOWNSTREAM_PATHS)
+            and not any(runs.glob('observed-stage.*.log')))
+
+
+def sha256_hex(value):
+    return (isinstance(value, str) and len(value) == 64
+            and all(character in '0123456789abcdef' for character in value))
+
+
+def verify_observed_0005_recovery(root, prior):
+    """Recheck the fixed -0005 proof and exact original status before any work.
+
+    The proof's SHA stays on each later status, so a missing pointer or changed
+    backup is detectable even after multiple successful controller ticks.
+    """
+    proof_path = root / OBSERVED_0005_PROOF
+    pointer = prior.get('observed0005Recovery') if isinstance(prior, dict) else None
+    if pointer is None and not proof_path.exists():
+        return None
+    if (not isinstance(pointer, dict)
+            or set(pointer) != {'path', 'sha256'}
+            or pointer['path'] != OBSERVED_0005_PROOF
+            or not sha256_hex(pointer['sha256'])):
+        raise RecoveryAttestationError('Observed -0005 recovery pointer missing or invalid')
+    try:
+        proof_raw = proof_path.read_bytes()
+        proof = json.loads(proof_raw)
+        expected_keys = {
+            'schemaVersion', 'kind', 'attestedAtUtc', 'backupPath',
+            'recoveryImplementationSha256', 'observedStatusSha256',
+            'failedStatusSha256', 'oldStageStatusSha256',
+            'upstreamRecoverySha256', 'currentStageStatusSha256',
+            'interleaveEnableSha256', 'checkpointName', 'checkpointSha256',
+            'treeManifestSha256', 'seedSha256', 'hourlyLedgerSha256',
+            'rateLimitSha256', 'nationalComplete', 'publishable',
+        }
+        if (hashlib.sha256(proof_raw).hexdigest() != pointer['sha256']
+                or not isinstance(proof, dict) or set(proof) != expected_keys
+                or proof['schemaVersion'] != 1
+                or proof['kind'] != 'mca-reviewed-observed-0005-handoff-recovery'
+                or proof['observedStatusSha256'] != OBSERVED_0005_BLOCKED_SHA256
+                or proof['nationalComplete'] is not False
+                or proof['publishable'] is not False
+                or not isinstance(proof['checkpointName'], str)
+                or not proof['checkpointName']
+                or any(not sha256_hex(proof[key]) for key in (
+                    'recoveryImplementationSha256', 'failedStatusSha256',
+                    'oldStageStatusSha256', 'upstreamRecoverySha256',
+                    'currentStageStatusSha256', 'interleaveEnableSha256',
+                    'checkpointSha256', 'treeManifestSha256', 'seedSha256',
+                    'hourlyLedgerSha256'))
+                or proof['rateLimitSha256'] is not None
+                and not sha256_hex(proof['rateLimitSha256'])):
+            raise RecoveryAttestationError('Observed -0005 recovery proof invalid')
+        attested_at = datetime.fromisoformat(proof['attestedAtUtc'])
+        if attested_at.tzinfo is None:
+            raise RecoveryAttestationError('Observed -0005 recovery proof has no timezone')
+        implementation = PROJECT / 'scripts/attest-mca-observed-0005-recovery.py'
+        if hashlib.sha256(implementation.read_bytes()).hexdigest() != proof['recoveryImplementationSha256']:
+            raise RecoveryAttestationError('Observed -0005 recovery implementation differs')
+        expected_backup = ('task-backups/observed-stage-handoff-blocked-'
+                           f'{OBSERVED_0005_BLOCKED_SHA256[:16]}.json')
+        if proof['backupPath'] != expected_backup:
+            raise RecoveryAttestationError('Observed -0005 original status path differs')
+        original_raw = (root / expected_backup).read_bytes()
+        original = json.loads(original_raw)
+        if (hashlib.sha256(original_raw).hexdigest() != OBSERVED_0005_BLOCKED_SHA256
+                or not isinstance(original, dict)
+                or original.get('schemaVersion') != 1
+                or original.get('phase') != 'blocked'
+                or original.get('stage') is not None
+                or original.get('reason') != 'RuntimeError: first-page handoff failed or disagrees'
+                or original.get('publishable') is not False):
+            raise RecoveryAttestationError('Observed -0005 original status differs')
+    except (OSError, UnicodeError, ValueError, TypeError, KeyError) as error:
+        raise RecoveryAttestationError('Observed -0005 recovery evidence missing or invalid') from error
+    return dict(pointer)
+
+
+def legacy_first_page_race_attested(root, prior):
+    """Accept one operator-reviewed historical overwrite, never an arbitrary block.
+
+    The sidecar is created separately after preserving the exact blocked status
+    bytes in task-backups. This function only reads evidence and cannot launch a
+    collector. Once the status changes to waiting, its old SHA cannot replay.
+    """
+    expected_keys = {
+        'schemaVersion', 'phase', 'checkedAtUtc', 'stage', 'reason',
+        'childExitCode', 'nationalComplete', 'snapshotVerified',
+        'publishable', 'knownLevel4NodeCount', 'coverageGaps',
+    }
+    if (not isinstance(prior, dict) or set(prior) != expected_keys
+            or prior['schemaVersion'] != 1 or prior['phase'] != 'blocked'
+            or prior['stage'] is not None or prior['reason'] != LEGACY_RACE_REASON
+            or prior['childExitCode'] is not None
+            or prior['knownLevel4NodeCount'] is not None
+            or prior['coverageGaps'] != []
+            or any(prior[name] is not False for name in
+                   ('nationalComplete', 'snapshotVerified', 'publishable'))
+            or not isinstance(prior['checkedAtUtc'], str)
+            or not no_observed_downstream_trace(root)):
+        return False
+    try:
+        checked = datetime.fromisoformat(prior['checkedAtUtc'])
+        if checked.tzinfo is None:
+            return False
+        runs = root / 'batch-runs'
+        sidecar = json.loads((runs / LEGACY_RACE_SIDECAR).read_text(encoding='utf-8'))
+        if (not isinstance(sidecar, dict) or set(sidecar) != {
+                'schemaVersion', 'kind', 'priorStatusSha256',
+                'treeManifestSha256', 'treeFinalRunId'}
+                or sidecar['schemaVersion'] != 1
+                or sidecar['kind'] != 'observed-first-page-race-recovery'
+                or not sha256_hex(sidecar['priorStatusSha256'])
+                or not sha256_hex(sidecar['treeManifestSha256'])
+                or not isinstance(sidecar['treeFinalRunId'], str)):
+            return False
+        status_raw = (runs / STATUS_NAME).read_bytes()
+        status_sha = hashlib.sha256(status_raw).hexdigest()
+        backup = (root / 'task-backups' /
+                  f'observed-stage-handoff-blocked-{status_sha[:16]}.json')
+        if (status_sha != sidecar['priorStatusSha256']
+                or backup.read_bytes() != status_raw
+                or json.loads(status_raw) != prior):
+            return False
+        tree_raw = (root / 'area-tree-20261119/manifest.json').read_bytes()
+        if hashlib.sha256(tree_raw).hexdigest() != sidecar['treeManifestSha256']:
+            return False
+        tree = json.loads(tree_raw)
+        if (tree.get('treeWalkComplete') is not True
+                or tree.get('pendingParentIds') != []
+                or tree.get('lastError') is not None
+                or tree.get('rateLimited') is not False):
+            return False
+        complete, final_id = STAGE_HANDOFF['readiness'](
+            root, STAGE_HANDOFF['TREE_AUTO']['resume_state'])
+        if not complete or final_id != sidecar['treeFinalRunId']:
+            return False
+        upstream = json.loads((runs / 'stage-handoff.status.json').read_text(
+            encoding='utf-8'))
+        if (not isinstance(upstream, dict)
+                or upstream.get('treeFinalRunId') != final_id
+                or upstream.get('publishable') is not False
+                or not (upstream.get('phase') == 'running'
+                        and upstream.get('stage') == 'first-page-controller'
+                        or upstream.get('phase') == 'finished'
+                        and upstream.get('firstPageExitCode') == 0)
+                or type(upstream.get('seedCount')) is not int
+                or upstream['seedCount'] <= 0
+                or upstream.get('firstPageBatchCeiling') !=
+                   STAGE_HANDOFF['first_page_batch_ceiling'](upstream['seedCount'])):
+            return False
+        roots = STAGE_HANDOFF['recapture_state'](root)
+        if (roots.get('complete') is not True
+                or upstream.get('rootRecaptureManifestSha256') !=
+                   roots.get('manifestSha256')):
+            return False
+        return ((runs / STATUS_NAME).read_bytes() == status_raw
+                and no_observed_downstream_trace(root))
+    except (OSError, UnicodeError, ValueError, RuntimeError,
+            TypeError, KeyError, AttributeError):
+        # Every uncertain attestation remains blocked; no source is rewritten.
+        return False
+
+
 def private_status(phase, *, stage=None, reason=None, child_exit=None,
-                   level4_count=None, normalization=None):
+                   level4_count=None, normalization=None, lossless=None):
     status = {
         'schemaVersion': 1, 'phase': phase, 'checkedAtUtc': now_utc(),
         'stage': stage, 'reason': reason, 'childExitCode': child_exit,
@@ -103,6 +308,8 @@ def private_status(phase, *, stage=None, reason=None, child_exit=None,
     }
     if normalization is not None:
         status['normalization'] = normalization
+    if lossless is not None:
+        status['lossless'] = lossless
     return status
 
 
@@ -118,6 +325,14 @@ def first_ready():
                 raise RuntimeError('first-page handoff status invalid')
             if handoff.get('phase') in ('waiting', 'running'):
                 return False, 'first-page handoff is still in progress'
+            if (handoff.get('phase') == 'blocked'
+                    and STAGE_HANDOFF['prior_tree_block_is_recoverable'](
+                        handoff, ROOT)
+                    and no_observed_downstream_trace(ROOT)):
+                ready, _final_id = STAGE_HANDOFF['readiness'](
+                    ROOT, STAGE_HANDOFF['TREE_AUTO']['resume_state'])
+                if ready:
+                    return False, 'recoverable old tree block; upstream handoff pending'
             if (handoff.get('phase') != 'finished'
                     or handoff.get('firstPageExitCode') != 0):
                 raise RuntimeError('first-page handoff failed or disagrees')
@@ -228,6 +443,30 @@ def page_stage(mode):
     return count == total, next_number, total
 
 
+def detail_promotion_stage(root):
+    """Require an audited offline predecessor before starting a detail chain."""
+    final = root / 'national-observed-details-20261119'
+    partial = root / 'national-incremental-details-20261119'
+    baseline_path = final / BASELINE['BASELINE_NAME']
+    if baseline_path.exists():
+        descendant = root / 'national-area-level4-overlay-seeds.v1.json'
+        BASELINE['check_baseline'](
+            root / 'national-area-tree-seeds-20261119.json',
+            root / 'area-tree-20261119',
+            root / 'national-area-first-pages-20261119',
+            root / 'national-area-followup-pages-20261119',
+            partial, final,
+            large_dir=root / 'national-area-large-pages-20261119',
+            descendant_seed_path=descendant if descendant.is_file() else None)
+        return True, 1, 0
+    if any((final / 'batch-runs').glob('*.status.json')):
+        return True, 1, 0
+    has_incremental_cache = any(
+        path.is_file() for directory in ('detail-checkpoints', 'details')
+        for path in (partial / directory).rglob('*'))
+    return not has_incremental_cache, 1, 0
+
+
 def detail_stage():
     """Return completion only for the fixed union of observed list IDs."""
     descendant_path = (OVERLAY['OVERLAY_PATH']
@@ -235,9 +474,11 @@ def detail_stage():
     source_sha, total, count = (DETAIL_AUTO['preflight']()
                                 if descendant_path is None else
                                 DETAIL_AUTO['preflight'](descendant_path))
+    baseline = DETAIL_AUTO['audited_baseline'](descendant_path)
     next_number, complete, old_sha, old_total, old_count = (
         DETAIL_AUTO['resume_state'](
-            DETAIL_AUTO['OUTPUT_DIR'], 'detail-20261119-auto', 5000))
+            DETAIL_AUTO['OUTPUT_DIR'], 'detail-20261119-auto', 5000,
+            baseline=baseline))
     if old_sha is not None and (source_sha, total, count) != (
             old_sha, old_total, old_count):
         raise RuntimeError('detail queue or cache differs from audited batch chain')
@@ -251,9 +492,19 @@ def detail_stage():
 
 
 def command_for(stage, next_number):
+    if stage == 'detail-promotion':
+        command = [sys.executable,
+                   str(PROJECT / 'scripts' /
+                       'build-mca-detail-promotion-baseline.py'), '--apply']
+        if OVERLAY['OVERLAY_PATH'].is_file():
+            command.append('--official-descendants-overlay-v1')
+        return command
     if stage == 'private-normalization':
         return [sys.executable,
                 str(PROJECT / 'scripts' / 'normalize-mca-observed-private.py')]
+    if stage == 'private-lossless-details':
+        return [sys.executable,
+                str(PROJECT / 'scripts' / 'build-mca-lossless-private-details.py')]
     if not 1 <= next_number <= 5000:
         raise RuntimeError('configured batch ceiling reached; manual review required')
     if stage == 'level3-probe':
@@ -361,6 +612,7 @@ def normalized_output_digest(root, source, trusted_digest=None):
                     or not isinstance(value.get('mcaId'), str)
                     or value['mcaId'] <= previous
                     or not isinstance(value.get('fields'), dict)
+                    or set(value['fields']) != PRIVATE_FIELD_NAMES
                     or not isinstance(value.get('listCoverage'), dict)
                     or type(value.get('listObservationCount')) is not int
                     or value['listObservationCount'] < 1):
@@ -398,6 +650,100 @@ def normalized_output_digest(root, source, trusted_digest=None):
     return result
 
 
+def file_sha256(path):
+    digest = hashlib.sha256()
+    with path.open('rb') as stream:
+        for chunk in iter(lambda: stream.read(65536), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def lossless_output_digest(root, source, trusted_digest=None):
+    """Independently match every private detail against its audited source."""
+    path = root / LOSSLESS['OUTPUT_NAME']
+    if not path.is_file():
+        raise RuntimeError('private lossless artifact missing')
+    before = file_sha256(path)
+    values, arrays = {}, set()
+    count, previous, ids = 0, '', hashlib.sha256()
+    for key, value, kind in NORMALIZER['GATE']['queue_members'](path):
+        if kind == 'array':
+            arrays.add(key)
+        elif kind == 'value':
+            values[key] = value
+        elif key == 'records':
+            if (not isinstance(value, dict)
+                    or set(value) != {'mcaId', 'source', 'detail'}
+                    or not isinstance(value.get('mcaId'), str)
+                    or value['mcaId'] <= previous
+                    or value != LOSSLESS['load_detail'](root, value['mcaId'])):
+                raise RuntimeError('private lossless artifact invalid')
+            previous = value['mcaId']
+            add_identity_digest(ids, previous)
+            count += 1
+        elif key == 'sourceBatches':
+            if (not isinstance(value, dict)
+                    or value.get('stage') not in (
+                        NORMALIZER['BASE'], NORMALIZER['OVERLAY'])
+                    or type(value.get('detailCount')) is not int
+                    or type(value.get('batchCount')) is not int):
+                raise RuntimeError('private lossless artifact invalid')
+        else:
+            raise RuntimeError('private lossless artifact invalid')
+    if (arrays != {'records', 'sourceBatches'}
+            or set(values) != {
+                'schemaVersion', 'scope', 'publishable', 'nationalComplete',
+                'snapshotVerified', 'fieldSemantics', 'privacyReview',
+                'sourceInputFileSetSha256', 'sourceInventorySha256',
+                'recordCount'}
+            or values['schemaVersion'] != 1
+            or values['scope'] != 'verified_observed_mca_lossless_private_details'
+            or any(values[flag] is not False for flag in
+                   ('publishable', 'nationalComplete', 'snapshotVerified'))
+            or values['fieldSemantics'] != 'unreviewed'
+            or values['privacyReview'] != 'required'
+            or values['sourceInputFileSetSha256'] != source['sourceInputFileSetSha256']
+            or values['sourceInventorySha256'] != source['sourceInventorySha256']
+            or ids.hexdigest() != source['sourceIdsSha256']
+            or type(values['recordCount']) is not int
+            or values['recordCount'] != source['recordCount']
+            or count != source['recordCount']):
+        raise RuntimeError('private lossless artifact or source mismatch')
+    result = file_sha256(path)
+    if result != before:
+        raise RuntimeError('private lossless artifact changed during verification')
+    if trusted_digest is not None and result != trusted_digest:
+        raise RuntimeError('private lossless artifact changed')
+    return result
+
+
+def start_lossless_build(root, runs, source, normalized_digest,
+                         level4_count, runner):
+    stage = 'private-lossless-details'
+    normalization = {**source, 'outputSha256': normalized_digest}
+    save_status(root, private_status(
+        'running', stage=stage,
+        reason='derive lossless private details from verified saved source',
+        level4_count=level4_count, normalization=normalization))
+    log_path = runs / 'observed-stage.private-lossless-details.log'
+    with log_path.open('x', encoding='utf-8') as log:
+        child = runner(command_for(stage, 1), cwd=PROJECT, check=False,
+                       timeout=3600, stdout=log, stderr=subprocess.STDOUT)
+    if child.returncode == 0:
+        save_status(root, private_status(
+            'waiting', stage=stage,
+            reason='private lossless builder exited cleanly; verify artifact next invocation',
+            child_exit=0, level4_count=level4_count,
+            normalization=normalization))
+        return 0
+    save_status(root, private_status(
+        'blocked', stage=stage,
+        reason='private lossless builder failed; manual audit required',
+        child_exit=child.returncode, level4_count=level4_count,
+        normalization=normalization))
+    return 2
+
+
 def main(argv=None, *, root=ROOT, runner=None):
     if argv:
         raise ValueError('stage handoff accepts no arguments')
@@ -408,6 +754,7 @@ def main(argv=None, *, root=ROOT, runner=None):
     try:
         with FETCHER['exclusive_run_lock'](runs / 'observed-stage-lock'):
             prior = read_status(root)
+            verify_observed_0005_recovery(root, prior)
             if prior is not None:
                 level4_count = prior.get('knownLevel4NodeCount')
             tree_failure, tree_manifest_clean = tree_failure_state(root)
@@ -415,42 +762,83 @@ def main(argv=None, *, root=ROOT, runner=None):
                 prior is not None and prior.get('phase') == 'blocked'
                 and prior.get('stage') == 'area-tree'
                 and prior.get('reason') == TREE_FAILURE_REASON)
+            if (prior is not None and prior.get('phase') == 'blocked'
+                    and not (recoverable_tree_block and tree_manifest_clean)
+                    and legacy_first_page_race_attested(root, prior)):
+                # A recovery tick only changes local waiting state. The next
+                # tick still rechecks first_ready before any child can launch.
+                save_status(root, private_status(
+                    'waiting', stage='first-pages',
+                    reason='attested first-page handoff race; recheck upstream next tick'))
+                return 0
             if prior is not None and (prior.get('phase') == 'running' or (
                     prior.get('phase') == 'blocked'
                     and not (recoverable_tree_block and tree_manifest_clean))):
-                reason = (tree_failure if recoverable_tree_block and tree_failure
-                          else 'prior running or blocked stage requires manual audit')
-                save_status(root, private_status(
-                    'blocked', stage=prior.get('stage'),
-                    reason=reason,
-                    level4_count=level4_count))
+                # Preserve exact bytes of an unresolved failure for audit.
                 return 2
             if tree_failure:
                 save_status(root, private_status(
                     'blocked', stage='area-tree', reason=tree_failure,
                     level4_count=level4_count))
                 return 2
+            if (prior is not None and prior.get('stage') == 'detail-promotion'
+                    and prior.get('phase') == 'waiting'):
+                active_stage = 'detail-promotion'
+                if (prior.get('childExitCode') != 0
+                        or not (root / 'national-observed-details-20261119' /
+                                BASELINE['BASELINE_NAME']).is_file()):
+                    raise RuntimeError(
+                        'offline promotion baseline missing after child exit')
             if (prior is not None and prior.get('stage') == 'private-normalization'
-                    and prior.get('phase') in ('waiting', 'finished')):
+                    and prior.get('phase') == 'finished'):
+                active_stage = 'private-normalization'
+                raise RuntimeError('legacy normalized-only finished status requires manual migration')
+            if (prior is not None and prior.get('stage') == 'private-normalization'
+                    and prior.get('phase') == 'waiting'):
                 active_stage = 'private-normalization'
                 source = normalization_source(root)
                 saved = prior.get('normalization')
                 if (not isinstance(saved, dict)
                         or any(saved.get(key) != value for key, value in source.items())
-                        or prior['phase'] == 'waiting'
-                        and prior.get('childExitCode') != 0):
+                        or prior.get('childExitCode') != 0):
                     raise RuntimeError('private normalization source or child state changed')
-                digest = normalized_output_digest(
-                    root, source, saved.get('outputSha256')
-                    if prior['phase'] == 'finished' else None)
+                digest = normalized_output_digest(root, source)
                 if normalization_source(root) != source:
                     raise RuntimeError('private normalization source changed during verification')
+                active_stage = 'private-lossless-details'
+                return start_lossless_build(root, runs, source, digest,
+                                            level4_count, runner)
+            if (prior is not None and prior.get('stage') == 'private-lossless-details'
+                    and prior.get('phase') in ('waiting', 'finished')):
+                active_stage = 'private-lossless-details'
+                source = normalization_source(root)
+                saved = prior.get('normalization')
+                if (not isinstance(saved, dict)
+                        or any(saved.get(key) != value for key, value in source.items())
+                        or not isinstance(saved.get('outputSha256'), str)
+                        or prior['phase'] == 'waiting'
+                        and prior.get('childExitCode') != 0):
+                    raise RuntimeError('private lossless source or child state changed')
+                normalized_output_digest(root, source, saved['outputSha256'])
+                if normalization_source(root) != source:
+                    raise RuntimeError('private normalization source changed during verification')
+                trusted = prior.get('lossless')
+                if prior['phase'] == 'finished' and (
+                        not isinstance(trusted, dict)
+                        or any(trusted.get(key) != value for key, value in source.items())
+                        or not isinstance(trusted.get('outputSha256'), str)):
+                    raise RuntimeError('private lossless completion evidence invalid')
+                digest = lossless_output_digest(
+                    root, source, trusted['outputSha256']
+                    if prior['phase'] == 'finished' else None)
+                if normalization_source(root) != source:
+                    raise RuntimeError('private lossless source changed during verification')
                 if prior['phase'] == 'waiting':
                     save_status(root, private_status(
-                        'finished', stage='private-normalization',
-                        reason='verified private observed evidence; national coverage not verified',
-                        level4_count=level4_count,
-                        normalization={**source, 'outputSha256': digest}))
+                        'finished', stage=active_stage,
+                        reason='verified private observed details; national coverage not verified',
+                        level4_count=level4_count, normalization=saved,
+                        lossless={**source, 'outputSha256': digest}))
                 return 0
             if (runs / STOP_NAME).exists():
                 save_status(root, private_status(
@@ -527,6 +915,7 @@ def main(argv=None, *, root=ROOT, runner=None):
             stages.extend((
                 ('small-pages', lambda: page_stage('small')),
                 ('large-pages', lambda: page_stage('large')),
+                ('detail-promotion', lambda: detail_promotion_stage(root)),
                 ('observed-details', detail_stage),
             ))
             if coded_count:
@@ -535,6 +924,30 @@ def main(argv=None, *, root=ROOT, runner=None):
                 complete, next_number, total = probe()
                 if complete:
                     continue
+                if stage == 'detail-promotion':
+                    active_stage = stage
+                    command = command_for(stage, next_number)
+                    save_status(root, private_status(
+                        'running', stage=stage,
+                        reason='promote audited incremental cache offline',
+                        level4_count=level4_count))
+                    log_path = runs / 'observed-stage.detail-promotion.log'
+                    with log_path.open('x', encoding='utf-8') as log:
+                        child = runner(command, cwd=PROJECT, check=False,
+                                       timeout=3600, stdout=log,
+                                       stderr=subprocess.STDOUT)
+                    if child.returncode == 0:
+                        save_status(root, private_status(
+                            'waiting', stage=stage,
+                            reason='offline promotion exited; audit baseline next invocation',
+                            child_exit=0, level4_count=level4_count))
+                        return 0
+                    save_status(root, private_status(
+                        'blocked', stage=stage,
+                        reason='offline promotion failed; manual audit required',
+                        child_exit=child.returncode,
+                        level4_count=level4_count))
+                    return 2
                 if defer_for_capacity(root, stage, level4_count):
                     return 0
                 command = command_for(stage, next_number)
@@ -572,12 +985,9 @@ def main(argv=None, *, root=ROOT, runner=None):
                 digest = normalized_output_digest(root, source)
                 if normalization_source(root) != source:
                     raise RuntimeError('private normalization source changed during verification')
-                save_status(root, private_status(
-                    'finished', stage=active_stage,
-                    reason='verified private observed evidence; national coverage not verified',
-                    level4_count=level4_count,
-                    normalization={**source, 'outputSha256': digest}))
-                return 0
+                active_stage = 'private-lossless-details'
+                return start_lossless_build(root, runs, source, digest,
+                                            level4_count, runner)
             save_status(root, private_status(
                 'running', stage=active_stage,
                 reason='derive private evidence from verified saved source',
@@ -601,6 +1011,9 @@ def main(argv=None, *, root=ROOT, runner=None):
                 child_exit=child.returncode, level4_count=level4_count,
                 normalization=source))
             return 2
+    except RecoveryAttestationError:
+        # Preserve the suspect bytes; never launch a collector or rewrite proof.
+        return 2
     except FETCHER['FetchError'] as error:
         if 'another MCA collector is already running' in str(error):
             # A second scheduler must not overwrite the active one's running

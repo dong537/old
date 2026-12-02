@@ -21,6 +21,9 @@ PRIVATE_ROOT = PROJECT / 'data' / 'private' / 'mca-institutions-2026-11-18'
 OUTPUT_DIR = PRIVATE_ROOT / 'national-observed-details-20261119'
 COLLECTOR_PATH = PROJECT / 'scripts' / 'collect-mca-observed-details.py'
 COLLECTOR = runpy.run_path(str(COLLECTOR_PATH), run_name='mca_detail_batch')
+BASELINE = runpy.run_path(
+    str(PROJECT / 'scripts' / 'build-mca-detail-promotion-baseline.py'),
+    run_name='mca_detail_promotion_audit')
 TREE_AUTO = runpy.run_path(str(PROJECT / 'scripts' / 'run-mca-tree-auto-resume.py'),
                            run_name='mca_detail_capacity_helpers')
 wait_for_capacity = TREE_AUTO['wait_for_capacity']
@@ -89,7 +92,7 @@ def audit_status(status, run_id, previous_sha, previous_total, previous_count):
     return source_sha, total, count, complete
 
 
-def resume_state(output_dir, prefix, max_batches):
+def resume_state(output_dir, prefix, max_batches, *, baseline=None):
     """Accept only a consecutive, same-source chain of clean child statuses."""
     paths = list((output_dir / 'batch-runs').glob(f'{prefix}-*.status.json'))
     indexed = {}
@@ -105,6 +108,16 @@ def resume_state(output_dir, prefix, max_batches):
         raise RuntimeError('existing detail batches exceed configured ceiling')
     source_sha = total = completed_count = None
     complete = False
+    if baseline is not None:
+        source_sha = baseline['sourceInventorySha256']
+        total = baseline['uniqueIdCount']
+        completed_count = baseline['completedDetailCount']
+        if (not isinstance(source_sha, str) or not SHA.fullmatch(source_sha)
+                or type(total) is not int or total < 0
+                or type(completed_count) is not int
+                or not 0 <= completed_count <= total):
+            raise RuntimeError('promotion baseline count or source invalid')
+        complete = completed_count == total
     for number in sorted(indexed):
         if complete:
             raise RuntimeError('detail batch exists after queue completion')
@@ -112,6 +125,18 @@ def resume_state(output_dir, prefix, max_batches):
         source_sha, total, completed_count, complete = audit_status(
             read_status(indexed[number]), run_id, source_sha, total, completed_count)
     return len(indexed) + 1, complete, source_sha, total, completed_count
+
+
+def audited_baseline(descendant_seed_path=None):
+    """Recheck the offline predecessor against its saved source bytes."""
+    if not (OUTPUT_DIR / BASELINE['BASELINE_NAME']).exists():
+        return None
+    return BASELINE['check_baseline'](
+        COLLECTOR['SEED_PATH'], COLLECTOR['TREE_DIR'],
+        COLLECTOR['FIRST_DIR'], COLLECTOR['FOLLOWUP_DIR'],
+        PRIVATE_ROOT / 'national-incremental-details-20261119', OUTPUT_DIR,
+        large_dir=COLLECTOR['LARGE_DIR'],
+        descendant_seed_path=descendant_seed_path)
 
 
 def preflight(descendant_seed_path=None):
@@ -141,6 +166,7 @@ def preflight(descendant_seed_path=None):
                         != queue.get('sourceDescendantSeedSha256')):
                     raise RuntimeError('saved detail manifest belongs to another observed queue')
             completed = COLLECTOR['scan_detail_cache'](OUTPUT_DIR, queue)
+            audited_baseline(descendant_seed_path)
             for path in (OUTPUT_DIR / 'batch-runs').glob('*.status.json'):
                 status = read_status(path)
                 if status.get('sourceDescendantSeedSha256') != queue.get(
@@ -175,11 +201,16 @@ def main(argv=None):
     try:
         # Separate controller-instance lock; child retains the shared tree lock.
         with COLLECTOR['FETCHER']['exclusive_run_lock'](runs):
+            baseline = audited_baseline(descendant_seed_path)
             next_number, complete, previous_sha, previous_total, previous_count = (
-                resume_state(OUTPUT_DIR, args.batch_prefix, args.max_batches))
+                resume_state(OUTPUT_DIR, args.batch_prefix, args.max_batches,
+                             baseline=baseline))
             if stop_file.exists():
                 return emit(3, 'stop file present', stopFile=str(stop_file))
             current_sha, total, count = check()
+            if previous_sha is None and count:
+                raise RuntimeError(
+                    'detail cache exists without audited batch chain or promotion baseline')
             if previous_sha is not None and (current_sha != previous_sha
                                              or total != previous_total
                                              or count != previous_count):

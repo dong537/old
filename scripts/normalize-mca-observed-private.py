@@ -39,12 +39,16 @@ LIST_FIELDS = (
     ('facilityAddress', 'axbe0013', 'text'),
     ('listedBeds', 'ahae2347', 'beds'),
     ('nursingBeds', 'ahae2323', 'beds'),
+    ('listedMonthlyFeeMin', 'axbe8004', 'monthly_fee'),
+    ('listedMonthlyFeeMax', 'axbe8003', 'monthly_fee'),
 )
 BASE_FIELDS = (
     ('facilityName', 'axbe0003', 'text'),
     ('facilityTypeLabel', 'axbe0004Name', 'text'),
     ('areaCode', 'areaCode', 'text'),
     ('facilityAddress', 'axbe0013', 'text'),
+    ('listedMonthlyFeeMin', 'axbe8004', 'monthly_fee'),
+    ('listedMonthlyFeeMax', 'axbe8003', 'monthly_fee'),
 )
 CARE_FIELDS = (
     ('listedBeds', 'ahae2347', 'beds'),
@@ -99,7 +103,7 @@ def field_evidence(row, fields, source):
                 reject('known_field_type_invalid')
             state = ('empty' if value == '' else 'whitespace' if not value.strip()
                      else 'string_zero' if value == '0' else 'populated')
-        elif kind == 'beds':
+        elif kind in ('beds', 'monthly_fee'):
             if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
                 reject('known_field_type_invalid')
             state = 'numeric_zero' if value == 0 else 'populated'

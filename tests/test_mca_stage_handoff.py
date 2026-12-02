@@ -96,7 +96,7 @@ class RootRecaptureHandoffTests(unittest.TestCase):
         self.seed_count = 4000
         self.mode = 'complete'
 
-    def run_once(self):
+    def run_once(self, argv=None):
         globals_ = self.module['main'].__globals__
         replacements = {'ROOT': self.root, 'STATUS': self.root / 'batch-runs/stage-handoff.status.json'}
         if 'ROOT_RECAPTURE' in globals_:
@@ -129,11 +129,164 @@ class RootRecaptureHandoffTests(unittest.TestCase):
                 (self.root / 'national-area-tree-seeds-20261119.json').write_text(json.dumps({'seedCount': self.seed_count}))
             return SimpleNamespace(returncode=0)
         with patch.dict(globals_, replacements), contextlib.redirect_stdout(io.StringIO()):
-            return self.module['main']([], root=self.root,
+            return self.module['main'](argv or [], root=self.root,
                 resume_state=lambda *_args: (self.run_id, 10, True), runner=runner)
 
     def status(self):
         return json.loads((self.root / 'batch-runs/stage-handoff.status.json').read_text())
+
+    def write_prior_tree_block(self, **overrides):
+        status = {'phase': 'blocked', 'checkedAtUtc': '2026-11-19T04:30:25+00:00',
+                  'error': 'RuntimeError: area tree failed or rate limited; no next-stage request',
+                  'publishable': False}
+        status.update(overrides)
+        path = self.root / 'batch-runs/stage-handoff.status.json'
+        path.write_text(json.dumps(status), encoding='utf-8')
+        return path
+
+    def test_prior_tree_block_recovers_only_after_clean_terminal_tree(self):
+        self.write_prior_tree_block()
+        self.assertEqual(self.run_once(), 0)
+        self.assertEqual([Path(command[1]).name for command in self.children],
+                         ['recapture-mca-tree-roots.py', 'build-mca-area-seeds.py',
+                          'run-mca-area-first-pages-auto.py'])
+        self.assertEqual(self.fetches, ['-1', 'gd'])
+
+    def test_reviewed_firstpage_block_rearms_only_local_waiting_tick(self):
+        self.assertEqual(self.run_once(), 0)
+        before_children = len(self.children)
+        status_path = self.root / 'batch-runs/stage-handoff.status.json'
+        blocked = self.status()
+        blocked.update(phase='blocked', firstPageExitCode=2)
+        status_path.write_text(json.dumps(blocked), encoding='utf-8')
+        raw = status_path.read_bytes()
+        backup = self.root / 'task-backups/frozen-stage.json'
+        backup.parent.mkdir()
+        backup.write_bytes(raw)
+        recovery = dict(self.module['FIRSTPAGE_RECOVERY'])
+        recovery.update(CASE={'stageStatusSha256': hashlib.sha256(raw).hexdigest()},
+                        backup_path=lambda _root: backup,
+                        verify_attestation=lambda _root: 'a' * 64)
+        with patch.dict(self.module['main'].__globals__, {'FIRSTPAGE_RECOVERY': recovery}):
+            self.assertEqual(self.run_once(), 0)
+            self.assertEqual(len(self.children), before_children)
+            waiting = self.status()
+            self.assertEqual(waiting['phase'], 'waiting')
+            self.assertEqual(waiting['stage'], 'first-page-controller')
+            self.assertEqual(waiting['priorRecoveryAttestationSha256'], 'a' * 64)
+            self.assertEqual(self.run_once(), 0)
+            self.assertEqual(self.status()['phase'], 'finished')
+            self.assertEqual(self.status()['priorRecoveryAttestationSha256'], 'a' * 64)
+            self.assertEqual(len(self.children), before_children + 2)
+        self.assertEqual(backup.read_bytes(), raw)
+
+    def test_reviewed_firstpage_block_rejects_backup_drift_without_overwrite(self):
+        self.assertEqual(self.run_once(), 0)
+        status_path = self.root / 'batch-runs/stage-handoff.status.json'
+        blocked = self.status()
+        blocked.update(phase='blocked', firstPageExitCode=2)
+        status_path.write_text(json.dumps(blocked), encoding='utf-8')
+        raw = status_path.read_bytes()
+        backup = self.root / 'task-backups/frozen-stage.json'
+        backup.parent.mkdir()
+        backup.write_bytes(raw + b' ')
+        recovery = dict(self.module['FIRSTPAGE_RECOVERY'])
+        recovery.update(CASE={'stageStatusSha256': hashlib.sha256(raw).hexdigest()},
+                        backup_path=lambda _root: backup,
+                        verify_attestation=lambda _root: self.fail('drift must block before verify'))
+        before_children = len(self.children)
+        with patch.dict(self.module['main'].__globals__, {'FIRSTPAGE_RECOVERY': recovery}):
+            self.assertEqual(self.run_once(), 2)
+        self.assertEqual(status_path.read_bytes(), raw)
+        self.assertEqual(len(self.children), before_children)
+
+    def test_second_reviewed_failure_waits_then_rearms_once_without_requests(self):
+        self.assertEqual(self.run_once(), 0)
+        original_child_count = len(self.children)
+        path = self.root / 'batch-runs/stage-handoff.status.json'
+        blocked = self.status()
+        blocked.update(phase='blocked', firstPageExitCode=2,
+                       priorRecoveryAttestationSha256='a' * 64)
+        path.write_text(json.dumps(blocked), encoding='utf-8')
+        blocked_raw = path.read_bytes()
+        backup = self.root / 'task-backups/frozen-second-stage.json'
+        backup.parent.mkdir(exist_ok=True)
+        backup.write_bytes(blocked_raw)
+        sidecar = self.root / 'second-recovery.json'
+        sidecar.write_text(json.dumps({'earliestResumeAtUtc':
+                                       '2099-01-01T00:00:00+00:00'}), encoding='utf-8')
+        recovery = dict(self.module['FIRSTPAGE_RECOVERY_0005'])
+        recovery.update(CASE={'stageStatusSha256': hashlib.sha256(blocked_raw).hexdigest()},
+                        attestation_path=lambda _root: sidecar,
+                        backup_path=lambda _root: backup,
+                        verify_attestation=lambda _root: 'b' * 64)
+        first = dict(self.module['FIRSTPAGE_RECOVERY'])
+        first['verify_attestation'] = lambda _root: 'a' * 64
+        with patch.dict(self.module['main'].__globals__, {
+                'FIRSTPAGE_RECOVERY_0005': recovery, 'FIRSTPAGE_RECOVERY': first}):
+            self.assertEqual(self.run_once(), 0)
+            self.assertEqual(path.read_bytes(), blocked_raw)
+            self.assertEqual(len(self.children), original_child_count)
+            sidecar.write_text(json.dumps({'earliestResumeAtUtc':
+                                           '2000-01-01T00:00:00+00:00'}), encoding='utf-8')
+            self.assertEqual(self.run_once(), 0)
+            waiting = self.status()
+            self.assertEqual(waiting['phase'], 'waiting')
+            self.assertEqual(waiting['priorFirstPage0005RecoverySha256'], 'b' * 64)
+            self.assertEqual(waiting['priorRecoveryAttestationSha256'], 'a' * 64)
+            self.assertEqual(len(self.children), original_child_count)
+            self.assertEqual(self.run_once(), 0)
+            self.assertEqual(self.status()['phase'], 'finished')
+            self.assertEqual(len(self.children), original_child_count + 2)
+            failed_again = self.status()
+            failed_again.update(phase='blocked', firstPageExitCode=2)
+            path.write_text(json.dumps(failed_again), encoding='utf-8')
+            before = len(self.children)
+            self.assertEqual(self.run_once(), 2)
+            self.assertEqual(len(self.children), before)
+
+    def test_prior_tree_block_stays_unchanged_without_clean_terminal_tree(self):
+        self.fixture.manifest['treeWalkComplete'] = False
+        self.fixture.save_manifest()
+        path = self.write_prior_tree_block()
+        before = path.read_bytes()
+        self.assertEqual(self.run_once(), 2)
+        self.assertEqual(path.read_bytes(), before)
+        self.assertEqual(self.children, [])
+
+    def test_prior_tree_block_stays_unchanged_while_tree_is_rate_limited(self):
+        self.fixture.manifest['rateLimited'] = True
+        self.fixture.save_manifest()
+        path = self.write_prior_tree_block()
+        before = path.read_bytes()
+        self.assertEqual(self.run_once(), 2)
+        self.assertEqual(path.read_bytes(), before)
+        self.assertEqual(self.children, [])
+
+    def test_prior_tree_block_stays_unchanged_after_final_batch_error(self):
+        batch = self.root / 'batch-runs' / (self.run_id + '.status.json')
+        status = json.loads(batch.read_text(encoding='utf-8'))
+        status['exitCode'] = 1
+        batch.write_text(json.dumps(status), encoding='utf-8')
+        path = self.write_prior_tree_block()
+        before = path.read_bytes()
+        self.assertEqual(self.run_once(), 2)
+        self.assertEqual(path.read_bytes(), before)
+        self.assertEqual(self.children, [])
+
+    def test_other_or_downstream_block_stays_unchanged(self):
+        for overrides, downstream in (
+                ({'error': 'RuntimeError: root recapture drifted'}, False),
+                ({'stage': 'root-http-recapture'}, False),
+                ({}, True)):
+            with self.subTest(overrides=overrides, downstream=downstream):
+                path = self.write_prior_tree_block(**overrides)
+                if downstream:
+                    (self.root / 'area-root-http-recapture-20261119').mkdir()
+                before = path.read_bytes()
+                self.assertEqual(self.run_once(), 2)
+                self.assertEqual(path.read_bytes(), before)
+                self.assertEqual(self.children, [])
 
     def test_complete_tree_recaptures_before_first_pages_and_preserves_old_roots(self):
         old = {p: p.read_bytes() for p in (self.fixture.tree / 'responses').glob('*.json')}

@@ -1,0 +1,21 @@
+name: Review public data sources
+
+on:
+  schedule:
+    # Monday 09:00 Asia/Shanghai. GitHub may delay scheduled starts.
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Report unassigned, overdue and changed sources
+        run: node scripts/check-source-reviews.mjs --strict --summary-file "$GITHUB_STEP_SUMMARY"

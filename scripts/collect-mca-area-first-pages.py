@@ -200,12 +200,16 @@ def write_status(path, status, *, exclusive=False):
 
 def run_batch(seed_path, tree_dir, output_dir, run_id, *, max_areas=20,
               max_requests=20, interval=60, jitter=10, timeout=30,
-              seed_loader=None):
+              seed_loader=None, prior_recovery_sha=None):
     if (not RUN_ID.fullmatch(run_id) or not 1 <= max_areas <= 100
             or not 1 <= max_requests <= 60
             or not math.isfinite(interval) or interval < 60
             or not math.isfinite(jitter) or jitter < 0
-            or not math.isfinite(timeout) or timeout <= 0):
+            or not math.isfinite(timeout) or timeout <= 0
+            or (prior_recovery_sha is not None and
+                (run_id not in ('firstpage-20261119-auto-0003',
+                                'firstpage-20261119-auto-0006')
+                 or not SHA.fullmatch(prior_recovery_sha)))):
         raise ValueError('invalid run ID or bounded single-thread request settings')
     seed_path, tree_dir, output_dir = map(Path, (seed_path, tree_dir, output_dir))
     if (seed_path.parent.resolve() != tree_dir.parent.resolve()
@@ -222,6 +226,8 @@ def run_batch(seed_path, tree_dir, output_dir, run_id, *, max_areas=20,
         'rateLimited': False, 'lastAreaCode': None,
         'exitCode': None, 'error': None, 'publishable': False,
     }
+    if prior_recovery_sha is not None:
+        status['priorRecoveryAttestationSha256'] = prior_recovery_sha
     write_status(status_path, status, exclusive=True)
     limiter = None
     failure = None
@@ -301,11 +307,13 @@ def main(argv=None):
     parser.add_argument('--interval', type=float, default=60)
     parser.add_argument('--jitter', type=float, default=10)
     parser.add_argument('--timeout', type=float, default=30)
+    parser.add_argument('--prior-recovery-attestation-sha256')
     args = parser.parse_args(argv)
     status = run_batch(SEED_PATH, TREE_DIR, OUTPUT_DIR, args.run_id,
                        max_areas=args.max_areas, max_requests=args.max_requests,
                        interval=args.interval, jitter=args.jitter,
-                       timeout=args.timeout)
+                       timeout=args.timeout,
+                       prior_recovery_sha=args.prior_recovery_attestation_sha256)
     return status['exitCode']
 
 

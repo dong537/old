@@ -1,5 +1,7 @@
 """Offline tests for one-batch-per-invocation MCA stage handoff."""
 
+import hashlib
+import importlib
 import json
 import runpy
 import tempfile
@@ -12,6 +14,10 @@ from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 'run-mca-observed-stage-handoff.py'
+LOSSLESS_SCRIPT = (Path(__file__).resolve().parents[1] / 'scripts' /
+                   'build-mca-lossless-private-details.py')
+BASELINE_SCRIPT = (Path(__file__).resolve().parents[1] / 'scripts' /
+                   'build-mca-detail-promotion-baseline.py')
 NORMALIZATION_FIXTURE = (Path(__file__).resolve().parents[1] / 'tests' /
                          'test_mca_observed_private_normalization.py')
 
@@ -60,6 +66,206 @@ class ObservedStageHandoffTests(unittest.TestCase):
                            'observed-stage-handoff.status.json').read_text(
                                encoding='utf-8'))
 
+    def recovered_0005_fixture(self):
+        """Model the exact status/proof/backup shape written by the recovery tool."""
+        runs = self.root / 'batch-runs'
+        runs.mkdir(exist_ok=True)
+        blocked = self.module['private_status'](
+            'blocked', reason='RuntimeError: first-page handoff failed or disagrees')
+        blocked['checkedAtUtc'] = '2026-11-19T08:44:50.359789+00:00'
+        original = (json.dumps(blocked, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+        original_sha = hashlib.sha256(original).hexdigest()
+        backup_rel = f'task-backups/observed-stage-handoff-blocked-{original_sha[:16]}.json'
+        backup = self.root / backup_rel
+        backup.parent.mkdir(exist_ok=True)
+        backup.write_bytes(original)
+        proof_rel = 'batch-runs/observed-firstpage-0005.recovery.json'
+        proof = {
+            'schemaVersion': 1,
+            'kind': 'mca-reviewed-observed-0005-handoff-recovery',
+            'attestedAtUtc': '2026-11-19T12:00:00+00:00',
+            'backupPath': backup_rel,
+            'recoveryImplementationSha256': hashlib.sha256(
+                (SCRIPT.parent / 'attest-mca-observed-0005-recovery.py').read_bytes()
+            ).hexdigest(),
+            'observedStatusSha256': original_sha,
+            'failedStatusSha256': 'a' * 64,
+            'oldStageStatusSha256': 'b' * 64,
+            'upstreamRecoverySha256': 'c' * 64,
+            'currentStageStatusSha256': 'd' * 64,
+            'interleaveEnableSha256': 'e' * 64,
+            'checkpointName': 'cycle-0001.json',
+            'checkpointSha256': 'f' * 64,
+            'treeManifestSha256': '1' * 64,
+            'seedSha256': '2' * 64,
+            'hourlyLedgerSha256': '3' * 64,
+            'rateLimitSha256': None,
+            'nationalComplete': False,
+            'publishable': False,
+        }
+        proof_path = self.root / proof_rel
+        proof_raw = (json.dumps(proof, ensure_ascii=False, sort_keys=True,
+                                separators=(',', ':')) + '\n').encode('utf-8')
+        proof_path.write_bytes(proof_raw)
+        waiting = self.module['private_status']('waiting', stage='first-pages')
+        pointer = {'path': proof_rel, 'sha256': hashlib.sha256(proof_raw).hexdigest()}
+        waiting['observed0005Recovery'] = pointer
+        status_path = runs / 'observed-stage-handoff.status.json'
+        status_path.write_text(json.dumps(waiting), encoding='utf-8')
+        globals_ = self.module['main'].__globals__
+        patched = patch.dict(globals_, {'OBSERVED_0005_BLOCKED_SHA256': original_sha})
+        patched.start()
+        self.addCleanup(patched.stop)
+        return status_path, proof_path, backup, pointer
+
+    def assert_0005_recovery_blocks_without_requests(self):
+        status_path = self.root / 'batch-runs/observed-stage-handoff.status.json'
+        before = status_path.read_bytes()
+        self.assertEqual(self.run_once((True, 'ready'), {}, (False, 1, 0),
+                                       probe=(False, 1, 1, 0)), 2)
+        self.assertEqual(status_path.read_bytes(), before)
+        self.assertEqual(self.calls, [])
+
+    def test_reviewed_0005_pointer_survives_wait_and_child_status(self):
+        _status, _proof, _backup, pointer = self.recovered_0005_fixture()
+        self.assertEqual(self.run_once((False, 'upstream pending'), {},
+                                       (False, 1, 0)), 0)
+        self.assertEqual(self.status()['observed0005Recovery'], pointer)
+        self.assertEqual(self.run_once((True, 'ready'), {}, (False, 1, 0),
+                                       probe=(False, 1, 1, 0), child_code=0), 0)
+        self.assertEqual(self.status()['observed0005Recovery'], pointer)
+        self.assertEqual(len(self.calls), 1)
+
+    def test_reviewed_0005_missing_proof_blocks_before_child(self):
+        _status, proof, _backup, _pointer = self.recovered_0005_fixture()
+        proof.unlink()
+        self.assert_0005_recovery_blocks_without_requests()
+
+    def test_reviewed_0005_changed_proof_blocks_before_child(self):
+        _status, proof, _backup, _pointer = self.recovered_0005_fixture()
+        proof.write_bytes(proof.read_bytes() + b' ')
+        self.assert_0005_recovery_blocks_without_requests()
+
+    def test_reviewed_0005_changed_original_backup_blocks_before_child(self):
+        _status, _proof, backup, _pointer = self.recovered_0005_fixture()
+        backup.write_bytes(backup.read_bytes() + b' ')
+        self.assert_0005_recovery_blocks_without_requests()
+
+    def test_reviewed_0005_missing_status_pointer_blocks_before_child(self):
+        status, _proof, _backup, _pointer = self.recovered_0005_fixture()
+        value = self.status()
+        del value['observed0005Recovery']
+        status.write_text(json.dumps(value), encoding='utf-8')
+        self.assert_0005_recovery_blocks_without_requests()
+
+    def incremental_fixture(self):
+        fixture_class = importlib.import_module(
+            'tests.test_mca_incremental_details').IncrementalDetailsTests
+        fixture = fixture_class('test_partial_manifest_yields_real_observed_ids_only')
+        fixture.setUp()
+        self.addCleanup(fixture.doCleanups)
+        fixture._run('incremental-001')
+        fixture._page('440100000000', [])
+        fixture._manifest()
+        self.root = fixture.root
+        return fixture
+
+    def test_offline_promotion_precedes_first_real_detail_batch(self):
+        fixture = self.incremental_fixture()
+        baseline_module = runpy.run_path(str(BASELINE_SCRIPT))
+        ledger = self.root / 'hourly-request-budget.json'
+        before = ledger.read_bytes()
+
+        def promote(command):
+            self.assertIn('--apply', command)
+            self.assertNotIn('--run-id', command)
+            baseline_module['apply_baseline'](
+                fixture.seed, fixture.tree, fixture.first,
+                fixture.root / 'national-area-followup-pages-20261119',
+                fixture.output,
+                fixture.root / 'national-observed-details-20261119')
+
+        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
+        self.assertEqual(self.run_once((True, 'ready'), pages,
+                                       (False, 1, 2), child_code=0,
+                                       on_run=promote), 0)
+        self.assertEqual(self.status()['stage'], 'detail-promotion')
+        self.assertEqual(self.status()['phase'], 'waiting')
+        self.assertTrue(self.calls[0][1].endswith(
+            'build-mca-detail-promotion-baseline.py'))
+        self.assertEqual(ledger.read_bytes(), before)
+        self.calls.clear()
+        self.assertEqual(self.run_once((True, 'ready'), pages,
+                                       (False, 1, 2)), 0)
+        self.assertEqual(self.status()['stage'], 'observed-details')
+        self.assertEqual(len(self.calls), 1)
+
+    def test_corrupt_promotion_baseline_blocks_stage_before_child(self):
+        fixture = self.incremental_fixture()
+        baseline_module = runpy.run_path(str(BASELINE_SCRIPT))
+        final = fixture.root / 'national-observed-details-20261119'
+        baseline_module['apply_baseline'](
+            fixture.seed, fixture.tree, fixture.first,
+            fixture.root / 'national-area-followup-pages-20261119',
+            fixture.output, final)
+        path = final / 'promotion-baseline.v1.json'
+        document = json.loads(path.read_text(encoding='utf-8'))
+        document['completedDetailCount'] = 2
+        path.write_text(json.dumps(document), encoding='utf-8')
+        self.assertEqual(self.run_once((True, 'ready'),
+                                       {'small': (True, 2, 1),
+                                        'large': (True, 2, 1)},
+                                       (False, 1, 2)), 2)
+        self.assertEqual(self.calls, [])
+        self.assertEqual(self.status()['phase'], 'blocked')
+
+    def test_existing_real_detail_chain_skips_new_promotion(self):
+        fixture = self.incremental_fixture()
+        final_runs = (fixture.root / 'national-observed-details-20261119' /
+                      'batch-runs')
+        final_runs.mkdir(parents=True)
+        (final_runs / 'detail-20261119-auto-0001.status.json').write_text(
+            '{}', encoding='utf-8')
+        self.assertEqual(self.run_once((True, 'ready'),
+                                       {'small': (True, 2, 1),
+                                        'large': (True, 2, 1)},
+                                       (False, 2, 2)), 0)
+        self.assertEqual(self.status()['stage'], 'observed-details')
+        self.assertEqual(len(self.calls), 1)
+        self.assertNotIn('--apply', self.calls[0])
+
+    def test_offline_promotion_runs_when_hourly_network_budget_is_full(self):
+        self.incremental_fixture()
+        ledger = self.root / 'hourly-request-budget.json'
+        started = datetime.now(timezone.utc).isoformat()
+        ledger.write_text(json.dumps({
+            'schemaVersion': 1, 'windowSeconds': 3600, 'limit': 60,
+            'requestStartedAtUtc': [started] * 60,
+        }), encoding='utf-8')
+        before = ledger.read_bytes()
+        self.assertEqual(self.run_once((True, 'ready'),
+                                       {'small': (True, 2, 1),
+                                        'large': (True, 2, 1)},
+                                       (False, 1, 2), child_code=0), 0)
+        self.assertEqual(self.status()['stage'], 'detail-promotion')
+        self.assertEqual(len(self.calls), 1)
+        self.assertEqual(ledger.read_bytes(), before)
+
+    def test_successful_promotion_exit_without_baseline_blocks_next_tick(self):
+        fixture = self.incremental_fixture()
+        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
+        self.assertEqual(self.run_once((True, 'ready'), pages,
+                                       (False, 1, 2), child_code=0), 0)
+        for directory in ('detail-checkpoints', 'details'):
+            for path in (fixture.output / directory).rglob('*.json'):
+                path.unlink()
+        self.calls.clear()
+        self.assertEqual(self.run_once((True, 'ready'), pages,
+                                       (False, 1, 2)), 2)
+        self.assertEqual(self.calls, [])
+        self.assertEqual(self.status()['stage'], 'detail-promotion')
+        self.assertIn('baseline missing', self.status()['reason'])
+
     def verified_source(self):
         fixture = runpy.run_path(str(NORMALIZATION_FIXTURE))[
             'ModernPrivateNormalizationTests'](
@@ -70,6 +276,24 @@ class ObservedStageHandoffTests(unittest.TestCase):
         self.root = fixture.root
         (self.root / 'batch-runs').mkdir(exist_ok=True)
         return fixture
+
+    def build_lossless(self, command):
+        self.assertTrue(command[1].endswith(LOSSLESS_SCRIPT.name))
+        runpy.run_path(str(LOSSLESS_SCRIPT))['build_lossless_private_details'](
+            self.root)
+
+    def lossless_waiting(self):
+        fixture = self.verified_source()
+        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
+        details = (True, 2, 1)
+        self.assertEqual(self.run_once((True, 'ready'), pages, details,
+                                       child_code=0,
+                                       on_run=lambda _command: fixture.build()), 0)
+        self.assertEqual(self.run_once((True, 'ready'), pages, details,
+                                       child_code=0, on_run=self.build_lossless), 0)
+        self.assertEqual(self.status()['phase'], 'waiting')
+        self.assertEqual(self.status()['stage'], 'private-lossless-details')
+        return pages, details
 
     def test_waits_for_first_pages_without_launch(self):
         result = self.run_once((False, 'first pages incomplete'),
@@ -163,6 +387,126 @@ class ObservedStageHandoffTests(unittest.TestCase):
                                         'firstPageExitCode': 0, 'seedCount': 1,
                                         'firstPageBatchCeiling': 200}), encoding='utf-8')
             self.assertTrue(self.module['first_ready']()[0])
+
+    def test_old_tree_stage_block_waits_only_with_verified_terminal_tree(self):
+        runs = self.root / 'batch-runs'
+        runs.mkdir()
+        upstream = runs / 'stage-handoff.status.json'
+        old = {
+            'phase': 'blocked', 'checkedAtUtc': datetime.now(timezone.utc).isoformat(),
+            'error': 'RuntimeError: area tree failed or rate limited; no next-stage request',
+            'publishable': False,
+        }
+        upstream.write_text(json.dumps(old), encoding='utf-8')
+        collector = dict(self.module['FOLLOWUP_AUTO']['COLLECTOR'])
+        collector['CONTROLLER_LOCK'] = lambda *_args: nullcontext()
+        followup = dict(self.module['FOLLOWUP_AUTO'])
+        followup['COLLECTOR'] = collector
+        stage = dict(self.module['STAGE_HANDOFF'])
+        stage['readiness'] = lambda *_args: (True, 'tree-final')
+        stage['TREE_AUTO'] = {'resume_state': lambda *_args: None}
+        globals_ = self.module['first_ready'].__globals__
+        with patch.dict(globals_, {'ROOT': self.root, 'RUNS': runs,
+                                   'FOLLOWUP_AUTO': followup,
+                                   'STAGE_HANDOFF': stage}):
+            self.assertEqual(self.module['first_ready'](),
+                             (False, 'recoverable old tree block; upstream handoff pending'))
+            stage['readiness'] = lambda *_args: (False, 'tree not complete')
+            with self.assertRaisesRegex(RuntimeError, 'failed or disagrees'):
+                self.module['first_ready']()
+            stage['readiness'] = lambda *_args: (True, 'tree-final')
+            (self.root / 'area-level3-probe-20261119').mkdir()
+            with self.assertRaisesRegex(RuntimeError, 'failed or disagrees'):
+                self.module['first_ready']()
+            (self.root / 'area-level3-probe-20261119').rmdir()
+            upstream.write_text(json.dumps({**old, 'error': 'other failure'}),
+                                encoding='utf-8')
+            with self.assertRaisesRegex(RuntimeError, 'failed or disagrees'):
+                self.module['first_ready']()
+
+    def test_generic_race_block_recovers_once_with_exact_backup_and_no_launch(self):
+        runs = self.root / 'batch-runs'
+        runs.mkdir()
+        prior = self.module['private_status'](
+            'blocked', reason='prior running or blocked stage requires manual audit')
+        status_path = runs / 'observed-stage-handoff.status.json'
+        raw = (json.dumps(prior, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+        status_path.write_bytes(raw)
+        status_sha = hashlib.sha256(raw).hexdigest()
+        backup = self.root / 'task-backups'
+        backup.mkdir()
+        (backup / f'observed-stage-handoff-blocked-{status_sha[:16]}.json').write_bytes(raw)
+        tree = self.root / 'area-tree-20261119'
+        tree.mkdir()
+        tree_raw = b'{"treeWalkComplete":true,"pendingParentIds":[],"rateLimited":false,"lastError":null}'
+        (tree / 'manifest.json').write_bytes(tree_raw)
+        tree_sha = hashlib.sha256(tree_raw).hexdigest()
+        (runs / 'stage-handoff.status.json').write_text(json.dumps({
+            'phase': 'running', 'stage': 'first-page-controller',
+            'treeFinalRunId': 'tree-final', 'seedCount': 2,
+            'firstPageBatchCeiling': 200,
+            'rootRecaptureManifestSha256': 'a' * 64,
+            'publishable': False,
+        }), encoding='utf-8')
+        sidecar = {
+            'schemaVersion': 1,
+            'kind': 'observed-first-page-race-recovery',
+            'priorStatusSha256': status_sha,
+            'treeManifestSha256': tree_sha,
+            'treeFinalRunId': 'tree-final',
+        }
+        (runs / 'observed-first-page-race.recovery.json').write_text(
+            json.dumps(sidecar), encoding='utf-8')
+        stage = dict(self.module['STAGE_HANDOFF'])
+        stage.update({
+            'readiness': lambda *_args: (True, 'tree-final'),
+            'recapture_state': lambda *_args: {'complete': True,
+                                                'manifestSha256': 'a' * 64},
+            'first_page_batch_ceiling': lambda _count: 200,
+            'TREE_AUTO': {'resume_state': lambda *_args: None},
+        })
+        globals_ = self.module['main'].__globals__
+        with patch.dict(globals_, {'STAGE_HANDOFF': stage,
+                                   'first_ready': lambda: (True, 'ready')}):
+            sidecar_path = runs / 'observed-first-page-race.recovery.json'
+            upstream_path = runs / 'stage-handoff.status.json'
+            upstream_raw = upstream_path.read_bytes()
+            sidecar_path.write_text(json.dumps({**sidecar,
+                                                'priorStatusSha256': '0' * 64}),
+                                    encoding='utf-8')
+            self.assertEqual(self.module['main']([], root=self.root), 2)
+            self.assertEqual(status_path.read_bytes(), raw)
+            sidecar_path.write_text(json.dumps(sidecar), encoding='utf-8')
+            upstream_path.write_text(json.dumps({'phase': 'blocked'}),
+                                     encoding='utf-8')
+            self.assertEqual(self.module['main']([], root=self.root), 2)
+            self.assertEqual(status_path.read_bytes(), raw)
+            upstream_path.write_bytes(upstream_raw)
+            (self.root / 'area-level3-probe-20261119').mkdir()
+            self.assertEqual(self.module['main']([], root=self.root), 2)
+            self.assertEqual(status_path.read_bytes(), raw)
+            (self.root / 'area-level3-probe-20261119').rmdir()
+            self.assertEqual(self.module['main']([], root=self.root,
+                                                 runner=lambda *_a, **_k: self.fail(
+                                                     'recovery must not launch a child')), 0)
+        self.assertEqual(self.status()['phase'], 'waiting')
+        self.assertEqual(self.status()['stage'], 'first-pages')
+        self.assertNotEqual(status_path.read_bytes(), raw)
+        self.assertFalse(self.module['legacy_first_page_race_attested'](
+            self.root, self.status()), 'old sidecar cannot replay after status changes')
+        self.assertEqual((backup / f'observed-stage-handoff-blocked-{status_sha[:16]}.json').read_bytes(), raw)
+
+    def test_generic_race_block_without_matching_evidence_preserves_status(self):
+        runs = self.root / 'batch-runs'
+        runs.mkdir()
+        prior = self.module['private_status'](
+            'blocked', reason='prior running or blocked stage requires manual audit')
+        status_path = runs / 'observed-stage-handoff.status.json'
+        status_path.write_text(json.dumps(prior), encoding='utf-8')
+        raw = status_path.read_bytes()
+        self.assertEqual(self.run_once((False, 'wait'), {}, (False, 1, 0)), 2)
+        self.assertEqual(status_path.read_bytes(), raw)
+        self.assertEqual(self.calls, [])
 
     def test_first_stage_uses_audited_seed_based_ceiling_above_200(self):
         checked_ceilings = []
@@ -378,22 +722,114 @@ class ObservedStageHandoffTests(unittest.TestCase):
         self.assertEqual(self.status()['phase'], 'waiting')
         self.assertEqual(self.status()['stage'], 'private-normalization')
 
-    def test_normalized_output_finishes_on_next_tick_and_is_idempotent(self):
+    def test_verified_normalized_output_launches_lossless_builder_next_tick(self):
         fixture = self.verified_source()
         pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
         details = (True, 2, 1)
         self.assertEqual(self.run_once((True, 'ready'), pages, details,
                                        child_code=0,
                                        on_run=lambda _command: fixture.build()), 0)
+        self.calls.clear()
+        self.assertEqual(self.run_once((True, 'ready'), pages, details,
+                                       child_code=0), 0)
+        self.assertEqual(len(self.calls), 1)
+        self.assertTrue(self.calls[0][1].endswith(
+            'build-mca-lossless-private-details.py'))
         self.assertEqual(self.status()['phase'], 'waiting')
+        self.assertEqual(self.status()['stage'], 'private-lossless-details')
+        self.assertFalse(self.status()['publishable'])
+
+    def test_lossless_output_finishes_on_independent_tick_and_is_idempotent(self):
+        pages, details = self.lossless_waiting()
         self.calls.clear()
         self.assertEqual(self.run_once((True, 'ready'), pages, details), 0)
         self.assertEqual(self.status()['phase'], 'finished')
+        self.assertEqual(self.status()['stage'], 'private-lossless-details')
+        self.assertEqual(self.status()['lossless']['recordCount'], 1)
+        self.assertEqual(len(self.status()['lossless']['outputSha256']), 64)
         self.assertEqual(self.calls, [])
         self.assertFalse(self.status()['publishable'])
         self.assertEqual(self.run_once((True, 'ready'), pages, details), 0)
         self.assertEqual(self.calls, [])
         self.assertEqual(self.status()['phase'], 'finished')
+
+    def test_lossless_zero_exit_without_output_blocks_next_tick(self):
+        fixture = self.verified_source()
+        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
+        details = (True, 2, 1)
+        self.run_once((True, 'ready'), pages, details, child_code=0,
+                      on_run=lambda _command: fixture.build())
+        self.assertEqual(self.run_once((True, 'ready'), pages, details,
+                                       child_code=0), 0)
+        self.assertEqual(self.run_once((True, 'ready'), pages, details), 2)
+        self.assertEqual(self.status()['phase'], 'blocked')
+
+    def test_lossless_builder_failure_blocks_without_finished(self):
+        fixture = self.verified_source()
+        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
+        details = (True, 2, 1)
+        self.run_once((True, 'ready'), pages, details, child_code=0,
+                      on_run=lambda _command: fixture.build())
+        self.assertEqual(self.run_once((True, 'ready'), pages, details,
+                                       child_code=2), 2)
+        self.assertEqual(self.status()['phase'], 'blocked')
+        self.assertFalse(self.status()['publishable'])
+
+    def test_lossless_artifact_rejects_wrong_id_count_file_hash_or_detail(self):
+        for corruption in ('id', 'count', 'file_hash', 'detail'):
+            with self.subTest(corruption=corruption):
+                pages, details = self.lossless_waiting()
+                output = self.root / 'national-observed-lossless-details-private.v1.json'
+                document = json.loads(output.read_text(encoding='utf-8'))
+                row = document['records'][0]
+                if corruption == 'id':
+                    row['mcaId'] = 'ENTITY999'
+                elif corruption == 'count':
+                    document['recordCount'] += 1
+                elif corruption == 'file_hash':
+                    row['source']['fileSha256'] = '0' * 64
+                else:
+                    row['detail']['endpoints']['orgBaseDetail']['response']['data'].clear()
+                output.write_text(json.dumps(document), encoding='utf-8')
+                self.calls.clear()
+                self.assertEqual(self.run_once((True, 'ready'), pages, details), 2)
+                self.assertEqual(self.status()['phase'], 'blocked')
+                self.assertEqual(self.calls, [])
+
+    def test_finished_lossless_artifact_sha_is_rechecked(self):
+        pages, details = self.lossless_waiting()
+        self.assertEqual(self.run_once((True, 'ready'), pages, details), 0)
+        output = self.root / 'national-observed-lossless-details-private.v1.json'
+        output.write_bytes(output.read_bytes() + b' ')
+        self.assertEqual(self.run_once((True, 'ready'), pages, details), 2)
+        self.assertEqual(self.status()['phase'], 'blocked')
+
+    def test_lossless_output_change_during_verification_cannot_finish(self):
+        pages, details = self.lossless_waiting()
+        output = self.root / 'national-observed-lossless-details-private.v1.json'
+        original = self.module['LOSSLESS']['load_detail']
+
+        def change_output(root, identifier):
+            record = original(root, identifier)
+            output.write_bytes(output.read_bytes() + b' ')
+            return record
+
+        with patch.dict(self.module['LOSSLESS'], {'load_detail': change_output}):
+            self.assertEqual(self.run_once((True, 'ready'), pages, details), 2)
+        self.assertEqual(self.status()['phase'], 'blocked')
+
+    def test_legacy_normalized_only_finished_status_fails_closed(self):
+        fixture = self.verified_source()
+        fixture.build()
+        source = self.module['normalization_source'](self.root)
+        digest = self.module['normalized_output_digest'](self.root, source)
+        self.module['save_status'](self.root, self.module['private_status'](
+            'finished', stage='private-normalization',
+            normalization={**source, 'outputSha256': digest}))
+        self.assertEqual(self.run_once((True, 'ready'), {}, (True, 2, 1)), 2)
+        self.assertEqual(self.status()['phase'], 'blocked')
+        self.assertIn('legacy', self.status()['reason'])
+        self.assertEqual(self.calls, [])
 
     def test_failed_normalizer_blocks(self):
         self.verified_source()
@@ -417,12 +853,7 @@ class ObservedStageHandoffTests(unittest.TestCase):
         self.assertEqual(self.calls, [])
 
     def test_source_drift_after_finished_revokes_finished_without_relaunch(self):
-        fixture = self.verified_source()
-        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
-        details = (True, 2, 1)
-        self.assertEqual(self.run_once((True, 'ready'), pages, details,
-                                       child_code=0,
-                                       on_run=lambda _command: fixture.build()), 0)
+        pages, details = self.lossless_waiting()
         self.assertEqual(self.run_once((True, 'ready'), pages, details), 0)
         page = (self.root / 'national-area-first-pages-20261119' /
                 'area-110000000000/pages/00001.json')
@@ -435,12 +866,7 @@ class ObservedStageHandoffTests(unittest.TestCase):
         self.assertEqual(self.calls, [])
 
     def test_stop_file_does_not_erase_verified_private_completion(self):
-        fixture = self.verified_source()
-        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
-        details = (True, 2, 1)
-        self.assertEqual(self.run_once((True, 'ready'), pages, details,
-                                       child_code=0,
-                                       on_run=lambda _command: fixture.build()), 0)
+        pages, details = self.lossless_waiting()
         self.assertEqual(self.run_once((True, 'ready'), pages, details), 0)
         finished = self.status()
         (self.root / 'batch-runs' / 'observed-stage-handoff.stop').write_text('stop')
@@ -459,6 +885,22 @@ class ObservedStageHandoffTests(unittest.TestCase):
         output = self.root / 'national-observed-normalized-private.v1.json'
         value = json.loads(output.read_text(encoding='utf-8'))
         value['records'][0]['mcaId'] = 'ENTITY999'
+        output.write_text(json.dumps(value), encoding='utf-8')
+        self.calls.clear()
+        self.assertEqual(self.run_once((True, 'ready'), pages, details), 2)
+        self.assertEqual(self.status()['phase'], 'blocked')
+        self.assertEqual(self.calls, [])
+
+    def test_private_output_missing_known_fee_field_cannot_advance(self):
+        fixture = self.verified_source()
+        pages = {'small': (True, 2, 1), 'large': (True, 2, 1)}
+        details = (True, 2, 1)
+        self.assertEqual(self.run_once((True, 'ready'), pages, details,
+                                       child_code=0,
+                                       on_run=lambda _command: fixture.build()), 0)
+        output = self.root / 'national-observed-normalized-private.v1.json'
+        value = json.loads(output.read_text(encoding='utf-8'))
+        value['records'][0]['fields'].pop('listedMonthlyFeeMin')
         output.write_text(json.dumps(value), encoding='utf-8')
         self.calls.clear()
         self.assertEqual(self.run_once((True, 'ready'), pages, details), 2)
