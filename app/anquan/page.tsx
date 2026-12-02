@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Suspense } from 'react';
 import { SafetyDirectory } from '@/components/SafetyDirectory';
 import { listSection, policyManifest } from '@/lib/policy-content';
 import { buildPolicyDirectoryItems } from '@/lib/policy-directory';
@@ -20,7 +21,9 @@ export default function SafetyPage() {
         <Link href="/zhengce/">返回政策与资讯</Link>
       </header>
       <div className="policy-shell safety-page-body">
-        <SafetyDirectory items={items} />
+        <Suspense fallback={<p className="notice" role="status">正在载入安全教育资料目录…</p>}>
+          <SafetyDirectory items={items} />
+        </Suspense>
         <aside className="safety-source-note" aria-label="安全教育数据说明">
           <h2>资料说明</h2>
           <p>共 {items.length} 条，快照日期 {policyManifest.capturedAt}。现有数据仅提供标题、发布时间与文件信息，没有摘要、作者或细分类目，因此本页不补写相关字段。</p>

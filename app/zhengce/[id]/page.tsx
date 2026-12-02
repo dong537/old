@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import { Suspense } from 'react';
 import { PolicyReturnLink } from '@/components/PolicyReturnLink';
 import { findPolicyItem, listPolicyContent, policyManifest } from '@/lib/policy-content';
 import { sectionLabel } from '@/lib/policy-content-types';
@@ -52,7 +53,9 @@ export default async function PolicyDetailPage({ params }: Props) {
             <div><dt>发布时间</dt><dd>{item.releaseTime ? <time dateTime={formatDate(item.releaseTime)}>{formatDate(item.releaseTime)}</time> : '未标明'}</dd></div>
             <div><dt>文号</dt><dd>{item.docNo || '未标明'}</dd></div>
           </dl>
-          <div className="policy-detail-actions"><PolicyReturnLink /><a href={official.href} target="_blank" rel="noopener noreferrer">{official.label}</a></div>
+          <div className="policy-detail-actions"><Suspense fallback={<Link href="/zhengce/">← 返回政策与资讯</Link>}>
+            <PolicyReturnLink />
+          </Suspense><a href={official.href} target="_blank" rel="noopener noreferrer">{official.label}</a></div>
         </div>
       </header>
 

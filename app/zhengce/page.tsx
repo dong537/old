@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Suspense } from 'react';
 import { PolicyListTabs } from '@/components/PolicyListTabs';
 import {
   listSection,
@@ -33,7 +34,9 @@ export default function PolicyPage() {
         <Link href="/anquan/">进入安全教育专栏</Link>
       </header>
       <div className="policy-shell policy-page-body">
-        <PolicyListTabs items={items} counts={counts} />
+        <Suspense fallback={<p className="notice" role="status">正在载入政策与资讯目录…</p>}>
+          <PolicyListTabs items={items} counts={counts} />
+        </Suspense>
         <aside className="policy-source-note" aria-label="数据来源说明">
           <h2>数据口径</h2>
           <p>共收录 {totalCount} 条栏目记录，快照日期 {policyManifest.capturedAt}。同一资料可能同时出现在政策与资讯栏目；“全部资料”按资料编号合并展示，但不删除原始分类记录。</p>
