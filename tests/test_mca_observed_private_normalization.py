@@ -32,6 +32,7 @@ class ModernPrivateNormalizationTests(unittest.TestCase):
                          'areaCode': '110000000000', 'areaCodeName': '北京市',
                          'areaCodeNameFiveLevel': '北京市', 'axbe0013': '测试路 1 号',
                          'ahae2347': 0, 'ahae2323': None,
+                         'axbe8004': 0.0, 'axbe8003': 4500.0,
                          'ahae0012': 'PRIVATE-CONTACT-NEVER-EXPORT'} for row in rows]
             original_page(enriched, folder=folder)
             path = self.root / folder / 'pages/00001.json'
@@ -43,6 +44,7 @@ class ModernPrivateNormalizationTests(unittest.TestCase):
             original_details(identifier, base={
                 'axbe0003': '详情中的名称', 'axbe0013': '测试路 1 号',
                 'areaCode': '110000000000',
+                'axbe8004': 0.0, 'axbe8003': 4500.0,
                 'ahae2572': 'PRIVATE-PERSON-NEVER-EXPORT',
             }, care={'ahae2347': 0, 'ahae2323': None})
 
@@ -110,6 +112,16 @@ class ModernPrivateNormalizationTests(unittest.TestCase):
         self.assertEqual([entry['state'] for entry in record['fields']['nursingBeds']],
                          ['null', 'null'])
         self.assertTrue(all(entry['value'] is None for entry in record['fields']['nursingBeds']))
+        self.assertEqual(
+            [(entry['value'], entry['state'], entry['source']['endpoint'])
+             for entry in record['fields']['listedMonthlyFeeMin']],
+            [(0.0, 'numeric_zero', 'queryOrganizationDataList'),
+             (0.0, 'numeric_zero', 'orgBaseDetail')])
+        self.assertEqual(
+            [(entry['value'], entry['state'], entry['source']['endpoint'])
+             for entry in record['fields']['listedMonthlyFeeMax']],
+            [(4500.0, 'populated', 'queryOrganizationDataList'),
+             (4500.0, 'populated', 'orgBaseDetail')])
         self.assertEqual(record['fields']['facilityTypeLabel'][1]['state'], 'missing')
         self.assertNotIn('value', record['fields']['facilityTypeLabel'][1])
         raw = (self.root / OUTPUT).read_text(encoding='utf-8')

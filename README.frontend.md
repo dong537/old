@@ -1,6 +1,6 @@
 # 前端接手指南
 
-> 更新：2026-11-21。给接手公开网站的前端开发者；数据采集、清洗和公开投影由后端／数据开发者负责。先读本页，再按需查 [设计契约](docs/superpowers/specs/2026-11-18-source-led-frontend-redesign.md) 和 [来源与发布说明](README.md)。
+> 更新：2026-11-23。给接手公开网站的前端开发者；数据采集、清洗和公开投影由后端／数据开发者负责。先读本页，再按需查 [设计契约](docs/superpowers/specs/2026-11-18-source-led-frontend-redesign.md) 和 [来源与发布说明](README.md)。
 
 ## 30 分钟启动
 
@@ -19,7 +19,7 @@ npm run dev
 
 四类结果必须分清：民政部平台**部分采集快照**、企查查**机构来源线索**、地方**官方来源观察记录**、企查查**登记主体候选**。它们不是同一份已核验机构名录，不能相加、自动合并或据同名推断在营关系。广州 235 家名单是独立的官方历史快照。备案床位不等于当前空床；预收费“是／否／未知”不是金额；未知也不等于 0。页面上的来源、资料期和原文出口是核心内容，不能被视觉改版移到难找的位置。
 
-新增独立公开路由 `/quanguo/pingtai/`：消费已提交的 public/data/mca-observed 白名单 JSON，仅是 3,726 个平台 ID 的部分采集快照；其中 131 条有详情。详情页按平台 ID 查找，不把同名的企查查来源表行自动认作同一家。私有原件和图片文件 ID 均不进入公开 JSON；下述本机私有预览仍独立。重新导出需在保管私有快照的机器运行 `npm run mca:observed:build`，然后运行 `npm run verify:release`。详细契约见 [接入方案](docs/research/mca-partial-public-integration-2026-11-21.md)。
+公开路由 `/quanguo/pingtai/` 消费 `public/data/mca-catalog/` 主目录：当前 6,520 个不重复平台 ID，3,597 条有详情、2,923 条仅有索引；其中 CSV 导入 3,497 行，3 条待刷新。计数和导出日期以 `manifest.v1.json` 为准，不表示全国全量或逐家当前在营。旧 `public/data/mca-observed/` 观察快照是主目录的输入子集，不能另加。详情按平台 ID 查找，不把同名的企查查表行自动认作同一家。重建 CSV 批次前必须核对来源、授权、哈希、字段和投影差异；旧观察快照的构建说明见 [接入方案](docs/research/mca-partial-public-integration-2026-11-21.md)，更新与复核步骤见 [操作规程](docs/operations/source-review.md)。
 
 本机私有开发预览另有 `/quanguo/mca-preview/`：消费已封存的全国养老服务信息平台观察快照，按平台 ID 显示列表、可用详情、原字段与采集证据。它不并入上述公开目录，当前快照固定 `publishable=false`，不代表全国全量或当前在营。镜像更新后运行 `python scripts/build-mca-observed-catalog.py --mirror "镜像目录绝对路径"`，再用 `npm run dev:private` 在 loopback 开发服务器查看；私有快照仅在 `data/private/generated/mca-observed-catalog/`，不能复制到 `public/data/`。缺详情的记录只显示已取得的列表字段。
 
@@ -31,13 +31,13 @@ npm run dev
 | 搜索优先首页 | `app/page.tsx` |
 | 广州官方名单、档案、对比 | `app/guangzhou/`、`components/DirectoryView.tsx`、`DirectoryFilters.tsx`、`InstitutionList.tsx`、`ComparisonView.tsx`、`lib/search.ts` |
 | 全国机构线索 | `app/quanguo/cankao/`、`components/InstitutionReference*`、`lib/institution-reference-*` |
-| 民政部平台部分采集快照 | `app/quanguo/pingtai/`、`components/McaPublic*`、`lib/mca-public-*`、`scripts/build-mca-observed-export.ts` |
+| 民政部平台部分采集快照 | `app/quanguo/pingtai/`、`components/McaPublic*`、`lib/mca-catalog-*`、`public/data/mca-catalog/` |
 | 全国官方来源 | `app/quanguo/laiyuan/`、`components/NationalOfficial*`、`lib/national-official-*` |
 | 全国平台已观察记录（仅本机） | `app/quanguo/mca-preview/`、`components/McaPreview*`、`lib/mca-preview-*`、`scripts/build-mca-observed-catalog.py` |
 | 登记主体候选 | `app/quanguo/zhuti/`、`app/guangdong/zhuti/`、`components/Qcc*`、`lib/qcc-*` |
 | 广东官方来源 | `app/guangdong/jigou/`、`components/Province*`、`lib/province-*` |
 | 广州服务记录与长护险指南 | `app/guangzhou/shangmen/`、`app/guangzhou/changhuxian/`、`components/ServiceDirectoryView.tsx` |
-| 来源规则与复核提示 | `app/rules/page.tsx`、`components/SourceNote.tsx` |
+| 来源规则、公众纠错与复核 | `app/rules/page.tsx`、`app/corrections/page.tsx`、`docs/operations/source-review.md` |
 
 URL 是筛选与回访状态的来源：广州目录使用 `q`、`district`、三项预收费标记、`page`、`compare`；全国目录使用 `province`、`city`、`q`、`page`；详情的 `from` 只能指向允许的站内列表。新增筛选先确认公开数据中有该字段，再更新相应的 `lib/*-search.ts`、URL 构造和测试。站内路径统一经过 `sitePath()`，不要在组件里手拼 `/eldercare`。
 
@@ -83,4 +83,4 @@ npm run preview
 
 - 不提交 `data/private/`、`.env*`、`out/`、`.next*/`、`output/`、原始 XLSX、私有截图或凭据；提交前查看 `git status` 和暂存区。公开版还必须通过 `scripts/check-public-output.ts`。
 - 不把登记主体候选、同名／同代码关系、历史官方来源行写成“已核验在营机构”；不添加无来源支撑的价格、空床、星级、预约、地图点位或服务资格。
-- 当前没有公众纠错渠道，部分来源的再展示许可与更新责任仍待落实；正式发布与搜索收录需由项目负责人单独决策。
+- 公众纠错入口使用 GitHub Issues：需 GitHub 账号，工单公开；尚无公开纠错邮箱。项目所有者本人负责查看、复核和批准更新，首轮复核仍待完成。来源台账与定时提醒见 `data/source-review-register.json`、`.github/workflows/source-review.yml`；正式发布与搜索收录仍需单独验收。

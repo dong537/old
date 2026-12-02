@@ -1,5 +1,6 @@
 """Offline behavior tests for the fixed observed-detail batch controller."""
 
+import importlib
 import json
 import runpy
 import tempfile
@@ -10,6 +11,8 @@ from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 'run-mca-observed-details-auto.py'
+BASELINE_SCRIPT = (Path(__file__).resolve().parents[1] / 'scripts' /
+                   'build-mca-detail-promotion-baseline.py')
 PREFIX = 'detail-20261119-auto'
 SHA = 'a' * 64
 
@@ -40,6 +43,168 @@ class ObservedDetailsAutoTests(unittest.TestCase):
         (self.output / 'batch-runs' / f'{run_id}.status.json').write_text(
             json.dumps(value), encoding='utf-8')
         return value
+
+    def promoted_fixture(self, *, complete=False, partial_endpoint=False):
+        fixture_class = importlib.import_module(
+            'tests.test_mca_incremental_details').IncrementalDetailsTests
+        fixture = fixture_class('test_partial_manifest_yields_real_observed_ids_only')
+        fixture.setUp()
+        self.addCleanup(fixture.doCleanups)
+        fixture._run('incremental-001', max_ids=2 if complete else 1)
+        if partial_endpoint:
+            queue = fixture.module['build_partial_queue'](
+                fixture.seed, fixture.tree, fixture.first)
+            fixture.module['FETCHER']['save_json'](
+                fixture.output / 'sources' / 'ID000002.json',
+                fixture.module['_source_binding'](queue, queue['items'][1]))
+            fixture.module['FETCHER']['save_json'](
+                fixture.output / 'detail-checkpoints' / 'ID000002' /
+                'orgBaseDetail.json',
+                fixture._detail_wrapper('orgBaseDetail', 'ID000002'))
+        fixture._page('440100000000', [])
+        fixture._manifest()
+        final = fixture.root / 'national-observed-details-20261119'
+        baseline_module = runpy.run_path(str(BASELINE_SCRIPT))
+        baseline = baseline_module['apply_baseline'](
+            fixture.seed, fixture.tree, fixture.first,
+            fixture.root / 'national-area-followup-pages-20261119',
+            fixture.output, final)
+        collector = dict(self.module['COLLECTOR'])
+        collector.update({
+            'SEED_PATH': fixture.seed, 'TREE_DIR': fixture.tree,
+            'FIRST_DIR': fixture.first,
+            'FOLLOWUP_DIR': fixture.root / 'national-area-followup-pages-20261119',
+            'LARGE_DIR': fixture.root / 'national-area-large-pages-20261119',
+        })
+        return fixture, final, collector, baseline
+
+    def test_promoted_baseline_seeds_first_batch_and_checks_its_delta(self):
+        _fixture, final, _collector, baseline = self.promoted_fixture()
+        self.assertEqual(self.module['resume_state'](
+            final, PREFIX, 10, baseline=baseline), (1, False,
+                                                    baseline['sourceInventorySha256'],
+                                                    2, 1))
+        (final / 'batch-runs').mkdir(exist_ok=True)
+        self.output = final
+        status = self.status(1, 2, exit_code=0,
+                             source_sha=baseline['sourceInventorySha256'])
+        self.assertEqual(self.module['resume_state'](
+            final, PREFIX, 10, baseline=baseline), (2, True,
+                                                    baseline['sourceInventorySha256'],
+                                                    2, 2))
+        status['newlySavedDetails'] = 0
+        (final / 'batch-runs' / f'{PREFIX}-0001.status.json').write_text(
+            json.dumps(status), encoding='utf-8')
+        with self.assertRaisesRegex(RuntimeError, 'saved detail count'):
+            self.module['resume_state'](final, PREFIX, 10, baseline=baseline)
+
+    def test_fully_promoted_queue_finishes_without_synthetic_network_batch(self):
+        fixture, final, collector, baseline = self.promoted_fixture(complete=True)
+        self.assertEqual(baseline['completedDetailCount'], 2)
+        globals_ = self.module['main'].__globals__
+        with patch.dict(globals_, {
+            'PROJECT': fixture.root, 'PRIVATE_ROOT': fixture.root,
+            'OUTPUT_DIR': final, 'COLLECTOR': collector,
+        }), patch('subprocess.run', side_effect=AssertionError('no child')):
+            self.assertEqual(self.module['main']([
+                '--batch-prefix', PREFIX, '--max-batches', '3']), 0)
+        self.assertEqual(list((final / 'batch-runs').glob('*.status.json')), [])
+
+    def test_tampered_promotion_baseline_blocks_before_network_child(self):
+        fixture, final, collector, _baseline = self.promoted_fixture()
+        path = final / 'promotion-baseline.v1.json'
+        document = json.loads(path.read_text(encoding='utf-8'))
+        document['completedDetailCount'] = 2
+        path.write_text(json.dumps(document), encoding='utf-8')
+        globals_ = self.module['main'].__globals__
+        with patch.dict(globals_, {
+            'PROJECT': fixture.root, 'PRIVATE_ROOT': fixture.root,
+            'OUTPUT_DIR': final, 'COLLECTOR': collector,
+        }), patch('subprocess.run', side_effect=AssertionError('no child')):
+            self.assertEqual(self.module['main']([
+                '--batch-prefix', PREFIX, '--max-batches', '3']), 2)
+        self.assertEqual(list((final / 'batch-runs').glob('*.status.json')), [])
+
+    def test_first_real_batch_collects_only_the_unfinished_promoted_id(self):
+        fixture, final, collector, baseline = self.promoted_fixture()
+        calls_before = list(fixture.calls)
+        self.assertEqual([item[0] for item in calls_before], ['ID000001'])
+
+        def run_real_child(command, **_kwargs):
+            run_id = command[command.index('--run-id') + 1]
+            status = collector['run_batch'](
+                fixture.seed, fixture.tree, fixture.first,
+                fixture.root / 'national-area-followup-pages-20261119',
+                final, run_id, max_ids=12, max_requests=30, interval=60,
+                jitter=10, timeout=1,
+                expected_source_sha=baseline['sourceInventorySha256'],
+                large_dir=fixture.root / 'national-area-large-pages-20261119')
+            return SimpleNamespace(returncode=status['exitCode'])
+
+        globals_ = self.module['main'].__globals__
+        with patch.dict(globals_, {
+            'PROJECT': fixture.root, 'PRIVATE_ROOT': fixture.root,
+            'OUTPUT_DIR': final, 'COLLECTOR': collector,
+            'wait_for_capacity': lambda *_args: True,
+        }), patch.dict(collector['FETCHER'], {
+            'collect_detail': fixture._fake_detail,
+        }), patch('subprocess.run', side_effect=run_real_child):
+            self.assertEqual(self.module['main']([
+                '--batch-prefix', PREFIX, '--max-batches', '3']), 0)
+        self.assertEqual([item[0] for item in fixture.calls],
+                         ['ID000001', 'ID000002'])
+        status = json.loads((final / 'batch-runs' /
+                             f'{PREFIX}-0001.status.json').read_text(encoding='utf-8'))
+        self.assertEqual(status['newlySavedDetails'], 1)
+        self.assertEqual(status['completedDetailCount'], 2)
+
+    def test_promoted_cache_without_baseline_or_status_blocks(self):
+        fixture, final, collector, _baseline = self.promoted_fixture()
+        (final / 'promotion-baseline.v1.json').unlink()
+        globals_ = self.module['main'].__globals__
+        with patch.dict(globals_, {
+            'PROJECT': fixture.root, 'PRIVATE_ROOT': fixture.root,
+            'OUTPUT_DIR': final, 'COLLECTOR': collector,
+        }), patch('subprocess.run', side_effect=AssertionError('no child')):
+            self.assertEqual(self.module['main']([
+                '--batch-prefix', PREFIX, '--max-batches', '3']), 2)
+
+    def test_first_real_batch_reuses_promoted_single_endpoint(self):
+        fixture, final, collector, baseline = self.promoted_fixture(
+            partial_endpoint=True)
+        self.assertEqual(baseline['completedDetailCount'], 1)
+        checkpoint = final / 'detail-checkpoints' / 'ID000002' / 'orgBaseDetail.json'
+        before = checkpoint.read_bytes()
+        requested = []
+
+        def offline_request(name, params, *_args, **_kwargs):
+            requested.append((name, params['axbe0001']))
+            return fixture._detail_wrapper(name, params['axbe0001'])
+
+        def run_real_child(command, **_kwargs):
+            run_id = command[command.index('--run-id') + 1]
+            status = collector['run_batch'](
+                fixture.seed, fixture.tree, fixture.first,
+                fixture.root / 'national-area-followup-pages-20261119',
+                final, run_id, max_ids=12, max_requests=30, interval=60,
+                jitter=10, timeout=1,
+                expected_source_sha=baseline['sourceInventorySha256'],
+                large_dir=fixture.root / 'national-area-large-pages-20261119')
+            return SimpleNamespace(returncode=status['exitCode'])
+
+        globals_ = self.module['main'].__globals__
+        fetch_globals = collector['FETCHER']['collect_detail'].__globals__
+        with patch.dict(globals_, {
+            'PROJECT': fixture.root, 'PRIVATE_ROOT': fixture.root,
+            'OUTPUT_DIR': final, 'COLLECTOR': collector,
+            'wait_for_capacity': lambda *_args: True,
+        }), patch.dict(fetch_globals, {
+            'request_json': offline_request,
+        }), patch('subprocess.run', side_effect=run_real_child):
+            self.assertEqual(self.module['main']([
+                '--batch-prefix', PREFIX, '--max-batches', '3']), 0)
+        self.assertEqual(requested, [('yangLaoOrgDetail', 'ID000002')])
+        self.assertEqual(checkpoint.read_bytes(), before)
 
     def test_resume_only_consecutive_clean_chain_with_fixed_queue(self):
         self.status(1, 1)
