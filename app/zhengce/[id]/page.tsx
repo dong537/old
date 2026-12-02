@@ -1,9 +1,11 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { PageTitle } from '@/components/DirectoryUi';
+import { PolicyReturnLink } from '@/components/PolicyReturnLink';
 import { findPolicyItem, listPolicyContent, policyManifest } from '@/lib/policy-content';
 import { sectionLabel } from '@/lib/policy-content-types';
+import { officialPolicyLink, sourceLooksSuspicious } from '@/lib/policy-directory';
+import { relatedPolicyItems, sanitizePolicyHtml, sectionMemberships } from '@/lib/policy-detail';
 
 function formatDate(s?: string) {
   if (!s) return '';
@@ -13,22 +15,10 @@ function formatDate(s?: string) {
 /** 静态导出：预生成全部政策内容详情页 */
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return listPolicyContent().map((item) => ({ id: item.id }));
+  return [...new Set(listPolicyContent().map((item) => item.id))].map((id) => ({ id }));
 }
 
 type Props = { params: Promise<{ id: string }> };
-
-/** 仅保留基础排版标签，剔除脚本/样式/外链风险，供正文安全渲染 */
-function sanitizeContent(html?: string): string {
-  if (!html) return '';
-  return html
-    .replace(/<script[\s\S]*?<\/script>/gi, '')
-    .replace(/<style[\s\S]*?<\/style>/gi, '')
-    .replace(/on\w+="[^"]*"/gi, '')
-    .replace(/javascript:[^"']*/gi, '')
-    .replace(/<a\b/gi, '<a target="_blank" rel="noopener noreferrer"')
-    .replace(/<img\b/gi, '<img loading="lazy"');
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
@@ -42,49 +32,53 @@ export default async function PolicyDetailPage({ params }: Props) {
   const item = findPolicyItem(id);
   if (!item) notFound();
 
-  const content = sanitizeContent(item.content);
+  const allItems = listPolicyContent();
+  const content = sanitizePolicyHtml(item.content);
+  const memberships = sectionMemberships(allItems, item.id);
+  const related = relatedPolicyItems(allItems, item, 4);
+  const official = officialPolicyLink(item);
 
   return (
-    <div className="flex flex-col gap-5">
-      <PageTitle
-        title={item.title}
-        lead={
-          <>
-            <span className="rounded bg-brand-tint/70 px-1.5 py-0.5 text-brand-ink">{sectionLabel[item.section]}</span>
-            {item.docNo && <span className="ml-2 font-mono">{item.docNo}</span>}
-            {item.source && <span className="ml-2">来源：{item.source}</span>}
-            {item.releaseTime && <span className="ml-2">发布时间：<time dateTime={formatDate(item.releaseTime)}>{formatDate(item.releaseTime)}</time></span>}
-          </>
-        }
-        extra={
-          <Link href="/zhengce/" className="text-[13px] text-sub underline-offset-4 hover:underline">
-            ← 返回政策与资讯
-          </Link>
-        }
-      />
+    <div className="policy-detail-page">
+      <nav className="policy-breadcrumb" aria-label="面包屑">
+        <Link href="/">首页</Link><span aria-hidden="true">/</span><Link href="/zhengce/">政策与资讯</Link><span aria-hidden="true">/</span><strong>{sectionLabel[item.section]}</strong>
+      </nav>
+      <header className="policy-detail-head">
+        <div className="policy-reading-column">
+          <p className="policy-detail-kicker">{memberships.map((section) => sectionLabel[section]).join(' · ')}</p>
+          <h1>{item.title}</h1>
+          <dl className="policy-detail-meta">
+            <div><dt>发布单位</dt><dd>{item.source || '来源未标明'}{sourceLooksSuspicious(item.source) && <em>来源字段疑似异常，请核对官方原文</em>}</dd></div>
+            <div><dt>发布时间</dt><dd>{item.releaseTime ? <time dateTime={formatDate(item.releaseTime)}>{formatDate(item.releaseTime)}</time> : '未标明'}</dd></div>
+            <div><dt>文号</dt><dd>{item.docNo || '未标明'}</dd></div>
+          </dl>
+          <div className="policy-detail-actions"><PolicyReturnLink /><a href={official.href} target="_blank" rel="noopener noreferrer">{official.label}</a></div>
+        </div>
+      </header>
 
-      {item.fileId && !content && (
-        <p className="m-0 text-[14px] text-body">
-          该内容为附件或多媒体文件，本站未取得文字版。{item.fileName ? `附件：${item.fileName}。` : ''}
-        </p>
-      )}
+      <div className="policy-shell policy-detail-layout">
+        <div className="policy-reading-column">
+          {content ? <article className="policy-article" aria-label="正文" dangerouslySetInnerHTML={{ __html: content }} /> : <section className="policy-no-content">
+            <h2>本站暂无文字版正文</h2>
+            <p>该资料以附件或多媒体形式发布。{item.fileName ? `原始文件名：${item.fileName}。` : ''}</p>
+            <a href={official.href} target="_blank" rel="noopener noreferrer">{official.label}</a>
+          </section>}
 
-      {content ? (
-        <article
-          className="card policy-article max-w-[860px] p-6 text-[15px] leading-7 text-body sm:p-8"
-          dangerouslySetInnerHTML={{ __html: content }}
-        />
-      ) : (
-        item.fileId && (
-          <p className="m-0 text-[14px] text-body">
-            原文以附件形式发布，请到全国养老服务信息平台查看原文。
-          </p>
-        )
-      )}
+          <aside className="policy-detail-source" aria-labelledby="detail-source-title">
+            <h2 id="detail-source-title">来源与使用说明</h2>
+            <p>本站内容存档自全国养老服务信息平台，快照日期 {policyManifest.capturedAt}。办理、引用或判断政策效力时，请以发文机关和官方原文为准。</p>
+            {!official.exact && <p>现有快照不能稳定还原该资料的单条官方地址，因此入口仅指向官方对应栏目，并明确标注为“核对”。</p>}
+          </aside>
 
-      <p className="m-0 text-[12px] leading-5 text-sub">
-        全文存档自全国养老服务信息平台（快照 {policyManifest.capturedAt}），以官方原文为准；本页存档不替代官方发布渠道。
-      </p>
+          {related.length > 0 && <section className="policy-related" aria-labelledby="related-title">
+            <h2 id="related-title">同栏目相关资料</h2>
+            <ol>{related.map((entry) => <li key={entry.id}>
+              <Link href={`/zhengce/${entry.id}/`}>{entry.title}</Link>
+              {entry.releaseTime && <time dateTime={formatDate(entry.releaseTime)}>{formatDate(entry.releaseTime)}</time>}
+            </li>)}</ol>
+          </section>}
+        </div>
+      </div>
     </div>
   );
 }

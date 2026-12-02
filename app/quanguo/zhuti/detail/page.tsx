@@ -1,6 +1,7 @@
 import { Suspense } from 'react';
 import { QccNationalDetailView } from '@/components/QccNationalDetailView';
 import { sitePath } from '@/lib/site-path';
+import { SourcePortalFallback } from '@/components/SourcePortalShell';
 
 export const metadata = {
   title: '全国登记主体候选详情 · 企查查导出快照',
@@ -8,5 +9,5 @@ export const metadata = {
 };
 
 export default function QccNationalDetailPage() {
-  return <Suspense fallback={<div className="notice">正在载入登记详情。<a href={sitePath('/quanguo/zhuti/')} className="underlink">返回候选目录</a></div>}><QccNationalDetailView /></Suspense>;
+  return <div className="source-detail source-detail-subject"><Suspense fallback={<SourcePortalFallback detail label="登记主体候选详情" backHref={sitePath('/quanguo/zhuti/')} />}><QccNationalDetailView /></Suspense></div>;
 }

@@ -1,5 +1,5 @@
 import { sitePath } from '@/lib/site-path';
-import { PageTitle } from '@/components/DirectoryUi';
+import { GuidePortal } from '@/components/GuidePortal';
 import { ltciGuide } from '@/lib/ltci-guide';
 
 export const metadata = { title: '广州长护险指南 · 申请评估与官方资料' };
@@ -15,11 +15,7 @@ function SourceCitations({ sourceIds }: { sourceIds: string[] }) {
 }
 
 export default function ChanghuxianGuide() {
-  return <div className="flex flex-col gap-6">
-    <PageTitle
-      title="广州长护险指南"
-      lead="先核对参保与失能评估办理口径，再向医保经办机构确认当前待遇资格和服务机构。此页说明官方规定的申请评估流程，不估算报销金额，也不代替资格审核。"
-    />
+  return <GuidePortal title="广州长护险指南" lead="先核对参保与失能评估办理口径，再向医保经办机构确认当前待遇资格和服务机构。此页说明官方规定的申请评估流程，不估算报销金额，也不代替资格审核。" scope="适用地区：广州市。政策与服务资格请在办理前向医保经办机构再次核实。" toc={[{id:'application-steps',label:'申请步骤'},{id:'guide-faq',label:'常见问题'},{id:'official-records',label:'公开记录'},{id:'guide-sources',label:'参考来源'}]}>
 
     <section aria-labelledby="application-steps" className="flex flex-col gap-4">
       <h2 id="application-steps" className="m-0 text-lg font-semibold">申请步骤</h2>
@@ -36,9 +32,9 @@ export default function ChanghuxianGuide() {
       </ol>
     </section>
 
-    <section aria-label="常见问题" className="card flex flex-col divide-y divide-hair">
+    <section id="guide-faq" aria-label="常见问题" className="guide-reading"><h2 id="guide-faq-title">常见问题</h2>
       {ltciGuide.faq.map((item) => (
-        <details key={item.title} className="group px-5 py-4" open={item.title === '失能评估怎么申请？'}>
+        <details key={item.title} className="guide-answer" open={item.title === '失能评估怎么申请？'}>
           <summary className="cursor-pointer text-[16px] font-semibold marker:text-brand">{item.title}</summary>
           <p className="m-0 mt-2 text-body">{item.body}<SourceCitations sourceIds={item.sourceIds} /></p>
         </details>
@@ -73,5 +69,5 @@ export default function ChanghuxianGuide() {
         ))}
       </ul>
     </section>
-  </div>;
+  </GuidePortal>;
 }

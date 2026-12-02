@@ -80,12 +80,13 @@ function SubServiceBlock({ title, data }: { title: string; data: McaPreviewSubSe
 }
 
 const navItems = [
-  { id: 'mca-public-fees', label: '床位与收费' },
-  { id: 'mca-public-basic', label: '机构介绍' },
-  { id: 'mca-public-service', label: '服务信息' },
+  { id: 'mca-public-fees', label: '收费标准' },
+  { id: 'mca-public-basic', label: '基本信息' },
+  { id: 'mca-public-service', label: '服务内容' },
+  { id: 'mca-public-facilities', label: '设施条件' },
   { id: 'mca-public-articles', label: '相关文章' },
-  { id: 'mca-public-source', label: '来源资料' },
-  { id: 'mca-public-contact', label: '联系核对' },
+  { id: 'mca-public-source', label: '数据来源' },
+  { id: 'mca-public-contact', label: '联系方式' },
 ] as const;
 
 export function McaPublicDetailView({ record, detail, manifest, articles = [] }: {
@@ -113,50 +114,51 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
     ? [...new Set(category.value.split(/[、，,；;]/).map(value => value.trim()).filter(Boolean))].slice(0, 3)
     : [];
 
-  const nav = [navItems[0], navItems[1], navItems[2], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), ...(articles.length ? [navItems[3]] : []), navItems[4], navItems[5]];
+  const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), ...(articles.length ? [navItems[4]] : []), navItems[5], navItems[6]];
 
-  return <div className="institution-detail-page min-w-0 bg-page">
-    <div className="bg-page">
-      <div className="mx-auto w-full max-w-[1200px] px-4 pb-5 pt-4 sm:px-6 sm:pt-5">
-        <nav aria-label="返回查询" className="mb-2">
-          <React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')} className="underlink inline-flex min-h-11 items-center text-sm font-semibold">← 返回机构目录</a>}>
-            <McaDetailReturnLink />
-          </React.Suspense>
-        </nav>
-        <header id="mca-public-overview" className="rounded-card border border-line bg-white p-5 shadow-card sm:p-7">
-          <div className="min-w-0">
-            <p className="m-0 text-xs font-semibold tracking-wide text-brand-dark">全国养老服务信息平台 · 机构资料快照</p>
+  return <div className="institution-detail-page">
+    <div className="detail-breadcrumb-band"><div className="detail-shell">
+      <nav aria-label="返回查询" className="detail-breadcrumb">
+        <a href={sitePath('/')}>首页</a><span>›</span><a href={sitePath('/quanguo/pingtai/')}>养老机构</a><span>›</span><strong>机构详情</strong><span className="detail-breadcrumb-separator">｜</span>
+        <React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')}>返回机构目录</a>}><McaDetailReturnLink /></React.Suspense>
+      </nav>
+    </div></div>
+    <div className="detail-hero-band">
+      <div className="detail-shell">
+        <header id="mca-public-overview" className="detail-hero">
+          <div className="detail-hero-copy">
+            <p className="detail-kicker">全国养老机构资料 · 历史公开快照</p>
             <h1 className="mb-0 mt-2 break-words text-[clamp(1.6rem,3.2vw,2.25rem)] font-bold leading-tight text-ink">{dto.name}</h1>
-            <p className="mb-0 mt-3 break-words text-sm leading-6 text-body">{valueText(overview.region, value => value.replaceAll('/', ' / '))}{overview.facilityType.state === 'observed' && <> · {overview.facilityType.value}</>}</p>
-            <p className="mb-0 mt-1 break-words text-sm leading-6 text-body">地址：{valueText(overview.address, String)}</p>
+            <p className="detail-location">{valueText(overview.region, value => value.replaceAll('/', ' / '))}{overview.facilityType.state === 'observed' && <> · {overview.facilityType.value}</>}</p>
+            <p className="detail-address"><strong>详细地址：</strong>{valueText(overview.address, String)}</p>
           </div>
-          <section aria-label="月费、服务和来源摘要" className="mt-5 grid min-w-0 gap-3 md:grid-cols-3">
-            <div data-overview-item="fees" className="min-w-0 rounded border border-line bg-page p-3 sm:p-4">
+          <section aria-label="月费、服务和来源摘要" className="detail-hero-summary">
+            <div data-overview-item="fees" className="detail-summary-primary">
               <h2 className="m-0 text-sm font-semibold">月总费用 · 历史快照</h2>
               <strong className={'mt-1 block break-words font-semibold tabular-nums ' + (hasMonthlyPrice ? 'text-[clamp(1.5rem,3vw,2rem)] text-[#b47713]' : 'text-sm text-body')}>{monthlyPriceText}</strong>
               {feeRange?.includes(0) && <p className="m-0 mt-1 text-xs text-caution">含来源原值 0，不代表免费。</p>}
-              <a href="#mca-public-fees" className="underlink inline-flex min-h-11 items-center text-sm">看费用明细 ↓</a>
+              <a href="#mca-public-fees" className="underlink inline-flex min-h-11 items-center text-sm">查看收费标准</a>
             </div>
-            <div data-overview-item="services" className="min-w-0 rounded border border-line bg-page p-3 sm:p-4">
+            <div data-overview-item="services" className="detail-summary-item">
               <h2 className="m-0 text-sm font-semibold">平台列示服务</h2>
               <p className="mb-0 mt-1 break-words text-sm leading-6 text-body">{services.length ? services.join('、') : category?.state === 'conflict' ? '服务资料有冲突，请核对' : '采集快照未提供服务类别'}</p>
-              <a href="#mca-public-service" className="underlink inline-flex min-h-11 items-center text-sm">查看服务信息 ↓</a>
+              <a href="#mca-public-service" className="underlink inline-flex min-h-11 items-center text-sm">查看服务内容</a>
             </div>
-            <div role="group" aria-label="对比与咨询" className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-1 md:col-span-2 md:row-start-2">
+            <div role="group" aria-label="对比与咨询" className="detail-hero-actions">
               <React.Suspense fallback={null}><DetailCompareActions pick={{ id: source.mcaId, name: dto.name, source: csvSource ? 'csv' : 'observed', detailPath, observedAt: csvSource?.csvUpdatedAtLocal ?? observedSource?.detailObservedAtUtc.latest ?? null }} /></React.Suspense>
-              <a href="#mca-public-contact" className="underlink inline-flex min-h-11 items-center text-sm">查看机构咨询方式 ↓</a>
+              <a href="#mca-public-contact" className="detail-contact-link">查看机构咨询方式</a>
             </div>
-            <div data-overview-item="source" className="min-w-0 rounded border border-line bg-page p-3 sm:p-4 md:col-start-3 md:row-span-2 md:row-start-1">
+            <div data-overview-item="source" className="detail-summary-source">
               <h2 className="m-0 text-sm font-semibold">资料来源与日期</h2>
               <p className="mb-0 mt-1 break-words text-sm leading-6 text-body">{csvSource ? <>采集器记录：<time dateTime={csvSource.csvUpdatedAtLocal}>{csvSource.csvUpdatedAtLocal.replace('T', ' ')}</time>（时区未提供）</> : observedSource && <>详情采集于 <time dateTime={observedSource.detailObservedAtUtc.earliest}>{observedSource.detailObservedAtUtc.earliest.slice(0, 10)}</time>{observedSource.detailObservedAtUtc.earliest.slice(0, 10) !== observedSource.detailObservedAtUtc.latest.slice(0, 10) && <> 至 <time dateTime={observedSource.detailObservedAtUtc.latest}>{observedSource.detailObservedAtUtc.latest.slice(0, 10)}</time></>}（UTC）</>}</p>
               <div className="flex flex-wrap gap-x-3">
-                <a href="#mca-public-source" className="underlink inline-flex min-h-11 items-center text-sm">看来源与引用 ↓</a>
+                <a href="#mca-public-source" className="underlink inline-flex min-h-11 items-center text-sm">查看资料来源</a>
                 <a href={source.sourcePage} target="_blank" rel="noopener noreferrer" className="underlink inline-flex min-h-11 items-center text-sm">打开官网原页核对 ↗</a>
               </div>
             </div>
           </section>
           <p className="mb-0 mt-3 text-xs leading-5 text-sub">历史快照不代表当前在营、空床或最新报价。</p>
-          <dl aria-label="机构关键事实" className="mb-0 mt-5 grid gap-x-6 gap-y-3 border-y border-hair py-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
+          <dl aria-label="机构关键事实" className="detail-key-facts">
             <div className="min-w-0"><dt className="text-sub">设施类型</dt><dd className="m-0 mt-1 break-words font-medium">{valueText(overview.facilityType, String)}</dd></div>
             <div className="min-w-0"><dt className="text-sub">平台列示床位</dt><dd className="m-0 mt-1 font-semibold tabular-nums">{valueText(capacity.total, numberText)}</dd></div>
             <div className="min-w-0"><dt className="text-sub">机构面积</dt><dd className="m-0 mt-1 font-medium tabular-nums">{valueText(dto.areaSqm, value => value.toLocaleString('zh-CN') + ' ㎡')}</dd></div>
@@ -169,16 +171,16 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
     {observedSource && observedSource.conflictLabels.length > 0 && <div role="alert" className="border-b border-caution-line bg-caution-bg"><div className="container-site py-3 text-sm text-caution">索引字段观察冲突：{observedSource.conflictLabels.join('、')}。请到官网核对，本页不替来源选定冲突值。</div></div>}
     {csvSource?.collectorStatus === 'stale' && <div role="alert" className="border-b border-caution-line bg-caution-bg"><div className="container-site py-3 text-sm text-caution">资料待刷新：采集器将此条标记为 stale。这不是机构停业或注销状态，请打开官网原页核对。</div></div>}
 
-    <nav aria-label="机构详情章节" className="border-b border-line bg-white">
-      <div className="mx-auto flex w-full max-w-[1200px] gap-6 overflow-x-auto px-4 text-sm font-medium whitespace-nowrap sm:px-6">
-        {nav.map(item => <a key={item.id} href={'#' + item.id} className="inline-flex min-h-12 shrink-0 items-center border-b-[3px] border-transparent px-1 text-ink no-underline hover:border-[#378821] hover:text-[#246719] focus-visible:border-[#378821]">{item.label}</a>)}
+    <nav aria-label="机构详情章节" className="detail-section-nav">
+      <div className="detail-shell">
+        {nav.map(item => <a key={item.id} href={'#' + item.id}>{item.label}</a>)}
       </div>
     </nav>
 
-    <div className="mx-auto grid w-full max-w-[1200px] min-w-0 gap-6 px-4 py-5 sm:px-6 lg:grid-cols-[minmax(0,760px)_minmax(280px,1fr)] lg:items-start lg:py-8">
-      <section aria-label="机构资料正文" className="min-w-0 space-y-5">
-        <section id="mca-public-fees" className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card sm:p-7">
-          <h2 className="m-0 text-xl font-semibold">床位与收费</h2>
+    <div className="detail-shell detail-content-grid">
+      <section aria-label="机构资料正文" className="detail-sections">
+        <section id="mca-public-fees" className="detail-section">
+          <h2>收费标准</h2>
           <p className="mb-0 mt-1 text-xs leading-5 text-sub">床位为平台列示数量，不等于当前空床；收费为历史快照，不是本站报价。</p>
           <dl className="mb-0 mt-5 grid grid-cols-2 gap-x-5 gap-y-3 border-y border-hair py-4 sm:grid-cols-4">
             {[{ label: '总床位', field: capacity.total }, { label: '护理型床位', field: capacity.nursing }, { label: '日托床位', field: capacity.dayCare }, { label: '全托床位', field: capacity.fullCare }].map(item => <div key={item.label} className="min-w-0"><dt className="text-xs text-body">{item.label}</dt><dd className={'m-0 mt-1 break-words text-base font-semibold tabular-nums ' + (item.field.state === 'conflict' ? 'text-caution' : 'text-ink')}>{valueText(item.field, numberText)}</dd></div>)}
@@ -189,8 +191,8 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
           <ChargeRows charges={dto.charges} />
         </section>
 
-        <section id="mca-public-basic" className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card sm:p-7">
-          <h2 className="m-0 text-xl font-semibold">机构介绍</h2>
+        <section id="mca-public-basic" className="detail-section">
+          <h2>基本信息</h2>
           <p className="mb-0 mt-4 whitespace-pre-wrap break-words text-[15px] leading-7">{valueText(dto.introduction, String)}</p>
           <dl className="mb-0 mt-4 border-t border-hair">
             {'foundDate' in dto && <FieldRow label="平台列示日期（原值）" field={dto.foundDate} format={String} />}
@@ -200,13 +202,24 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
           </dl>
         </section>
 
-        <section id="mca-public-service" className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card sm:p-7">
-          <h2 className="m-0 text-xl font-semibold">服务信息</h2>
+        <section id="mca-public-service" className="detail-section">
+          <h2>服务内容</h2>
           <p className="mb-0 mt-1 text-xs text-sub">来源缺项不代表机构不提供相应服务。</p>
           <dl className="mb-0 mt-4 border-t border-hair">{dto.serviceFields.map(item => <FieldRow key={item.label} label={item.label} field={item.field} format={String} />)}</dl>
         </section>
 
-        {dto.hasSubServices && <section id="mca-public-subservices" className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card sm:p-7">
+        <section id="mca-public-facilities" className="detail-section">
+          <h2>设施条件</h2>
+          <p className="detail-section-note">仅展示来源明确列示的面积、床位与相关标签；来源没有独立设施清单时不作推断。</p>
+          <dl className="detail-facility-grid">
+            <FieldRow label="机构面积" field={dto.areaSqm} format={value => value.toLocaleString('zh-CN') + ' ㎡'} />
+            <FieldRow label="平台列示床位" field={capacity.total} format={numberText} />
+            <FieldRow label="护理型床位" field={capacity.nursing} format={numberText} />
+            <FieldRow label="设施与相关标签" field={overview.tags} format={value => value.length ? value.join('、') : '来源记录 0 项'} />
+          </dl>
+        </section>
+
+        {dto.hasSubServices && <section id="mca-public-subservices" className="detail-section">
           <h2 className="m-0 text-xl font-semibold">其他服务类型</h2>
           <p className="mb-0 mt-1 text-xs leading-5 text-sub">喘息、日托、上门和能力评估是独立服务；床位与费用不并入机构养老。</p>
           <div className="mt-4"><SubServiceBlock title="喘息服务" data={dto.subServices.respite} /><SubServiceBlock title="日托服务" data={dto.subServices.dayCare} /><SubServiceBlock title="上门服务" data={dto.subServices.homeVisit} />
@@ -218,20 +231,20 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
           </div>
         </section>}
 
-        {articles.length > 0 && <section id="mca-public-articles" className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card sm:p-7">
+        {articles.length > 0 && <section id="mca-public-articles" className="detail-section">
           <h2 className="m-0 text-xl font-semibold">机构相关文章</h2>
           <p className="mb-0 mt-2 text-sm leading-6 text-sub">本站依据注明时点的资料整理文章；文章不替代机构档案，也不证明当前在营、空床或最新报价。</p>
           <ul className="mb-0 mt-4 divide-y divide-hair border-t border-hair pl-0">
             {articles.map(article => <li key={article.slug} className="list-none py-4">
-              <McaArticleContextLink href={institutionArticleHref(source.mcaId, article.slug)} className="block min-h-11 max-w-full break-words py-2.5 text-base font-semibold leading-6 text-[#246719] underline-offset-4 hover:underline">{article.title}</McaArticleContextLink>
+              <McaArticleContextLink href={institutionArticleHref(source.mcaId, article.slug)} className="block min-h-11 max-w-full break-words py-2.5 text-base font-semibold leading-6 text-brand-dark underline-offset-4 hover:underline">{article.title}</McaArticleContextLink>
               <p className="mb-0 mt-1 break-words text-sm leading-6 text-body">{article.summary}</p>
               <p className="mb-0 mt-2 break-words text-xs leading-5 text-sub">发布于 <time dateTime={article.publishedAt}>{article.publishedAt}</time> · 资料观察于 <time dateTime={article.evidenceAsOf}>{article.evidenceAsOf}</time></p>
             </li>)}
           </ul>
         </section>}
 
-        <section id="mca-public-source" className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card sm:p-7">
-          <h2 className="m-0 text-xl font-semibold">来源与时间</h2>
+        <section id="mca-public-source" className="detail-section">
+          <h2>数据来源</h2>
           <InstitutionCitationPanel citation={{ name: dto.name, official: source.sourcePage,
             detailPath: sitePath(mcaPublicDetailHref(source.mcaId)),
             capture: csvSource ? csvSource.csvUpdatedAtLocal.replace('T', ' ') + '（时区未注明）' :
@@ -247,7 +260,7 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
           <p className="mb-0 mt-2 text-sm leading-6 text-body">发现资料有误？<a href={correctionIssueHref(source.mcaId)} target="_blank" rel="noopener noreferrer" className="underlink">报告资料错误 ↗</a>（工单标题提示平台 ID，表单内仍需填写记录定位；需 GitHub 登录，工单公开）。<a href={sitePath('/corrections/')} className="underlink">查看纠错流程 →</a></p>
           <p className="mb-0 mt-4 text-sm text-caution">快照不代表实时在营、实时空床或最新报价；请联系机构并核对官网原页。</p>
           {observedSource ? <details className="rounded-md border border-line bg-page p-4 open:bg-white">
-            <summary className="min-h-10 cursor-pointer font-medium text-[#246719]">来源原值</summary>
+            <summary className="min-h-10 cursor-pointer font-medium text-brand-dark">来源原值</summary>
             <div className="mt-4 border-t border-hair pt-3">
               <p className="mb-0 text-xs leading-5 text-sub">以下保留未释义的原码、原始坐标与完整索引字段，仅供核对；不能据此推断等级、补贴或定位。</p>
               <dl className="mb-0 mt-3"><FieldRow label="星级原码" field={observedSource.starCode} format={String} /><FieldRow label="补贴原码" field={observedSource.subsidyCode} format={String} /><FieldRow label="平台原始坐标（未定位核验）" field={observedSource.pointRaw} format={String} /></dl>
@@ -256,7 +269,7 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
               <dl className="mb-0 mt-2 grid gap-x-8 sm:grid-cols-2">{observedSource.facts.map(fact => <div key={fact.key} className="min-w-0 border-b border-hair py-3 text-sm"><dt className="font-medium">{fact.label}</dt><dd className={'m-0 mt-1 break-words ' + (fact.state === 'conflict' ? 'text-caution' : '')}>{fact.text}</dd>{fact.warning && <dd className="m-0 mt-1 text-xs text-caution">{fact.warning}</dd>}{fact.source && <dd className="m-0 mt-1 text-xs text-sub">{fact.source.channelLabel} · {fact.source.fetchedAtUtc ?? '采集时间未提供'}</dd>}</div>)}</dl>
             </div>
           </details> : csvSource && <details className="rounded-md border border-line bg-page p-4 open:bg-white">
-            <summary className="min-h-10 cursor-pointer font-medium text-[#246719]">来源原值</summary>
+            <summary className="min-h-10 cursor-pointer font-medium text-brand-dark">来源原值</summary>
             <div className="mt-4 border-t border-hair pt-3">
               <p className="mb-0 text-xs leading-5 text-sub">以下保留本次 CSV 中可公开的 51 个字段及原始口径。风险原码不代表本站评级，采集状态不代表机构在营。</p>
               <dl className="mb-0 mt-3 grid gap-x-8 sm:grid-cols-2">{csvSource.rawFields.map(field => <div key={field.key} className="min-w-0 border-b border-hair py-3 text-sm">
@@ -268,9 +281,9 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
           </details>}
         </section>
       </section>
-      <aside aria-label="机构联系与核对" className="min-w-0 lg:sticky lg:top-5">
-        <section id="mca-public-contact" className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card sm:p-6">
-          <h2 className="m-0 text-xl font-semibold">联系与核对</h2>
+      <aside aria-label="机构联系与核对" className="detail-contact-aside">
+        <section id="mca-public-contact" className="detail-contact-panel">
+          <h2>联系方式与核对</h2>
           <dl className="mb-0 mt-3 border-t border-hair">
             <div className="border-b border-hair py-3"><dt className="text-sm text-body">联系人</dt><dd className="m-0 mt-1 break-words text-sm font-medium">{valueText(overview.contactName, String)}</dd></div>
             <div className="border-b border-hair py-3"><dt className="text-sm text-body">联系电话</dt><dd className="m-0 mt-1 break-all text-sm font-medium">{overview.contactHref ? <a href={overview.contactHref}>{valueText(overview.contactPhone, String)}</a> : valueText(overview.contactPhone, String)}</dd></div>

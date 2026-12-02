@@ -1,5 +1,5 @@
 import { Suspense } from 'react';
-import { PageTitle } from '@/components/DirectoryUi';
+import { SourcePortalFallback, SourcePortalShell } from '@/components/SourcePortalShell';
 import { NationalOfficialDirectoryView } from '@/components/NationalOfficialDirectoryView';
 import { OfficialCoverageView } from '@/components/OfficialCoverageView';
 import { assertOfficialCoverageSnapshot, buildOfficialCoverage } from '@/lib/official-coverage';
@@ -16,9 +16,8 @@ export const metadata = {
 export default function NationalOfficialPage() {
   const coverage = buildOfficialCoverage(referenceManifest.provinces, officialManifest.provinces, guangdongSources.records.length);
   assertOfficialCoverageSnapshot(coverage, referenceManifest.rowCount, officialManifest.rowCount, guangdongSources.records.length);
-  return <div className="flex flex-col gap-6">
-    <PageTitle title="全国官方养老服务来源记录" lead="查看已取得的广东与其他地区官方逐名来源。先选省市，再按名称检索；来源行不等于当前在营机构。" />
-    <Suspense fallback={<div className="notice">正在载入来源清单。若长时间未显示，请启用浏览器 JavaScript 并刷新；也可<a href={sitePath('/data/national-official/manifest.v1.json')} className="underlink">查看公开清单 JSON</a>。</div>}><NationalOfficialDirectoryView /></Suspense>
+  return <SourcePortalShell title="全国官方养老服务来源记录" category="官方公开信息" lead="查看已取得的广东与其他地区官方逐名来源。先选省市，再按名称检索；来源行不等于当前在营机构。">
+    <Suspense fallback={<SourcePortalFallback label="正在载入官方来源目录" technicalHref={sitePath('/data/national-official/manifest.v1.json')} />}><NationalOfficialDirectoryView /></Suspense>
     <OfficialCoverageView coverage={coverage} />
-  </div>;
+  </SourcePortalShell>;
 }

@@ -1,6 +1,7 @@
 import { Suspense } from 'react';
 import { NationalOfficialDetailView } from '@/components/NationalOfficialDetailView';
 import { sitePath } from '@/lib/site-path';
+import { SourcePortalFallback } from '@/components/SourcePortalShell';
 
 export const metadata = {
   title: '全国官方养老服务来源记录详情',
@@ -8,5 +9,5 @@ export const metadata = {
 };
 
 export default function NationalOfficialDetailPage() {
-  return <Suspense fallback={<div className="notice">正在读取来源记录。若长时间未显示，请启用浏览器 JavaScript 后刷新，或<a href={sitePath('/quanguo/laiyuan/')} className="underlink">返回来源目录</a>。</div>}><NationalOfficialDetailView /></Suspense>;
+  return <div className="source-detail source-detail-official"><Suspense fallback={<SourcePortalFallback detail label="官方来源记录详情" backHref={sitePath('/quanguo/laiyuan/')} />}><NationalOfficialDetailView /></Suspense></div>;
 }

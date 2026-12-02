@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { PageTitle } from '@/components/DirectoryUi';
+import { GuidePortal } from '@/components/GuidePortal';
 
 export const metadata: Metadata = {
   title: '养老服务消费补贴 · 中度以上失能老年人',
@@ -28,22 +28,17 @@ const faq = [
 
 export default function SubsidyPage() {
   return (
-    <div className="flex flex-col gap-6">
-      <PageTitle
-        title="养老服务消费补贴"
-        lead="向中度以上失能老年人发放养老服务消费补贴，自 2026 年 1 月 1 日起全国实施。本页说明政策口径与申领要点，不接收申请、不代发，具体以当地民政部门为准。"
-      />
+    <GuidePortal title="养老服务消费补贴" lead="向中度以上失能老年人发放养老服务消费补贴，自 2026 年 1 月 1 日起全国实施。本页说明政策口径与申领要点，不接收申请、不代发，具体以当地民政部门为准。" scope="适用范围与金额由当地民政、财政部门执行；本站只整理已存档政策依据。" toc={[{id:'subsidy-flow',label:'申领顺序'},{id:'subsidy-faq',label:'常见问题'},{id:'subsidy-source',label:'政策依据'}]}>
 
-      <section className="card flex flex-col divide-y divide-hair" aria-label="补贴常见问题">
+      <ol id="subsidy-flow" className="subsidy-flow" aria-label="申领顺序"><li><b>1　能力评估</b><span>按当地安排完成老年人能力评估。</span></li><li><b>2　当地申领</b><span>依当地民政部门公布的渠道提交。</span></li><li><b>3　系统使用</b><span>发放、使用与核销通过“民政通”办理。</span></li></ol>
+
+      <section id="subsidy-faq" className="guide-reading" aria-label="补贴常见问题">
         {faq.map((item) => (
-          <details key={item.q} className="group px-5 py-4" open={item.q === '谁能领？'}>
-            <summary className="cursor-pointer text-[16px] font-semibold marker:text-brand">{item.q}</summary>
-            <p className="m-0 mt-2 text-[14px] leading-6 text-body">{item.a}</p>
-          </details>
+          <article key={item.q} className="guide-answer"><h2>{item.q}</h2><p>{item.a}</p></article>
         ))}
       </section>
 
-      <section className="card flex flex-col gap-3 p-5" aria-label="政策依据">
+      <section id="subsidy-source" className="guide-evidence" aria-label="政策依据">
         <h2 className="m-0 text-[15px] font-semibold">政策依据（本站已存档全文）</h2>
         <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[14px]">
           <li>
@@ -58,6 +53,6 @@ export default function SubsidyPage() {
           申领资格、补贴金额与使用范围以当地民政、财政部门公布为准；补贴项目信息系统的在线申领需实名认证，本站不提供该功能。
         </p>
       </section>
-    </div>
+    </GuidePortal>
   );
 }

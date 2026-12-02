@@ -109,14 +109,15 @@ function FilterForm({ records, result, idPrefix }: {
   const field = 'min-w-0';
   const control = 'input mt-1 w-full min-w-0';
   const group = 'm-0 grid min-w-0 grid-cols-1 gap-3 p-0 min-[360px]:grid-cols-2';
-  return <form id="directory-filters" action={sitePath('/quanguo/pingtai/#' + directoryResultsId)} method="get" role="search" aria-label="检索民政部平台采集快照" className="grid min-w-0 gap-3">
+  const choice = (active: boolean) => 'directory-filter-choice' + (active ? ' is-active' : '');
+  return <form id="directory-filters" data-filter-layout="horizontal" action={sitePath('/quanguo/pingtai/#' + directoryResultsId)} method="get" role="search" aria-label="检索民政部平台采集快照" className="directory-filter-form">
     <fieldset className={group + ' lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.4fr)_auto]'}>
       <legend className="mb-3 p-0 text-base font-semibold text-ink">按地区或名称找机构</legend>
-      <div className={field}><label htmlFor={idPrefix + '-province'} className="label">省份</label>
+      <div className={field + ' sr-only'}><label htmlFor={idPrefix + '-province'} className="label">省份</label>
         <select id={idPrefix + '-province'} name="province" className={control} value={province} onChange={event => { setProvince(event.target.value); setCity(''); setType(''); }}>
           <option value="">全部省份</option>{result.provinces.map(value => <option key={value} value={value}>{value}</option>)}
         </select></div>
-      <div className={field}><label htmlFor={idPrefix + '-city'} className="label">城市 / 地区</label>
+      <div className={field + ' sr-only'}><label htmlFor={idPrefix + '-city'} className="label">城市 / 地区</label>
         <select id={idPrefix + '-city'} name="city" className={control} value={city} disabled={!province} onChange={event => { setCity(event.target.value); setType(''); }}>
           <option value="">{province ? '全部城市' : '先选省份'}</option>{available.cities.map(value => <option key={value} value={value}>{value}</option>)}
         </select></div>
@@ -124,6 +125,8 @@ function FilterForm({ records, result, idPrefix }: {
         <input id={idPrefix + '-keyword'} type="search" name="q" defaultValue={result.selected.q} maxLength={80} placeholder="例如：和平养老院" className={control} /></div>
       <button type="submit" className="btn-primary min-h-11 w-full self-end min-[360px]:col-span-2 sm:w-auto lg:col-span-1">查询机构</button>
     </fieldset>
+    <fieldset className="directory-filter-row"><legend>省份</legend><div aria-label="省份筛选" className="directory-filter-options"><button type="button" className={choice(!province)} onClick={() => { setProvince(''); setCity(''); setType(''); }}>全部</button>{result.provinces.map(value => <button key={value} type="button" className={choice(province === value)} onClick={() => { setProvince(value); setCity(''); setType(''); }}>{value}</button>)}</div></fieldset>
+    <fieldset className="directory-filter-row"><legend>城市</legend><div aria-label="城市筛选" className="directory-filter-options"><button type="button" className={choice(!city)} disabled={!province} onClick={() => { setCity(''); setType(''); }}>{province ? '全部' : '请先选择省份'}</button>{available.cities.map(value => <button key={value} type="button" className={choice(city === value)} onClick={() => { setCity(value); setType(''); }}>{value}</button>)}</div></fieldset>
     <details className="directory-more-filters min-w-0 border-t border-line">
       <summary className="w-fit cursor-pointer py-3 text-sm font-semibold text-brand-dark">
         更多筛选 <span className="ml-1 font-normal text-sub">月费、服务、类型</span>
@@ -145,6 +148,7 @@ function FilterForm({ records, result, idPrefix }: {
       </fieldset>
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
         <p className="m-0 text-sm text-sub">月费按完整的历史区间上限筛选。服务按平台原标签筛选，不代表目前仍提供。</p>
+        <a href={sitePath('/quanguo/pingtai/')} className="underlink inline-flex min-h-11 items-center">重置条件</a>
         <button type="submit" className="btn-outline min-h-11 w-full sm:w-auto">应用筛选</button>
       </div>
     </details>
@@ -187,11 +191,11 @@ export function McaPublicDirectoryContent({ records, manifest, params }: {
     return [{ key, label }];
   });
   return <div className="flex min-w-0 flex-col gap-5">
-    <div className="min-w-0 rounded-[4px] bg-white p-3 shadow-[0_2px_9px_rgba(24,47,28,0.05)] sm:p-5">
+    <div className="directory-filter-panel">
       <FilterForm key={queryKey} records={records} result={result} idPrefix="mca-public-search" />
     </div>
     {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath('/quanguo/pingtai/')} className="underlink">清除条件</a></div>}
-    <p className="m-0 border-l-[3px] border-[#62a64b] bg-white px-4 py-3 text-[13px] leading-6 text-body" role="note">民政部平台的部分采集快照，记录不代表全国全量或当前在营。床位、费用和服务均为来源快照值，请到官网和机构核对。</p>
+    <p className="m-0 border-l-[3px] border-brand bg-white px-4 py-3 text-[13px] leading-6 text-body" role="note">民政部平台的部分采集快照，记录不代表全国全量或当前在营。床位、费用和服务均为来源快照值，请到官网和机构核对。</p>
     <RegionalGuideCard province={result.selected.province} city={result.selected.city} />
     <CompareTray from={publicDirectoryHref(selected, result.page)} />
     <section ref={resultRef} id={directoryResultsId} tabIndex={-1} className="min-w-0 scroll-mt-6 focus:outline-none" aria-label="养老机构查询结果" aria-describedby="directory-result-count">
@@ -206,7 +210,7 @@ export function McaPublicDirectoryContent({ records, manifest, params }: {
             <a href={sitePath('/quanguo/pingtai/#' + directoryResultsId)} className="ml-auto inline-flex min-h-11 items-center underline-offset-4 hover:underline">清除条件</a>
           </div>}
         {result.total === 0 ? <div className="card p-6" data-directory-state="empty"><h3 className="m-0 text-lg font-semibold">当前条件未找到记录</h3><p className="mt-2 text-body">试试放宽月费或服务条件，或调整地区、关键词；未采到不代表当地没有机构。</p><a href="#directory-filters" className="btn-primary mr-3">调整筛选</a><a href={sitePath('/quanguo/pingtai/')} className="btn-outline">清除条件</a></div> :
-          <ul className="m-0 grid min-w-0 list-none gap-5 p-0 lg:grid-cols-2 lg:gap-6" aria-label="民政部平台采集快照列表">{result.items.map(record => {
+          <ul data-result-layout="horizontal-list" className="directory-results-list" aria-label="民政部平台采集快照列表">{result.items.map(record => {
             const card = mapMcaPreviewCard(record);
             const services = serviceLabels(record);
             const csvRecord = 'sourceKind' in record && record.sourceKind === 'csv' ? record as Extract<McaCatalogIndexRecord, { sourceKind: 'csv' }> : null;
@@ -216,7 +220,8 @@ export function McaPublicDirectoryContent({ records, manifest, params }: {
               card.feeWarning ? 'zero' : record.listedMonthlyFeeMin === null || record.listedMonthlyFeeMax === null ? 'partial' : 'complete';
             const feeText = feeState === 'missing' ? '价格未提供' : feeState === 'conflict' ? '费用资料有冲突' : card.feeText?.replace('（平台列示）', '');
             const feeHint = { complete: '平台列示 · 历史区间', missing: '采集快照没有可用月费', zero: '含来源原值 0，不代表免费', conflict: '请以机构书面报价为准', partial: '区间不完整，签约前请核对' }[feeState];
-            return <li key={record.mcaId} className="min-w-0"><article className="card mca-directory-card flex h-full min-w-0 flex-col overflow-hidden transition-colors hover:border-brand-line">
+            return <li key={record.mcaId} className="min-w-0"><article className="directory-result-card mca-directory-card">
+              <div className="directory-photo-placeholder" data-photo-state="missing"><span>暂无公开图片</span><small>以平台公开资料为准</small></div>
               <div className="flex flex-1 flex-col gap-4 p-4 sm:p-5">
                 <header className="min-w-0 border-b border-line pb-3">
                   <h3 className="m-0 break-words text-xl font-semibold leading-snug text-ink">{detailHref ? <a href={detailHref} className="text-ink no-underline hover:text-brand">{card.displayName}</a> : card.displayName}</h3>

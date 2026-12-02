@@ -10,7 +10,7 @@ const tabs = [
 ] as const;
 type TabId = typeof tabs[number]['id'];
 
-const guideLink = 'inline-flex min-h-12 items-center justify-between gap-3 rounded-md border-l-[3px] border-brand bg-brand-tint/70 px-4 py-2 text-[14px] text-brand-ink no-underline transition-colors hover:bg-brand-tint';
+const guideLink = 'flex min-h-12 items-center justify-between gap-3 border-b border-hair py-2 text-[16px] text-body no-underline transition-colors hover:text-brand';
 
 export function HomeOnlineTabs() {
   const [active, setActive] = useState<TabId>('personal');

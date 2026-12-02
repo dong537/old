@@ -1,5 +1,5 @@
 import React from 'react';
-import { PageTitle } from '@/components/DirectoryUi';
+import { GuidePortal } from '@/components/GuidePortal';
 import { ltciGuide } from '@/lib/ltci-guide';
 import { sitePath } from '@/lib/site-path';
 
@@ -17,15 +17,11 @@ const faq = [
 ];
 
 export default function NationalLtciGuide() {
-  return <div className="flex min-w-0 flex-col gap-6">
-    <PageTitle title="长护险指南" lead="先核对参保地与失能评估办理口径，再找相应护理服务。全国入口按地区查资料，待遇和资格以当地医保部门审核为准。" />
-    <div className="notice flex flex-col gap-2"><h2 className="m-0 text-base font-semibold">目前可查的详细办理资料：广州</h2><p className="m-0 text-sm text-body">本站目前只对广州办理流程保留了逐项官方来源，不把广州规则作为全国规则。其他地区请到当地医疗保障局官网或医保经办窗口核对。</p><a className="underlink w-fit" href={sitePath('/guangzhou/changhuxian/')}>查看广州申请步骤与官方资料 →</a></div>
-    <section aria-label="长护险常见问题" className="card flex flex-col divide-y divide-hair">{faq.map((item, index) => <details key={item.title} className="px-5 py-4" open={index === 1}><summary className="cursor-pointer text-base font-semibold marker:text-brand">{item.title}</summary><p className="m-0 mt-2 text-body">{item.body}</p></details>)}</section>
-    <section aria-label="按护理安排查找资料" className="grid gap-4 md:grid-cols-2">
-      <article className="card flex flex-col gap-3 p-5"><h2 className="m-0 text-lg font-semibold">机构护理</h2><p className="m-0 text-body">准备入住养老机构或护理机构，先查机构档案与服务，再向参保地医保部门核对当前定点协议及待遇适用情况。</p><a className="underlink w-fit" href={sitePath('/quanguo/pingtai/')}>查找养老机构资料 →</a><p className="m-0 text-xs text-sub">机构目录不是全国长护险定点名单。</p></article>
-      <article className="card flex flex-col gap-3 p-5"><h2 className="m-0 text-lg font-semibold">居家护理</h2><p className="m-0 text-body">老人住在家中，可先查列有上门／居家项目的机构，再确认当地长护险是否适用、机构能否承接以及服务范围。</p><a className="underlink w-fit" href={sitePath('/quanguo/shangmen/')}>查找上门养老服务线索 →</a><p className="m-0 text-xs text-sub">列有上门项目不代表属于长护险定点，也不证明当前可预约。</p></article>
-    </section>
-    <section className="card flex flex-col gap-3 p-5" aria-labelledby="ltci-local-records"><h2 id="ltci-local-records" className="m-0 text-lg font-semibold">广州医保公开记录</h2><p className="m-0 text-sm text-body">年度考核和新增公示属于不同时间、不同环节的历史资料，查阅时请保留对应日期和资料范围。</p><div className="flex flex-wrap gap-x-5 gap-y-2 text-sm"><a href={sitePath('/guangzhou/shangmen/?recordType=annual-assessment')}>2025年度综合考核记录 →</a><a href={sitePath('/guangzhou/shangmen/?recordType=designation-notice')}>新增定点评估合格公示记录 →</a></div></section>
-    <section aria-labelledby="national-ltci-sources" className="flex flex-col gap-3"><h2 id="national-ltci-sources" className="m-0 text-lg font-semibold">已核对的地方来源</h2><ul className="m-0 flex flex-col gap-4 pl-5 text-sm">{ltciGuide.sources.map(source => <li key={source.id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><div className="mt-1 text-sub">适用地区：广州 · {source.publisher} · 发布于 <time dateTime={source.publishedAt}>{source.publishedAt}</time> · 核对日期 {source.accessedAt}</div><p className="m-0 mt-1 text-sub">{source.scope}</p></li>)}</ul></section>
-  </div>;
+  return <GuidePortal title="长护险指南" lead="先核对参保地与失能评估办理口径，再找相应护理服务。全国入口按地区查资料，待遇和资格以当地医保部门审核为准。" scope="当前可逐项核对的详细办理资料仅限广州；其他地区请以参保地医保部门为准。" toc={[{id:'local-scope',label:'适用范围'},{id:'questions',label:'办理问题'},{id:'care-choice',label:'护理安排'},{id:'national-ltci-sources',label:'资料来源'}]}>
+    <section id="local-scope" className="guide-notice"><h2>目前可查的详细办理资料：广州</h2><p>本站目前只对广州办理流程保留了逐项官方来源，不把广州规则作为全国规则。其他地区请到当地医疗保障局官网或医保经办窗口核对。</p><a className="underlink" href={sitePath('/guangzhou/changhuxian/')}>查看广州申请步骤与官方资料 →</a></section>
+    <section id="questions" aria-labelledby="questions-title" className="guide-reading"><h2 id="questions-title">办理前先确认</h2>{faq.map((item, index) => index < 3 ? <article key={item.title} className="guide-answer"><h3>{item.title}</h3><p>{item.body}</p></article> : <details key={item.title} className="guide-answer"><summary>{item.title}</summary><p>{item.body}</p></details>)}</section>
+    <section id="care-choice" aria-labelledby="care-choice-title"><h2 id="care-choice-title">按护理安排查找资料</h2><div className="guide-split"><article><h3>机构护理</h3><p>准备入住养老机构或护理机构，先查机构档案与服务，再向参保地医保部门核对当前定点协议及待遇适用情况。</p><a href={sitePath('/quanguo/pingtai/')}>查找养老机构资料 →</a><small>机构目录不是全国长护险定点名单。</small></article><article><h3>居家护理</h3><p>老人住在家中，可先查列有上门／居家项目的机构，再确认当地长护险是否适用、机构能否承接以及服务范围。</p><a href={sitePath('/quanguo/shangmen/')}>查找上门养老服务线索 →</a><small>列有上门项目不代表属于长护险定点，也不证明当前可预约。</small></article></div></section>
+    <section id="local-records" className="guide-evidence"><h2>广州医保公开记录</h2><p>年度考核和新增公示属于不同时间、不同环节的历史资料，查阅时请保留对应日期和资料范围。</p><p><a href={sitePath('/guangzhou/shangmen/?recordType=annual-assessment')}>2025年度综合考核记录 →</a>　<a href={sitePath('/guangzhou/shangmen/?recordType=designation-notice')}>新增定点评估合格公示记录 →</a></p></section>
+    <section id="national-ltci-sources" className="guide-sources"><h2>已核对的地方来源</h2><ul>{ltciGuide.sources.map(source => <li key={source.id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a><div>适用地区：广州 · {source.publisher} · 发布于 <time dateTime={source.publishedAt}>{source.publishedAt}</time> · 核对日期 {source.accessedAt}</div><p>{source.scope}</p></li>)}</ul></section>
+  </GuidePortal>;
 }

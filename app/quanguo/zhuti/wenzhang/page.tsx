@@ -1,5 +1,5 @@
 import { Suspense } from 'react';
-import { PageTitle } from '@/components/DirectoryUi';
+import { SourcePortalFallback, SourcePortalShell } from '@/components/SourcePortalShell';
 import { EnterpriseArticleDirectoryView } from '@/components/EnterpriseArticleDirectoryView';
 import { sitePath } from '@/lib/site-path';
 
@@ -9,8 +9,7 @@ export const metadata = {
 };
 
 export default function EnterpriseArticleDirectoryPage() {
-  return <div className="flex min-w-0 flex-col gap-6">
-    <PageTitle title="企业登记资料说明" lead="依据企查查导出快照整理；登记资料不等于养老机构备案、当前服务或实际运营关系。" />
-    <Suspense fallback={<div className="notice" role="status">正在载入企业资料文章列表。<a href={sitePath('/quanguo/zhuti/')} className="underlink ml-2">返回全国登记主体候选</a></div>}><EnterpriseArticleDirectoryView /></Suspense>
-  </div>;
+  return <SourcePortalShell title="企业登记资料说明" category="平台整理内容" lead="依据企查查导出快照整理；登记资料不等于养老机构备案、当前服务或实际运营关系。">
+    <Suspense fallback={<SourcePortalFallback label="正在载入企业资料文章目录" backHref={sitePath('/quanguo/zhuti/')} />}><EnterpriseArticleDirectoryView /></Suspense>
+  </SourcePortalShell>;
 }
