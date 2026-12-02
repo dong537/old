@@ -150,6 +150,21 @@
       "decision": null,
       "releaseSha": null,
       "reviewedManifestSha256": null
+    },
+    {
+      "id": "enterprise-articles",
+      "label": "企业主体引证文章（全国登记主体）",
+      "manifestPath": "public/data/enterprise-articles/manifest.v1.json",
+      "revisionField": "snapshotId",
+      "reviewScope": "核对文章引用与登记主体快照的一致性；不推断逐家机构当前在营状态",
+      "ownerRole": "项目所有者（用户本人）",
+      "lastReviewedOn": null,
+      "nextReviewDueOn": "2026-12-31",
+      "reviewedRevision": null,
+      "evidenceRefs": [],
+      "decision": null,
+      "releaseSha": null,
+      "reviewedManifestSha256": null
     }
   ]
 }

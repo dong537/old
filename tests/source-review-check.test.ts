@@ -33,8 +33,8 @@ test('来源台账真实标记十组未复核，不冒称未指派或已经核�
   const result = run(original);
   assert.equal(result.status, 2);
   const report = JSON.parse(result.stdout);
-  assert.equal(report.sourceCount, 10);
-  assert.equal(report.pendingCount, 10);
+  assert.equal(report.sourceCount, 11);
+  assert.equal(report.pendingCount, 11);
   assert.equal(report.rows[0].ownerRole, '项目所有者（用户本人）');
   assert.deepEqual(report.rows[0].issues, ['未复核']);
   assert.ok(result.summary);
@@ -54,7 +54,7 @@ test('实际复核且版本一致时清除该组待办，其他组仍保留', ()
   const result = run(register, '2026-11-24');
   assert.equal(result.status, 2);
   const report = JSON.parse(result.stdout);
-  assert.equal(report.pendingCount, 9);
+  assert.equal(report.pendingCount, 10);
   assert.deepEqual(report.rows[0].issues, []);
 });
 
