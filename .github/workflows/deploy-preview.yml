@@ -153,9 +153,15 @@ jobs:
             archive_sha="$(sha256sum "$delta_dir/changed.tar.gz" | cut -d ' ' -f1)"
             echo "Changed archive bytes: $archive_bytes"
 
-            export_bytes="$(du -sb "$RUNNER_TEMP/eldercare-out" | cut -f1)"
-            required_bytes="$((export_bytes + 2 * archive_bytes + 536870912))"
+           
+            changed_bytes="$(cd "$RUNNER_TEMP/eldercare-out" && du -B4096 --files0-from="$delta_dir/changed.paths.nul" -c | tail -1 | cut -f1)"
+            changed_bytes="$((changed_bytes * 4096))"
+            required_bytes="$((changed_bytes + 2 * archive_bytes + 2147483648))"
             required_inodes="$(( $(wc -l < eldercare.manifest.sha256) + 10000 ))"
+
+            echo "Changed files disk bytes: $changed_bytes"
+            echo "Required disk bytes: $required_bytes"
+            echo "Required free inodes: $required_inodes"
 
             ssh eldercare-target "df -PB1 /var/www/eldercare/releases $remote_dir; df -Pi /var/www/eldercare/releases $remote_dir"
 
