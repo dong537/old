@@ -1,0 +1,118 @@
+name: Cleanup audited eldercare releases
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type DELETE EXACT 11 RELEASES
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eldercare-tencent-preview
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: tencent-preview
+    env:
+      DEPLOY_HOST: 124.223.86.157
+      DEPLOY_PORT: ${{ vars.ELDERCARE_SSH_PORT || '22' }}
+      DEPLOY_USER: ${{ vars.ELDERCARE_SSH_USER }}
+      EXPECTED_RELEASE: 7928eaf4897fbb7c90b139fff1b7650ffd755632
+    steps:
+      - name: Require main and exact confirmation
+        env:
+          CONFIRMATION: ${{ inputs.confirmation }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF" == refs/heads/main ]] || { echo 'Cleanup must use main.' >&2; exit 1; }
+          [[ "$CONFIRMATION" == 'DELETE EXACT 11 RELEASES' ]] || { echo 'Exact cleanup confirmation is required.' >&2; exit 1; }
+      - uses: actions/checkout@v4
+      - name: Verify the immutable deletion whitelist
+        run: |
+          set -euo pipefail
+          for release in \
+            20261116T165516-13583595 \
+            20261116T191545-33e67f84 \
+            gha-44905378199-1-6064dc3a6608b2cf3ae281cea252dca11cb5b17e \
+            gha-45158178687-1-236b9d6137102d3ec71347f53cdff4997f73ac45 \
+            gha-45324176851-1-01e6812b2a3a509371e0edc3fad6ce9edaf8770b \
+            gha-45355017458-1-e8a2817d18f0cd50a1db1da25783ccb758422f5b \
+            gha-45459878847-1-ad12b5dd767c8dcffe0fa99c85f8a7adac127e21 \
+            gha-45463894107-1-ad12b5dd767c8dcffe0fa99c85f8a7adac127e21 \
+            national-20261118-e2c2dd9e \
+            qcc-20261116-61931034 \
+            qcc-20261116-dadc439b
+          do
+            grep -Fq "\"$release\"" deploy/cleanup-eldercare-releases.py
+          done
+      - name: Configure the existing deployment SSH identity
+        env:
+          DEPLOY_KEY: ${{ secrets.ELDERCARE_SSH_PRIVATE_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.ELDERCARE_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$DEPLOY_USER" =~ ^[a-zA-Z_][a-zA-Z0-9_.-]*$ || ! "$DEPLOY_PORT" =~ ^[0-9]{1,5}$ || -z "$DEPLOY_KEY" || -z "$DEPLOY_KNOWN_HOSTS" ]]; then
+            echo 'The tencent-preview SSH identity is incomplete.' >&2
+            exit 1
+          fi
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$DEPLOY_KEY" > "$HOME/.ssh/id_deploy"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          chmod 600 "$HOME/.ssh/id_deploy" "$HOME/.ssh/known_hosts"
+          ssh-keygen -y -f "$HOME/.ssh/id_deploy" > /dev/null
+          host_lookup="$DEPLOY_HOST"
+          if [[ "$DEPLOY_PORT" != 22 ]]; then host_lookup="[$DEPLOY_HOST]:$DEPLOY_PORT"; fi
+          ssh-keygen -F "$host_lookup" -f "$HOME/.ssh/known_hosts" > /dev/null
+          cat > "$HOME/.ssh/config" <<EOF
+          Host eldercare-target
+            HostName $DEPLOY_HOST
+            User $DEPLOY_USER
+            Port $DEPLOY_PORT
+            IdentityFile $HOME/.ssh/id_deploy
+            IdentitiesOnly yes
+            StrictHostKeyChecking yes
+            UserKnownHostsFile $HOME/.ssh/known_hosts
+            BatchMode yes
+            ConnectTimeout 15
+            ServerAliveInterval 15
+            ServerAliveCountMax 4
+          EOF
+          chmod 600 "$HOME/.ssh/config"
+      - name: Confirm the live version before cleanup
+        run: |
+          set -euo pipefail
+          actual="$(curl --fail --silent --show-error --location --max-time 30 https://124.223.86.157/eldercare/release.txt | tr -d '\r\n')"
+          [[ "$actual" == "$EXPECTED_RELEASE" ]] || { echo "Unexpected live version before cleanup: $actual" >&2; exit 1; }
+          curl --fail --silent --show-error --location --max-time 30 --output /dev/null https://124.223.86.157/eldercare/
+      - name: Delete only the audited historical releases
+        run: |
+          set -euo pipefail
+          ssh eldercare-target "command -v python3 > /dev/null"
+          ssh eldercare-target "python3 - --root /var/www/eldercare --minimum-reclaim-bytes 9573859328" \
+            < deploy/cleanup-eldercare-releases.py | tee "$RUNNER_TEMP/eldercare-release-cleanup.json"
+      - name: Verify protected releases, free space, and public site
+        run: |
+          set -euo pipefail
+          ssh eldercare-target "python3 - --root /var/www/eldercare" \
+            < deploy/audit-eldercare-storage.py | tee "$RUNNER_TEMP/eldercare-storage-after-cleanup.json"
+          python3 - "$RUNNER_TEMP/eldercare-storage-after-cleanup.json" <<'PY'
+          import json
+          import pathlib
+          import sys
+
+          report = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
+          assert report["current_release"].endswith("/gha-202611301638-1-7928eaf4897fbb7c90b139fff1b7650ffd755632")
+          assert report["rollback_release"].endswith("/gha-46364956177-9001-0936a0334bd33873f089782dd472db5f00b4bd7b")
+          assert report["deletable_releases"] == []
+          assert report["filesystem_available_bytes"] >= 11_562_848_556
+          PY
+          actual="$(curl --fail --silent --show-error --location --max-time 30 https://124.223.86.157/eldercare/release.txt | tr -d '\r\n')"
+          [[ "$actual" == "$EXPECTED_RELEASE" ]] || { echo "Unexpected live version after cleanup: $actual" >&2; exit 1; }
+          curl --fail --silent --show-error --location --max-time 30 --output /dev/null https://124.223.86.157/eldercare/
