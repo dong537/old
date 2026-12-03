@@ -126,7 +126,7 @@ jobs:
           chmod 600 "$HOME/.ssh/config"
       - name: Synchronize changed files and switch static release
         id: switch
-        timeout-minutes: 30
+        timeout-minutes: 300
         run: |
           set -euo pipefail
           command -v python3 > /dev/null && command -v tar > /dev/null
