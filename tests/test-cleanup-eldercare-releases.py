@@ -118,6 +118,7 @@ class ReleaseCleanupTests(unittest.TestCase):
         self.assertIn("cancel-in-progress: false", workflow)
         self.assertIn("DELETE EXACT 11 RELEASES", workflow)
         self.assertIn("cleanup-eldercare-releases.py", workflow)
+        self.assertNotIn('ssh eldercare-target "command -v python3 > /dev/null"', workflow)
         for name in self.module.RELEASE_ALLOWLIST:
             self.assertIn(name, workflow)
         self.assertNotIn("npm run build", workflow)

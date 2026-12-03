@@ -94,7 +94,6 @@ jobs:
       - name: Delete only the audited historical releases
         run: |
           set -euo pipefail
-          ssh eldercare-target "command -v python3 > /dev/null"
           ssh eldercare-target "python3 - --root /var/www/eldercare --minimum-reclaim-bytes 9573859328" \
             < deploy/cleanup-eldercare-releases.py | tee "$RUNNER_TEMP/eldercare-release-cleanup.json"
       - name: Verify protected releases, free space, and public site
