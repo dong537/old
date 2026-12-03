@@ -1,3 +1,4 @@
+
 name: Deploy eldercare preview
 
 on:
@@ -148,8 +149,64 @@ jobs:
           python3 scripts/plan-eldercare-sync.py --previous "$delta_dir/previous.sha256" --next eldercare.manifest.sha256 --changed "$delta_dir/changed.paths.nul" --removed "$delta_dir/removed.paths.nul" --summary "$delta_dir/summary.json"
           if [[ -s "$delta_dir/changed.paths.nul" ]]; then
             (cd "$RUNNER_TEMP/eldercare-out" && tar --null --verbatim-files-from --hard-dereference -czf "$delta_dir/changed.tar.gz" -T "$delta_dir/changed.paths.nul")
-            echo "Changed archive bytes: $(stat -c %s "$delta_dir/changed.tar.gz")"
-            scp "$delta_dir/changed.tar.gz" "eldercare-target:$remote_dir/"
+            archive_bytes="$(stat -c %s "$delta_dir/changed.tar.gz")"
+            archive_sha="$(sha256sum "$delta_dir/changed.tar.gz" | cut -d ' ' -f1)"
+            echo "Changed archive bytes: $archive_bytes"
+
+            export_bytes="$(du -sb "$RUNNER_TEMP/eldercare-out" | cut -f1)"
+            required_bytes="$((export_bytes + 2 * archive_bytes + 536870912))"
+            required_inodes="$(( $(wc -l < eldercare.manifest.sha256) + 10000 ))"
+
+            ssh eldercare-target "df -PB1 /var/www/eldercare/releases $remote_dir; df -Pi /var/www/eldercare/releases $remote_dir"
+
+            for remote_path in /var/www/eldercare/releases "$remote_dir"; do
+              free_bytes="$(ssh eldercare-target "df -PB1 $remote_path | tail -1" | awk '{print $4}')"
+              free_inodes="$(ssh eldercare-target "df -Pi $remote_path | tail -1" | awk '{print $4}')"
+              if [[ ! "$free_bytes" =~ ^[0-9]+$ || ! "$free_inodes" =~ ^[0-9]+$ ]] || (( free_bytes < required_bytes || free_inodes < required_inodes )); then
+                echo "Insufficient or unknown capacity at $remote_path." >&2
+                exit 1
+              fi
+            done
+
+            split -b 20M -d -a 5 "$delta_dir/changed.tar.gz" "$delta_dir/part-"
+            parts=("$delta_dir"/part-*)
+            total="${#parts[@]}"
+            index=0
+
+            for part in "${parts[@]}"; do
+              index=$((index + 1))
+              name="${part##*/}"
+              digest="$(sha256sum "$part" | cut -d ' ' -f1)"
+              echo "Uploading part $index/$total ($name)"
+              verified=false
+
+              for attempt in 1 2 3; do
+                if ssh eldercare-target "cd $remote_dir && printf '%s  %s\n' '$digest' '$name' | sha256sum -c --status"; then
+                  verified=true
+                  break
+                fi
+
+                if timeout 30m scp "$part" "eldercare-target:$remote_dir/$name.partial" &&
+                   ssh eldercare-target "cd $remote_dir && printf '%s  %s\n' '$digest' '$name.partial' | sha256sum -c --status && mv -f -- '$name.partial' '$name'"; then
+                  verified=true
+                  break
+                fi
+
+                echo "Part $index attempt $attempt failed." >&2
+                sleep 5
+              done
+
+              if [[ "$verified" != true ]]; then
+                echo "Part $index failed verification." >&2
+                exit 1
+              fi
+
+              echo "Verified part $index/$total"
+            done
+
+            ssh eldercare-target "cd $remote_dir && LC_ALL=C cat part-[0-9][0-9][0-9][0-9][0-9] > changed.tar.gz && printf '%s  %s\n' '$archive_sha' changed.tar.gz | sha256sum -c -"
+
+            echo "All $total parts uploaded and archive verified."
           else
             echo 'No changed files to upload.'
           fi
