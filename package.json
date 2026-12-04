@@ -23,7 +23,8 @@
     "qcc-institutions:check": "python scripts/build-qcc-institutions.py --check",
     "qcc-institution-links:check": "python scripts/build-qcc-institution-links.py --check",
     "qcc-institution-registry-links:check": "python scripts/build-qcc-institution-registry-links.py --check",
-    "verify:local-release": "npm run official:check && npm run qcc-institutions:check && npm run qcc-institution-links:check && npm run qcc-institution-registry-links:check && npm run verify:release",
+    "verified-subjects:check": "python scripts/build-verified-subjects.py --check",
+    "verify:local-release": "npm run official:check && npm run qcc-institutions:check && npm run qcc-institution-links:check && npm run qcc-institution-registry-links:check && npm run verified-subjects:check && npm run verify:release",
     "verify:release": "npm run typecheck && npm test && npm run build",
     "preview": "node scripts/preview.mjs"
   },

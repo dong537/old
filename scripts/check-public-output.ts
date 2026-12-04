@@ -15,6 +15,7 @@ import type { McaCatalogCsvDetail } from '../lib/mca-catalog-types';
 import { redactMcaPublicText } from '../lib/mca-public-text';
 import { catalogPrivateMarkerScanText, reviewedMcaCatalogProse } from './mca-catalog-reviewed-prose';
 import { checkEnterpriseArticlesOutput } from './check-enterprise-articles-output';
+import { validateVerifiedSubjectsOutput } from './check-verified-subjects-output';
 
 // These belong only to the local ChaQiGO preview, even when QCC registration fields are published.
 const privateMarkers = [
@@ -649,6 +650,7 @@ function validateQccProjection(relative: string, text: string): void {
 export async function scanPublicOutput(directory: string, privateIdentifiers: string[] = [], withheldMobileNumbers: string[] = [], requireNational = false, sourceLock?: NationalSourceLock, requireOfficial = false, officialLock?: OfficialSourceLock, requireInstitutionReference = false, institutionReferenceLock?: InstitutionReferenceLock, requireInstitutionLinks = false, requireInstitutionRegistryLinks = false, requireMcaCatalog = false, requireEnterpriseArticles = false): Promise<{filesScanned: number}> {
   let filesScanned = 0;
   let hasEnterpriseArticles = false;
+  const verifiedSubjectFiles = new Map<string, string>();
   let nationalManifest: NationalManifest | null = null;
   const nationalIndexes = new Map<string, NationalIndexSummary>();
   const nationalChunks = new Map<string, NationalChunkSummary>();
@@ -749,6 +751,9 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
         institutionLinkFiles.set(relative, content);
       } else if (relative.startsWith('data/qcc-institution-registry-links/')) {
         institutionRegistryLinkFiles.set(relative, content);
+      } else if (relative.startsWith('data/verified-subjects/')) {
+        // Structural checks run after the walk so path order cannot hide a mismatch.
+        verifiedSubjectFiles.set(relative, fileContent);
       } else {
         if ((relative.endsWith('.json') && /"(?:creditCode|legalRepresentative|registeredCapital|businessScope)"\s*:/.test(content)) ||
           privateIdentifiers.some((identifier) => identifier.length > 0 && content.includes(identifier))) {
@@ -776,6 +781,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
     }
   }
   await walk(directory);
+  if (verifiedSubjectFiles.size > 0) validateVerifiedSubjectsOutput(verifiedSubjectFiles);
   if (hasEnterpriseArticles || requireEnterpriseArticles) await checkEnterpriseArticlesOutput(directory);
   validateMcaObservedOutput(mcaObservedFiles);
   if (mcaCatalogFiles.size > 0 || requireMcaCatalog) {
