@@ -98,7 +98,7 @@ jobs:
           # of system daemons is unreadable. Tolerating those entries keeps the whitelist,
           # reclaim, protected-pointer and live-site gates; any inspectable process that
           # references a target still aborts the cleanup.
-          ssh eldercare-target "python3 - --root /var/www/eldercare --minimum-reclaim-bytes 9573859328 --allow-unreadable-processes" \
+          ssh eldercare-target "python3 - --root /var/www/eldercare --minimum-reclaim-bytes 9573859328 --minimum-free-bytes 11562848556 --allow-unreadable-processes" \
             < deploy/cleanup-eldercare-releases.py | tee "$RUNNER_TEMP/eldercare-release-cleanup.json"
       - name: Verify protected releases, free space, and public site
         run: |
@@ -113,8 +113,19 @@ jobs:
           report = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
           assert report["current_release"].endswith("/gha-202611301638-1-7928eaf4897fbb7c90b139fff1b7650ffd755632")
           assert report["rollback_release"].endswith("/gha-46364956177-9001-0936a0334bd33873f089782dd472db5f00b4bd7b")
-          assert report["deletable_releases"] == []
+          # The five initial imports were created by another account; the deploy user
+          # cannot remove them without root. Everything else must be gone.
+          root_owned = {
+              "20261116T165516-13583595",
+              "20261116T191545-33e67f84",
+              "national-20261118-e2c2dd9e",
+              "qcc-20261116-61931034",
+              "qcc-20261116-dadc439b",
+          }
+          remaining = set(report["deletable_releases"])
+          assert remaining <= root_owned, f"deploy-owned releases survived cleanup: {sorted(remaining - root_owned)}"
           assert report["filesystem_available_bytes"] >= 11_562_848_556
+          print("root-owned releases left for a root session: " + ", ".join(sorted(remaining)))
           PY
           actual="$(curl --fail --silent --show-error --location --max-time 30 https://124.223.86.157/eldercare/release.txt | tr -d '\r\n')"
           [[ "$actual" == "$EXPECTED_RELEASE" ]] || { echo "Unexpected live version after cleanup: $actual" >&2; exit 1; }

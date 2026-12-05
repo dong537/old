@@ -146,6 +146,7 @@ def cleanup_releases(
     root: pathlib.Path,
     *,
     minimum_reclaim_bytes: int = EXPECTED_RECLAIM_BYTES,
+    minimum_free_bytes: int = 0,
     process_references=process_references,
     allow_unreadable_processes: bool = False,
 ) -> dict:
@@ -199,8 +200,13 @@ def cleanup_releases(
             raise RuntimeError(f"an active process references a target release: {active}")
 
         before = os.statvfs(releases).f_frsize * os.statvfs(releases).f_bavail
+        # Releases created by another account (root-owned initial imports) cannot be
+        # removed by the deploy user. Skip them before touching anything so a target is
+        # never left half-deleted, and report the exact set that still needs root.
+        deletable = [target for target in targets if os.access(target, os.W_OK | os.X_OK)]
+        blocked = sorted(target.name for target in targets if target not in deletable)
         deleted = []
-        for target in targets:
+        for target in deletable:
             shutil.rmtree(target)
             deleted.append(target.name)
 
@@ -211,20 +217,29 @@ def cleanup_releases(
         )
         if current_after != current or rollback_after != rollback:
             raise RuntimeError("protected release pointers changed during cleanup")
-        remaining_targets = [name for name in RELEASE_ALLOWLIST if (releases / name).exists()]
-        if remaining_targets:
-            raise RuntimeError(f"cleanup left allowlisted releases behind: {remaining_targets}")
+        remaining_targets = sorted(name for name in RELEASE_ALLOWLIST if (releases / name).exists())
+        if remaining_targets != blocked:
+            raise RuntimeError(
+                "cleanup left releases behind that the deploy user should own: "
+                + str(sorted(set(remaining_targets) - set(blocked)))
+            )
         after_stats = os.statvfs(releases)
         after = after_stats.f_frsize * after_stats.f_bavail
+        if after < minimum_free_bytes:
+            raise RuntimeError(
+                f"only {after} bytes available after cleanup, below required {minimum_free_bytes}"
+            )
         return {
             "schema_version": 1,
             "current_release": str(current_after),
             "rollback_release": str(rollback_after),
             "deleted_releases": deleted,
+            "blocked_releases": blocked,
             "estimated_collective_reclaim_bytes": reclaim,
             "filesystem_available_before_bytes": before,
             "filesystem_available_after_bytes": after,
             "filesystem_freed_bytes": after - before,
+            "filesystem_available_bytes": after,
             "filesystem_available_inodes": after_stats.f_favail,
             "unreadable_process_count": len(_UNREADABLE_PIDS),
             "unreadable_processes_tolerated": bool(allow_unreadable_processes),
@@ -236,6 +251,12 @@ def main() -> int:
     parser.add_argument("--root", type=pathlib.Path, default=pathlib.Path("/var/www/eldercare"))
     parser.add_argument("--minimum-reclaim-bytes", type=int, default=EXPECTED_RECLAIM_BYTES)
     parser.add_argument(
+        "--minimum-free-bytes",
+        type=int,
+        default=0,
+        help="require this much free space afterwards, for the deploy that follows",
+    )
+    parser.add_argument(
         "--allow-unreadable-processes",
         action="store_true",
         help="tolerate /proc entries the deploy user cannot read; inspectable references still block",
@@ -245,6 +266,7 @@ def main() -> int:
         report = cleanup_releases(
             args.root,
             minimum_reclaim_bytes=args.minimum_reclaim_bytes,
+            minimum_free_bytes=args.minimum_free_bytes,
             allow_unreadable_processes=args.allow_unreadable_processes,
         )
     except (OSError, ValueError, RuntimeError) as error:
