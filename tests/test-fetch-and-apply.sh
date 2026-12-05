@@ -91,6 +91,16 @@ import http.server, os, sys
 root, port = sys.argv[1], int(sys.argv[2])
 class Handler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
+        # 模拟 GitHub 的 artifact API：带令牌请求后 302 到签名直链。
+        if self.path.startswith('/api/'):
+            if not self.headers.get('Authorization'):
+                self.send_error(401)
+                return
+            self.send_response(302)
+            self.send_header('Location', 'http://127.0.0.1:%d/artifact.zip' % port)
+            self.send_header('Content-Length', '0')
+            self.end_headers()
+            return
         name = self.path.rsplit('/', 1)[-1]
         target = os.path.join(root, name)
         if not os.path.isfile(target):
@@ -145,9 +155,11 @@ cp "$here/deploy/release-eldercare.sh" "$here/deploy/fetch-and-apply-eldercare.s
 
 # Git Bash 会把这类变量当路径改写成 Windows 形式，CI 的 Linux runner 不需要。
 export MSYS2_ENV_CONV_EXCL='ELDERCARE_DEPLOY_ROOT'
-ELDERCARE_DEPLOY_ROOT="$root" ELDERCARE_FETCH_JOBS=4 \
+# Git Bash 会把这类变量当路径改写成 Windows 形式，CI 的 Linux runner 不需要。
+export MSYS2_ENV_CONV_EXCL='ELDERCARE_DEPLOY_ROOT'
+printf '%s\n' 'test-token' | env ELDERCARE_DEPLOY_ROOT="$root" ELDERCARE_FETCH_JOBS=4 \
   bash "$upload_dir/fetch-and-apply-eldercare.sh" 2-1 "$sha_new" \
-  "http://127.0.0.1:8731/artifact.zip" "$upload_dir" > "$work/deploy.log" 2>&1 ||
+  "http://127.0.0.1:8731/api/artifacts/1/zip" "$upload_dir" > "$work/deploy.log" 2>&1 ||
   { cat "$work/deploy.log" >&2; fail 'the fetch-and-apply script failed'; }
 
 current="$(readlink -f "$root/current")"

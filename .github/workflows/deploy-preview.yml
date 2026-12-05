@@ -139,33 +139,22 @@ jobs:
             ServerAliveCountMax 4
           EOF
           chmod 600 "$HOME/.ssh/config"
-      - name: Resolve the signed artifact endpoint
+      # 跨境链路上 runner 的上行只有 12 KB/s；改成由服务器多路 Range 取回产物，
+      # 传输量不变但吞吐能叠加到数百 KB/s。Artifact 的签名直链只有十几分钟有效期，
+      # 所以把部署令牌交给远端脚本，由它在每次下载和重试前现取现用。
+      - name: Fetch the artifact on the server and switch the release
+        id: switch
+        timeout-minutes: 60
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          endpoint="$(curl -fsS -o /dev/null -w '%{redirect_url}' \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H 'Accept: application/vnd.github+json' \
-            "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID/zip")"
-          if [[ ! "$endpoint" =~ ^https:// ]]; then
-            echo 'The artifact API did not return a signed download URL.' >&2
-            exit 1
-          fi
-          printf '%s\n' "$endpoint" > "$RUNNER_TEMP/artifact-url.txt"
-          echo 'Signed artifact endpoint resolved.'
-      # 跨境链路上 runner 的上行只有 12 KB/s；改成由服务器多路 Range 取回产物，
-      # 传输量不变但吞吐能叠加到数百 KB/s。
-      - name: Fetch the artifact on the server and switch the release
-        id: switch
-        timeout-minutes: 90
-        run: |
-          set -euo pipefail
           remote_dir="eldercare-actions/$RELEASE_KEY"
+          api_url="https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID/zip"
           ssh eldercare-target "mkdir -p $remote_dir"
           scp deploy/release-eldercare.sh deploy/fetch-and-apply-eldercare.sh scripts/plan-eldercare-sync.py "eldercare-target:$remote_dir/"
-          endpoint="$(cat "$RUNNER_TEMP/artifact-url.txt")"
-          ssh eldercare-target "ELDERCARE_FETCH_JOBS=$FETCH_JOBS bash $remote_dir/fetch-and-apply-eldercare.sh '$RELEASE_KEY' '$GITHUB_SHA' '$endpoint' '$remote_dir'"
+          printf '%s\n' "$GH_TOKEN" | ssh eldercare-target \
+            "ELDERCARE_FETCH_JOBS=$FETCH_JOBS bash $remote_dir/fetch-and-apply-eldercare.sh '$RELEASE_KEY' '$GITHUB_SHA' '$api_url' '$remote_dir'"
       - name: Check the public release marker and homepage
         run: |
           set -euo pipefail
