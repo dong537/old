@@ -1,0 +1,52 @@
+name: Diagnose eldercare release ownership
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eldercare-storage-audit
+  cancel-in-progress: false
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: tencent-preview
+    env:
+      DEPLOY_HOST: 124.223.86.157
+      DEPLOY_PORT: ${{ vars.ELDERCARE_SSH_PORT || '22' }}
+      DEPLOY_USER: ${{ vars.ELDERCARE_SSH_USER }}
+    steps:
+      - name: Configure the existing deployment SSH identity
+        env:
+          DEPLOY_KEY: ${{ secrets.ELDERCARE_SSH_PRIVATE_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.ELDERCARE_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$DEPLOY_KEY" > "$HOME/.ssh/id_deploy"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          chmod 600 "$HOME/.ssh/id_deploy" "$HOME/.ssh/known_hosts"
+          host_lookup="$DEPLOY_HOST"
+          if [[ "$DEPLOY_PORT" != 22 ]]; then host_lookup="[$DEPLOY_HOST]:$DEPLOY_PORT"; fi
+          ssh-keygen -F "$host_lookup" -f "$HOME/.ssh/known_hosts" > /dev/null
+          cat > "$HOME/.ssh/config" <<EOF
+          Host eldercare-target
+            HostName $DEPLOY_HOST
+            User $DEPLOY_USER
+            Port $DEPLOY_PORT
+            IdentityFile $HOME/.ssh/id_deploy
+            IdentitiesOnly yes
+            StrictHostKeyChecking yes
+            UserKnownHostsFile $HOME/.ssh/known_hosts
+            BatchMode yes
+            ConnectTimeout 15
+          EOF
+          chmod 600 "$HOME/.ssh/config"
+      - name: Report identity, sudo and release ownership
+        run: |
+          set -euo pipefail
+          ssh eldercare-target 'id; echo "--- sudo ---"; sudo -n true 2>&1 && echo SUDO_PASSWORDLESS_OK || echo SUDO_UNAVAILABLE; echo "--- releases ---"; ls -ldn /var/www/eldercare/releases/* /var/www/eldercare/current; echo "--- writable ---"; for d in /var/www/eldercare/releases/*; do if [ -w "$d" ]; then echo "W $d"; else echo "N $d"; fi; done; echo "--- df ---"; df -PB1 /var/www/eldercare; echo "--- root files ---"; find /var/www/eldercare/releases -maxdepth 2 ! -user "$(id -un)" -printf "%u %p\n" 2>/dev/null | head -20'
