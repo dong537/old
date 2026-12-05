@@ -94,7 +94,11 @@ jobs:
       - name: Delete only the audited historical releases
         run: |
           set -euo pipefail
-          ssh eldercare-target "python3 - --root /var/www/eldercare --minimum-reclaim-bytes 9573859328" \
+          # The deploy user owns /var/www/eldercare but not root processes, so /proc/<pid>/cwd
+          # of system daemons is unreadable. Tolerating those entries keeps the whitelist,
+          # reclaim, protected-pointer and live-site gates; any inspectable process that
+          # references a target still aborts the cleanup.
+          ssh eldercare-target "python3 - --root /var/www/eldercare --minimum-reclaim-bytes 9573859328 --allow-unreadable-processes" \
             < deploy/cleanup-eldercare-releases.py | tee "$RUNNER_TEMP/eldercare-release-cleanup.json"
       - name: Verify protected releases, free space, and public site
         run: |

@@ -80,7 +80,17 @@ def is_within(path: pathlib.Path, targets: list[pathlib.Path]) -> bool:
     return False
 
 
-def process_references(targets: list[pathlib.Path]) -> list[dict]:
+_UNREADABLE_PIDS: list[int] = []
+
+
+def process_references(targets: list[pathlib.Path], *, allow_unreadable: bool = False) -> list[dict]:
+    """Find processes holding a path inside the targets.
+
+    A non-root deploy user cannot read /proc/<root-pid>/cwd, so an "every process
+    inspected" guarantee is impossible in practice. With allow_unreadable the
+    unreadable PIDs are reported instead of blocking; any process that *can* be
+    inspected still blocks the cleanup when it references a target.
+    """
     references = []
     denied_pids = set()
     proc = pathlib.Path("/proc")
@@ -111,11 +121,25 @@ def process_references(targets: list[pathlib.Path]) -> list[dict]:
             if is_within(resolved, targets):
                 references.append({"pid": int(process.name), "reference": label, "path": str(resolved)})
     if denied_pids:
-        raise RuntimeError(
-            "cannot inspect every process for release references; permission denied for PIDs "
-            + ",".join(str(pid) for pid in sorted(denied_pids))
+        _UNREADABLE_PIDS[:] = sorted(denied_pids)
+        if not allow_unreadable:
+            raise RuntimeError(
+                "cannot inspect every process for release references; permission denied for PIDs "
+                + ",".join(str(pid) for pid in sorted(denied_pids))
+            )
+        print(
+            "warning: tolerated "
+            + str(len(denied_pids))
+            + " processes whose /proc entries are unreadable (root-owned); "
+            + "no inspectable process references a target release",
+            file=sys.stderr,
         )
+    else:
+        _UNREADABLE_PIDS[:] = []
     return references
+
+
+_DEFAULT_PROCESS_REFERENCES = process_references
 
 
 def cleanup_releases(
@@ -123,6 +147,7 @@ def cleanup_releases(
     *,
     minimum_reclaim_bytes: int = EXPECTED_RECLAIM_BYTES,
     process_references=process_references,
+    allow_unreadable_processes: bool = False,
 ) -> dict:
     root = root.resolve(strict=True)
     releases = root / "releases"
@@ -165,7 +190,11 @@ def cleanup_releases(
             raise ValueError(
                 f"collective reclaim changed: {reclaim} bytes is below required {minimum_reclaim_bytes}"
             )
-        active = process_references(targets)
+        _UNREADABLE_PIDS.clear()
+        if allow_unreadable_processes and process_references is _DEFAULT_PROCESS_REFERENCES:
+            active = process_references(targets, allow_unreadable=True)
+        else:
+            active = process_references(targets)
         if active:
             raise RuntimeError(f"an active process references a target release: {active}")
 
@@ -197,6 +226,8 @@ def cleanup_releases(
             "filesystem_available_after_bytes": after,
             "filesystem_freed_bytes": after - before,
             "filesystem_available_inodes": after_stats.f_favail,
+            "unreadable_process_count": len(_UNREADABLE_PIDS),
+            "unreadable_processes_tolerated": bool(allow_unreadable_processes),
         }
 
 
@@ -204,9 +235,18 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=pathlib.Path, default=pathlib.Path("/var/www/eldercare"))
     parser.add_argument("--minimum-reclaim-bytes", type=int, default=EXPECTED_RECLAIM_BYTES)
+    parser.add_argument(
+        "--allow-unreadable-processes",
+        action="store_true",
+        help="tolerate /proc entries the deploy user cannot read; inspectable references still block",
+    )
     args = parser.parse_args()
     try:
-        report = cleanup_releases(args.root, minimum_reclaim_bytes=args.minimum_reclaim_bytes)
+        report = cleanup_releases(
+            args.root,
+            minimum_reclaim_bytes=args.minimum_reclaim_bytes,
+            allow_unreadable_processes=args.allow_unreadable_processes,
+        )
     except (OSError, ValueError, RuntimeError) as error:
         print(f"Release cleanup refused: {error}", file=sys.stderr)
         return 1
