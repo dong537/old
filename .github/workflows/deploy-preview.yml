@@ -43,6 +43,7 @@ jobs:
           python3 tests/test-plan-eldercare-sync.py -q
           bash tests/test-release-eldercare.sh
           bash tests/test-fetch-and-apply.sh
+          bash tests/test-prune-eldercare-releases.sh
       - name: Verify types and behavior
         run: npm run typecheck && npm test
       - name: Build and scan prefixed static export
@@ -152,7 +153,7 @@ jobs:
           remote_dir="eldercare-actions/$RELEASE_KEY"
           api_url="https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID/zip"
           ssh eldercare-target "mkdir -p $remote_dir"
-          scp deploy/release-eldercare.sh deploy/fetch-and-apply-eldercare.sh scripts/plan-eldercare-sync.py "eldercare-target:$remote_dir/"
+          scp deploy/release-eldercare.sh deploy/fetch-and-apply-eldercare.sh deploy/prune-eldercare-releases.sh scripts/plan-eldercare-sync.py "eldercare-target:$remote_dir/"
           printf '%s\n' "$GH_TOKEN" | ssh eldercare-target \
             "ELDERCARE_FETCH_JOBS=$FETCH_JOBS bash $remote_dir/fetch-and-apply-eldercare.sh '$RELEASE_KEY' '$GITHUB_SHA' '$api_url' '$remote_dir'"
       - name: Check the public release marker and homepage
@@ -198,6 +199,11 @@ jobs:
             sleep 3
           done
           exit 1
+      # 旧版本目录不会自己消失：一次发布新增一个，占盘会越滚越大，直到卡在取回步骤的空闲空间闸门上。
+      # 只有在这一版通过线上冒烟之后才清，清理范围严格限定为「既非当前版本、也非回滚目标」。
+      - name: Prune the releases that can no longer be reached
+        timeout-minutes: 15
+        run: ssh eldercare-target "bash eldercare-actions/$RELEASE_KEY/prune-eldercare-releases.sh"
       - name: Restore previous release after failed smoke check
         if: failure() && (steps.switch.outcome == 'success' || steps.switch.outcome == 'failure')
         run: ssh eldercare-target "if [ -f eldercare-actions/$RELEASE_KEY/release-eldercare.sh ]; then bash eldercare-actions/$RELEASE_KEY/release-eldercare.sh rollback $RELEASE_KEY $GITHUB_SHA; fi"
