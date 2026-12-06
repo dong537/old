@@ -36,6 +36,19 @@ function codeLabel(record: ReferenceDetailRecord): string {
   return '原表代码未通过校验，不用于匹配';
 }
 
+/** 登记主体候选池只投影工商登记主体；其他登记序列的代码不会命中，需明确告知而不是让用户误以为读取失败。 */
+function registryCoverageNote(code: string | null): string | null {
+  if (!code || !/^[0-9A-Z]{18}$/.test(code)) return null;
+  const family = code.slice(0, 2);
+  if (family === '51' || family === '52' || family === '53' || family === '54') {
+    return '该代码是民政登记的社会组织代码（社会团体／民办非企业单位／基金会）。当前登记主体候选池只收录工商登记主体（91／92 开头）与广东省专项记录，因此该代码不会命中候选；这不代表该机构没有登记主体。';
+  }
+  if (family === '11' || family === '12' || family === '13' || family === '19') {
+    return '该代码是机构编制部门登记的代码（机关／事业单位）。当前登记主体候选池只收录工商登记主体（91／92 开头），因此该代码不会命中候选；这不代表该机构没有登记主体。';
+  }
+  return null;
+}
+
 export function InstitutionReferenceDetailContent({ manifest, record, officialCandidates, officialError, onOfficialRetry, registryCandidates, registryError, onRegistryRetry, provinceName, cityName, from }: { manifest: ReferenceManifest; record: ReferenceDetailRecord; officialCandidates?: ReferenceOfficialMatch[]; officialError?: string; onOfficialRetry?: () => void; registryCandidates?: InstitutionRegistryTarget[]; registryError?: string; onRegistryRetry?: () => void; provinceName: string; cityName: string; from: string | null }) {
   const listHref = safeReferenceReturnPath(from);
   const dto = mapReferenceInstitutionDetail(record);
@@ -78,7 +91,8 @@ export function InstitutionReferenceDetailContent({ manifest, record, officialCa
     <section id="registry" tabIndex={-1} className="section">
       <SectionTitle title="同省信用代码相同的登记主体候选" extra="代码匹配，场所及运营关系未核实" />
       <p className="mt-0 text-[14px] text-body">仅当双方公开投影中的统一社会信用代码有效、相同且同省，并且该代码只命中一条登记主体记录时列出。代码相同不证明该主体经营本场所，也不证明当前在营；多条线索也可能指向同一登记主体，不能据此计算独立养老机构数。</p>
-      {record.codeStatus !== 'valid' ? <p className="m-0 text-[14px] text-sub">该线索没有可用于精确匹配的有效公开信用代码。</p> : registryError ? <div className="notice text-[14px]" role="alert">登记主体候选暂时不可用：{registryError} <button type="button" className="underlink" onClick={onRegistryRetry}>重试候选关联</button></div> : registryCandidates === undefined ? <p className="m-0 text-[14px] text-sub" role="status">正在读取登记主体候选…</p> : registryCandidates.length > 0 ? <ul className="m-0 list-none space-y-3 p-0" aria-label="信用代码相同的登记主体候选">{registryCandidates.map(target => <li key={target.kind + ':' + target.id} className="card p-4"><span className="tag">信用代码相同 · 关系未核实</span><p className="mb-1 mt-2 break-words text-[14px] font-semibold">{target.name}</p><p className="mb-2 mt-0 text-[13px] text-sub">{target.province} · {target.city} · {target.name === record.name ? '名称相同，关系仍未核实' : '名称不同，仅说明代码相同'}</p><a href={institutionRegistryCandidateHref(target)} className="text-[13px]">查看登记主体记录 →</a></li>)}</ul> : <p className="m-0 text-[14px] text-sub">本次公开快照未找到符合上述条件的同省唯一登记主体候选；不证明该机构没有登记主体。</p>}
+      <p className="mb-3 mt-2 text-[13px] text-sub">候选池范围：全国工商登记主体（91／92 开头）与广东省专项记录。民政登记的社会组织、机关事业单位代码不在池内，因此即使代码校验通过也不会命中。</p>
+      {record.codeStatus !== 'valid' ? <p className="m-0 text-[14px] text-sub">该线索没有可用于精确匹配的有效公开信用代码。</p> : registryError ? <div className="notice text-[14px]" role="alert">登记主体候选暂时不可用：{registryError} <button type="button" className="underlink" onClick={onRegistryRetry}>重试候选关联</button></div> : registryCandidates === undefined ? <p className="m-0 text-[14px] text-sub" role="status">正在读取登记主体候选…</p> : registryCandidates.length > 0 ? <ul className="m-0 list-none space-y-3 p-0" aria-label="信用代码相同的登记主体候选">{registryCandidates.map(target => <li key={target.kind + ':' + target.id} className="card p-4"><span className="tag">信用代码相同 · 关系未核实</span><p className="mb-1 mt-2 break-words text-[14px] font-semibold">{target.name}</p><p className="mb-2 mt-0 text-[13px] text-sub">{target.province} · {target.city} · {target.name === record.name ? '名称相同，关系仍未核实' : '名称不同，仅说明代码相同'}</p><a href={institutionRegistryCandidateHref(target)} className="text-[13px]">查看登记主体记录 →</a></li>)}</ul> : <p className="m-0 text-[14px] text-sub">{registryCoverageNote(record.creditCode) ?? '本次公开快照未找到符合上述条件的同省唯一登记主体候选；不证明该机构没有登记主体。'}</p>}
     </section>
     <section id="sources" tabIndex={-1} className="section"><SectionTitle title="来源与核对" /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2"><div><dt className="text-sub">来源文件</dt><dd className="m-0">{manifest.source.title}</dd></div><div><dt className="text-sub">资料截至</dt><dd className="m-0">资料时点未知</dd></div><div><dt className="text-sub">来源定位</dt><dd className="m-0">工作表第 {record.sourceRow} 行 · 快照记录 {record.id}</dd></div><div><dt className="text-sub">本站接收日期</dt><dd className="m-0"><time dateTime={manifest.receivedAt}>{manifest.receivedAt}</time></dd></div></dl><p className="mb-0 mt-4 break-all text-[13px] text-sub">来源文件 SHA-256：<span className="font-mono">{manifest.source.sha256}</span></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/quanguo/laiyuan/')}>查看已取得的官方逐名来源记录 →</a></p></section>
     <section id="original" tabIndex={-1} className="section">
@@ -93,7 +107,7 @@ export function InstitutionReferenceDetailContent({ manifest, record, officialCa
         </div>;
       })}</dl>
     </section>
-    <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul><p className="mb-0 mt-3 text-[13px] text-sub">原表“省份、城市、区县、经纬度”存在互相冲突的行，本站仅按行政区划代码和“地区”列交叉核对后分组；补充地区和坐标原值在上方单独展示，未用于地区归属。来源行不能相加为独立机构数量。原表地址字段未经核实，不能用于导航。摘要地址可能因原表空白、含联系方式或以机构名称占位而不展示；原始来源字段保留 11 列，含联系方式的地址已遮蔽。</p></section>
+    <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul><p className="mb-0 mt-3 text-[14px] text-body">本页的设施、星级、补贴、标签、功能定位、评分、机构介绍、服务内容、收费标准、联系人及用户评价等字段，原始来源表并未提供，页面显示“本来源未提供”是如实标注，不是读取失败。这些字段为空不代表机构不提供相应服务；如需补全，请核对官方登记记录、机构公开资料或实地走访。</p><p className="mb-0 mt-3 text-[13px] text-sub">原表“省份、城市、区县、经纬度”存在互相冲突的行，本站仅按行政区划代码和“地区”列交叉核对后分组；补充地区和坐标原值在上方单独展示，未用于地区归属。来源行不能相加为独立机构数量。原表地址字段未经核实，不能用于导航。摘要地址可能因原表空白、含联系方式或以机构名称占位而不展示；原始来源字段保留 11 列，含联系方式的地址已遮蔽。</p></section>
       <PublicInstitutionBottomNav name={record.name} items={toc} />
     </div>
   </div>;

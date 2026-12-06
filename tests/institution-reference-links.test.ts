@@ -118,6 +118,23 @@ test('candidate section labels a match as unverified and distinguishes a verifie
   assert.match(unmatched, /不证明机构不存在/);
 });
 
+test('registry section explains why a civil-affairs credit code cannot be matched', () => {
+  const ngoRecord: ReferenceDetailRecord = {
+    ...record,
+    id: 'qi-test-3',
+    creditCode: '52411502MJG622959Y',
+    codeStatus: 'valid',
+  };
+  const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
+    manifest: referenceManifest, record: ngoRecord, provinceName: '重庆市', cityName: '重庆市', from: null,
+    registryCandidates: [],
+  }));
+  assert.match(html, /民政登记的社会组织代码/);
+  assert.match(html, /不会命中候选/);
+  assert.match(html, /候选池范围：全国工商登记主体/);
+  assert.doesNotMatch(html, /本次公开快照未找到符合上述条件的同省唯一登记主体候选/);
+});
+
 test('real candidate projection validates every city and reconciles manifest totals', async () => {
   const prefix = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH ?? '';
   const root = join(process.cwd(), 'public');
