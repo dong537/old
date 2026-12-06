@@ -10,7 +10,8 @@ import './globals.css';
 export const metadata: Metadata = {
   title: { default: '养老信源 · 全国机构线索与官方来源', template: '%s · 养老信源' },
   description: '按省市查询养老机构来源线索、官方逐名记录与登记主体候选，逐条核对来源范围和资料日期。',
-  robots: { index: false, follow: true },
+  // 对外域名 yanglaoxy.com 已备案并允许收录；IP 验收站仍由 Nginx 的 X-Robots-Tag 挡住。
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
