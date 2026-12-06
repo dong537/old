@@ -168,7 +168,7 @@
     },
     {
       "id": "verified-subjects",
-      "label": "可信工商主体映射（主表 v3.32）",
+      "label": "可信工商主体映射（主表 v3.33）",
       "manifestPath": "public/data/verified-subjects/manifest.v1.json",
       "revisionField": "snapshotId",
       "reviewScope": "核对机构与工商主体的双源同码映射、可信分层与联系方式脱敏；不推断逐家机构当前在营",

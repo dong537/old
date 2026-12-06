@@ -23,7 +23,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_SOURCE = ROOT / "data/private/verified-subjects/master_org_v332_final.csv"
+DEFAULT_SOURCE = ROOT / "data/private/verified-subjects/master_org_v333_final.csv"
 DEFAULT_WITHHOLD_LIST = ROOT / "data/private/registration_status_all235.csv"
 OUTPUT_DIR = ROOT / "public/data/verified-subjects"
 AUDIT_PATH = ROOT / "data/private/generated/verified-subjects-audit.json"
@@ -31,7 +31,7 @@ AUDIT_PATH = ROOT / "data/private/generated/verified-subjects-audit.json"
 DATASET = "verified-subjects"
 REGISTRY_TYPE = "工商"
 EVIDENCE_GATE = "双源印证"
-EXPORTED_AT = "2026-12-04"
+EXPORTED_AT = "2026-12-06"
 CHUNK_SIZE = 100
 MISSING_CITY = "地市未标"
 REDACTED = "[已遮蔽]"
@@ -362,12 +362,12 @@ def build(source: Path, withhold_list: Path | None = None) -> tuple[dict[str, by
         "codeOnlyCount": len(records) - verified_total,
         "withheldCount": sum(rejected.values()) + withheld_private,
         "source": {
-            "id": "eldercare-master-v332",
+            "id": "eldercare-master-v333",
             "filename": source.name,
             "sha256": digest.hexdigest(),
             "bytes": total_bytes,
             "rowCount": total_rows,
-            "asOf": "2026-12-02",
+            "asOf": "2026-12-06",
         },
         "provinces": provinces,
     }
