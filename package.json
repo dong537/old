@@ -18,7 +18,7 @@
     "typecheck:directory": "tsc --noEmit",
     "typecheck:prototype": "tsc --noEmit -p prototype/tsconfig.json",
     "test": "tsx --test tests/*.test.ts",
-    "build": "npm run data:build && npm run enterprise-articles:check && next build && tsx scripts/check-public-output.ts",
+    "build": "npm run data:build && npm run enterprise-articles:check && next build && tsx scripts/generate-sitemap.ts && tsx scripts/check-public-output.ts",
     "official:check": "python scripts/build-national-official.py --check",
     "qcc-institutions:check": "python scripts/build-qcc-institutions.py --check",
     "qcc-institution-links:check": "python scripts/build-qcc-institution-links.py --check",
