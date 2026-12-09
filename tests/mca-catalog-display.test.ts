@@ -53,20 +53,19 @@ test('CSV 展示 DTO 按 51 列映射且不混入重叠的旧观察值', () => {
   assert.equal(JSON.stringify(dto.source.rawFields).includes('images_json'), false);
 });
 
-test('CSV 详情显示真实值、待刷新提醒和本地无时区采集时间，不把状态或原码当在营评级', () => {
+test('CSV 详情显示真实业务值和资料日期，不把内部状态、采集时间或原码当在营评级', () => {
   const html = renderToStaticMarkup(React.createElement(McaCatalogDetailView, { record, detail: detail(), manifest }));
   for (const value of ['CSV 机构长名称测试', '100 个', '60 个', '30 个', '3,000',
     '平台列示日期（原值）', '2021-04-13', '日常照护', '短期托养', '王女士', '010-12345678']) {
     assert.ok(html.includes(value), value);
   }
-  assert.match(html, /资料待刷新|采集器标记为待刷新/);
-  assert.match(html, /2026-11-22T19:57:39[\s\S]*时区未提供/);
+  assert.match(html, /资料快照日期[\s\S]*2026-11-22/);
   assert.match(html, /原值为 0，不代表免费/);
   assert.match(html, /能力评估[\s\S]*上门评估费（元）[\s\S]*原值为 0，不代表免费/);
-  assert.doesNotMatch(html, /已在营|风险评级|图片记录|images_json/);
-  assert.match(html, /<details[\s\S]*risk_level[\s\S]*03[\s\S]*<\/details>/);
-  assert.match(html, /报告资料错误/);
-  assert.match(html, /issues\/new\?template=institution-correction.yml/);
+  assert.doesNotMatch(html, /已在营|风险评级|图片记录|images_json|资料待刷新|采集器标记|2026-11-22T19:57:39|risk_level/);
+  assert.match(html, /填写资料纠错表单/);
+  assert.match(html, /\/corrections\/\?institution=/);
+  assert.doesNotMatch(html, /issues\/new|GitHub/);
 });
 
 test('机构详情以正文和联系核对侧栏组织，章节导航位于概况后', () => {
@@ -109,7 +108,7 @@ test('已导入 CSV 的首中末与 stale 详情都能经同一 DTO 展示', () 
     assert.equal(dto.source.rawFields.length, 51);
     const html = renderToStaticMarkup(React.createElement(McaCatalogDetailView, { record, detail, manifest }));
     assert.ok(html.includes(detail.fields.name));
-    assert.ok(html.includes('来源原值'));
-    if (record.collectorStatus === 'stale') assert.match(html, /资料待刷新/);
+    assert.ok(html.includes('资料来源'));
+    assert.doesNotMatch(html, /来源原值|资料待刷新|采集状态原值/);
   }
 });

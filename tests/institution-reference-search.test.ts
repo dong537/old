@@ -186,25 +186,23 @@ test('reference directory and detail state the source limits and missing fields'
   assert.match(list, /0 张/);
   assert.match(list, /资料时点未知/);
   assert.match(list, /原表地址字段（未核实）：甲路1号/);
-  assert.match(list, /原始地址和经纬度未经核实，不能用于导航/);
-  assert.match(list, /查看来源定位，再核对官方资料/);
-  assert.ok(list.indexOf('aria-label="选择线索省份和可选城市"') < list.indexOf('查看来源定位，再核对官方资料'));
-  assert.match(list, /原始 XLSX 未公开，所列工作表行号用于资料复核/);
-  assert.match(list, /全部 11 个原列名和非联系字段原值/);
-  assert.match(list, /含联系方式的自由文本整格显示“\[已遮蔽\]”/);
-  assert.match(list, /私有原件保留不变/);
+  assert.match(list, /地址和位置数据未经核实，不能用于导航/);
+  assert.match(list, /查看线索与来源/);
+  assert.ok(list.indexOf('aria-label="选择线索省份和可选城市"') < list.indexOf('查看线索与来源'));
+  assert.doesNotMatch(list, /工作表行号|原始 XLSX/);
+  assert.doesNotMatch(list, /全部 11 个原列名|非联系字段原值|工作表行号/);
   assert.doesNotMatch(list, /详情保留原表全部字段|全部 11 个原表字段及原值/);
   assert.doesNotMatch(list, /先核对原表/);
   const missingAddressList = renderToStaticMarkup(React.createElement(InstitutionReferenceDirectoryContent, { manifest, index, query: { province: 'hebei', city: 'shijiazhuang', q: '乙' } }));
   assert.match(missingAddressList, /原表地址字段（未核实）：暂无可公开地址/);
-  assert.match(missingAddressList, /原表空白、含联系方式或以机构名称占位/);
+  assert.match(missingAddressList, /资料空白、含联系方式或以机构名称占位/);
   const detail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], officialCandidates: [], provinceName: '河北省', cityName: '石家庄市', from: referenceListHref({ province: 'hebei', city: 'shijiazhuang', q: '乙' }) }));
   assert.match(detail, /aria-label="本页目录"/);
-  for (const section of ['overview', 'fields', 'services', 'care', 'reviews', 'original', 'official', 'registry', 'sources', 'checklist']) {
+  for (const section of ['overview', 'fields', 'services', 'care', 'reviews', 'official', 'registry', 'sources', 'checklist']) {
     assert.ok(detail.includes('id="' + section + '"'), section + ' must have a matching section');
     assert.ok(detail.includes('href="#' + section + '"'), section + ' must be reachable from the archive TOC');
   }
-  const readingOrder = ['overview', 'fields', 'services', 'care', 'reviews', 'official', 'registry', 'sources', 'original', 'checklist'];
+  const readingOrder = ['overview', 'fields', 'services', 'care', 'reviews', 'official', 'registry', 'sources', 'checklist'];
   for (let at = 1; at < readingOrder.length; at++) {
     assert.ok(detail.indexOf('<section id="' + readingOrder[at - 1] + '"') < detail.indexOf('<section id="' + readingOrder[at] + '"'),
       readingOrder[at] + ' should follow ' + readingOrder[at - 1]);
@@ -212,16 +210,17 @@ test('reference directory and detail state the source limits and missing fields'
   assert.ok(detail.indexOf('<section id="overview"') < detail.indexOf('<section aria-label="床位与费用摘要"'));
   assert.ok(detail.indexOf('<section aria-label="床位与费用摘要"') < detail.indexOf('<section id="fields"'));
   assert.ok(detail.indexOf('<section id="reviews"') < detail.indexOf('核对这条机构线索'));
-  assert.match(detail, /来源表记录 · 资料时点未知/);
+  assert.match(detail, /机构线索 · 资料时点未知/);
   assert.doesNotMatch(detail, /机构已认证|提交资料|阅读本站文章/);
   assert.match(detail, /核对这条机构线索/);
   assert.doesNotMatch(detail, /在线预约暂未开放|预约探访/);
-  assert.match(detail, /工作表第 3 行/);
+  assert.doesNotMatch(detail, /工作表第 3 行|来源行号/);
+  assert.match(detail, /真实资料来源/);
   assert.match(detail, /原表地址字段（未核实）.*本来源未提供/);
   assert.match(detail, /月总费用.*本来源未提供/);
   assert.match(detail, /本来源未提供用户评价数据/);
-  assert.match(detail, /原表地址字段未经核实，不能用于导航/);
-  assert.match(detail, /摘要地址可能因原表空白、含联系方式或以机构名称占位而不展示/);
+  assert.match(detail, /未经核实的地址也不能用于导航/);
+  assert.match(detail, /含联系方式或明显异常的地址不会直接展示/);
   assert.match(detail, /统一社会信用代码.*原表代码未通过校验/);
   assert.match(detail, /保留筛选/);
   assert.doesNotMatch(detail, /52110101MJ0189463E|可立即预约|当前空床 58/);

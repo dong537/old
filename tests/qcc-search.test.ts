@@ -126,11 +126,11 @@ test('frozen dataset navigates from filtered list to chunked detail and back und
     }));
     assert.match(detailHtml, /统一社会信用代码/);
     assert.match(detailHtml, /代码校验状态/);
-    assert.match(detailHtml, /原始文件唯一工作表第 6644 行/);
+    assert.doesNotMatch(detailHtml, /原始文件唯一工作表第 6644 行|工作表行号/);
     assert.match(detailHtml, /href="\/eldercare\/guangdong\/zhuti\/\?q=/);
     assert.match(detailHtml, /href="\/eldercare\/guangdong\/jigou\/gd-src-000765\/"/);
     assert.match(detailHtml, /aria-label="本页目录"/);
-    for (const id of ['overview', 'fields', 'industry', 'original', 'identifiers', 'official', 'sources', 'checklist']) {
+    for (const id of ['overview', 'fields', 'industry', 'identifiers', 'official', 'sources', 'checklist']) {
       assert.ok(detailHtml.includes('id="' + id + '"'), id);
     }
     assert.match(detailHtml, /核对这条登记主体候选/);
@@ -161,7 +161,7 @@ test('redacted address is not described as absent from the source export', () =>
   assert.doesNotMatch(failedLink, /当前没有可展示的官方来源候选关联/);
 });
 
-test('both detail pages render every QCC column without public contact values', () => {
+test('both detail pages keep source fields in data while hiding raw QCC columns from ordinary users', () => {
   Object.assign(globalThis, { React });
   const headers = ['企业名称', '登记状态', '法定代表人', '注册资本', '成立日期', '统一社会信用代码',
     '注册地址', '注册地址邮编', '所属省份', '所属城市', '所属区县', '有效手机号', '更多电话', '邮箱',
@@ -186,13 +186,9 @@ test('both detail pages render every QCC column without public contact values', 
   ];
   for (const page of pages) {
     const html = renderToStaticMarkup(page);
-    const section = html.match(/<section[^>]*>(?:(?!<section).)*企查查导出字段.*?<\/section>/s)?.[0];
-    assert.ok(section, 'original fields section must be present');
-    assert.equal((section.match(/<dt\b/g) ?? []).length, 37);
-    for (const label of headers) assert.ok(section.includes('>' + label + '</dt>'), label);
-    for (const value of ['[已遮蔽]', 'https://example.com/path', '>0</dd>', '>-</dd>']) assert.ok(section.includes(value), value);
-    assert.doesNotMatch(section, /13800138000|020-12345678|care@example\.com/);
-    assert.doesNotMatch(section, /<a\b|href=|tel:|mailto:/);
+    assert.doesNotMatch(html, /企查查导出字段|原始字段|工作表行号|\[已遮蔽\]|https:\/\/example\.com\/path/);
+    assert.match(html, /资料来源/);
+    assert.match(html, /查看本站来源与核验方法/);
   }
 });
 

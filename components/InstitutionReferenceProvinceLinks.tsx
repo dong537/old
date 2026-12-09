@@ -5,7 +5,7 @@ export function InstitutionReferenceProvinceLinks({ provinces }: { provinces: Re
   return <section className="section" aria-labelledby="reference-province-links-title">
     <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
       <h2 id="reference-province-links-title" className="m-0 text-lg font-semibold">按省级地区浏览来源线索</h2>
-      <span className="text-[13px] text-sub">31 个已收录分组 · 企查查来源行</span>
+      <span className="text-[13px] text-sub">31 个已收录分组 · 企查查机构线索</span>
     </div>
     <ul className="m-0 mt-3 grid list-none grid-cols-2 gap-x-5 gap-y-2 p-0 text-[14px] sm:grid-cols-3 lg:grid-cols-4">
       {provinces.map(province => <li key={province.slug} className="min-w-0">

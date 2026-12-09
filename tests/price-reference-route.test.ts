@@ -21,14 +21,14 @@ test('价格路由用真实样本输出可读正文、方法与机构详情出�
   assert.doesNotMatch(html, /失能档位|按老人情况分档|月费中位数|虚构|seed\.ts/);
 });
 
-test('价格明细保留零值说明、采集日期、官网和返回条件；无结果可清除', () => {
+test('价格明细保留零值说明、资料日期、官网和返回条件；无结果可清除', () => {
   const data = buildPriceReference(mcaCatalogLoader.getIndex().records);
   const zero = data.records.find(record => record.min === 0 && record.max === 0);
   assert.ok(zero);
   const params = new URLSearchParams({ province: zero.province, city: zero.city, q: zero.name });
   const html = renderToStaticMarkup(React.createElement(PriceReferenceContent, { data, query: params.toString() }));
   assert.match(html, /来源原值，不代表免费/);
-  assert.ok(html.includes(zero.updatedAt));
+  assert.ok(html.includes(zero.updatedAt.slice(0, 10)));
   assert.match(html, /yanglao\.mca\.gov\.cn/);
   assert.match(html, /from=%2Fquanguo%2Fjiage%2F/);
   const empty = renderToStaticMarkup(React.createElement(PriceReferenceContent, { data, query: new URLSearchParams({ q: '这是一个绝对不存在的养老机构名称' }).toString() }));

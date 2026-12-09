@@ -40,22 +40,20 @@ export default async function ServiceRecordPage({ params }: Props) {
         <span className="chip bg-brand-tint text-brand-ink">记录资料，不是当前状态证明</span>
       </div>
       <div className="notice">{source.limitations}</div>
-      <dl className="grid grid-cols-2 gap-4 rounded-lg bg-page p-4 sm:grid-cols-4">
+      <dl className="grid grid-cols-1 gap-4 rounded-lg bg-page p-4 sm:grid-cols-3">
         <div><dt className="text-xs text-sub">发布单位</dt><dd className="m-0 font-semibold">{source.publisher}</dd></div>
         <div><dt className="text-xs text-sub">资料发布日期</dt><dd className="m-0 font-semibold"><time dateTime={source.publishedAt}>{source.publishedAt}</time></dd></div>
         <div><dt className="text-xs text-sub">资料期间</dt><dd className="m-0 font-semibold">{source.period}</dd></div>
-        <div><dt className="text-xs text-sub">原始行号</dt><dd className="m-0 font-semibold">第 {record.sourceRow} 条</dd></div>
       </dl>
-      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-hair pt-3">
-        <span className="break-all text-xs text-sub">记录编号 {record.id}</span>
+      <div className="flex flex-wrap items-center justify-end gap-3 border-t border-hair pt-3">
         <Suspense fallback={<a href={sitePath("/guangzhou/shangmen/")} className="underlink text-sm">← 返回服务记录</a>}><ReturnToServices /></Suspense>
       </div>
     </section>
     <section className="section" aria-label="来源记录字段">
       <SectionTitle title="公开记录字段" extra="保留来源表原始口径；未提供字段不推断" />
       <div className="table-wrap" role="region" aria-label="公开记录字段表，可横向滚动" tabIndex={0}><table className="min-w-[560px]">
-        <thead><tr><th scope="col" className="w-[150px]">项目</th><th scope="col">内容</th><th scope="col" className="w-[210px]">来源行</th></tr></thead>
-        <tbody>{fields.map(({ label, value: fieldValue, provenance }) => <tr key={label}><th scope="row" className="border-t border-hair bg-white font-semibold text-ink">{label}</th><td>{value(fieldValue)}</td><td className="text-body"><a href={sitePath(source.url)} target="_blank" rel="noreferrer">{source.title} · 第 {record.sourceRow} 条</a>{provenance && <div className="mt-1 text-xs text-sub">{provenance}</div>}</td></tr>)}</tbody>
+        <thead><tr><th scope="col" className="w-[150px]">项目</th><th scope="col">内容</th><th scope="col" className="w-[210px]">资料来源</th></tr></thead>
+        <tbody>{fields.map(({ label, value: fieldValue, provenance }) => <tr key={label}><th scope="row" className="border-t border-hair bg-white font-semibold text-ink">{label}</th><td>{value(fieldValue)}</td><td className="text-body"><a href={sitePath(source.url)} target="_blank" rel="noreferrer">{source.title}</a>{provenance && <div className="mt-1 text-xs text-sub">{provenance}</div>}</td></tr>)}</tbody>
       </table></div>
     </section>
     <section className="section">

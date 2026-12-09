@@ -25,7 +25,7 @@ export interface McaCatalogDisplayDto extends DisplayBase {
 }
 
 const labels: Record<PublicCsvKey, string> = {
-  org_id: '平台 ID', name: '机构名称', org_type: '机构类型原文', area: '地区原文',
+  org_id: '记录编号', name: '机构名称', org_type: '机构类型原文', area: '地区原文',
   area_code: '地区代码', address: '地址', contact: '联系人', phone: '联系电话',
   found_date: '平台列示日期（原值）', building_area: '建筑面积（㎡）',
   tags: '平台标签原文（资格未核）', services: '平台列示服务类别',

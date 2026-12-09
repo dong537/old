@@ -2,13 +2,13 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { citationText, getRegionalGuides, visitFacts } from '../components/eldercare-next-steps';
 
-test('citation keeps both links and capture timing with historical scope', () => {
-  const value = citationText({name:'示例养老院',capture:'2026-11-22（UTC）',official:'https://example.test/source',detailPath:'/eldercare/detail/'},'https://site.test');
+test('citation keeps only the public source, source date and stable page URL', () => {
+  const value = citationText({name:'示例养老院',sourceName:'全国养老服务信息平台',sourceDate:'2026-11-22',detailPath:'/eldercare/detail/'},'https://site.test');
   assert.match(value,/示例养老院/);
   assert.match(value,/2026-11-22/);
-  assert.match(value,/https:\/\/example.test\/source/);
   assert.match(value,/https:\/\/site.test\/eldercare\/detail\//);
   assert.match(value,/不代表当前/);
+  assert.doesNotMatch(value,/采集记录|平台 ID|SHA-256|官方原页/);
 });
 test('shows the approved Guangzhou guide only for an exact region match', () => {
   assert.equal(getRegionalGuides('广东省','广州市')[0]?.href,'/guangzhou/changhuxian/');

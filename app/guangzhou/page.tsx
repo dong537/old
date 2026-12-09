@@ -47,7 +47,7 @@ export default function GuangzhouPage() {
     <section className="card grid gap-5 p-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:p-6">
       <div className="flex flex-col gap-2">
         <h2 className="m-0 text-lg font-semibold">先看记录来自哪里</h2>
-        <p className="m-0 text-[14px] text-body">广州档案来自广州市民政局公开名单，保留名单发布日期和原始序号。名单未提供当前月费、空床或运营状态，这些需要向机构核实。</p>
+        <p className="m-0 text-[14px] text-body">广州档案来自广州市民政局公开名单，并标明名单发布日期。名单未提供当前月费、空床或运营状态，这些需要向机构核实。</p>
         <a href={catalog.source.url} target="_blank" rel="noopener noreferrer" className="text-[14px]">打开广州官方名单核对 ↗</a>
       </div>
       <div className="flex flex-col gap-2 border-t border-hair pt-4 lg:border-l lg:border-t-0 lg:pl-5 lg:pt-0">

@@ -25,8 +25,8 @@ test('national subject directory shows conditions before results and source evid
   assert.match(html, /<aside[^>]*aria-label="查找条件"/);
   assert.ok(html.indexOf('aria-label="查找条件"') < html.indexOf('aria-label="全国登记主体候选列表"'));
   assert.match(html, /<footer[^>]*aria-label="来源与核对"/);
-  assert.match(html, /北京.xlsx/);
-  assert.match(html, /原始文件第 2 行/);
-  assert.match(html, /导出时间/);
+  assert.match(html, /企查查登记资料/);
+  assert.match(html, /资料日期/);
+  assert.doesNotMatch(html, /北京.xlsx|原始文件第 2 行|导出时间|SHA-256/);
   assert.match(html, /朝阳区/);
 });

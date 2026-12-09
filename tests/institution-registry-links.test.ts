@@ -116,7 +116,8 @@ test('failed candidate sections preserve the core reference detail and offer ret
     registryError: '主体快照暂不可用', onRegistryRetry: () => {},
   }));
   assert.match(html, /原表床位数/);
-  assert.match(html, /工作表第 2 行/);
+  assert.doesNotMatch(html, /工作表第 2 行|来源行号/);
+  assert.match(html, /真实资料来源/);
   assert.match(html, /官方来源候选暂时不可用/);
   assert.match(html, /登记主体候选暂时不可用/);
   assert.equal((html.match(/重试候选关联/g) ?? []).length, 2);

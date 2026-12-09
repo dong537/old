@@ -18,6 +18,6 @@ export default function McaPublicDirectoryPage() {
     <Suspense fallback={<div className="notice" role="status">正在载入平台采集记录…</div>}>
       <McaPublicDirectoryView manifest={manifest} />
     </Suspense>
-    <p className="m-0 text-[13px] leading-6 text-sub">若列表加载失败，可直接<a href={sitePath('/data/mca-catalog/index.v1.json')} className="underlink">查看公开索引 JSON</a>，或到<a href="https://yanglao.mca.gov.cn/?#/index/institutionList" target="_blank" rel="noopener noreferrer" className="underlink">全国养老服务信息平台官网</a>查询。</p>
+    <p className="m-0 text-[13px] leading-6 text-sub">若列表加载失败，可到<a href="https://yanglao.mca.gov.cn/?#/index/institutionList" target="_blank" rel="noopener noreferrer" className="underlink">全国养老服务信息平台官网</a>查询，或查看本站<a href={sitePath('/rules/#sources')} className="underlink">来源与方法</a>。</p>
   </div>;
 }

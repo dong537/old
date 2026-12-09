@@ -4,11 +4,13 @@ import { useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import type { EnterpriseArticle, EnterpriseArticleManifest } from '@/lib/enterprise-article-types';
 import {
-  enterpriseArticleListHref, findEnterpriseArticleCity, loadEnterpriseArticle,
+  enterpriseArticleHref, enterpriseArticleListHref, findEnterpriseArticleCity, loadEnterpriseArticle,
   loadEnterpriseArticleIndex, loadEnterpriseArticleManifest, safeEnterpriseArticleReturnPath,
 } from '@/lib/enterprise-article-search';
 import { sitePath } from '@/lib/site-path';
 import { isQccStatusCaution } from '@/lib/qcc-search';
+import { InstitutionCitationPanel } from '@/components/InstitutionCitationPanel';
+import { correctionFormHref } from '@/lib/correction-channel';
 
 type ArticleState =
   | { status: 'loading' }
@@ -58,9 +60,10 @@ export function EnterpriseArticleContent({ manifest, article, provinceSlug, city
           </section>)}</div>
         <section id="enterprise-source" tabIndex={-1} aria-labelledby="enterprise-source-heading" className="mt-10 min-w-0 scroll-mt-24 border-t border-line pt-6">
           <h2 id="enterprise-source-heading" className="m-0 text-xl font-semibold">资料来源</h2>
-          <p className="mb-0 mt-3 break-words text-sm leading-6 text-body">企查查高级搜索导出快照 · {article.source.filename} · 原始文件第 {article.source.rowNumber} 行。导出日期：<time dateTime={article.evidenceAsOf}>{article.evidenceAsOf}</time>，不代表当前登记状态。</p>
-          <p className="mb-0 mt-3 break-all text-xs leading-6 text-sub">来源文件 SHA-256：<span className="font-mono">{article.source.sha256}</span><br />来源 ID：{article.source.sourceId}<br />来源快照：{article.sourceSnapshotId}<br />文章快照：{manifest.snapshotId}</p>
-          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold"><a href={sitePath(archiveHref)} className="inline-flex min-h-11 items-center text-brand underline-offset-4 hover:underline">核对完整登记档案 →</a><a href={sitePath('/data/qcc-national/manifest.v1.json')} className="inline-flex min-h-11 items-center text-brand underline-offset-4 hover:underline">查看来源快照清单 →</a></div>
+          <InstitutionCitationPanel citation={{ name: article.name, sourceName: '企查查高级搜索导出快照', sourceDate: article.evidenceAsOf, detailPath: sitePath(enterpriseArticleHref(provinceSlug, citySlug, article.id)) }} />
+          <p className="mb-0 mt-3 break-words text-sm leading-6 text-body">真实资料来源：企查查高级搜索导出快照。资料日期：<time dateTime={article.evidenceAsOf}>{article.evidenceAsOf}</time>。该日期不代表当前登记状态。</p>
+          <p className="mb-0 mt-3 text-sm text-sub">原始资料没有提供可公开访问的逐条链接；可通过下方登记档案核对本站展示的来源信息。</p>
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold"><a href={sitePath(archiveHref)} className="inline-flex min-h-11 items-center text-brand underline-offset-4 hover:underline">核对完整登记档案 →</a><a href={correctionFormHref({ institutionName: article.name, recordId: article.id, pageUrl: sitePath(enterpriseArticleHref(provinceSlug, citySlug, article.id)) })} className="inline-flex min-h-11 items-center text-brand underline-offset-4 hover:underline">填写资料纠错表单 →</a></div>
         </section>
         <a href={sitePath(backHref)} className="mt-6 inline-flex min-h-11 max-w-full items-center break-words border-t border-line pt-4 font-semibold text-brand underline-offset-4 hover:underline">← 返回企业资料文章列表</a>
       </article>

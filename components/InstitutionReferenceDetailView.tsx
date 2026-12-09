@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { SectionTitle } from '@/components/DirectoryUi';
+import { InstitutionCitationPanel } from '@/components/InstitutionCitationPanel';
 import { PublicInstitutionBottomNav, PublicInstitutionDetailSections, PublicInstitutionHero, PublicInstitutionSummary } from '@/components/PublicInstitutionDetailSections';
 import { mapReferenceInstitutionDetail } from '@/lib/institution-detail-dto';
 import { mcaPublicNameSearchHref } from '@/lib/mca-public-ui';
@@ -13,9 +14,9 @@ import {
   loadReferenceManifest, safeReferenceReturnPath,
 } from '@/lib/institution-reference-search';
 import type { ReferenceDetailRecord, ReferenceIndex, ReferenceManifest, ReferenceOfficialMatch } from '@/lib/institution-reference-types';
-import { REFERENCE_SOURCE_FIELD_NAMES } from '@/lib/institution-reference-types';
 import type { InstitutionRegistryTarget } from '@/lib/institution-registry-types';
 import { sitePath } from '@/lib/site-path';
+import { correctionFormHref } from '@/lib/correction-channel';
 
 type DetailState =
   | { status: 'loading' }
@@ -49,7 +50,7 @@ function registryCoverageNote(code: string | null): string | null {
   return null;
 }
 
-export function InstitutionReferenceDetailContent({ manifest, record, officialCandidates, officialError, onOfficialRetry, registryCandidates, registryError, onRegistryRetry, provinceName, cityName, from }: { manifest: ReferenceManifest; record: ReferenceDetailRecord; officialCandidates?: ReferenceOfficialMatch[]; officialError?: string; onOfficialRetry?: () => void; registryCandidates?: InstitutionRegistryTarget[]; registryError?: string; onRegistryRetry?: () => void; provinceName: string; cityName: string; from: string | null }) {
+export function InstitutionReferenceDetailContent({ manifest, record, officialCandidates, officialError, onOfficialRetry, registryCandidates, registryError, onRegistryRetry, provinceName, cityName, from, detailPath = sitePath('/quanguo/cankao/') }: { manifest: ReferenceManifest; record: ReferenceDetailRecord; officialCandidates?: ReferenceOfficialMatch[]; officialError?: string; onOfficialRetry?: () => void; registryCandidates?: InstitutionRegistryTarget[]; registryError?: string; onRegistryRetry?: () => void; provinceName: string; cityName: string; from: string | null; detailPath?: string }) {
   const listHref = safeReferenceReturnPath(from);
   const dto = mapReferenceInstitutionDetail(record);
   const toc = [
@@ -61,7 +62,6 @@ export function InstitutionReferenceDetailContent({ manifest, record, officialCa
     { id: 'official', label: '官方来源候选' },
     { id: 'registry', label: '主体候选' },
     { id: 'sources', label: '来源' },
-    { id: 'original', label: '原始字段' },
     { id: 'checklist', label: '核对建议' },
   ];
   const verification = <div className="rounded-lg border border-brand-line bg-brand-tint p-5 text-[14px]">
@@ -75,9 +75,9 @@ export function InstitutionReferenceDetailContent({ manifest, record, officialCa
     </div>
   </div>;
   return <div className="institution-detail-page">
-    <nav id="top" tabIndex={-1} aria-label="面包屑" className="flex flex-wrap items-center gap-x-2 bg-brand px-5 py-3 text-[13px] text-white sm:px-8 lg:px-20"><a href={sitePath('/quanguo/cankao/')} className="text-white underline-offset-4 hover:text-white hover:underline">全国养老机构来源线索</a><span aria-hidden="true">›</span><span>{provinceName} · {cityName}</span><span aria-hidden="true">›</span><span>工作表第 {record.sourceRow} 行</span></nav>
+    <nav id="top" tabIndex={-1} aria-label="面包屑" className="flex flex-wrap items-center gap-x-2 bg-brand px-5 py-3 text-[13px] text-white sm:px-8 lg:px-20"><a href={sitePath('/quanguo/cankao/')} className="text-white underline-offset-4 hover:text-white hover:underline">全国养老机构来源线索</a><span aria-hidden="true">›</span><span>{provinceName} · {cityName}</span><span aria-hidden="true">›</span><span>机构线索详情</span></nav>
     <div className="flex min-w-0 flex-col gap-5">
-    <PublicInstitutionHero dto={dto} sourceLabel="来源表记录 · 资料时点未知" sourceTitle={manifest.source.title + ' · 工作表第 ' + record.sourceRow + ' 行'} sourceDate={null} returnHref={listHref} returnLabel={'返回线索目录' + (listHref !== '/quanguo/cankao/' ? '（保留筛选）' : '')}>
+    <PublicInstitutionHero dto={dto} sourceLabel="机构线索 · 资料时点未知" sourceTitle={manifest.source.title} sourceDate={null} returnHref={listHref} returnLabel={'返回线索目录' + (listHref !== '/quanguo/cankao/' ? '（保留筛选）' : '')}>
       <p className="mb-0 mt-3 max-w-[850px] text-[13px] leading-6 text-body">这是来源表中的一条线索，不是官方备案或营业状态证明；此场所与登记主体的关系也未核实。</p>
     </PublicInstitutionHero>
     <PublicInstitutionSummary dto={dto} />
@@ -94,20 +94,8 @@ export function InstitutionReferenceDetailContent({ manifest, record, officialCa
       <p className="mb-3 mt-2 text-[13px] text-sub">候选池范围：全国工商登记主体（91／92 开头）与广东省专项记录。民政登记的社会组织、机关事业单位代码不在池内，因此即使代码校验通过也不会命中。</p>
       {record.codeStatus !== 'valid' ? <p className="m-0 text-[14px] text-sub">该线索没有可用于精确匹配的有效公开信用代码。</p> : registryError ? <div className="notice text-[14px]" role="alert">登记主体候选暂时不可用：{registryError} <button type="button" className="underlink" onClick={onRegistryRetry}>重试候选关联</button></div> : registryCandidates === undefined ? <p className="m-0 text-[14px] text-sub" role="status">正在读取登记主体候选…</p> : registryCandidates.length > 0 ? <ul className="m-0 list-none space-y-3 p-0" aria-label="信用代码相同的登记主体候选">{registryCandidates.map(target => <li key={target.kind + ':' + target.id} className="card p-4"><span className="tag">信用代码相同 · 关系未核实</span><p className="mb-1 mt-2 break-words text-[14px] font-semibold">{target.name}</p><p className="mb-2 mt-0 text-[13px] text-sub">{target.province} · {target.city} · {target.name === record.name ? '名称相同，关系仍未核实' : '名称不同，仅说明代码相同'}</p><a href={institutionRegistryCandidateHref(target)} className="text-[13px]">查看登记主体记录 →</a></li>)}</ul> : <p className="m-0 text-[14px] text-sub">{registryCoverageNote(record.creditCode) ?? '本次公开快照未找到符合上述条件的同省唯一登记主体候选；不证明该机构没有登记主体。'}</p>}
     </section>
-    <section id="sources" tabIndex={-1} className="section"><SectionTitle title="来源与核对" /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2"><div><dt className="text-sub">来源文件</dt><dd className="m-0">{manifest.source.title}</dd></div><div><dt className="text-sub">资料截至</dt><dd className="m-0">资料时点未知</dd></div><div><dt className="text-sub">来源定位</dt><dd className="m-0">工作表第 {record.sourceRow} 行 · 快照记录 {record.id}</dd></div><div><dt className="text-sub">本站接收日期</dt><dd className="m-0"><time dateTime={manifest.receivedAt}>{manifest.receivedAt}</time></dd></div></dl><p className="mb-0 mt-4 break-all text-[13px] text-sub">来源文件 SHA-256：<span className="font-mono">{manifest.source.sha256}</span></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/quanguo/laiyuan/')}>查看已取得的官方逐名来源记录 →</a></p></section>
-    <section id="original" tabIndex={-1} className="section">
-      <SectionTitle title="原始来源字段（完整 11 列）" extra="保留原表列，联系方式已遮蔽" />
-      <p className="mt-0 text-[14px] text-body">以下保留原表 11 列，包含无效或占位代码；含联系方式的地址及其他自由文本已遮蔽。补充省市区县为原始来源值，未用于地区归属；坐标为原始来源值，未用于地区归属，也未核实定位准确性。资料时点未知，原表床位数不等于当前空床。</p>
-      <dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2">{REFERENCE_SOURCE_FIELD_NAMES.map(field => {
-        const value = record.sourceFields[field];
-        const supplemental = ['省份', '城市', '区县', '经度', '纬度'].includes(field);
-        return <div key={field} className={field === '地址' ? 'sm:col-span-2' : undefined}>
-          <dt className="text-sub">{field}（原始来源值{supplemental ? '，未用于地区归属' : ''}）</dt>
-          <dd className="m-0 whitespace-pre-wrap break-words">{value === null ? '原表空值（null）' : value === '' ? '原表空字符串（\"\"）' : String(value)}</dd>
-        </div>;
-      })}</dl>
-    </section>
-    <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul><p className="mb-0 mt-3 text-[14px] text-body">本页的设施、星级、补贴、标签、功能定位、评分、机构介绍、服务内容、收费标准、联系人及用户评价等字段，原始来源表并未提供，页面显示“本来源未提供”是如实标注，不是读取失败。这些字段为空不代表机构不提供相应服务；如需补全，请核对官方登记记录、机构公开资料或实地走访。</p><p className="mb-0 mt-3 text-[13px] text-sub">原表“省份、城市、区县、经纬度”存在互相冲突的行，本站仅按行政区划代码和“地区”列交叉核对后分组；补充地区和坐标原值在上方单独展示，未用于地区归属。来源行不能相加为独立机构数量。原表地址字段未经核实，不能用于导航。摘要地址可能因原表空白、含联系方式或以机构名称占位而不展示；原始来源字段保留 11 列，含联系方式的地址已遮蔽。</p></section>
+    <section id="sources" tabIndex={-1} className="section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: manifest.source.title, sourceDate: manifest.source.asOf ?? '原文未说明', detailPath }} /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2"><div><dt className="text-sub">真实资料来源</dt><dd className="m-0">{manifest.source.title}</dd></div><div><dt className="text-sub">资料日期</dt><dd className="m-0">{manifest.source.asOf ?? '原文未说明'}</dd></div></dl><p className="mb-0 mt-4 text-sm text-sub">原始资料没有提供可公开访问的逐条链接；本站不会据此补写或推断来源日期。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/rules/#sources')}>查看本站来源与核验方法 →</a></p></section>
+    <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul><p className="mb-0 mt-3 text-[14px] text-body">本页的设施、星级、补贴、标签、功能定位、评分、机构介绍、服务内容、收费标准、联系人及用户评价等字段，原始来源表并未提供，页面显示“本来源未提供”是如实标注，不是读取失败。这些字段为空不代表机构不提供相应服务；如需补全，请核对官方登记记录、机构公开资料或实地走访。</p><p className="mb-0 mt-3 text-[13px] text-sub">资料中的地区信息存在不一致时，本站会结合行政区划信息分组，但不会据此推断机构当前状态。线索数量不能当作独立机构数量，未经核实的地址也不能用于导航；含联系方式或明显异常的地址不会直接展示。</p></section>
       <PublicInstitutionBottomNav name={record.name} items={toc} />
     </div>
   </div>;
@@ -189,5 +177,6 @@ export function InstitutionReferenceDetailView() {
   if (state.status === 'error') return <div className="notice" role="alert"><p className="m-0">{state.message}</p><button type="button" className="btn-outline mt-3" onClick={() => setAttempt(value => value + 1)}>重试读取</button><a href={sitePath('/quanguo/cankao/')} className="underlink ml-4">返回线索目录</a></div>;
   const official = officialState.key === candidateKey ? officialState : { status: 'loading' as const };
   const registry = registryState.key === candidateKey ? registryState : { status: 'loading' as const };
-  return <InstitutionReferenceDetailContent manifest={state.manifest} record={state.record} provinceName={state.provinceName} cityName={state.cityName} from={params.get('from')} officialCandidates={official.status === 'ready' ? official.items : undefined} officialError={official.status === 'error' ? official.message : undefined} onOfficialRetry={() => setOfficialAttempt(value => value + 1)} registryCandidates={registry.status === 'ready' ? registry.items : undefined} registryError={registry.status === 'error' ? registry.message : undefined} onRegistryRetry={() => setRegistryAttempt(value => value + 1)} />;
+  const detailPath = sitePath('/quanguo/cankao/detail/?' + new URLSearchParams({ province, city, id }));
+  return <InstitutionReferenceDetailContent manifest={state.manifest} record={state.record} provinceName={state.provinceName} cityName={state.cityName} from={params.get('from')} detailPath={detailPath} officialCandidates={official.status === 'ready' ? official.items : undefined} officialError={official.status === 'error' ? official.message : undefined} onOfficialRetry={() => setOfficialAttempt(value => value + 1)} registryCandidates={registry.status === 'ready' ? registry.items : undefined} registryError={registry.status === 'error' ? registry.message : undefined} onRegistryRetry={() => setRegistryAttempt(value => value + 1)} />;
 }

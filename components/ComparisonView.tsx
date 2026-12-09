@@ -62,7 +62,6 @@ export function ComparisonView({ catalog }: { catalog: Catalog }) {
     { label: '收取押金', value: (item) => mark(item.deposit) },
     { label: '收取会员费', value: (item) => mark(item.membershipFee) },
     { label: '原表资料提示', value: (item) => item.qualityNotes.length ? item.qualityNotes.join('；') : '本表未标注' },
-    { label: '原始名单序号', value: (item) => '第 ' + item.sourceRow + ' 条' },
   ];
 
   return <>

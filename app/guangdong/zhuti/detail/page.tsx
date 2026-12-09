@@ -4,7 +4,7 @@ import { sitePath } from '@/lib/site-path';
 
 export const metadata = {
   title: '全国登记主体候选详情 · 企查查导出快照',
-  description: '查看广东来源批次的登记主体候选字段、来源行号与代码校验状态；养老服务关联未逐条核实。',
+  description: '查看广东登记主体候选的公开登记字段、资料来源与日期；养老服务关联未逐条核实。',
 };
 
 export default function QccSubjectDetailPage() {

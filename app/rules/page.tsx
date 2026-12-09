@@ -45,7 +45,7 @@ export default function RulesPage() {
 
     <Sec id="scope" title="收录范围：全国线索、官方来源、登记主体与广州专项">
       <ul className="m-0 flex flex-col gap-1.5 pl-5 text-body">
-        <li>民政部平台主目录快照收录 {platform.recordCount.toLocaleString('zh-CN')} 个不重复平台 ID，其中 {platform.detailCount.toLocaleString('zh-CN')} 条有详情、{platform.indexOnlyCount.toLocaleString('zh-CN')} 条仅有索引；CSV 导入 {platform.csvRowCount.toLocaleString('zh-CN')} 行，与已有观察记录按平台 ID 合并，不能与其他来源行、登记主体候选相加。此快照非全国全量，不代表当前在营。</li>
+        <li>民政部平台主目录快照收录 {platform.recordCount.toLocaleString('zh-CN')} 条去重平台记录，其中 {platform.detailCount.toLocaleString('zh-CN')} 条有详情、{platform.indexOnlyCount.toLocaleString('zh-CN')} 条仅有索引；来源表导入 {platform.csvRowCount.toLocaleString('zh-CN')} 行，与已有观察记录按记录编号合并，不能与其他来源行、登记主体候选相加。此快照非全国全量，不代表当前在营。</li>
         <li>全国机构线索来自用户提供的《养老机构信息.xlsx》，共有 {institutionReferenceManifest.rowCount.toLocaleString('zh-CN')} 条企查查来源机构线索，按原表行政区划代码与“地区”列分为 {institutionReferenceManifest.provinces.length} 个省级地区、{institutionReferenceManifest.provinces.reduce((count, province) => count + province.cities.length, 0)} 个地市展示组。它与登记主体候选和官方来源可能重叠，来源行不等于独立机构，资料截至日未知，也不能证明当前在营或空床。</li>
         <li>广东以外另收录 {officialManifest.rowCount.toLocaleString('zh-CN')} 条跨省官方来源记录，来自 {officialManifest.sources.length} 组经核验的官方来源、覆盖 {officialManifest.provinces.length} 个省级地区。各来源范围不同，可能包含敬老院、社区照料设施或医院；来源行不能当作全国或所在省市的当前全量机构数。</li>
         <li>全国官方来源目录中的广东记录按 21 市各一份已取到的官方逐名来源展示名称线索。它们来自不同资料期，包含部分区县子集；列表数字是来源记录数，不是独立机构数或当前在营数。</li>
@@ -60,8 +60,8 @@ export default function RulesPage() {
     </Sec>
 
     <Sec id="sources" title="数据来源">
-      <p className="m-0 text-body">民政部平台主目录使用全国养老服务信息平台的部分列表观察和获授权的 CSV 详情导出；平台 ID 是记录键，不是经核实的独立养老场所。主目录快照编号 {platform.snapshotId}；CSV 导出日期是 {platform.csvExportDate}，不是平台官网逐家资料截至日或当前运营核验日。<Link href="/quanguo/pingtai/">查看平台主目录 →</Link></p>
-      <p className="m-0 text-body">广州档案使用以下单份官方名单，保留原始名单序号。广东来源记录按城市展示不同日期的官方逐名来源；其他省市来源保留冻结原件 SHA-256、来源行序及可核的工作表行号。各来源发布日期与原文明示资料期分别标示，不把清洗归档日写成官方资料日期。其他省市的登记主体候选来自 {nationalManifest.exportedAt} 导出的企查查宽口径搜索快照，逐条保留原文件和行号，与官方来源分开。</p>
+      <p className="m-0 text-body">民政部平台主目录使用全国养老服务信息平台的部分列表观察和获授权的来源表详情；记录编号用于定位平台快照，不是经核实的独立养老场所。主目录快照编号 {platform.snapshotId}；来源表导出日期是 {platform.csvExportDate}，不是平台官网逐家资料截至日或当前运营核验日。<Link href="/quanguo/pingtai/">查看平台主目录 →</Link></p>
+      <p className="m-0 text-body">广州档案使用以下单份官方名单，保留原始名单序号。广东来源记录按城市展示不同日期的官方逐名来源；其他省市来源保留文件校验值、来源行序及可核的工作表行号。各来源发布日期与原文明示资料期分别标示，不把清洗归档日写成官方资料日期。其他省市的登记主体候选来自 {nationalManifest.exportedAt} 导出的企查查宽口径搜索快照，逐条保留原文件和行号，与官方来源分开。</p>
       <p className="m-0 text-body">全国机构线索来自用户提供并确认可公开展示的企查查《养老机构信息.xlsx》。本地接收日是 {institutionReferenceManifest.receivedAt}，不是机构资料截至日；原表省市派生列存在冲突，检索仍以相互一致的行政区划代码与“地区”列分组。详情逐列保留全部 11 个原列名和非联系字段原值及空值，包括地址、原始代码、补充省市区和经纬度；含联系方式的自由文本整格显示“[已遮蔽]”。私有 XLSX 原件保留不变，不随网站发布。这些来源字段未经逐家核验，不用于导航或替代已校验的登记代码。来源线索与官方机构来源之间尚未核实同一实体关系。</p>
       <SourceNote source={catalog.source} detailed />
       <div className="table-wrap"><table className="lg:table-fixed">
@@ -161,14 +161,14 @@ export default function RulesPage() {
 
     <Sec id="reports" title="报错与申诉">
       <ul className="m-0 flex flex-col gap-1.5 pl-5 text-body">
-        <li>可通过公开 GitHub Issue 表单报告本站资料错误；需要 GitHub 账号，工单内容对所有人可见。请只提交机构平台 ID、页面地址、争议字段及可核实来源，不提交老人病历、身份证或私人联系方式。<Link href="/corrections/">查看纠错方式与处理流程 →</Link></li>
-        <li>工单真正创建后才进入待处理队列；打开表单不等于已提交、受理或核实。当前无公开纠错邮箱，也不承诺处理时限。</li>
+        <li>资料纠错将通过站内中文表单接收，不要求注册或登录。当前接口尚未开通，页面会明确显示暂不可提交；请勿填写老人病历、身份证或其他个人敏感信息。<Link href="/corrections/">查看纠错方式与处理流程 →</Link></li>
+        <li>只有页面明确提示“提交成功”后，反馈才会进入待处理队列；打开表单不等于已提交、受理或核实。当前无公开纠错邮箱，也不承诺处理时限。</li>
         <li>项目所有者需对照新的官方原文或机构授权材料核实，记录结论和快照版本；无法证实则标待核，不直接覆盖原值。</li>
       </ul>
     </Sec>
 
     <Sec id="privacy" title="个人信息">
-      <p className="m-0 text-body">当前目录无需注册即可查询；公开纠错使用 GitHub Issues，需要 GitHub 登录，工单公开可见。本站不提供收集老人病历、身份证、私人联系方式的表单；预约和机构认领未开放。</p>
+      <p className="m-0 text-body">当前目录无需注册即可查询；站内纠错表单同样不要求登录。在线接收接口尚未开通，页面不会显示虚假的提交成功；选填联系方式只用于私下核实，不对外公开。预约和机构认领未开放。</p>
       <p className="m-0 text-body">请不要在网址搜索词中填写身份证号、手机号或病历。联系机构时，先确认沟通渠道和接收方身份。</p>
     </Sec>
 
@@ -182,8 +182,8 @@ export default function RulesPage() {
           ['押金、会员费及养老服务费', '本目录不接收这些款项，实际收费与签约条件请向机构核对。'],
         ].map(([item, state]) => <tr key={item}><td className="font-semibold">{item}</td><td className="text-body">{state}</td></tr>)}</tbody>
       </table></div>
-      <p className="m-0 text-[13px] text-sub">公开 JSON 保留来源与快照标识。引用时请同时保留原始来源和发布日期，不把本地副本称为实时官方数据。</p>
-      <div className="flex flex-wrap gap-3"><a href={sitePath("/data/guangzhou-institutions.v1.json")} className="btn-outline btn-sm">查看广州名单 JSON</a><Link href="/quanguo/cankao/" className="btn-primary btn-sm">返回查找养老机构</Link></div>
+      <p className="m-0 text-[13px] text-sub">原始数据文件保留来源与快照标识。引用时请同时保留原始来源和发布日期，不把本地副本称为实时官方数据。</p>
+      <div className="flex flex-wrap gap-3"><a href={sitePath("/data/guangzhou-institutions.v1.json")} className="btn-outline btn-sm">原始数据下载</a><Link href="/quanguo/cankao/" className="btn-primary btn-sm">返回查找养老机构</Link></div>
     </Sec>
     </article></div>
   </main>;

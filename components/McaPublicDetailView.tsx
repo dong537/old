@@ -3,13 +3,13 @@ import { InstitutionCitationPanel } from './InstitutionCitationPanel';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
 import { DetailCompareActions } from './McaCompareControls';
 import type { McaPreviewResolved, McaPreviewSubServiceDto } from '@/lib/mca-preview-dto';
-import type { McaObservedTimeRange, McaPublicDetailRecord, McaPublicIndexRecord, McaPublicManifest } from '@/lib/mca-public-types';
+import type { McaPublicDetailRecord, McaPublicIndexRecord, McaPublicManifest } from '@/lib/mca-public-types';
 import { mapMcaPublicDetailDisplay, type McaPublicDetailDisplayDto } from '@/lib/mca-public-detail-display';
 import { mapMcaCatalogDisplay, type McaCatalogDisplayDto } from '@/lib/mca-catalog-display';
 import type { McaCatalogCsvDetail, McaCatalogIndexRecord, McaCatalogManifest } from '@/lib/mca-catalog-types';
 import { institutionArticleHref, type InstitutionArticleSummary } from '@/lib/institution-articles';
 import { sitePath } from '@/lib/site-path';
-import { correctionIssueHref } from '@/lib/correction-channel';
+import { correctionFormHref } from '@/lib/correction-channel';
 import { McaDetailReturnLink } from './McaDetailReturnLink';
 import { McaArticleContextLink } from './McaArticleContextLink';
 
@@ -29,10 +29,6 @@ function FieldRow<T>({ label, field, format }: { label: string; field: McaPrevie
     <dt className="text-sm text-body">{label}</dt>
     <dd className={'m-0 min-w-0 whitespace-pre-wrap break-words text-sm font-medium leading-6 ' + (field.state === 'conflict' ? 'text-caution' : 'text-ink')}>{valueText(field, format)}</dd>
   </div>;
-}
-
-function ObservedTimeRange({ range }: { range: McaObservedTimeRange }) {
-  return <><time dateTime={range.earliest}>{range.earliest}</time>{range.earliest !== range.latest && <> 至 <time dateTime={range.latest}>{range.latest}</time></>}</>;
 }
 
 function FeeRow({ item }: { item: McaPublicDetailDisplayDto['monthlyFees'][number] }) {
@@ -113,6 +109,10 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
   const services = category?.state === 'observed' && category.value
     ? [...new Set(category.value.split(/[、，,；;]/).map(value => value.trim()).filter(Boolean))].slice(0, 3)
     : [];
+  const sourceDateValue = csvSource
+    ? csvSource.csvUpdatedAtLocal.slice(0, 10)
+    : observedSource?.detailObservedAtUtc.earliest.slice(0, 10) ?? '原文未说明';
+  const sourceDate = sourceDateValue === '原文未说明' ? sourceDateValue : sourceDateValue + '（资料快照日期）';
 
   const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), ...(articles.length ? [navItems[4]] : []), navItems[5], navItems[6]];
 
@@ -150,10 +150,10 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
             </div>
             <div data-overview-item="source" className="detail-summary-source">
               <h2 className="m-0 text-sm font-semibold">资料来源与日期</h2>
-              <p className="mb-0 mt-1 break-words text-sm leading-6 text-body">{csvSource ? <>采集器记录：<time dateTime={csvSource.csvUpdatedAtLocal}>{csvSource.csvUpdatedAtLocal.replace('T', ' ')}</time>（时区未提供）</> : observedSource && <>详情采集于 <time dateTime={observedSource.detailObservedAtUtc.earliest}>{observedSource.detailObservedAtUtc.earliest.slice(0, 10)}</time>{observedSource.detailObservedAtUtc.earliest.slice(0, 10) !== observedSource.detailObservedAtUtc.latest.slice(0, 10) && <> 至 <time dateTime={observedSource.detailObservedAtUtc.latest}>{observedSource.detailObservedAtUtc.latest.slice(0, 10)}</time></>}（UTC）</>}</p>
+              <p className="mb-0 mt-1 break-words text-sm leading-6 text-body">全国养老服务信息平台 · <time dateTime={sourceDateValue === '原文未说明' ? undefined : sourceDateValue}>{sourceDate}</time></p>
               <div className="flex flex-wrap gap-x-3">
                 <a href="#mca-public-source" className="underlink inline-flex min-h-11 items-center text-sm">查看资料来源</a>
-                <a href={source.sourcePage} target="_blank" rel="noopener noreferrer" className="underlink inline-flex min-h-11 items-center text-sm">打开官网原页核对 ↗</a>
+                <a href={source.sourcePage} target="_blank" rel="noopener noreferrer" className="underlink inline-flex min-h-11 items-center text-sm">打开原始来源 ↗</a>
               </div>
             </div>
           </section>
@@ -169,8 +169,6 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
     </div>
 
     {observedSource && observedSource.conflictLabels.length > 0 && <div role="alert" className="border-b border-caution-line bg-caution-bg"><div className="container-site py-3 text-sm text-caution">索引字段观察冲突：{observedSource.conflictLabels.join('、')}。请到官网核对，本页不替来源选定冲突值。</div></div>}
-    {csvSource?.collectorStatus === 'stale' && <div role="alert" className="border-b border-caution-line bg-caution-bg"><div className="container-site py-3 text-sm text-caution">资料待刷新：采集器将此条标记为 stale。这不是机构停业或注销状态，请打开官网原页核对。</div></div>}
-
     <nav aria-label="机构详情章节" className="detail-section-nav">
       <div className="detail-shell">
         {nav.map(item => <a key={item.id} href={'#' + item.id}>{item.label}</a>)}
@@ -245,40 +243,13 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
 
         <section id="mca-public-source" className="detail-section">
           <h2>数据来源</h2>
-          <InstitutionCitationPanel citation={{ name: dto.name, official: source.sourcePage,
+          <InstitutionCitationPanel citation={{ name: dto.name, sourceName: '全国养老服务信息平台', sourceDate,
             detailPath: sitePath(mcaPublicDetailHref(source.mcaId)),
-            capture: csvSource ? csvSource.csvUpdatedAtLocal.replace('T', ' ') + '（时区未注明）' :
-              observedSource ? [observedSource.detailObservedAtUtc.earliest, observedSource.detailObservedAtUtc.latest]
-                .filter((date, index, values) => values.indexOf(date) === index).join(' 至 ') + '（UTC）' : '未列示' }} />
-          <p className="mb-0 mt-3 text-sm text-body">平台 ID：<span className="break-all font-mono">{source.mcaId}</span></p>
-          {observedSource && <><p className="mb-0 mt-2 break-words text-sm text-body">该机构详情采集时间：<ObservedTimeRange range={observedSource.detailObservedAtUtc} /> · 详情观察 {observedSource.detailObservationCount} 次</p>
-            {observedSource.listObservedAtUtc && <p className="mb-0 mt-2 break-words text-sm text-body">该机构列表采集时间：<ObservedTimeRange range={observedSource.listObservedAtUtc} /> · 列表观察 {observedSource.listObservationCount} 次</p>}
-            <p className="mb-0 mt-2 text-sm text-sub">本批次最晚采集时间：<time dateTime={observedSource.snapshotCapturedAtUtc}>{observedSource.snapshotCapturedAtUtc}</time></p></>}
-          {csvSource && <><p className="mb-0 mt-2 break-words text-sm text-body">采集器记录时间（本地时间，时区未提供）：{csvSource.csvUpdatedAtLocal}</p>
-            <p className="mb-0 mt-2 text-sm text-sub">CSV 文件日期：{csvSource.csvExportDate} · 采集状态原值：{csvSource.collectorStatus}（不是机构在营状态）</p></>}
-          <p className="mb-0 mt-2 text-sm text-body">来源页面：<a href={source.sourcePage} target="_blank" rel="noopener noreferrer">全国养老服务信息平台 ↗</a></p>
-          <p className="mb-0 mt-2 text-sm leading-6 text-body">发现资料有误？<a href={correctionIssueHref(source.mcaId)} target="_blank" rel="noopener noreferrer" className="underlink">报告资料错误 ↗</a>（工单标题提示平台 ID，表单内仍需填写记录定位；需 GitHub 登录，工单公开）。<a href={sitePath('/corrections/')} className="underlink">查看纠错流程 →</a></p>
-          <p className="mb-0 mt-4 text-sm text-caution">快照不代表实时在营、实时空床或最新报价；请联系机构并核对官网原页。</p>
-          {observedSource ? <details className="rounded-md border border-line bg-page p-4 open:bg-white">
-            <summary className="min-h-10 cursor-pointer font-medium text-brand-dark">来源原值</summary>
-            <div className="mt-4 border-t border-hair pt-3">
-              <p className="mb-0 text-xs leading-5 text-sub">以下保留未释义的原码、原始坐标与完整索引字段，仅供核对；不能据此推断等级、补贴或定位。</p>
-              <dl className="mb-0 mt-3"><FieldRow label="星级原码" field={observedSource.starCode} format={String} /><FieldRow label="补贴原码" field={observedSource.subsidyCode} format={String} /><FieldRow label="平台原始坐标（未定位核验）" field={observedSource.pointRaw} format={String} /></dl>
-              {observedSource.listObservationCount > 0 && <><h3 className="mb-0 mt-5 text-base font-semibold">平台列表补充字段</h3><dl className="mb-0 mt-2">{observedSource.listExtras.map(item => <FieldRow key={item.label} label={item.label} field={item.field} format={value => typeof value === 'number' ? numberText(value) : value} />)}</dl></>}
-              <h3 className="mb-0 mt-5 text-base font-semibold">全部已映射索引字段</h3>
-              <dl className="mb-0 mt-2 grid gap-x-8 sm:grid-cols-2">{observedSource.facts.map(fact => <div key={fact.key} className="min-w-0 border-b border-hair py-3 text-sm"><dt className="font-medium">{fact.label}</dt><dd className={'m-0 mt-1 break-words ' + (fact.state === 'conflict' ? 'text-caution' : '')}>{fact.text}</dd>{fact.warning && <dd className="m-0 mt-1 text-xs text-caution">{fact.warning}</dd>}{fact.source && <dd className="m-0 mt-1 text-xs text-sub">{fact.source.channelLabel} · {fact.source.fetchedAtUtc ?? '采集时间未提供'}</dd>}</div>)}</dl>
-            </div>
-          </details> : csvSource && <details className="rounded-md border border-line bg-page p-4 open:bg-white">
-            <summary className="min-h-10 cursor-pointer font-medium text-brand-dark">来源原值</summary>
-            <div className="mt-4 border-t border-hair pt-3">
-              <p className="mb-0 text-xs leading-5 text-sub">以下保留本次 CSV 中可公开的 51 个字段及原始口径。风险原码不代表本站评级，采集状态不代表机构在营。</p>
-              <dl className="mb-0 mt-3 grid gap-x-8 sm:grid-cols-2">{csvSource.rawFields.map(field => <div key={field.key} className="min-w-0 border-b border-hair py-3 text-sm">
-                <dt className="font-medium">{field.label} <code className="break-all text-xs font-normal text-sub">{field.key}</code></dt>
-                <dd className="m-0 mt-1 whitespace-pre-wrap break-words text-body">{field.text}</dd>
-              </div>)}</dl>
-              <p className="mb-0 mt-3 break-all text-xs text-sub">CSV 原件 SHA-256：{csvSource.sourceCsvSha256}</p>
-            </div>
-          </details>}
+          }} />
+          <p className="mb-0 mt-3 text-sm text-body">原始来源：<a href={source.sourcePage} target="_blank" rel="noopener noreferrer">全国养老服务信息平台机构资料 ↗</a></p>
+          <p className="mb-0 mt-2 text-sm leading-6 text-body">发现资料有误？<a href={correctionFormHref({ institutionName: dto.name, recordId: source.mcaId, pageUrl: sitePath(mcaPublicDetailHref(source.mcaId)) })} className="underlink">填写资料纠错表单 →</a>。机构名称和本页地址会自动带入，无需注册或登录。</p>
+          <p className="mb-0 mt-4 text-sm text-caution">资料日期用于判断时效性；快照不代表实时在营、实时空床或最新报价，请联系机构并核对原始来源。</p>
+          <p className="mb-0 mt-3 text-sm"><a href={sitePath('/rules/#sources')} className="underlink">查看本站来源与核验方法 →</a></p>
         </section>
       </section>
       <aside aria-label="机构联系与核对" className="detail-contact-aside">

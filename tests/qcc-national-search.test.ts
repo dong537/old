@@ -137,18 +137,19 @@ test('directory and detail show provenance, candidate limits and base-path links
     assert.match(hero, /登记状态.*注销（2020-01-01）/);
     assert.match(hero, /统一社会信用代码.*导出未提供/);
     assert.match(hero, /主体类型.*个体工商户/);
-    assert.match(hero, /北京\.xlsx.*2026-11-05/);
+    assert.match(hero, /企查查登记资料.*2026-11-05/);
     assert.match(hero, /返回候选目录.*保留筛选/);
-    assert.match(content, /北京\.xlsx/);
-    assert.match(content, /原始文件第 7 行/);
-    assert.ok(content.includes('a'.repeat(64)));
+    assert.match(content, /真实资料来源/);
+    assert.match(content, /资料日期.*2026-11-05/);
+    assert.doesNotMatch(content, /北京\.xlsx|原始文件第 7 行|SHA-256/);
+    assert.ok(!content.includes('a'.repeat(64)));
     assert.ok(content.includes('href="/eldercare/quanguo/zhuti/?province=beijing'));
     assert.match(content, /当前这条登记主体与官方来源尚未自动关联/);
     assert.match(content, /aria-label="本页目录"/);
-    for (const id of ['overview', 'fields', 'industry', 'original', 'identifiers', 'official', 'sources', 'checklist']) {
+    for (const id of ['overview', 'fields', 'industry', 'identifiers', 'official', 'sources', 'checklist']) {
       assert.ok(content.includes('id="' + id + '"'), id);
     }
-    const order = ['overview', 'fields', 'industry', 'identifiers', 'official', 'sources', 'original', 'checklist'];
+    const order = ['overview', 'fields', 'industry', 'identifiers', 'official', 'sources', 'checklist'];
     for (let at = 1; at < order.length; at++) {
       assert.ok(content.indexOf('id="' + order[at - 1] + '"') < content.indexOf('id="' + order[at] + '"'), order[at]);
     }

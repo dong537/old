@@ -11,5 +11,5 @@ export function SourcePortalShell({ title, lead, category, children }: { title: 
 }
 
 export function SourcePortalFallback({ label, technicalHref, backHref, detail = false }: { label: string; technicalHref?: string; backHref?: string; detail?: boolean }) {
-  return <div className="source-loading" role="status" aria-live="polite"><div aria-hidden="true" className="source-loading-bar"/>{detail ? <h1>{label}</h1> : <h2>{label}</h2>}<p>正在按需读取地区清单与当前页记录。页面不会一次加载全国全部数据。</p>{backHref && <Link href={backHref}>返回目录</Link>}{technicalHref && <details><summary>技术追溯</summary><a href={technicalHref}>查看公开数据清单 JSON</a></details>}</div>;
+  return <div className="source-loading" role="status" aria-live="polite"><div aria-hidden="true" className="source-loading-bar"/>{detail ? <h1>{label}</h1> : <h2>{label}</h2>}<p>正在按需读取地区清单与当前页记录。页面不会一次加载全国全部数据。</p>{backHref && <Link href={backHref}>返回目录</Link>}{technicalHref && <Link href="/rules/#sources">查看来源与方法</Link>}</div>;
 }

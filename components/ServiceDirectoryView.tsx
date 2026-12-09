@@ -76,7 +76,7 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
     {result.issues.length > 0 && <div className="notice" role="status"><ul className="m-0 list-disc space-y-1 pl-5">{result.issues.map(issue => <li key={issue}>{issue}</li>)}</ul><a href={sitePath("/guangzhou/shangmen/")} className="underlink">清空筛选并查看全部记录</a></div>}
     <div className="flex flex-wrap items-baseline justify-between gap-3">
       <span className="text-[15px]" role="status" aria-live="polite">共 <b>{result.total}</b> 条记录</span>
-      <span className="text-[13px] text-sub">按原始来源与行号排序 · 不合并同名记录</span>
+      <span className="text-[13px] text-sub">按资料原有顺序展示 · 不合并同名记录</span>
     </div>
     <p className="m-0 border-l-2 border-brand bg-brand-tint px-4 py-3 text-[13px] text-body" role="note">查询官方历史记录，不代表当前有效资格、全量名单或服务质量推荐。年度考核与新增定点公示口径不同；资料期和原文可在每条记录中核对。<a href={sitePath("/guangzhou/changhuxian/")} className="ml-2 underlink">长护险申请指南 →</a></p>
     {result.total === 0 ? <Empty><h2 className="m-0 text-lg font-semibold">没有符合条件的记录</h2><p className="my-2">试试缩短搜索词，或清空资料类型、所属区和考核等次。</p><a href={sitePath("/guangzhou/shangmen/")} className="btn-outline">查看全部记录</a></Empty> : <>
@@ -96,7 +96,7 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
     <details className="card p-4 text-[14px] text-body">
       <summary className="min-h-11 cursor-pointer font-semibold text-ink">资料来源与使用范围（{catalog.sources.length} 项）</summary>
       <ul className="m-0 mt-3 flex flex-col gap-2 pl-5">{catalog.sources.map(source => <li key={source.id}><a href={sitePath(source.url)} target="_blank" rel="noopener noreferrer">{source.title}</a> · {source.publisher} · 发布于 <time dateTime={source.publishedAt}>{source.publishedAt}</time> · {source.period}<p className="m-0 text-[13px] text-sub">{source.limitations}</p></li>)}</ul>
-      <a href={sitePath("/data/guangzhou-services.v1.json")} className="mt-3 inline-block">查看本地整理的公开JSON快照（含原始来源元数据）</a>
+      <a href={sitePath('/rules/#sources')} className="mt-3 inline-block">查看来源与方法 →</a>
     </details>
   </div>;
 }

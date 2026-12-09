@@ -23,7 +23,8 @@ test('首页地区线索与平台历史快照保持来源边界', () => {
   assert.match(html, /href="\/quanguo\/cankao\/sheng\//);
   assert.match(html, /非全国全量/);
   assert.match(html, /不代表当前在营、空床或实时收费/);
-  assert.match(html, /CSV 导出日期/);
+  assert.match(html, /资料快照日期/);
+  assert.doesNotMatch(html, /来源表导出日期|CSV 文件日期/);
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
 });
 

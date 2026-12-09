@@ -31,7 +31,7 @@ test('概况与紧随的费用区给出主要决策信息和官网出口', () =>
   const html = render();
   const beforeSections = html.split('id="mca-public-basic"')[0];
   for (const value of ['北京兆如养老服务有限公司', '北京市东城区广渠门内大街12号',
-    '55 个', '8,000', '15,000', '2026-11-18', '打开官网原页核对']) {
+    '55 个', '8,000', '15,000', '2026-11-18', '打开原始来源']) {
     assert.ok(beforeSections.includes(value), `概况或费用区缺少 ${value}`);
   }
   assert.match(beforeSections, /href="https:\/\/yanglao\.mca\.gov\.cn\//);
@@ -41,14 +41,12 @@ test('概况与紧随的费用区给出主要决策信息和官网出口', () =>
   assert.equal((mainContent.match(/8,000[–-]15,000/g) ?? []).length, 2, '完整区间应在首屏和收费明细各出现一次');
 });
 
-test('技术原码、坐标与完整索引只在可展开的来源原值中出现', () => {
+test('技术原码、坐标与完整索引不进入普通用户页面', () => {
   const html = render();
-  const disclosure = html.match(/<details\b[^>]*>[\s\S]*?<summary\b[^>]*>来源原值<\/summary>[\s\S]*?<\/details>/)?.[0] ?? '';
-  assert.ok(disclosure, '应有原生可展开的来源原值区域');
-  for (const label of ['星级原码', '补贴原码', '平台原始坐标', '全部已映射索引字段']) {
-    assert.ok(disclosure.includes(label), `来源原值缺少 ${label}`);
-    assert.ok(!html.replace(disclosure, '').includes(label), `${label} 不应占用家属阅读主流程`);
-  }
+  assert.doesNotMatch(html, /来源原值|星级原码|补贴原码|平台原始坐标|全部已映射索引字段/);
+  assert.match(html, /资料来源/);
+  assert.match(html, /复制资料引用/);
+  assert.match(html, /填写资料纠错表单/);
 });
 
 test('服务与收费项目按家属任务分别分组', () => {

@@ -34,7 +34,7 @@ export function InstitutionList({ items, returnTo, selectedIds, onToggleCompare,
             {item.qualityNotes.length > 0 && <p className="m-0 text-[13px] text-caution">资料提示：{item.qualityNotes.join('；')}</p>}
           </div>
           <div className="record-evidence">
-            <span>官方名单 · 发布于 <time dateTime={catalog.source.publishedAt}>{catalog.source.publishedAt}</time> · 原表第 {item.sourceRow} 条</span>
+            <span>广州市民政局公开名单 · 发布于 <time dateTime={catalog.source.publishedAt}>{catalog.source.publishedAt}</time></span>
             <span className="flex flex-wrap gap-x-4 gap-y-1"><a href={sitePath(profileHref)} {...profileEvents} className="font-semibold">查看档案与来源 →</a><a href={catalog.source.url} target="_blank" rel="noopener noreferrer">打开官方原文 ↗</a></span>
           </div>
         </article>

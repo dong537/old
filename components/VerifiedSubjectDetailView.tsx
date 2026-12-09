@@ -9,6 +9,8 @@ import {
   loadVerifiedSubjectManifest, safeVerifiedReturnPath,
 } from '@/lib/verified-subject-search';
 import { sitePath } from '@/lib/site-path';
+import { InstitutionCitationPanel } from '@/components/InstitutionCitationPanel';
+import { correctionFormHref } from '@/lib/correction-channel';
 
 const listPath = '/quanguo/gongshang/';
 
@@ -92,6 +94,6 @@ export function VerifiedSubjectDetailView() {
     <FactList title="工商档案" items={detail.profile} />
     <FactList title="机构侧记录" items={detail.facility} />
     <FactList title="映射依据" items={detail.matching} />
-    <div className="technical-trace"><p>主表第 {state.rowNumber} 行 · 快照 {state.exportedAt} · 记录编号 {detail.card.id}。工商字段来自登记信息导出，仅说明登记时状态。</p></div>
+    <section className="section" aria-labelledby="verified-source-title"><h2 id="verified-source-title" className="m-0 text-xl font-semibold">资料来源</h2><InstitutionCitationPanel citation={{ name: detail.card.name, sourceName: '登记信息导出资料', sourceDate: state.exportedAt, detailPath: sitePath('/quanguo/gongshang/detail/?' + new URLSearchParams({ province, city, id })) }} /><p className="m-0 text-sm text-body">资料日期：<time dateTime={state.exportedAt}>{state.exportedAt}</time>。原始资料没有提供可公开访问的逐条链接，登记资料仅说明资料时点的登记状态。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: detail.card.name, recordId: detail.card.id, pageUrl: sitePath('/quanguo/gongshang/detail/?' + new URLSearchParams({ province, city, id })) })} className="underlink">填写资料纠错表单 →</a></p></section>
   </div>;
 }

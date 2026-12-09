@@ -72,5 +72,9 @@ test('QCC source detail offers an explicitly unverified MCA name search', () => 
   }));
   assert.match(html, /href="(?:\/eldercare)?\/quanguo\/pingtai\/\?q=%E7%94%B2%E5%85%BB%E8%80%81%E9%99%A2"/);
   assert.match(html, /候选，未核同一机构/);
+  assert.match(html, /资料来源/);
+  assert.match(html, /资料日期/);
+  assert.match(html, /填写资料纠错表单/);
+  assert.doesNotMatch(html, /资料核对与高级信息|文件校验值|工作表第|快照记录/);
   assert.doesNotMatch(html, /已关联民政部平台机构/);
 });

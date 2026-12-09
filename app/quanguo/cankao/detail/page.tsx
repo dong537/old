@@ -4,7 +4,7 @@ import { sitePath } from '@/lib/site-path';
 
 export const metadata = {
   title: '全国养老机构来源线索详情',
-  description: '查看企查查来源表中的一条养老机构线索和原表行号；资料时点及当前运营状态未核实。',
+  description: '查看来源表中的一条养老机构线索、资料来源与时效说明；当前运营状态未核实。',
 };
 
 export default function InstitutionReferenceDetailPage() {

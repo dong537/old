@@ -62,13 +62,13 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
     <div className="directory-results">
     {!result && <p className="m-0 border-l-2 border-brand bg-brand-tint px-4 py-3 text-[14px] text-body" role="note">这是企查查来源线索，不是官方备案名单；资料时点未知，当前在营与床位情况需另行核实。</p>}
     {invalidLocation && <div className="notice" role="alert">地区参数无效，请重新选择省市。<a href={sitePath('/quanguo/cankao/')} className="underlink ml-2">清除条件</a></div>}
-    {!selectedProvince && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份</h2>{pendingKeyword && <p className="mt-2 text-body" role="status">先选择省份，再检索“{pendingKeyword}”。</p>}<p className="mt-2 text-body">选定省份后读取该省的来源行；可进一步限定城市或原表地区分组。地市根据原表行政区划和“地区”字段分组，原表未标明的地方单列。</p></div>}
+    {!selectedProvince && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份</h2>{pendingKeyword && <p className="mt-2 text-body" role="status">先选择省份，再检索“{pendingKeyword}”。</p>}<p className="mt-2 text-body">选定省份后查看该省的机构线索；可进一步限定城市或资料中的地区分组。资料未标明地区的记录会单独列出。</p></div>}
     {result && <>
-      <div className="results-heading"><h2 className="m-0 text-lg font-semibold">{selectedProvince?.name} · {selectedCity?.name ?? '全部地区'}</h2><span className="text-[13px] text-sub">此范围 {(selectedCity?.count ?? selectedProvince?.count ?? 0).toLocaleString('zh-CN')} 条来源行</span></div>
+      <div className="results-heading"><h2 className="m-0 text-lg font-semibold">{selectedProvince?.name} · {selectedCity?.name ?? '全部地区'}</h2><span className="text-[13px] text-sub">此范围 {(selectedCity?.count ?? selectedProvince?.count ?? 0).toLocaleString('zh-CN')} 条机构线索</span></div>
       {result.q && <p className="m-0 text-[13px] text-sub">当前关键词：{result.q} · <a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="underlink">清除关键词</a></p>}
       {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="underlink">查看当前地区全部线索</a></div>}
-      <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">匹配 <b>{result.total}</b> 条来源线索</p><span className="text-[13px] text-sub">按工作表行序展示 · 同名不合并</span></div>
-      <p className="source-rule m-0" role="note">{manifest.source.title} · 资料时点未知。来源行不是已核实机构数，原表床位不等于当前空床。列表地址可能因原表空白、含联系方式或以机构名称占位而不展示；原始地址和经纬度未经核实，不能用于导航。</p>
+      <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">匹配 <b>{result.total}</b> 条来源线索</p><span className="text-[13px] text-sub">按资料原有顺序展示 · 同名不合并</span></div>
+      <p className="source-rule m-0" role="note">{manifest.source.title} · 资料时点未知。线索数量不是已核实机构数，资料中的床位数不等于当前空床。列表地址可能因资料空白、含联系方式或以机构名称占位而不展示；地址和位置数据未经核实，不能用于导航。</p>
       {result.total === 0 ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到线索</h2><p className="mt-2 text-body">缩短关键词或换一个地区重试。</p><a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="btn-outline mt-3">查看当前地区全部线索</a></div> : <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="全国养老机构来源线索列表">{result.items.map(record => {
         const search = new URLSearchParams({ province: result.province, city: record.citySlug, id: record.id, from: returnTo });
         const href = sitePath('/quanguo/cankao/detail/?' + search);
@@ -84,14 +84,14 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
             ]} />
           </div>
           <footer aria-label="来源与核对" className="record-evidence">
-            <span className="min-w-0 break-words">{manifest.source.title} · 工作表第 {record.sourceRow} 行 · 资料时点未知</span>
+            <span className="min-w-0 break-words">{manifest.source.title} · 资料日期原文未说明</span>
             <a href={href} className="inline-flex min-h-11 items-center font-semibold">查看线索与来源 →</a>
           </footer>
         </article></li>;
       })}</ul>}
       {result.total > 0 && <DirectoryPager label="来源线索分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(referenceListHref({ ...result, page: next }))} />}
     </>}
-    <details className="card p-4 text-[14px] text-body"><summary className="cursor-pointer font-semibold text-ink">查看来源定位，再核对官方资料</summary><p className="mb-0 mt-3">文件覆盖 {manifest.provinces.length} 个省级分组、{manifest.rowCount.toLocaleString('zh-CN')} 条来源行。重复名称及同一登记代码对应多处场所均保留为原始行，不计作独立在营机构数。原始 XLSX 未公开，所列工作表行号用于资料复核；打开详情可查看全部 11 个原列名和非联系字段原值，含联系方式的自由文本整格显示“[已遮蔽]”，私有原件保留不变。检索和地区分组仍使用整理后的字段。</p><p className="mb-0 mt-2">本站于 <time dateTime={manifest.receivedAt}>{manifest.receivedAt}</time> 接收此文件；接收日不是资料截至日。<a href={sitePath('/data/qcc-institutions/manifest.v1.json')} className="underlink ml-2">查看公开快照清单</a></p><a href={sitePath('/quanguo/laiyuan/')} className="mt-3 inline-block font-semibold">查看官方来源记录 →</a></details>
+    <details className="card p-4 text-[14px] text-body"><summary className="cursor-pointer font-semibold text-ink">查看来源范围与核对说明</summary><p className="mb-0 mt-3">资料覆盖 {manifest.provinces.length} 个省级分组。重复名称及同一登记代码对应多处场所均保留，不计作独立在营机构数；联系方式不公开。检索和地区分组使用整理后的公开字段。</p><p className="mb-0 mt-2">本站于 <time dateTime={manifest.receivedAt}>{manifest.receivedAt}</time> 接收此文件；接收日不是资料截至日。<a href={sitePath('/rules/#sources')} className="underlink ml-2">查看来源与方法</a></p><a href={sitePath('/quanguo/laiyuan/')} className="mt-3 inline-block font-semibold">查看官方来源记录 →</a></details>
     </div>
     </div>
   </div>;

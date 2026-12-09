@@ -37,6 +37,6 @@ test('CSV 首、中、末和 stale 机构均有可读详情，不冒充在营或
     assert.match(html, /全国养老服务信息平台/);
     const forbidden = html.match(/images_json|图片文件名|机构图片记录|机构状态：在营/);
     assert.ok(!forbidden, record.mcaId + ': ' + (forbidden ? html.slice((forbidden.index ?? 0) - 80, (forbidden.index ?? 0) + 90) : ''));
-    if (record.collectorStatus === 'stale') assert.match(html, /资料待刷新|采集状态待刷新/);
+    assert.doesNotMatch(html, /资料待刷新|采集状态待刷新|采集状态原值/);
   }
 });

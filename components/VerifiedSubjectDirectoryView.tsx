@@ -155,8 +155,7 @@ export function VerifiedSubjectDirectoryView() {
           <p className="mb-0 mt-1 text-[14px] text-body">“含工商档案”表示代码与工商登记字段同时可用；“仅代码已核”表示两个来源给出了同一代码，但工商池未返回该主体的档案字段，页面不会补造法定代表人、注册资本等信息。</p>
         </div>
       </>}
-      <div className="technical-trace"><p>来源：养老机构主表 v3.32（{manifest.source.filename}，原始 {manifest.source.rowCount.toLocaleString('zh-CN')} 行，快照 {manifest.exportedAt}）。仅投影登记渠道为工商且双源同码的记录；联系方式不投影。</p>
-        <details><summary>技术追溯</summary><a href={sitePath('/data/verified-subjects/manifest.v1.json')}>查看可信工商主体清单 JSON</a></details>
+      <div className="technical-trace"><p>来源：养老机构主表历史资料，资料日期 {manifest.exportedAt}。仅展示登记渠道为工商且双源同码的记录；联系方式不展示。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p>
       </div>
     </div>
   </div>;

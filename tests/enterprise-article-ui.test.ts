@@ -39,15 +39,17 @@ const index: EnterpriseArticleIndex = {
     sourceId: source.id, rowNumber: 3, chunk: 'chunk-001.v1.json' }],
 };
 
-test('enterprise article presents evidence dates, source row, section anchors and a full registry return', () => {
+test('enterprise article presents public source date, citation, section anchors and a full registry return', () => {
   const html = renderToStaticMarkup(React.createElement(EnterpriseArticleContent, { manifest, article, provinceSlug, citySlug, from: null }));
   assert.match(html, /<h1[^>]*>甲养老服务有限公司：登记资料说明/);
   assert.match(html, /本站资料整理/);
   assert.match(html, /不代表专家审核/);
   assert.match(html, /2026-11-16/);
-  assert.match(html, /北京.xlsx/);
-  assert.match(html, /原始文件第 3 行/);
-  assert.ok(html.includes(source.sha256));
+  assert.match(html, /企查查高级搜索导出快照/);
+  assert.match(html, /复制资料引用/);
+  assert.match(html, /填写资料纠错表单/);
+  assert.doesNotMatch(html, /北京\.xlsx|原始文件第|资料核对与高级信息|文件校验值/);
+  assert.ok(!html.includes(source.sha256));
   assert.match(html, /href="#enterprise-section-0"/);
   assert.match(html, /href="#enterprise-section-1"/);
   assert.match(html, /完整登记档案/);
@@ -70,7 +72,8 @@ test('enterprise article directory has a city form, real article links and clear
   assert.match(html, /aria-label="选择文章省份和城市"/);
   assert.match(html, /aria-label="企业资料文章列表"/);
   assert.ok(html.includes('/quanguo/zhuti/wenzhang/detail/?province=' + provinceSlug));
-  assert.match(html, /北京.xlsx/);
+  assert.match(html, /企查查登记资料/);
+  assert.doesNotMatch(html, /北京\.xlsx|原始文件第/);
   assert.match(html, /甲养老服务有限公司：登记资料说明/);
   const empty = renderToStaticMarkup(React.createElement(EnterpriseArticleDirectoryContent, {
     manifest, index, query: { province: provinceSlug, city: citySlug, q: '不存在的名字' },

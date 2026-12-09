@@ -74,7 +74,7 @@ test('公开目录区分已采详情和仅列表观察，后者不产生本地�
   const html = renderToStaticMarkup(React.createElement(McaPublicDirectoryContent, {
     records: [record, listOnly], manifest, params: new URLSearchParams(),
   }));
-  assert.match(html, /已采集 1 条双端点详情/);
+  assert.match(html, /已采集 1 条详情/);
   assert.match(html, /仅列表观察/);
   assert.match(html, /\/quanguo\/pingtai\/AD3777D91F431D21E053E897A6C077E1\//);
   assert.doesNotMatch(html, /\/quanguo\/pingtai\/BA7E6A754BB0A66AE053E897A6C0B507\//);
@@ -115,7 +115,7 @@ test('新增列表字段保留未知和冲突状态，不填造电话或床位',
   assert.match(html, /平台评价：采集快照未提供/);
 });
 
-test('公开详情显示已采字段、零值、来源时间，隐藏内部原件与地图', () => {
+test('公开详情显示业务字段和精简信源摘要，隐藏内部采集字段与地图', () => {
   const html = renderToStaticMarkup(React.createElement(McaPublicDetailView, {
     record, detail: publicDetail(), manifest,
   }));
@@ -125,18 +125,18 @@ test('公开详情显示已采字段、零值、来源时间，隐藏内部原�
   }
   assert.match(html, /日托床位[^<]*<\/dt>[^<]*<dd[^>]*>0 个/);
   assert.doesNotMatch(html, /图片记录|图片文件名|机构图片记录/);
-  assert.match(html, /平台列表补充字段/);
-  assert.match(html, /平台列表服务类别/);
-  assert.match(html, /平台列表联系电话原值/);
-  assert.match(html, /该机构详情采集时间/);
-  assert.match(html, /该机构列表采集时间/);
-  assert.match(html, /本批次最晚采集时间/);
-  assert.doesNotMatch(html, /来源快照时间/);
+  assert.match(html, /资料来源/);
+  assert.match(html, /资料日期/);
+  assert.match(html, /全国养老服务信息平台/);
+  assert.match(html, /复制资料引用/);
+  assert.match(html, /填写资料纠错表单/);
+  assert.doesNotMatch(html, /平台列表补充字段|该机构详情采集时间|该机构列表采集时间|本批次最晚采集时间/);
+  assert.doesNotMatch(html, /记录编号|采集器记录|来源表日期|资料状态原值|来源原值|来源文件校验值/);
   assert.doesNotMatch(html, /private-photo-file-id|sourceFields|ahae2572|地图|仅供本机/);
   assert.match(html, /快照不代表实时在营、实时空床或最新报价/);
 });
 
-test('仅详情观察不伪造平台列表字段或列表采集时间', () => {
+test('仅详情观察仍提供可读来源日期且不公开内部观察信息', () => {
   const detailOnly: McaPublicIndexRecord = {
     ...record, listObservationCount: 0, listObservedAtUtc: null,
     listedContactPhone: { state: 'missing', value: null, observationCount: 0 },
@@ -148,8 +148,8 @@ test('仅详情观察不伪造平台列表字段或列表采集时间', () => {
   const html = renderToStaticMarkup(React.createElement(McaPublicDetailView, {
     record: detailOnly, detail: publicDetail(), manifest,
   }));
-  assert.match(html, /该机构详情采集时间/);
-  assert.doesNotMatch(html, /平台列表补充字段|该机构列表采集时间/);
+  assert.match(html, /资料日期/);
+  assert.doesNotMatch(html, /平台列表补充字段|详情观察|列表观察|采集时间/);
 });
 
 test('detail return context preserves only a safe nationwide list filter', () => {

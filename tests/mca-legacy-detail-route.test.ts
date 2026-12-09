@@ -42,8 +42,8 @@ test('仅旧快照详情通过共享布局保留真实值、原有来源与官�
       }
     }
     assert.ok(html.includes(escapedText(detail.sourcePage)), record.mcaId + ' 官网出口不符');
-    assert.ok(html.includes(detail.detailObservedAtUtc.earliest), record.mcaId + ' 缺少真实采集时间');
-    assert.match(html, /该机构详情采集时间/);
+    assert.doesNotMatch(html, /该机构详情采集时间|采集器记录时间|采集状态原值/);
+    assert.match(html, /资料日期/);
     assert.match(html, /快照不代表实时在营、实时空床或最新报价/);
     assert.doesNotMatch(html, /CSV 文件日期|CSV 原件 SHA-256|采集状态原值：/,
       record.mcaId + ' 旧观察不能套用 CSV 来源声明');

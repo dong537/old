@@ -48,7 +48,7 @@ export function ProvinceDirectoryView({ records, cities }: { records: ProvinceSo
         const detailHref = '/guangdong/jigou/' + record.id + '/?from=' + encodeURIComponent(returnTo);
         return <li key={record.id} className="min-w-0"><article className="card flex flex-col gap-3 p-5">
           <div className="flex flex-wrap items-start justify-between gap-2"><h2 className="m-0 min-w-0 break-words text-[17px] font-semibold leading-snug"><a href={sitePath(detailHref)} className="text-ink no-underline hover:text-brand">{record.name}</a></h2><span className="tag shrink-0">来源记录 · 待核线索</span></div>
-          <p className="m-0 text-[13px] text-sub">{record.city} · 记录编号 {record.id}{sameName > 1 ? ' · 同城同名 ' + sameName + ' 条，未合并' : ''}</p>
+          <p className="m-0 text-[13px] text-sub">{record.city}{sameName > 1 ? ' · 同城同名 ' + sameName + ' 条，未合并' : ''}</p>
           <dl className="m-0 grid gap-3 text-[13px] sm:grid-cols-3"><div><dt className="text-sub">证据类型</dt><dd className="m-0 break-words font-medium">{record.evidenceType}</dd></div><div><dt className="text-sub">来源发布日期</dt><dd className="m-0">{record.sourcePublishedAt ?? '原文未说明'}</dd></div><div><dt className="text-sub">资料期</dt><dd className="m-0">{record.sourceAsOf ?? '原文未说明'}</dd></div></dl>
           <p className={'m-0 break-words text-[13px] ' + (record.sourceStatusNote ? 'text-caution' : 'text-body')}>原文状态提示：{record.sourceStatusNote ?? '原文未说明'}。此处不核定当前状态。</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-[13px]"><a href={sitePath(detailHref)}>查看记录详情 →</a><ProvinceSourceLink url={record.sourceUrl} /></div>

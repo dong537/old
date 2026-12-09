@@ -78,7 +78,7 @@ test('列表按城市展示来源记录和证据时间，不暗示当前运营�
   assert.match(html, /原文未说明/);
   assert.match(html, /各市仅收录一份官方逐名来源/);
   assert.match(html, /社区、居家服务中心和医院/);
-  assert.match(html, /缺少逐行原件校验或可定位源行号/);
+  assert.doesNotMatch(html, /逐行原件校验|源行号|工作表行号/);
   assert.doesNotMatch(html, /在线预约|可入住|确认在营/);
 });
 
@@ -119,7 +119,7 @@ test('静态详情逐条公开来源记录，不生成未核实服务承诺', as
     value: new URLSearchParams(),
   }, content));
   assert.match(html, new RegExp(first.name));
-  assert.match(html, /来源记录 · 待核线索/);
+  assert.match(html, /官方来源记录 · 历史资料/);
   assert.match(html, /aria-label="本页目录"/);
   for (const section of ['overview', 'fields', 'sources', 'checklist']) {
     assert.ok(html.includes('id="' + section + '"'), section + ' must have a matching section');

@@ -65,16 +65,16 @@ export function EnterpriseArticleDirectoryContent({ manifest, index, query }: {
       {result && <>
         {result.q && <p className="m-0 text-[13px] text-sub">当前关键词：{result.q} · <a href={sitePath(cityHref)} className="underlink">清除搜索条件</a></p>}
         {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')}</div>}
-        <div className="results-heading"><p className="m-0 text-[15px]" role="status" aria-live="polite">{selectedProvince?.name} · {selectedCity?.name} · 匹配 <b>{result.total.toLocaleString('zh-CN')}</b> 篇资料文章</p><span className="text-[13px] text-sub">按来源行顺序展示</span></div>
+        <div className="results-heading"><p className="m-0 text-[15px]" role="status" aria-live="polite">{selectedProvince?.name} · {selectedCity?.name} · 匹配 <b>{result.total.toLocaleString('zh-CN')}</b> 篇资料文章</p><span className="text-[13px] text-sub">按资料原有顺序展示</span></div>
         {result.total === 0 ? <div className="border-y border-line py-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到资料文章</h2><p className="mt-2 text-sm text-body">缩短企业名称关键词后重试。</p><a href={sitePath(cityHref)} className="inline-flex min-h-11 items-center font-semibold text-brand">查看当前城市全部文章 →</a></div> :
           <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="企业资料文章列表">{result.items.map(record => {
             const source = manifest.sourceFiles.find(item => item.id === record.sourceId);
             const href = sitePath(enterpriseArticleHref(query.province!, query.city!, record.id, returnTo));
-            return <li key={record.id} className="min-w-0"><article className="record-card"><div className="px-5 py-4 sm:py-5"><h2 className="m-0 break-words text-[18px] font-semibold leading-7"><a href={href} className="text-ink no-underline hover:text-brand">{record.title}</a></h2><p className="mb-0 mt-2 break-words text-sm leading-6 text-body">{record.summary}</p></div><footer className="record-evidence" aria-label="文章来源与日期"><span className="min-w-0 break-words">{source?.filename} · 原始文件第 {record.rowNumber} 行 · 来源快照 <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></span><a href={href} className="inline-flex min-h-11 items-center font-semibold">阅读全文 →</a></footer></article></li>;
+            return <li key={record.id} className="min-w-0"><article className="record-card"><div className="px-5 py-4 sm:py-5"><h2 className="m-0 break-words text-[18px] font-semibold leading-7"><a href={href} className="text-ink no-underline hover:text-brand">{record.title}</a></h2><p className="mb-0 mt-2 break-words text-sm leading-6 text-body">{record.summary}</p></div><footer className="record-evidence" aria-label="文章来源与日期"><span className="min-w-0 break-words">企查查登记资料 · 资料日期 <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></span><a href={href} className="inline-flex min-h-11 items-center font-semibold">阅读全文 →</a></footer></article></li>;
           })}</ul>}
         {result.total > 0 && <DirectoryPager label="企业资料文章分页" page={result.page} pageCount={result.pageCount} hint="每页 20 篇" hrefFor={page => sitePath(enterpriseArticleListHref({ province: query.province, city: query.city, q: result.q, page }))} />}
       </>}
-      <div className="technical-trace"><p>来源：企查查高级搜索导出快照 · {manifest.sourceRowCount.toLocaleString('zh-CN')} 行原始记录。缺少有效信用代码的记录继续保留在登记主体候选库，本批未据此生成文章。</p><details><summary>技术追溯</summary><a href={sitePath('/data/enterprise-articles/manifest.v1.json')}>查看文章快照清单 →</a></details></div>
+      <div className="technical-trace"><p>资料来自企查查高级搜索导出快照。缺少有效信用代码的记录继续保留在登记主体候选库，本批未据此生成文章。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p></div>
     </div>
   </div>;
 }

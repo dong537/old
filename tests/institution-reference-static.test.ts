@@ -51,7 +51,7 @@ test('static snapshot validation rejects missing, duplicate, cross-province, and
   assert.throws(() => validateReferenceStaticSnapshot(manifest, [indexes[0], index('p-south', 'c-two', [{ ...indexes[1].records[0], id: 'qi-6bc157e26959-999' }])]), /ID/);
 });
 
-test('institution detail renders every source column without exposing a contact-bearing address', () => {
+test('institution detail keeps raw source columns in data without exposing them to ordinary users', () => {
   const record = {
     ...indexes[0].records[0], creditCode: null, codeStatus: 'invalid' as const,
     sourceFields: {
@@ -64,16 +64,14 @@ test('institution detail renders every source column without exposing a contact-
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
     manifest, record, provinceName: '归属省', cityName: '归属市', from: null,
   }));
-  for (const label of ['统一社会信用代码', '地址', '行政区划代码', '机构名称', '地区', '床位数', '省份', '城市', '区县', '经度', '纬度']) {
-    assert.ok(html.includes(label), `renders raw source column ${label}`);
-  }
-  for (const value of Object.values(record.sourceFields)) assert.ok(html.includes(String(value)));
-  assert.doesNotMatch(html, /020 12345678/);
-  assert.match(html, /补充省市区县.*未用于地区归属/);
-  assert.match(html, /坐标.*未用于地区归属/);
+  assert.equal(Object.keys(record.sourceFields).length, 11);
+  assert.match(html, /资料来源/);
   assert.match(html, /资料时点未知/);
-  assert.match(html, /不等于当前空床/);
-  assert.doesNotMatch(html, /未发布冲突的坐标或派生地区/);
+  assert.doesNotMatch(html, /行政区划代码|110105000000|原始机构名|原始地区|补充省|补充市|补充区县|121\.5|31\.2|\[已遮蔽\]|020 12345678/);
+  assert.doesNotMatch(html, /企查查导出字段|工作表行号|原始字段/);
+  assert.match(html, /资料时点未知/);
+  assert.match(html, /不代表当前空床/);
+  assert.match(html, /查看本站来源与核验方法/);
 });
 
 test('static province paths paginate by source order and reject unknown routes', async () => {

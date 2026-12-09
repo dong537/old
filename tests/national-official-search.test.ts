@@ -94,7 +94,7 @@ test('provincewide undated source keeps unknown address distinct from zero beds'
   const detailMarkup = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest: loaded, record: details.records[0], from: null }));
   assert.match(listMarkup, /发布于.*?原文未说明/);
   assert.match(listMarkup, /地址：原表未提供/);
-  assert.match(detailMarkup, /发布日期.*?原文未说明/);
+  assert.match(detailMarkup, /资料日期.*?2026年2月底/);
   assert.match(detailMarkup, /2026年2月底/);
   assert.match(detailMarkup, /床位数.*?0 张/);
   assert.doesNotMatch(detailMarkup, /dateTime="null"/);
@@ -200,7 +200,7 @@ test('official source pages expose scope, dated provenance and unknown values', 
     assert.ok(detail.indexOf('<section id="reviews"') < detail.indexOf('核对这条官方记录'));
     assert.doesNotMatch(detail, /在线预约暂未开放|预约探访/);
     assert.match(detail, /重庆官方网页/);
-    assert.match(detail, /原文标题/);
+    assert.match(detail, /真实资料来源/);
     assert.match(detail, /官方公开材料中的一条来源记录/);
     const hero = detail.slice(detail.indexOf('<section id="overview"'), detail.indexOf('<section id="fields"'));
     assert.match(hero, /养老服务机构/);
@@ -209,8 +209,7 @@ test('official source pages expose scope, dated provenance and unknown values', 
     assert.match(hero, /打开官方原文核对/);
     assert.doesNotMatch(detail, /原始发布单位与标题/);
     assert.match(detail, /2025-12-22/);
-    assert.match(detail, /来源第 2 条/);
-    assert.doesNotMatch(detail, /工作表第/);
+    assert.doesNotMatch(detail, /来源第 2 条|工作表第|记录编号|文件校验值/);
     assert.match(detail, /原表床位数.*本来源未提供/);
     assert.match(detail, /提供服务内容.*照护/);
     assert.match(detail, /服务团队.*本来源未提供/);
@@ -235,15 +234,14 @@ test('Hunan source anomalies keep raw values but do not present them as verified
   ];
   const hunanIndex: NationalOfficialIndex = { schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'hunan', citySlug: 'shaoyang', records };
   const list = renderToStaticMarkup(React.createElement(NationalOfficialDirectoryContent, { manifest: hunanManifest, index: hunanIndex, query: { province: 'hunan', city: 'shaoyang' } }));
-  assert.match(list, /来源第 708 条/);
+  assert.doesNotMatch(list, /来源第 708 条/);
   assert.match(list, /原表仅填“169”，详细地址无法确定/);
   assert.match(list, /原表名称以冒号开头/);
   const addressDetail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest: hunanManifest, record: { ...records[0], residentCount: null, staffCount: null, services: null }, from: null }));
-  assert.match(addressDetail, /来源第 708 条/);
-  assert.match(addressDetail, /工作表第 710 行/);
+  assert.doesNotMatch(addressDetail, /来源第 708 条|工作表第 710 行/);
   assert.match(addressDetail, /原表仅填“169”，详细地址无法确定/);
   const nameDetail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest: hunanManifest, record: { ...records[1], residentCount: null, staffCount: null, services: null }, from: null }));
   assert.match(nameDetail, /:涟源正弘健康养老服务有限公司/);
   assert.match(nameDetail, /原表名称以冒号开头/);
-  assert.match(nameDetail, /工作表第 1669 行/);
+  assert.doesNotMatch(nameDetail, /工作表第 1669 行/);
 });

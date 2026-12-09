@@ -73,13 +73,13 @@ function GuangdongOfficialDirectoryContent({ catalog, manifest, query }: { catal
         ]} />
         {record.sourceStatusNote && <p className="m-0 break-words text-[13px] text-caution">原文状态提示：{record.sourceStatusNote}</p>}
         <footer aria-label="来源与核对" className="mt-1 flex flex-wrap items-center justify-between gap-2 border-t border-hair pt-3 text-[13px]">
-          <span className="break-words text-sub">广东官方来源行 · {record.evidenceType} · 发布于 {record.sourcePublishedAt ? <time dateTime={record.sourcePublishedAt}>{record.sourcePublishedAt}</time> : '原文未说明'} · 资料期 {record.sourceAsOf ?? '原文未说明'}</span>
+          <span className="break-words text-sub">广东官方公开资料 · {record.evidenceType} · 发布于 {record.sourcePublishedAt ? <time dateTime={record.sourcePublishedAt}>{record.sourcePublishedAt}</time> : '原文未说明'} · 资料期 {record.sourceAsOf ?? '原文未说明'}</span>
           <span className="flex flex-wrap gap-x-4 gap-y-2"><a href={sitePath(detailHref)} className="inline-flex min-h-11 items-center font-semibold">查看记录与来源 →</a><a href={record.sourceUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center">打开官方原文核对 ↗</a></span>
         </footer>
       </article></li>;
     })}</ul>}
     {result.total > 0 && <DirectoryPager label="广东官方来源记录分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(guangdongOfficialListHref({ ...result, page: next }))} />}
-    <div className="technical-trace"><p>本站于 <time dateTime={catalog.archivedAt}>{catalog.archivedAt}</time> 归档广东来源批次；归档日期不等于每条记录的资料期。</p><details><summary>技术追溯</summary><a href={sitePath('/data/guangdong-source-records.v1.json')}>查看公开记录 JSON</a></details></div>
+    <div className="technical-trace"><p>本站于 <time dateTime={catalog.archivedAt}>{catalog.archivedAt}</time> 归档广东来源批次；归档日期不等于每条记录的资料期。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p></div>
     </div>
     </div>
   </div>;
@@ -122,7 +122,7 @@ export function NationalOfficialDirectoryContent({ manifest, index, guangdongCat
       <details className="card p-4 text-[14px] text-body"><summary className="cursor-pointer font-semibold text-ink">{selectedProvince?.name} · {selectedCity?.name}来源范围（{citySources.length} 项）</summary>{citySources.map(source => <p className="mb-0 mt-2" key={source.id}>{source.title}：{source.scope}{/[。！？.!?；;]$/.test(source.scope) ? '' : '。'}发布于 {source.publishedAt ? <time dateTime={source.publishedAt}>{source.publishedAt}</time> : '原文未说明'}；资料期 {source.asOf ?? '原文未说明'}。<a href={source.url} target="_blank" rel="noopener noreferrer">查看官方原文 ↗</a></p>)}</details>
       {result.q && <p className="m-0 text-[13px] text-sub">当前关键词：{result.q} · <a href={sitePath(officialListHref({ province: result.province, city: result.city }))} className="underlink">清除关键词</a></p>}
       {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath(officialListHref({ province: result.province, city: result.city }))} className="underlink">查看当前地区全部记录</a></div>}
-      <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">匹配 <b>{result.total}</b> 条官方来源记录</p><span className="text-[13px] text-sub">按来源行序展示 · 同名不合并</span></div>
+      <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">匹配 <b>{result.total}</b> 条官方来源记录</p><span className="text-[13px] text-sub">按资料原有顺序展示 · 同名不合并</span></div>
       <p className="m-0 border-l-2 border-brand bg-brand-tint px-4 py-3 text-[13px] text-body" role="note">官方逐名来源记录不等于完整或当前在营机构名录；原表可能包含社区服务中心、医院等类型。床位数是来源快照，不等于当前空床。逐条核对原文与资料期。</p>
       {result.total === 0 ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到来源记录</h2><p className="mt-2 text-body">缩短关键词后重试。</p><a href={sitePath(officialListHref({ province: result.province, city: result.city }))} className="btn-outline mt-3">查看当前地区全部记录</a></div> : <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="全国官方来源记录列表">{result.items.map(record => {
         const source = sourceById.get(record.sourceId);
@@ -139,14 +139,14 @@ export function NationalOfficialDirectoryContent({ manifest, index, guangdongCat
             { label: '机构星级', value: null },
           ]} />
           <footer aria-label="来源与核对" className="mt-1 flex flex-wrap items-center justify-between gap-2 border-t border-hair pt-3 text-[13px]">
-            <span className="break-words text-sub">官方来源行 · {source?.title ?? '来源未找到'} · 来源第 {record.rowNumber} 条 · 发布于 {source?.publishedAt ? <time dateTime={source.publishedAt}>{source.publishedAt}</time> : '原文未说明'} · 资料期 {source?.asOf ?? '原文未说明'}</span>
+            <span className="break-words text-sub">{source?.title ?? '来源未找到'} · 发布于 {source?.publishedAt ? <time dateTime={source.publishedAt}>{source.publishedAt}</time> : '原文未说明'} · 资料期 {source?.asOf ?? '原文未说明'}</span>
             <span className="flex flex-wrap gap-x-4 gap-y-2"><a href={href} className="inline-flex min-h-11 items-center font-semibold">查看记录与来源 →</a>{source && <a href={source.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center">打开官方原文核对 ↗</a>}</span>
           </footer>
         </article></li>;
       })}</ul>}
       {result.total > 0 && <DirectoryPager label="官方来源记录分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(officialListHref({ ...result, page: next }))} />}
     </>}
-    <div className="technical-trace"><p>按省份查看官方来源：当前跨省来源 {manifest.rowCount.toLocaleString('zh-CN')} 条；广东公开来源另有独立批次，不合并为机构总数。本地归档于 <time dateTime={manifest.archivedAt}>{manifest.archivedAt}</time>，不是逐条核验日期。</p><details><summary>技术追溯</summary><a href={sitePath('/data/national-official/manifest.v1.json')}>查看来源清单 JSON</a></details></div>
+    <div className="technical-trace"><p>按省份查看官方来源：当前跨省来源 {manifest.rowCount.toLocaleString('zh-CN')} 条；广东公开来源另有独立批次，不合并为机构总数。本地归档于 <time dateTime={manifest.archivedAt}>{manifest.archivedAt}</time>，不是逐条核验日期。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p></div>
     </div>
     </div>
   </div>;

@@ -92,7 +92,8 @@ test('home service cards show source scope, projects, detail links and a recover
   const html = renderToStaticMarkup(React.createElement(NationalHomeServiceContent, { catalog, query: 'province=北京市' }));
   assert.match(html, /<legend>城市<\/legend>/);
   assert.match(html, /服务项目/);
-  assert.match(html, /CSV 导出日期/);
+  assert.match(html, /资料快照日期/);
+  assert.doesNotMatch(html, /来源表导出日期|CSV 文件日期/);
   assert.match(html, /机构所在地不等于上门服务范围/);
   assert.match(html, /home-service-filter/);
   assert.match(html, /当前筛选/);

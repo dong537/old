@@ -48,8 +48,8 @@ test('national reference result keeps source identity and unknown date beside th
   assert.match(card, /0 张/);
   assert.match(card, /<footer[^>]*aria-label="来源与核对"/);
   assert.match(card, /企查查来源表/);
-  assert.match(card, /工作表第 2 行/);
-  assert.match(card, /资料时点未知/);
+  assert.doesNotMatch(card, /工作表第 2 行|来源行号/);
+  assert.match(card, /资料日期原文未说明/);
   assert.match(card, /查看线索与来源/);
   assert.doesNotMatch(card, /当前空床|参考月费/);
   assert.match(html, /aria-label="检索养老机构来源线索"/);

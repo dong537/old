@@ -5,7 +5,7 @@ import { SourcePortalFallback } from '@/components/SourcePortalShell';
 
 export const metadata = {
   title: '全国官方养老服务来源记录详情',
-  description: '查看官方公开材料中的来源行、当时字段及来源日期；不证明当前在营或空床。',
+  description: '查看官方公开材料中的机构资料及来源日期；不证明当前在营或空床。',
 };
 
 export default function NationalOfficialDetailPage() {

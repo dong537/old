@@ -1,14 +1,18 @@
 import type { CompareColumn } from './mca-compare-data';
 
-export interface InstitutionCitation { name: string; capture: string; official: string; detailPath: string }
+export interface InstitutionCitation {
+  name: string;
+  sourceName: string;
+  sourceDate: string;
+  detailPath: string;
+}
 export const citationScope = '历史快照，不代表当前在营、空床或最新报价。';
 export function citationText(citation: InstitutionCitation, origin: string): string {
   return [
     '机构：' + citation.name,
-    '资料来源：全国养老服务信息平台',
-    '采集记录：' + citation.capture,
-    '官方原页：' + citation.official,
-    '本站机构档案：' + new URL(citation.detailPath, origin).href,
+    '资料来源：' + citation.sourceName,
+    '资料日期：' + citation.sourceDate,
+    '本站稳定页面：' + new URL(citation.detailPath, origin).href,
     citationScope,
   ].join('\n');
 }

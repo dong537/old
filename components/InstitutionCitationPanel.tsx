@@ -23,10 +23,10 @@ export function InstitutionCitationPanel({ citation }: { citation: InstitutionCi
       <button type="button" className="btn-outline min-h-11" onClick={copyCitation}>复制资料引用</button>
     </div>
     <dl className="mb-0 mt-2 grid gap-x-4 gap-y-2 text-sm sm:grid-cols-2">
-      <div className="min-w-0"><dt className="text-sub">机构</dt><dd className="m-0 break-words">{citation.name}</dd></div>
-      <div className="min-w-0"><dt className="text-sub">采集记录</dt><dd className="m-0 break-words">{citation.capture}</dd></div>
-      <div className="min-w-0"><dt className="text-sub">官方出处</dt><dd className="m-0"><a href={citation.official} className="underlink" rel="noopener noreferrer" target="_blank">全国养老服务信息平台原页 ↗</a></dd></div>
-      <div className="min-w-0"><dt className="text-sub">引用链接</dt><dd className="m-0"><a href={citation.detailPath} className="underlink">本站机构档案</a></dd></div>
+      <div className="min-w-0"><dt className="text-sub">机构名称</dt><dd className="m-0 break-words">{citation.name}</dd></div>
+      <div className="min-w-0"><dt className="text-sub">资料来源</dt><dd className="m-0 break-words">{citation.sourceName}</dd></div>
+      <div className="min-w-0"><dt className="text-sub">资料日期</dt><dd className="m-0 break-words">{citation.sourceDate}</dd></div>
+      <div className="min-w-0"><dt className="text-sub">本站稳定页面</dt><dd className="m-0"><a href={citation.detailPath} className="underlink">打开本页</a></dd></div>
     </dl>
     <p className="mb-0 mt-2 text-xs text-sub">{citationScope}</p>
     <div role="status" className="text-sm text-brand-dark">{copy === 'copied' ? '已复制资料引用。' : copy === 'manual' ? '自动复制不可用，可手动复制下方文字。' : ''}</div>

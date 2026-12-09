@@ -55,5 +55,5 @@ test('global recovery links lead to the nationwide institution directory', () =>
   const rules = renderToStaticMarkup(React.createElement(RulesPage));
   assert.match(rules, new RegExp('href="/quanguo/cankao/?"[^>]*>查找养老机构 →</a>'));
   assert.match(rules, new RegExp('href="/quanguo/cankao/?"[^>]*>返回查找养老机构</a>'));
-  assert.match(rules, /查看广州名单 JSON/);
+  assert.match(rules, /原始数据下载/);
 });

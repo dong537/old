@@ -33,7 +33,7 @@ export function QccDirectoryResults({ index, query }: { index: QccIndex; query: 
     </form>
     {(result.q || result.city || result.type || result.status) && <p className="m-0 text-[13px] text-sub">当前条件：{[result.q, result.city, result.type, result.status].filter(Boolean).join(' · ')} · <a href={sitePath('/guangdong/zhuti/')} className="underlink">清空条件</a></p>}
     {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath('/guangdong/zhuti/')} className="underlink">查看全部登记主体</a></div>}
-    <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">共 <b>{result.total}</b> 条登记主体记录</p><span className="text-[13px] text-sub">按导出行号顺序展示 · 同名不同代码分别保留</span></div>
+    <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">共 <b>{result.total}</b> 条登记主体记录</p><span className="text-[13px] text-sub">按资料原有顺序展示 · 同名不同代码分别保留</span></div>
     {result.total === 0 ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到登记主体</h2><p className="mt-2 text-body">缩短关键词或放宽城市、类型及状态条件后重试。</p><a href={sitePath('/guangdong/zhuti/')} className="btn-outline mt-3">查看全部登记主体</a></div> : <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="广东登记主体候选">
       {result.items.map(record => {
         const detailHref = '/guangdong/zhuti/detail/?id=' + encodeURIComponent(record.id) + '&from=' + encodeURIComponent(returnTo);
@@ -51,7 +51,7 @@ export function QccDirectoryResults({ index, query }: { index: QccIndex; query: 
       {result.page < result.pageCount && <a href={hrefForPage(result.page + 1)} className="btn-outline px-3 text-sm" rel="next">下一页</a>}
     </nav>}
     {result.total > 0 && <p className="m-0 text-center text-[13px] text-sub">第 {result.page} / {result.pageCount} 页 · 每页 20 条登记主体记录</p>}
-    <div className="card p-5 text-[13px] text-sub"><p className="m-0">来源：企查查高级搜索导出快照，导出时间 <time dateTime={index.exportedAt}>{index.exportedAt}</time>。这不是实时登记或服务名录；原始文件 SHA-256：<span className="break-all font-mono">{index.sourceSha256}</span>。</p><a href={sitePath('/data/qcc/index.v1.json')} className="underlink mt-2 inline-block">查看公开索引 JSON</a></div>
+    <p className="m-0 text-[13px] text-sub">资料来自企查查高级搜索导出快照，资料日期 <time dateTime={index.exportedAt}>{index.exportedAt}</time>。这不是实时登记或养老服务名录；详细方法见<a href={sitePath('/rules/#sources')} className="underlink">来源与方法</a>。</p>
   </div>;
 }
 
