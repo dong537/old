@@ -52,7 +52,7 @@ test('详情保留原字段与来源哈希，但对原值做 HTML 转义', () =>
   assert.match(html, /机构星级原码：00/);
   assert.match(html, /平台列示床位/);
   assert.match(html, /¥0–3,000 元\/月/);
-  assert.match(html, /查看平台 ID 与快照标识/);
+  assert.match(html, /查看平台 ID 与观察次数/);
 });
 
 test('月费用单边缺值明确标为缺失，不输出伪造的数值区间', () => {

@@ -22,10 +22,10 @@ test('an empty service result never falls back to another province; service toke
 });
 test('advanced filtering paginates matches and round-trips filters into details or comparisons',()=>{
  const rows=Array.from({length:25},(_,i)=>make(String(i)));
- const params=new URLSearchParams({province:'广东省',city:'深圳市',budget:'5000',service:'day',page:'2'});
+ const params=new URLSearchParams({province:'广东省',city:'深圳市',budget:'5000',service:'day',page:'3'});
  const answer=filterPublicDirectory(rows,params);
- assert.equal(answer.items.length,5); assert.equal(answer.page,2);
- const href=publicDirectoryHref(params,2);
+ assert.equal(answer.items.length,5); assert.equal(answer.page,3);
+ const href=publicDirectoryHref(params,3);
  assert.equal(publicDirectoryReturnHref(href),href);
  assert.equal(publicDirectoryReturnHref('/quanguo/pingtai/?budget=5000&budget=3000'),'/quanguo/pingtai/');
  assert.equal(publicDirectoryReturnHref('/quanguo/jiage/?service=day'),'/quanguo/pingtai/');

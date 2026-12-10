@@ -10,7 +10,7 @@ import type { McaCatalogCsvDetail, McaCatalogIndexRecord, McaCatalogManifest } f
 import { institutionArticleHref, type InstitutionArticleSummary } from '@/lib/institution-articles';
 import { sitePath } from '@/lib/site-path';
 import { correctionFormHref } from '@/lib/correction-channel';
-import { McaDetailReturnLink } from './McaDetailReturnLink';
+import { McaBreadcrumbDirectoryLink, McaDetailReturnLink } from './McaDetailReturnLink';
 import { McaArticleContextLink } from './McaArticleContextLink';
 
 function valueText<T>(field: McaPreviewResolved<T>, format: (value: T) => string): string {
@@ -119,7 +119,7 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
   return <div className="institution-detail-page">
     <div className="detail-breadcrumb-band"><div className="detail-shell">
       <nav aria-label="返回查询" className="detail-breadcrumb">
-        <a href={sitePath('/')}>首页</a><span>›</span><a href={sitePath('/quanguo/pingtai/')}>养老机构</a><span>›</span><strong>机构详情</strong><span className="detail-breadcrumb-separator">｜</span>
+        <a href={sitePath('/')}>首页</a><span>›</span><React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')}>养老机构</a>}><McaBreadcrumbDirectoryLink /></React.Suspense><span>›</span><strong>机构详情</strong><span className="detail-breadcrumb-separator">｜</span>
         <React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')}>返回机构目录</a>}><McaDetailReturnLink /></React.Suspense>
       </nav>
     </div></div>

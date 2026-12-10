@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { filterMcaPreviewRecords, mcaOfficialDetailHref, mcaPreviewDetailHref, safeMcaPreviewReturnPath } from '../lib/mca-preview-ui';
+import { defaultCityForProvince, filterMcaPreviewRecords, mcaOfficialDetailHref, mcaPreviewDetailHref, safeMcaPreviewReturnPath } from '../lib/mca-preview-ui';
 
 const records = [
   { mcaId: '000123', name: '春晖养老院', address: '甲路 1 号', regionPath: '广东省/广州市/越秀区', facilityTypeLabel: '养老机构' },
@@ -28,6 +28,13 @@ test('无效条件显式复位；缺失地区及类型不冒充未知或零', ()
   assert.equal(result.selected.type, '');
   assert.equal(result.page, 1);
   assert.ok(result.issues.length >= 3);
+});
+
+test('点省份默认落到排序后的第一个城市，未知省份返回空', () => {
+  assert.equal(defaultCityForProvince(records, '广东省'), '广州市');
+  assert.equal(defaultCityForProvince(records, '北京市'), '朝阳区');
+  assert.equal(defaultCityForProvince(records, '不存在'), '');
+  assert.equal(defaultCityForProvince(records, ''), '');
 });
 
 test('预览详情链接保留原平台 ID 并只把 ID 传到官网', () => {

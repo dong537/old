@@ -13,3 +13,9 @@ export function McaDetailReturnLink() {
     ← {hasFilterContext ? '返回筛选结果' : '返回机构目录'}
   </a>;
 }
+
+/** 面包屑里的「养老机构」回到带来时的筛选结果，而不是清空条件的目录首页。 */
+export function McaBreadcrumbDirectoryLink() {
+  const href = publicDirectoryReturnHref(useSearchParams().get('from'));
+  return <a href={sitePath(href)}>养老机构</a>;
+}

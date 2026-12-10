@@ -3,11 +3,11 @@
 import { CompareToggle, CompareTray } from './McaCompareControls';
 import { RegionalGuideCard } from './RegionalGuideCard';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { mapMcaPreviewCard } from '@/lib/mca-preview-dto';
 import type { McaPreviewResolved } from '@/lib/mca-preview-dto';
-import { filterMcaPreviewRecords } from '@/lib/mca-preview-ui';
+import { defaultCityForProvince, filterMcaPreviewRecords } from '@/lib/mca-preview-ui';
 import { mcaOfficialDetailHref } from '@/lib/mca-preview-ui';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
 import { directoryBudgets, directoryConditions, directoryFilterLabel, directoryResultsId, directoryServices, filterPublicDirectory, publicDirectoryHref, removeDirectoryFilter, serviceLabels } from './mca-public-directory-filters';
@@ -22,11 +22,6 @@ import { DirectoryPager, ListSkeleton } from './DirectoryUi';
 function resolvedText<T>(field: McaPreviewResolved<T>, format: (value: T) => string): string {
   if (field.state === 'conflict') return '观察值冲突，待核对';
   return field.value === null ? '采集快照未提供' : format(field.value);
-}
-
-function indexText(record: McaPublicIndexRecord, key: 'functionPositioningLabel' | 'platformTagsRaw'): string {
-  if (record.conflictFields.includes(key)) return '观察值冲突，待核对';
-  return record[key]?.trim() || '采集快照未提供';
 }
 
 function hasValidResolved(value: unknown, kind: 'text' | 'number'): boolean {
@@ -102,10 +97,34 @@ function FilterForm({ records, result, idPrefix }: {
   const [province, setProvince] = useState(result.selected.province);
   const [city, setCity] = useState(result.selected.city);
   const [type, setType] = useState(result.selected.type);
-  const draft = new URLSearchParams();
-  if (province) draft.set('province', province);
-  if (city) draft.set('city', city);
-  const available = filterMcaPreviewRecords(records, draft);
+  /** 地区选择直接跳转出列表；用整页跳转以便服务端按新条件出结果。 */
+  const navigate = (next: URLSearchParams) => {
+    if (typeof window !== 'undefined') window.location.assign(sitePath(publicDirectoryHref(next, 1) + '#' + directoryResultsId));
+  };
+  /** 省份变化时才重算城市列表，避免每次渲染都全量扫描记录。 */
+  const available = useMemo(() => {
+    const draft = new URLSearchParams();
+    if (province) draft.set('province', province);
+    return filterMcaPreviewRecords(records, draft);
+  }, [records, province]);
+  const chooseProvince = (value: string) => {
+    setProvince(value);
+    setCity(value ? defaultCityForProvince(records, value) : '');
+    setType('');
+    if (value) {
+      const next = new URLSearchParams({ province: value, city: defaultCityForProvince(records, value) });
+      navigate(next);
+    }
+  };
+  const chooseCity = (value: string) => {
+    setCity(value);
+    setType('');
+    if (province) {
+      const next = new URLSearchParams({ province });
+      if (value) next.set('city', value);
+      navigate(next);
+    }
+  };
   const field = 'min-w-0';
   const control = 'input mt-1 w-full min-w-0';
   const group = 'm-0 grid min-w-0 grid-cols-1 gap-3 p-0 min-[360px]:grid-cols-2';
@@ -114,19 +133,19 @@ function FilterForm({ records, result, idPrefix }: {
     <fieldset className={group + ' lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.4fr)_auto]'}>
       <legend className="mb-3 p-0 text-base font-semibold text-ink">按地区或名称找机构</legend>
       <div className={field + ' sr-only'}><label htmlFor={idPrefix + '-province'} className="label">省份</label>
-        <select id={idPrefix + '-province'} name="province" className={control} value={province} onChange={event => { setProvince(event.target.value); setCity(''); setType(''); }}>
+        <select id={idPrefix + '-province'} name="province" className={control} value={province} onChange={event => chooseProvince(event.target.value)}>
           <option value="">全部省份</option>{result.provinces.map(value => <option key={value} value={value}>{value}</option>)}
         </select></div>
       <div className={field + ' sr-only'}><label htmlFor={idPrefix + '-city'} className="label">城市 / 地区</label>
-        <select id={idPrefix + '-city'} name="city" className={control} value={city} disabled={!province} onChange={event => { setCity(event.target.value); setType(''); }}>
-          <option value="">{province ? '全部城市' : '先选省份'}</option>{available.cities.map(value => <option key={value} value={value}>{value}</option>)}
+        <select id={idPrefix + '-city'} name="city" className={control} value={city} disabled={!province} onChange={event => chooseCity(event.target.value)}>
+          <option value="">{province ? '全省' : '先选省份'}</option>{available.cities.map(value => <option key={value} value={value}>{value}</option>)}
         </select></div>
       <div className={field + ' min-[360px]:col-span-2 lg:col-span-1'}><label htmlFor={idPrefix + '-keyword'} className="label">机构名称或地址</label>
         <input id={idPrefix + '-keyword'} type="search" name="q" defaultValue={result.selected.q} maxLength={80} placeholder="例如：和平养老院" className={control} /></div>
       <button type="submit" className="btn-primary min-h-11 w-full self-end min-[360px]:col-span-2 sm:w-auto lg:col-span-1">查询机构</button>
     </fieldset>
-    <fieldset className="directory-filter-row"><legend>省份</legend><div aria-label="省份筛选" className="directory-filter-options"><button type="button" className={choice(!province)} onClick={() => { setProvince(''); setCity(''); setType(''); }}>全部</button>{result.provinces.map(value => <button key={value} type="button" className={choice(province === value)} onClick={() => { setProvince(value); setCity(''); setType(''); }}>{value}</button>)}</div></fieldset>
-    <fieldset className="directory-filter-row"><legend>城市</legend><div aria-label="城市筛选" className="directory-filter-options"><button type="button" className={choice(!city)} disabled={!province} onClick={() => { setCity(''); setType(''); }}>{province ? '全部' : '请先选择省份'}</button>{available.cities.map(value => <button key={value} type="button" className={choice(city === value)} onClick={() => { setCity(value); setType(''); }}>{value}</button>)}</div></fieldset>
+    <fieldset className="directory-filter-row"><legend>省份</legend><div aria-label="省份筛选" className="directory-filter-options"><button type="button" className={choice(!province)} onClick={() => chooseProvince('')}>全部</button>{result.provinces.map(value => <button key={value} type="button" className={choice(province === value)} onClick={() => chooseProvince(value)}>{value}</button>)}</div></fieldset>
+    <fieldset className="directory-filter-row"><legend>城市</legend><div aria-label="城市筛选" className="directory-filter-options"><button type="button" className={choice(!city)} disabled={!province} onClick={() => chooseCity('')}>{province ? '全省' : '请先选择省份'}</button>{available.cities.map(value => <button key={value} type="button" className={choice(city === value)} onClick={() => chooseCity(value)}>{value}</button>)}</div></fieldset>
     <details className="directory-more-filters min-w-0 border-t border-line">
       <summary className="w-fit cursor-pointer py-3 text-sm font-semibold text-brand-dark">
         更多筛选 <span className="ml-1 font-normal text-sub">月费、服务、类型</span>
@@ -219,9 +238,8 @@ export function McaPublicDirectoryContent({ records, manifest, params }: {
               card.feeText.includes('冲突') || (record.listedMonthlyFeeMin !== null && record.listedMonthlyFeeMax !== null && record.listedMonthlyFeeMin > record.listedMonthlyFeeMax) ? 'conflict' :
               card.feeWarning ? 'zero' : record.listedMonthlyFeeMin === null || record.listedMonthlyFeeMax === null ? 'partial' : 'complete';
             const feeText = feeState === 'missing' ? '价格未提供' : feeState === 'conflict' ? '费用资料有冲突' : card.feeText?.replace('（平台列示）', '');
-            const feeHint = { complete: '平台列示 · 历史区间', missing: '采集快照没有可用月费', zero: '含来源原值 0，不代表免费', conflict: '请以机构书面报价为准', partial: '区间不完整，签约前请核对' }[feeState];
             return <li key={record.mcaId} className="min-w-0"><article className="directory-result-card mca-directory-card">
-              <div className="directory-photo-placeholder" data-photo-state="missing"><span>暂无公开图片</span><small>以平台公开资料为准</small></div>
+              <div className="directory-photo-placeholder" data-photo-state="missing"><span>暂无公开图片</span></div>
               <div className="flex flex-1 flex-col gap-4 p-4 sm:p-5">
                 <header className="min-w-0 border-b border-line pb-3">
                   <h3 className="m-0 break-words text-xl font-semibold leading-snug text-ink">{detailHref ? <a href={detailHref} className="text-ink no-underline hover:text-brand">{card.displayName}</a> : card.displayName}</h3>
@@ -232,8 +250,6 @@ export function McaPublicDirectoryContent({ records, manifest, params }: {
                   <div data-fee-state={feeState} className={'min-w-0 rounded border px-3 py-2.5 ' + (feeState === 'complete' ? 'border-brand-line bg-brand-tint/40' : feeState === 'missing' ? 'border-line bg-page' : 'border-caution-line bg-caution-bg')}>
                     <span className="block text-xs font-medium text-sub">参考月费</span>
                     <p className={'mb-0 mt-1 break-words font-semibold leading-snug ' + (feeState === 'complete' ? 'text-lg text-brand-dark' : 'text-sm text-ink')}>{feeText}</p>
-                    <p className="mb-0 mt-1 text-xs leading-5 text-sub">{feeHint}</p>
-                    {csvRecord?.collectorStatus === 'stale' && <span className="mt-1 inline-block rounded border border-caution-line px-1.5 text-xs font-semibold text-caution">资料待刷新</span>}
                   </div>
                   <div className="min-w-0 rounded border border-line px-3 py-2.5"><p className="m-0 break-words text-sm leading-6 text-body">平台列表服务类别：{services.length ? services.join('、') : resolvedText(record.serviceCategoryLabel, String)}</p></div>
                 </div>
@@ -242,18 +258,8 @@ export function McaPublicDirectoryContent({ records, manifest, params }: {
                     <strong className="text-[13px] text-ink">资料来源：全国养老服务信息平台</strong>
                     <a href={mcaOfficialDetailHref(record.mcaId)} target="_blank" rel="noopener noreferrer" className="underlink inline-flex min-h-11 items-center whitespace-nowrap text-sm font-semibold">官网原页 ↗</a>
                   </div>
-                  <p className="m-0 break-words text-xs leading-5 text-sub">{csvRecord ?
-                    <>CSV 采集器时间 <time dateTime={csvRecord.csvUpdatedAtLocal}>{csvRecord.csvUpdatedAtLocal.replace('T', ' ')}</time>（时区未注明）</> :
-                    record.listObservedAtUtc ? <>该机构列表最晚采集 <time dateTime={record.listObservedAtUtc.latest}>{record.listObservedAtUtc.latest.replace('T', ' ').slice(0, 16)}</time>（UTC）</> :
-                    <>无列表采集时间，请到详情核对采集日期</>}</p>
-                  <p className={'mb-0 mt-1 text-xs leading-5 ' + (csvRecord?.collectorStatus === 'stale' ? 'font-semibold text-caution' : 'text-sub')}>
-                    {csvRecord ? (csvRecord.collectorStatus === 'stale' ? '资料待刷新 · 非当前报价' : '历史导出 · 机构状态未核') :
-                      record.listObservationCount === 0 ? '仅详情观察 · 无列表观察' : record.detailPath ? '历史采集 · 有详情' : '仅列表观察 · 尚未采集详情'}
-                  </p>
                 </div>
                 <div className="grid grid-cols-2 gap-x-3 gap-y-2 border-t border-[#edf0ec] pt-3 text-[13px] text-body"><p className="m-0">平台列示床位：<strong className="font-medium text-ink">{card.bedsText}</strong></p><p className="m-0">护理型床位：<strong className="font-medium text-ink">{card.nursingBedsText}</strong></p></div>
-                <details className="group border-t border-[#edf0ec] pt-2 text-[13px] text-body"><summary className="min-h-9 cursor-pointer list-none content-center font-medium text-brand-dark underline-offset-4 hover:underline focus-visible:outline-brand [&::-webkit-details-marker]:hidden">更多快照字段 <span className="inline-block transition-transform group-open:rotate-180" aria-hidden="true">⌄</span></summary><div className="grid gap-x-4 gap-y-2 pb-2 sm:grid-cols-2">{!csvRecord && <p className="m-0">星级原码：{card.starText ?? '采集快照未提供'}</p>}{(csvRecord || record.listObservationCount > 0) && <>{!csvRecord && <p className="m-0">补贴原码：{resolvedText(record.subsidyCode, String)}</p>}<p className="m-0">平台列示日托床位：{resolvedText(record.dayCareBeds, value => value.toLocaleString('zh-CN') + ' 个')}</p><p className="m-0">平台列示全托床位：{resolvedText(record.fullCareBeds, value => value.toLocaleString('zh-CN') + ' 个')}</p></>}<p className="m-0 break-words">功能定位原标签：{indexText(record, 'functionPositioningLabel')}</p><p className="m-0">平台评价：{card.evaluationText ?? '采集快照未提供'}</p><p className="m-0 break-words sm:col-span-2">平台标签原文（非资质认证）：{indexText(record, 'platformTagsRaw')}</p>{record.listObservationCount > 0 && <p className="m-0 break-all sm:col-span-2">平台列表联系电话原值：{resolvedText(record.listedContactPhone, String)} <span className="text-xs text-sub">（时效待核）</span></p>}</div></details>
-                {record.conflictFields.length > 0 && <p className="m-0 text-xs text-caution">{csvRecord ? '与历史索引有字段差异，详情以 CSV 来源为准。' : record.conflictFields.length + ' 项索引字段观察冲突，待核对。'}</p>}
               </div>
               <footer className="flex flex-wrap items-center justify-end gap-x-4 gap-y-2 border-t border-[#edf0ec] bg-[#fafcfa] px-4 py-2 text-[12px] text-sub sm:px-5"><span className="flex flex-wrap items-center gap-3 whitespace-nowrap"><CompareToggle pick={{ id: record.mcaId, name: card.displayName, source: csvRecord ? 'csv' : 'observed', detailPath: record.detailPath, observedAt: csvRecord?.csvUpdatedAtLocal ?? record.listObservedAtUtc?.latest ?? null }} />{detailHref && <a href={detailHref} className="font-semibold text-brand-dark no-underline hover:underline">查看机构详情 →</a>}</span></footer>
             </article></li>;

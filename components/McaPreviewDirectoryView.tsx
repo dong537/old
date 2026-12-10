@@ -66,11 +66,11 @@ function Filters({ records, result, idPrefix }: { records: readonly McaPreviewCa
 }
 
 /** Pure view kept separate from the URL reader so its output can be tested. */
-export function McaPreviewDirectoryContent({ records, snapshotId, capturedAt, withDetailCount, fieldPathCount, params }: McaPreviewDirectoryProps & { params: URLSearchParams }) {
+export function McaPreviewDirectoryContent({ records, capturedAt, withDetailCount, fieldPathCount, params }: McaPreviewDirectoryProps & { params: URLSearchParams }) {
   const result = filterMcaPreviewRecords(records, params);
   return <div className="flex flex-col gap-5">
     <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-sub">
-      <span className="break-all">快照：{snapshotId}</span><span>镜像封存时间：{capturedAt ?? '未提供'}</span>
+      <span>镜像封存时间：{capturedAt ?? '未提供'}</span>
       <span>已观察 {records.length.toLocaleString('zh-CN')} 个平台 ID</span>
       <span>双端点详情 {withDetailCount.toLocaleString('zh-CN')} 家</span>
       <span>保留 {fieldPathCount.toLocaleString('zh-CN')} 条 JSON 路径</span>

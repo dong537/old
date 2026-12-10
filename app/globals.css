@@ -179,7 +179,7 @@
 
 /* Shared red-and-white portal chrome. Dimensions refer to the 1440px reference. */
 .site-shell { width: calc(100% - 48px); max-width: 1280px; margin-inline: auto; }
-.site-header { position: relative; z-index: 30; background: #fff; }
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; }
 .site-brand-row { height: 112px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .site-brand { min-height: 68px; gap: 16px; }
 .site-brand img { width: 68px; height: 68px; flex: none; }
@@ -630,7 +630,7 @@
 }
 
 /* Round 3: institution detail follows the approved portal proportions. */
-.detail-shell { width: calc(100% - 48px); max-width: 1280px; margin-inline: auto; }
+.detail-shell { width: calc(100% - 48px); max-width: 1120px; margin-inline: auto; }
 .detail-breadcrumb-band { background: #f58a17; color: #fff; }
 .detail-breadcrumb { display: flex; min-height: 56px; align-items: center; gap: 13px; overflow-x: auto; color: #fff; font-size: 15px; white-space: nowrap; }
 .detail-breadcrumb a, .detail-breadcrumb strong { display: inline-flex; min-height: 44px; align-items: center; color: #fff; text-decoration: none; }
@@ -680,6 +680,21 @@
 .detail-contact-panel h2 { font-size: 20px; }
 .detail-contact-panel a { color: #cf1322; }
 .institution-detail-page { min-width: 0; background: #f5f3f1; }
+
+/* Round 6B: 固定头部后的锚点与吸顶偏移补偿。 */
+:root { --site-header-h: 166px; }
+.detail-section-nav { top: var(--site-header-h); }
+.detail-section { scroll-margin-top: calc(var(--site-header-h) + 64px); }
+.detail-contact-panel { scroll-margin-top: calc(var(--site-header-h) + 70px); }
+.detail-contact-aside { top: calc(var(--site-header-h) + 12px); }
+.detail-hero { scroll-margin-top: var(--site-header-h); }
+#directory-results { scroll-margin-top: calc(var(--site-header-h) + 16px); }
+@media (max-width: 1023px) {
+  :root { --site-header-h: 152px; }
+}
+@media (max-width: 600px) {
+  :root { --site-header-h: 150px; }
+}
 
 /* Round 3: comparison is a single, readable decision table rather than cards. */
 .mca-compare-page { min-width: 0; background: #f5f3f1; }

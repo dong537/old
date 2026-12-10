@@ -60,7 +60,7 @@ export default function RulesPage() {
     </Sec>
 
     <Sec id="sources" title="数据来源">
-      <p className="m-0 text-body">民政部平台主目录使用全国养老服务信息平台的部分列表观察和获授权的来源表详情；记录编号用于定位平台快照，不是经核实的独立养老场所。主目录快照编号 {platform.snapshotId}；来源表导出日期是 {platform.csvExportDate}，不是平台官网逐家资料截至日或当前运营核验日。<Link href="/quanguo/pingtai/">查看平台主目录 →</Link></p>
+      <p className="m-0 text-body">民政部平台主目录使用全国养老服务信息平台的部分列表观察和获授权的来源表详情；记录编号用于定位平台快照，不是经核实的独立养老场所。来源表导出日期是 {platform.csvExportDate}，不是平台官网逐家资料截至日或当前运营核验日。<Link href="/quanguo/pingtai/">查看平台主目录 →</Link></p>
       <p className="m-0 text-body">广州档案使用以下单份官方名单，保留原始名单序号。广东来源记录按城市展示不同日期的官方逐名来源；其他省市来源保留文件校验值、来源行序及可核的工作表行号。各来源发布日期与原文明示资料期分别标示，不把清洗归档日写成官方资料日期。其他省市的登记主体候选来自 {nationalManifest.exportedAt} 导出的企查查宽口径搜索快照，逐条保留原文件和行号，与官方来源分开。</p>
       <p className="m-0 text-body">全国机构线索来自用户提供并确认可公开展示的企查查《养老机构信息.xlsx》。本地接收日是 {institutionReferenceManifest.receivedAt}，不是机构资料截至日；原表省市派生列存在冲突，检索仍以相互一致的行政区划代码与“地区”列分组。详情逐列保留全部 11 个原列名和非联系字段原值及空值，包括地址、原始代码、补充省市区和经纬度；含联系方式的自由文本整格显示“[已遮蔽]”。私有 XLSX 原件保留不变，不随网站发布。这些来源字段未经逐家核验，不用于导航或替代已校验的登记代码。来源线索与官方机构来源之间尚未核实同一实体关系。</p>
       <SourceNote source={catalog.source} detailed />

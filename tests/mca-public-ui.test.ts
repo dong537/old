@@ -75,18 +75,15 @@ test('公开目录区分已采详情和仅列表观察，后者不产生本地�
     records: [record, listOnly], manifest, params: new URLSearchParams(),
   }));
   assert.match(html, /已采集 1 条详情/);
-  assert.match(html, /仅列表观察/);
+  assert.match(html, /已观察 2 条平台记录/);
   assert.match(html, /\/quanguo\/pingtai\/AD3777D91F431D21E053E897A6C077E1\//);
   assert.doesNotMatch(html, /\/quanguo\/pingtai\/BA7E6A754BB0A66AE053E897A6C0B507\//);
   assert.match(html, /不代表全国全量或当前在营/);
   assert.match(html, /平台列表服务类别：机构养老/);
-  assert.match(html, /平台列示日托床位：0 个/);
-  assert.match(html, /平台列表联系电话原值：01012345678/);
-  assert.match(html, /功能定位原标签：机构养老/);
-  assert.match(html, /平台标签原文（非资质认证）：护理/);
-  assert.match(html, /平台评价：暂无平台评价/);
-  assert.match(html, /时效待核/);
-  assert.match(html, /该机构列表最晚采集/);
+  assert.match(html, /详细地址：/);
+  assert.match(html, /参考月费/);
+  assert.match(html, /资料来源：全国养老服务信息平台/);
+  assert.doesNotMatch(html, /更多快照字段|该机构列表最晚采集|平台列表联系电话原值|时效待核/);
   assert.match(html, /data-filter-layout="horizontal"/);
   assert.match(html, /aria-label="省份筛选"/);
   assert.match(html, /aria-label="城市筛选"/);
@@ -95,7 +92,7 @@ test('公开目录区分已采详情和仅列表观察，后者不产生本地�
   assert.match(html, /暂无公开图片/);
 });
 
-test('新增列表字段保留未知和冲突状态，不填造电话或床位', () => {
+test('公开目录卡片只保留业务字段，不展示原始码、采集时间和观察次数', () => {
   const changed: McaPublicIndexRecord = {
     ...record,
     listedContactPhone: { state: 'missing', value: null, observationCount: 0 },
@@ -108,11 +105,8 @@ test('新增列表字段保留未知和冲突状态，不填造电话或床位',
   const html = renderToStaticMarkup(React.createElement(McaPublicDirectoryContent, {
     records: [changed], manifest: { ...manifest, recordCount: 1, listObservedCount: 1 }, params: new URLSearchParams(),
   }));
-  assert.match(html, /平台列表联系电话原值：采集快照未提供/);
-  assert.match(html, /平台列示日托床位：观察值冲突，待核对/);
-  assert.match(html, /功能定位原标签：采集快照未提供/);
-  assert.match(html, /平台标签原文（非资质认证）：观察值冲突，待核对/);
-  assert.match(html, /平台评价：采集快照未提供/);
+  assert.match(html, /北京测试养老中心/);
+  assert.doesNotMatch(html, /星级原码|补贴原码|功能定位原标签|平台标签原文|平台评价|平台列表联系电话原值|日托床位|全托床位|观察冲突|更多快照字段/);
 });
 
 test('公开详情显示业务字段和精简信源摘要，隐藏内部采集字段与地图', () => {

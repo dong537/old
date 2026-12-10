@@ -10,11 +10,17 @@
 
 输出：public/data/policy-content/ 下的 manifest + 分块 JSON。
 列表含标题/来源/文号/时间；详情含全文 content（HTML 富文本）。
+
+并发说明：详情抓取使用有限并发（默认 4），带指数退避重试；
+对来源站点的压力与旧版顺序抓取相当，请勿调大并发。
 """
 import hashlib
 import json
+import threading
 import time
 import uuid
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import date
 from pathlib import Path
 
 import requests
@@ -23,6 +29,8 @@ KEY = "fc7bf098ad854022aa9a4b95261a03b6"
 BASE = "https://yanglao.mca.gov.cn/ylxxptapi/mhpt/mhcontent/"
 ROOT = Path(__file__).resolve().parent.parent  # eldercare-sources
 OUT_DIR = ROOT / "public" / "data" / "policy-content"
+MAX_WORKERS = 4
+MAX_RETRIES = 3
 
 # 栏目定义：key -> (接口, 类型名, 官方 type 值)
 SECTIONS = [
@@ -32,6 +40,15 @@ SECTIONS = [
     ("zixun", "informationPage", "资讯动态", "04"),
     ("anquan", "page", "安全提示", "12"),
 ]
+
+_local = threading.local()
+
+
+def session() -> requests.Session:
+    """每线程复用连接，减少 TLS 握手开销。"""
+    if not hasattr(_local, "session"):
+        _local.session = requests.Session()
+    return _local.session
 
 
 def auth_headers() -> dict:
@@ -49,13 +66,30 @@ def auth_headers() -> dict:
 
 
 def post(url: str, data: str) -> dict:
-    r = requests.post(url, data=data, headers=auth_headers(), timeout=30)
-    if r.status_code != 200:
-        raise RuntimeError(f"HTTP {r.status_code}")
-    body = r.json()
-    if body.get("code") != 0:
-        raise RuntimeError(f"code {body.get('code')}: {body.get('msg')}")
-    return body.get("data") or {}
+    last_error: Exception | None = None
+    for attempt in range(MAX_RETRIES):
+        try:
+            r = session().post(url, data=data, headers=auth_headers(), timeout=30)
+            if r.status_code != 200:
+                raise RuntimeError(f"HTTP {r.status_code}")
+            body = r.json()
+            if body.get("code") != 0:
+                raise RuntimeError(f"code {body.get('code')}: {body.get('msg')}")
+            return body.get("data") or {}
+        except (requests.RequestException, ValueError, RuntimeError) as error:
+            last_error = error
+            if attempt < MAX_RETRIES - 1:
+                time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"重试 {MAX_RETRIES} 次仍失败：{last_error}")
+
+
+def fetch_detail(rec: dict) -> tuple[str, dict]:
+    rid = rec.get("id")
+    try:
+        return rid, post(BASE + "get", f"id={rid}")
+    except Exception as error:
+        print(f"  ! 详情失败 {str(rid)[:8]} {error}")
+        return rid, {}
 
 
 def clean_item(rec: dict, section_key: str) -> dict:
@@ -68,7 +102,7 @@ def clean_item(rec: dict, section_key: str) -> dict:
 
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    manifest = {"schemaVersion": 1, "capturedAt": "2026-11-22", "sections": [], "items": []}
+    manifest = {"schemaVersion": 1, "capturedAt": date.today().isoformat(), "sections": [], "items": []}
     all_items = {}
 
     for key, endpoint, label, otype in SECTIONS:
@@ -78,15 +112,20 @@ def main():
         total = page.get("total", len(records))
         print(f"[{label}] 列表 total={total} 本页={len(records)}")
 
-        # 逐条拉详情全文
+        # 并发拉详情全文；单条失败不中断整栏目
+        details: dict[str, dict] = {}
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+            futures = [pool.submit(fetch_detail, rec) for rec in records]
+            for done, future in enumerate(as_completed(futures), 1):
+                rid, detail = future.result()
+                details[rid] = detail
+                if done % 20 == 0 or done == len(records):
+                    print(f"  {done}/{len(records)}")
+
         items = []
-        for i, rec in enumerate(records):
+        for rec in records:
             rid = rec.get("id")
-            detail = {}
-            try:
-                detail = post(BASE + "get", f"id={rid}")
-            except Exception as e:
-                print(f"  ! 详情失败 {rid[:8]} {e}")
+            detail = details.get(rid) or {}
             merged = clean_item(rec, key)
             # 详情里的 content 覆盖列表的空 content
             if detail.get("content"):
@@ -99,9 +138,6 @@ def main():
                 merged["releaseTime"] = detail["releaseTime"]
             items.append(merged)
             all_items[rid] = merged
-            if (i + 1) % 10 == 0:
-                print(f"  {i + 1}/{len(records)}")
-            time.sleep(0.4)
 
         # 写分块文件
         chunk_path = OUT_DIR / f"{key}.v1.json"

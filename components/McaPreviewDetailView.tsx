@@ -98,7 +98,7 @@ function PhotoStrip({ count }: { count: McaPreviewResolved<number> }) {
 }
 
 export function McaPreviewDetailView({ dto }: McaPreviewDetailProps) {
-  const { card, facts, snapshotId, conflictLabels, listObservations, detailObservations, platformDetail } = dto;
+  const { card, facts, conflictLabels, listObservations, detailObservations, platformDetail } = dto;
   const groupedKeys = new Set(factGroups.flatMap(group => group.keys));
   const otherFacts = facts.filter(fact => !groupedKeys.has(fact.key));
   const tags = platformDetail.tags.value ?? [];
@@ -170,6 +170,6 @@ export function McaPreviewDetailView({ dto }: McaPreviewDetailProps) {
       <p className="mb-4 mt-2 text-sm text-sub">原键仅作取证，未释义路径不写成业务字段；以下内容仅在本机隔离开发环境查看。</p>
       <div className="space-y-3">{listObservations.map((observation, index) => <RawObservation key={'list-' + index} title={'列表观察 ' + (index + 1)} source={observation.source} sourceFields={observation.sourceFields} />)}{detailObservations.map((observation, index) => <div key={'detail-' + index} className="space-y-3"><h3 className="m-0 text-base font-semibold">双详情观察 {index + 1}</h3><RawObservation title="基本详情原字段" source={observation.endpoints.orgBaseDetail.source} sourceFields={observation.endpoints.orgBaseDetail.sourceFields} /><RawObservation title="养老详情原字段" source={observation.endpoints.yangLaoOrgDetail.source} sourceFields={observation.endpoints.yangLaoOrgDetail.sourceFields} /></div>)}{listObservations.length === 0 && detailObservations.length === 0 && <p className="m-0 text-sm text-caution">此平台 ID 暂无可读取原件；请核对快照生成结果。</p>}</div>
     </details>
-    <details className="text-xs text-sub"><summary className="cursor-pointer">查看平台 ID 与快照标识、观察次数</summary><dl className="mb-0 mt-2 grid gap-2 sm:grid-cols-2"><div><dt>平台 ID</dt><dd className="m-0 break-all font-mono">{card.mcaId}</dd></div><div><dt>快照</dt><dd className="m-0 break-all font-mono">{snapshotId}</dd></div><div><dt>列表观察</dt><dd className="m-0">{listObservations.length} 次</dd></div><div><dt>双详情观察</dt><dd className="m-0">{detailObservations.length} 次</dd></div></dl></details>
+    <details className="text-xs text-sub"><summary className="cursor-pointer">查看平台 ID 与观察次数</summary><dl className="mb-0 mt-2 grid gap-2 sm:grid-cols-2"><div><dt>平台 ID</dt><dd className="m-0 break-all font-mono">{card.mcaId}</dd></div><div><dt>列表观察</dt><dd className="m-0">{listObservations.length} 次</dd></div><div><dt>双详情观察</dt><dd className="m-0">{detailObservations.length} 次</dd></div></dl></details>
   </div>;
 }
