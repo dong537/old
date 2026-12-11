@@ -89,7 +89,7 @@ case "$mode" in
     # 候选只应包含清单内的文件，否则激活前的计数校验必然失败。
     (cd "$release_tree" && find . -type f -printf '%P\n' | LC_ALL=C sort) > "$release/.actual-files"
     sed -E 's/^.{64} [ *]\.\///' "$release/.previous-manifest.sha256" | LC_ALL=C sort > "$release/.manifest-files"
-    comm -13 "$release/.manifest-files" "$release/.actual-files" | while IFS= read -r extra; do
+    LC_ALL=C comm -13 "$release/.manifest-files" "$release/.actual-files" | while IFS= read -r extra; do
       rm -f -- "$release_tree/$extra"
       echo "Pruned untracked file from candidate: $extra" >&2
     done
