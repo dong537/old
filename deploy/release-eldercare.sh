@@ -85,6 +85,15 @@ case "$mode" in
       echo 'Previous release has no stored manifest; hashing its public tree once.' >&2
       (cd "$current_target/eldercare" && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum) > "$release/.previous-manifest.sha256"
     fi
+    # 活动版本目录里可能混有清单之外的手动放置文件（如百度核验备份）；
+    # 候选只应包含清单内的文件，否则激活前的计数校验必然失败。
+    (cd "$release_tree" && find . -type f -printf '%P\n' | LC_ALL=C sort) > "$release/.actual-files"
+    sed -E 's/^.{64} [ *]\.\///' "$release/.previous-manifest.sha256" | LC_ALL=C sort > "$release/.manifest-files"
+    comm -13 "$release/.manifest-files" "$release/.actual-files" | while IFS= read -r extra; do
+      rm -f -- "$release_tree/$extra"
+      echo "Pruned untracked file from candidate: $extra" >&2
+    done
+    rm -f -- "$release/.actual-files" "$release/.manifest-files"
     printf '%s\n' "$current_target" > "$release/.previous-target"
     printf '%s\n' "$release_tree"
     ;;
