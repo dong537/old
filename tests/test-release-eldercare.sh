@@ -158,7 +158,7 @@ release abort 123-9 "$sha"
 # 当前版本含无法硬链接的文件（如属主不同的手动备份）时，prepare 退回普通复制；
 # 清单之外的手动放置文件不进入候选，否则激活前的计数校验会失败。
 printf 'manual backup\n' > "$old/index.html.bak-before-baidu-verify"
-(cd "$old" && find . -type f ! -name 'index.html.bak-before-baidu-verify' -print0 | sort -z | xargs -0 sha256sum) > "$old/eldercare.manifest.sha256"
+(cd "$old" && find . -type f ! -name 'index.html.bak-before-baidu-verify' -print0 | sort -z | xargs -0 sha256sum) > "$root/releases/old/eldercare.manifest.sha256"
 shim="$scratch/bin"; mkdir -p "$shim"
 cat > "$shim/cp" <<'SHIM'
 #!/usr/bin/env bash
@@ -175,7 +175,7 @@ fallback="$(PATH="$shim:$PATH" release prepare 124-1 "$sha")"
 [[ "$(cat "$fallback/keep.txt")" == 'unchanged' ]] || fail 'fallback copy lost unchanged content'
 ! same_inode "$old/keep.txt" "$fallback/keep.txt" || fail 'fallback copy unexpectedly hardlinked'
 [[ ! -e "$fallback/index.html.bak-before-baidu-verify" ]] || fail 'untracked backup file was kept in the candidate'
-[[ "$(find "$fallback" -type f -printf . | wc -c)" -eq "$(wc -l < "$old/eldercare.manifest.sha256")" ]] || fail 'candidate file count diverged from the previous manifest'
+[[ "$(find "$fallback" -type f -printf . | wc -c)" -eq "$(wc -l < "$root/releases/old/eldercare.manifest.sha256")" ]] || fail 'candidate file count diverged from the previous manifest'
 release abort 124-1 "$sha"
 [[ ! -e "$root/releases/gha-124-1-$sha" ]]
 
