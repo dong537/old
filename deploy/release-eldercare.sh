@@ -69,7 +69,16 @@ case "$mode" in
     fi
     (umask 022; mkdir -p "$release_tree")
     # Only the candidate may replace a hardlinked file; the active release stays untouched.
-    cp -al -- "$current_target/eldercare/." "$release_tree/"
+    # 当前版本里被他人手动放置、属主不同的文件（如百度核验备份）不允许硬链接；
+    # 此时退回普通复制继续发布，仅失去该版本的硬链接空间复用。
+    if ! (umask 022; cp -al -- "$current_target/eldercare/." "$release_tree/") 2> "$release/.prepare-copy-errors"; then
+      cat "$release/.prepare-copy-errors" >&2
+      rm -f -- "$release/.prepare-copy-errors"
+      rm -rf -- "$release_tree"
+      (umask 022; mkdir -p "$release_tree")
+      (umask 022; cp -a -- "$current_target/eldercare/." "$release_tree/")
+    fi
+    rm -f -- "$release/.prepare-copy-errors"
     if [[ -s "$current_target/eldercare.manifest.sha256" ]]; then
       cp -- "$current_target/eldercare.manifest.sha256" "$release/.previous-manifest.sha256"
     else

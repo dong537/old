@@ -155,4 +155,25 @@ if release apply 123-9 "$sha" "$upload"; then fail 'pre-existing candidate symli
 [[ "$(readlink -f "$root/current")" == "$root/releases/old" ]]
 release abort 123-9 "$sha"
 
+# 当前版本含无法硬链接的文件（如属主不同的手动备份）时，prepare 退回普通复制且内容完整。
+printf 'manual backup\n' > "$old/index.html.bak-before-baidu-verify"
+shim="$scratch/bin"; mkdir -p "$shim"
+cat > "$shim/cp" <<'SHIM'
+#!/usr/bin/env bash
+for arg in "$@"; do
+  if [[ "$arg" == "-al" ]]; then
+    echo 'cp: cannot create hard link: Operation not permitted' >&2
+    exit 1
+  fi
+done
+exec /bin/cp "$@"
+SHIM
+chmod +x "$shim/cp"
+fallback="$(PATH="$shim:$PATH" release prepare 124-1 "$sha")"
+[[ "$(cat "$fallback/index.html.bak-before-baidu-verify")" == 'manual backup' ]] || fail 'fallback copy lost the unhardlinkable file'
+[[ "$(cat "$fallback/keep.txt")" == 'unchanged' ]] || fail 'fallback copy lost unchanged content'
+! same_inode "$old/keep.txt" "$fallback/keep.txt" || fail 'fallback copy unexpectedly hardlinked'
+release abort 124-1 "$sha"
+[[ ! -e "$root/releases/gha-124-1-$sha" ]]
+
 echo 'Manifest-delta release, integrity, deletion and rollback checks passed.'
