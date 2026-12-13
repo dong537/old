@@ -181,7 +181,13 @@ jobs:
                     fi
                     ;;
                   file)
-                    if ! curl -fsS --max-time 30 -o "$RUNNER_TEMP/eldercare-smoke.json" "$PUBLIC_BASE/$relative" || ! cmp -s "$export_dir/$relative" "$RUNNER_TEMP/eldercare-smoke.json"; then
+                    if ! curl -fsS --connect-timeout 20 --max-time 180 -o "$RUNNER_TEMP/eldercare-smoke.json" "$PUBLIC_BASE/$relative"; then
+                      echo "Could not download public smoke asset: $relative" >&2
+                      pages_ok=false
+                      break
+                    fi
+                    if ! cmp -s "$export_dir/$relative" "$RUNNER_TEMP/eldercare-smoke.json"; then
+                      echo "Public smoke asset content differs: $relative" >&2
                       pages_ok=false
                       break
                     fi
