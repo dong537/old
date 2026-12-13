@@ -36,13 +36,11 @@ export function HomeOnlineTabs() {
         className={'min-h-11 shrink-0 whitespace-nowrap border-b-[3px] bg-transparent px-1 text-[15px] font-semibold transition-colors ' + (active === tab.id ? 'border-brand text-brand' : 'border-transparent text-body hover:text-brand')}>{tab.label}</button>)}
     </div>
     <div id="online-panel-personal" role="tabpanel" aria-labelledby="online-tab-personal" hidden={active !== 'personal'} className={active === 'personal' ? 'grid gap-3 pt-4' : 'hidden'}>
-      <p className="m-0 text-[13px] leading-6 text-body">本站整理办事事项的办理口径；申请、备案与资格审核仍由民政部门受理，本站不接收申请。</p>
       <Link href="/quanguo/banshi/" className={guideLink}>查看个人办事事项说明 <span aria-hidden="true">→</span></Link>
       <Link href="/quanguo/cankao/" className={guideLink}>办理前查机构来源线索 <span aria-hidden="true">→</span></Link>
       <Link href="/rules/" className={guideLink}>办理前核对资料日期 <span aria-hidden="true">→</span></Link>
     </div>
     <div id="online-panel-institution" role="tabpanel" aria-labelledby="online-tab-institution" hidden={active !== 'institution'} className="pt-4">
-      <p className="mb-4 text-[13px] leading-6 text-body">本站整理机构备案、等级评定等事项口径；机构备案或等级评定申请仍由民政部门受理，本站不接收申请。</p>
       <Link href="/quanguo/banshi/" className={guideLink}>查看机构办事事项说明 <span aria-hidden="true">→</span></Link>
     </div>
     <div id="online-panel-guide" role="tabpanel" aria-labelledby="online-tab-guide" hidden={active !== 'guide'} className={active === 'guide' ? 'grid gap-3 pt-4' : 'hidden'}>

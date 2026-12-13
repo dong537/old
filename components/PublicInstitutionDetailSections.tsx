@@ -63,7 +63,7 @@ export function PublicInstitutionHero({ dto, sourceLabel, sourceTitle, sourceDat
 }
 
 export function PublicInstitutionBottomNav({ name, items }: { name: string; items: readonly { id: string; label: string }[] }) {
-  return <nav aria-label="本页目录" className="flex min-w-0 max-w-full items-center justify-between gap-5 overflow-hidden border-t border-line bg-brand-tint px-4 py-3 sm:px-6">
+  return <nav aria-label="本页目录" className="detail-section-nav flex min-w-0 max-w-full items-center justify-between gap-5 overflow-hidden border-t border-line bg-brand-tint px-4 py-0 sm:px-6">
     <strong className="hidden max-w-[250px] truncate text-[14px] lg:block" title={name}>{name}</strong>
     <div className="flex min-w-0 gap-4 overflow-x-auto whitespace-nowrap text-[13px] font-semibold sm:gap-6">{items.map(item => <a key={item.id} href={sitePath('#' + item.id)}>{item.label}</a>)}</div>
   </nav>;

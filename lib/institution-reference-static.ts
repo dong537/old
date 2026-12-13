@@ -183,6 +183,12 @@ export function getReferenceProvinceManifest(): ReferenceManifest {
   return manifest;
 }
 
+export function getReferenceCityIndex(provinceSlug: string, citySlug: string): ReferenceIndex | null {
+  if (!slugPattern.test(provinceSlug) || !slugPattern.test(citySlug)) return null;
+  const snapshot = readSnapshot();
+  return snapshot.indexes.find(index => index.provinceSlug === provinceSlug && index.citySlug === citySlug) ?? null;
+}
+
 export function getReferenceProvinceRouteParams(manifest = getReferenceProvinceManifest()): ReferenceProvinceRouteParams[] {
   const routes: ReferenceProvinceRouteParams[] = [];
   for (const province of manifest.provinces) {

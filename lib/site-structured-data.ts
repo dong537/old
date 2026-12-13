@@ -1,6 +1,7 @@
 import type { McaCatalogManifest } from './mca-catalog-types';
 import { mcaPublicLoader } from './mca-public-static';
 import { SITE_ORIGIN, sitePath } from './site-path';
+import { SITE_NAME } from './site-brand';
 
 export function serializeJsonLd(value: unknown): string {
   const escaped: Record<string, string> = {
@@ -59,7 +60,7 @@ export function organizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': url + '#organization',
-    name: '养老信源（暂名）',
+    name: SITE_NAME,
     url,
     description: '独立养老资料整理项目。',
   };

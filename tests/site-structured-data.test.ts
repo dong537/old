@@ -21,6 +21,7 @@ test('public structured data names the dataset, version, fields, and base-path d
       'https://yanglaoxy.com/eldercare/data/mca-catalog/manifest.v1.json',
       'https://yanglaoxy.com/eldercare/data/mca-catalog/index.v1.json',
     ]);
+    assert.equal(organizationSchema().name, '养老信源');
     assert.equal(organizationSchema().url, 'https://yanglaoxy.com/eldercare/');
   } finally {
     if (previousBasePath === undefined) delete process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH;

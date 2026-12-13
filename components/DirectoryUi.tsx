@@ -1,11 +1,12 @@
 import Link from 'next/link';
 import type { AnchorHTMLAttributes, ReactNode } from 'react';
 import { sitePath } from '@/lib/site-path';
+import { SITE_NAME } from '@/lib/site-brand';
 
 export function Logo() {
-  return <Link href="/" className="site-brand flex min-w-0 items-center gap-3 no-underline" aria-label="养老信源，首页">
+  return <Link href="/" className="site-brand flex min-w-0 items-center gap-3 no-underline" aria-label={`${SITE_NAME}，首页`}>
     <img src={sitePath('/images/source-seal.svg')} alt="" width="68" height="68" />
-    <span className="site-brand-wordmark"><span className="site-brand-name">养老信源<small>暂名</small></span><span className="site-brand-caption">养老机构与服务信息查询</span></span>
+    <span className="site-brand-wordmark"><span className="site-brand-name">{SITE_NAME}</span><span className="site-brand-caption">养老机构与服务信息查询</span></span>
   </Link>;
 }
 

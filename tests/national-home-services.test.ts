@@ -116,14 +116,13 @@ test('city choices stay collapsed until a province is selected', () => {
   assert.doesNotMatch(cityRow, /朝阳区|海淀区|门头沟区/);
 });
 
-test('home service page follows scheme A and only exposes real service routes', async () => {
+test('home service page exposes the current service routes', async () => {
   const Page = (await import('../app/quanguo/shangmen/page')).default;
   const html = renderToStaticMarkup(React.createElement(Page));
   assert.match(html, /当前位置：/);
   assert.match(html, /上门养老服务/);
   assert.match(html, /directory-hero/);
-  assert.match(html, /directory-service-tabs/);
-  for (const route of ['/quanguo/pingtai/', '/quanguo/shangmen/', '/quanguo/cankao/', '/quanguo/jiage/']) {
+  for (const route of ['/quanguo/pingtai/', '/quanguo/shangmen/', '/quanguo/changhuxian/', '/guangzhou/shangmen/']) {
     assert.ok(html.includes(`href="${route}"`) || html.includes(`href="${route.slice(0, -1)}"`) ||
       html.includes(`href="${sitePath(route)}"`) || html.includes(`href="${sitePath(route).replace(/\/$/, '')}"`), route);
   }

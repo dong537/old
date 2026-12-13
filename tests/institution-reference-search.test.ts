@@ -75,12 +75,15 @@ test('reference URLs preserve only local bounded search state', () => {
   const from = referenceListHref({ province: 'hebei', city: 'shijiazhuang', q: '养老', page: 2 });
   assert.equal(from, '/quanguo/cankao/?province=hebei&city=shijiazhuang&q=%E5%85%BB%E8%80%81&page=2');
   assert.equal(safeReferenceReturnPath(from), from);
+  assert.equal(safeReferenceReturnPath('/'), '/');
+  const homepageReturn = '/?province=hebei&city=shijiazhuang&page=3';
+  assert.equal(safeReferenceReturnPath(homepageReturn), homepageReturn);
   const provinceOnly = referenceListHref({ province: 'hebei', q: '养老', page: 2 });
   assert.equal(provinceOnly, '/quanguo/cankao/?province=hebei&q=%E5%85%BB%E8%80%81&page=2');
   assert.equal(safeReferenceReturnPath(provinceOnly), provinceOnly);
   assert.equal(safeReferenceReturnPath('/quanguo/cankao/sheng/p-hebei/'), '/quanguo/cankao/sheng/p-hebei/');
   assert.equal(safeReferenceReturnPath('/quanguo/cankao/sheng/p-hebei/page/3/'), '/quanguo/cankao/sheng/p-hebei/page/3/');
-  for (const bad of ['https://evil.test/', '//evil.test/', '/quanguo/cankao/?next=x', '/quanguo/cankao/?q=x&q=y', '/quanguo/cankao/?city=x', '/quanguo/cankao/?q=%0A', '/quanguo/cankao/?q=' + 'x'.repeat(1300)]) {
+  for (const bad of ['https://evil.test/', '//evil.test/', '/?next=x', '/?province=a&province=b&city=c', '/?province=a&page=1', '/?province=a&city=b&page=0', '/?province=a&city=b&page=9007199254740992', '/quanguo/cankao/?next=x', '/quanguo/cankao/?q=x&q=y', '/quanguo/cankao/?city=x', '/quanguo/cankao/?q=%0A', '/quanguo/cankao/?q=' + 'x'.repeat(1300)]) {
     assert.equal(safeReferenceReturnPath(bad), '/quanguo/cankao/');
   }
   assert.equal(safeReferenceReturnPath('/quanguo/cankao/sheng/p-hebei/page/9007199254740992/'), '/quanguo/cankao/');
@@ -197,6 +200,8 @@ test('reference directory and detail state the source limits and missing fields'
   assert.match(missingAddressList, /原表地址字段（未核实）：暂无可公开地址/);
   assert.match(missingAddressList, /资料空白、含联系方式或以机构名称占位/);
   const detail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], officialCandidates: [], provinceName: '河北省', cityName: '石家庄市', from: referenceListHref({ province: 'hebei', city: 'shijiazhuang', q: '乙' }) }));
+  const homepageReturnDetail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], officialCandidates: [], provinceName: '河北省', cityName: '石家庄市', from: '/' }));
+  assert.match(homepageReturnDetail, /href="\/">← 返回首页/);
   assert.match(detail, /aria-label="本页目录"/);
   for (const section of ['overview', 'fields', 'services', 'care', 'reviews', 'official', 'registry', 'sources', 'checklist']) {
     assert.ok(detail.includes('id="' + section + '"'), section + ' must have a matching section');

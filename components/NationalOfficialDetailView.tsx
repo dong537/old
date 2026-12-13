@@ -49,11 +49,11 @@ export function NationalOfficialDetailContent({ manifest, record, from, cityName
           <p className="mb-0 mt-3 max-w-[850px] text-[13px] leading-6 text-body">这是官方公开材料中的一条来源记录，不证明当前在营、实际服务或空床；尚未确认与登记主体的运营关系。</p>
         </PublicInstitutionHero>
         <PublicInstitutionSummary dto={dto} />
+        <PublicInstitutionBottomNav name={record.name} items={toc} />
         <PublicInstitutionDetailSections dto={dto} />
         <div>{verification}</div>
         <section id="sources" tabIndex={-1} className="section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: source.title, sourceDate: source.asOf ?? source.publishedAt ?? '原文未说明', detailPath }} /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2"><div><dt className="text-sub">真实资料来源</dt><dd className="m-0">{source.title}</dd></div><div><dt className="text-sub">资料日期</dt><dd className="m-0">{source.asOf ?? source.publishedAt ?? '原文未说明'}</dd></div></dl><p className="mb-0 mt-4"><a href={source.url} target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a></p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><p className="mb-0 mt-3 text-sm text-sub">资料覆盖范围：{source.scope}。请结合资料日期判断时效性，并以原始来源为准。</p><a href={sitePath('/rules/#sources')} className="mt-3 inline-flex min-h-11 items-center text-sm">查看本站来源与核验方法 →</a></section>
         <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>服务场所当前是否在营、是否接收所需照护需求及有无合适床位。</li><li>实际签约主体、服务内容、各项费用与退费条款是否与书面文件一致。</li></ul><p className="mb-0 mt-3 text-[13px] text-sub">各来源覆盖范围、资料时间和设施类型不同，资料中也可能包括敬老院、社区照料设施或医院。记录数量不能当作全国养老机构总数，也不能凭同名认定登记主体。</p></section>
-      <PublicInstitutionBottomNav name={record.name} items={toc} />
     </div>
   </div>;
 }

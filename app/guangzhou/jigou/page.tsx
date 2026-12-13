@@ -7,7 +7,10 @@ import { PageTitle } from '@/components/DirectoryUi';
 import { RegionalGuideCard } from '@/components/RegionalGuideCard';
 import { SourceNote } from '@/components/SourceNote';
 
-export const metadata = { title: '找养老机构 · 按名称、行政区与地址检索' };
+export const metadata = {
+  title: '找养老机构 · 按名称、行政区与地址检索',
+  description: '按名称、行政区或地址查询广州官方养老机构名单，查看床位、联系方式与来源日期，并核对原始名单。',
+};
 
 export default function DirectoryPage() {
   return <div className="flex flex-col gap-6">

@@ -1,25 +1,32 @@
 import Link from 'next/link';
+import { preload } from 'react-dom';
 import { HomeOnlineTabs } from '@/components/HomeOnlineTabs';
 import { HomeRegionDirectory } from '@/components/HomeRegionDirectory';
 import { HomeSearchTabs } from '@/components/HomeSearchTabs';
 import { mcaCatalogLoader } from '@/lib/mca-catalog-static';
 import { summarizeMcaCatalog } from '@/lib/mca-catalog-scope';
+import { getReferenceCityIndex, getReferenceProvinceManifest } from '@/lib/institution-reference-static';
 import { listSection } from '@/lib/policy-content';
 import { sitePath } from '@/lib/site-path';
-import referenceManifest from '@/public/data/qcc-institutions/manifest.v1.json';
-import { homeStyles } from './home-styles';
+import { homeRegionInteractionStyles, homeStyles } from './home-styles';
 
 export const metadata = { title: '养老机构与服务查询 · 全国机构线索与官方来源', description: '查找养老机构、服务与费用，核对地方官方名单和资料来源。' };
 
 export default function HomePage() {
+  const courtyardImage = sitePath('/images/eldercare-courtyard.webp');
+  preload(courtyardImage, { as: 'image', fetchPriority: 'high' });
   const platform = summarizeMcaCatalog(mcaCatalogLoader.getManifest());
+  const referenceManifest = getReferenceProvinceManifest();
+  const defaultProvince = referenceManifest.provinces.find(item => item.name === '广东省') ?? referenceManifest.provinces[0];
+  const defaultCity = defaultProvince.cities[0];
+  const initialIndex = getReferenceCityIndex(defaultProvince.slug, defaultCity.slug);
+  if (!initialIndex) throw new Error('首页默认地区的来源线索索引缺失。');
   const news = [...new Map([...listSection('zhengce'), ...listSection('zixun')].map(item => [item.id, item])).values()].sort((a, b) => (b.releaseTime ?? '').localeCompare(a.releaseTime ?? '')).slice(0, 5);
-  return <div className="home-page"><style>{homeStyles}</style>
-    <section id="home-hero" className="home-hero" aria-labelledby="home-title" style={{ backgroundImage: `url("${sitePath('/images/eldercare-courtyard-original.png')}")` }}><div className="home-shell home-hero-inner"><div className="home-hero-copy"><h1 id="home-title">养老机构与服务查询</h1><p className="home-hero-subtitle">了解机构、服务与费用，核对每一条资料来源。</p><HomeSearchTabs /></div><span className="home-illustration-note">养老场景插画</span></div></section>
-    <nav className="home-service-bar home-shell" aria-label="搜索快捷入口"><strong>常用服务</strong><Link href="/quanguo/pingtai/">全部机构</Link><Link href="/quanguo/jiage/">费用与服务对比</Link><Link href="/quanguo/shangmen/">上门服务</Link><Link href="/quanguo/changhuxian/">长护险指南</Link><Link href="/quanguo/laiyuan/">核对官方来源</Link></nav>
+  return <div className="home-page"><style>{homeStyles + homeRegionInteractionStyles}</style>
+    <section id="home-hero" className="home-hero" aria-labelledby="home-title" style={{ backgroundImage: `url("${courtyardImage}")` }}><div className="home-shell home-hero-inner"><div className="home-hero-copy"><h1 id="home-title">养老机构与服务查询</h1><p className="home-hero-subtitle">了解机构、服务与费用，核对每一条资料来源。</p><HomeSearchTabs /></div><span className="home-illustration-note">养老场景插画</span></div></section>
     <div className="home-shell home-main-content"><div className="home-service-layout">
-      <section id="home-find" className="home-regions" aria-labelledby="home-find-title"><div className="home-region-intro"><div className="home-section-heading"><h2 id="home-find-title">按地区查找</h2><Link href="/quanguo/cankao/">全部目录</Link></div><p>企查查来源表中的机构线索，与民政部平台快照分开核对。</p><span className="home-source-label">企查查来源表</span></div><HomeRegionDirectory provinces={referenceManifest.provinces} /></section>
-      <section className="home-guide" aria-label="办事指南"><div className="home-section-heading"><h2>办事指南</h2><Link href="/quanguo/banshi/">查看全部</Link></div><HomeOnlineTabs /><p className="home-guide-note">本站整理办理口径，不受理申请；请到官方渠道核实办理。</p></section>
+      <section id="home-find" className="home-regions" aria-labelledby="home-find-title"><div className="home-section-heading"><h2 id="home-find-title">按地区查找</h2><Link href="/quanguo/cankao/">全部目录</Link></div><HomeRegionDirectory manifest={referenceManifest} initialProvinceSlug={defaultProvince.slug} initialCitySlug={defaultCity.slug} initialRecords={initialIndex.records.slice(0, 10)} /></section>
+      <section className="home-guide" aria-label="办事指南"><div className="home-section-heading"><h2>办事指南</h2><Link href="/quanguo/banshi/">查看全部</Link></div><HomeOnlineTabs /></section>
     </div><div className="home-editorial-layout home-policy-layout">
       <section aria-labelledby="home-policy-title"><div className="home-section-heading"><h2 id="home-policy-title">政策咨询</h2><Link href="/zhengce/">查询政策文件</Link></div><ul className="home-news-list">{news.map(item => <li key={item.id}><Link href={'/zhengce/' + item.id + '/'}><span>{item.title}</span>{item.releaseTime && <time dateTime={item.releaseTime}>{item.releaseTime.slice(0, 10)}</time>}</Link></li>)}</ul></section>
     </div></div>

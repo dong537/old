@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -199,18 +200,31 @@ test('an explicitly empty tag list is not described as a missing source field', 
   assert.doesNotMatch(html, /机构标签：本来源未提供/);
 });
 
-test('official detail page uses a full-width profile and in-flow section navigation', () => {
+test('official detail page uses a full-width profile and sticky section navigation after the summary', () => {
   const manifest: NationalOfficialManifest = {
     schemaVersion: 1, snapshotId: 'test', archivedAt: '2026-01-02', rowCount: 1, sources: [source], provinces: [],
   };
   const html = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest, record: official, from: null }));
   assert.match(html, /institution-detail-page/);
   assert.ok(html.includes('id="overview"') && html.includes('bg-brand-tint'));
-  assert.match(html, /aria-label="本页目录"/);
-  assert.doesNotMatch(html, /aria-label="本页目录"[^>]*sticky/);
+  assert.match(html, /aria-label="本页目录"[^>]*class="[^"]*detail-section-nav/);
   assert.ok(html.indexOf('id="overview"') < html.indexOf('aria-label="床位与费用摘要"'));
-  assert.ok(html.indexOf('aria-label="床位与费用摘要"') < html.indexOf('id="fields"'));
+  assert.ok(html.indexOf('aria-label="床位与费用摘要"') < html.indexOf('aria-label="本页目录"'));
+  assert.ok(html.indexOf('aria-label="本页目录"') < html.indexOf('id="fields"'));
   assert.doesNotMatch(html, /xl:flex/);
+});
+
+test('detail section anchors clear the fixed header and the 60px sticky directory', () => {
+  const html = renderToStaticMarkup(React.createElement(PublicInstitutionBottomNav, {
+    name: '甲养老院', items: [{ id: 'fields', label: '基本信息' }],
+  }));
+  const css = readFileSync(new URL('../app/globals.css', import.meta.url), 'utf8');
+
+  assert.match(html, /class="[^"]*detail-section-nav[^"]*py-0/);
+  assert.doesNotMatch(html, /aria-label="本页目录"[^>]*py-3/);
+  assert.match(css, /--detail-section-nav-h:\s*60px/);
+  assert.match(css, /\.detail-section-nav\s*\{[^}]*height:\s*var\(--detail-section-nav-h\)/);
+  assert.match(css, /\.detail-section\s*\{\s*scroll-margin-top:\s*calc\(var\(--site-header-h\) \+ var\(--detail-section-nav-h\) \+ 8px\)/);
 });
 
 test('reference detail page keeps candidate evidence after the official-style read-only profile', () => {
@@ -223,8 +237,9 @@ test('reference detail page keeps candidate evidence after the official-style re
   }));
   assert.match(html, /institution-detail-page/);
   assert.ok(html.includes('id="overview"') && html.includes('bg-brand-tint'));
-  assert.match(html, /aria-label="本页目录"/);
-  assert.doesNotMatch(html, /aria-label="本页目录"[^>]*sticky/);
+  assert.match(html, /aria-label="本页目录"[^>]*class="[^"]*detail-section-nav/);
+  assert.ok(html.indexOf('aria-label="床位与费用摘要"') < html.indexOf('aria-label="本页目录"'));
+  assert.ok(html.indexOf('aria-label="本页目录"') < html.indexOf('id="fields"'));
   assert.ok(html.indexOf('id="reviews"') < html.indexOf('id="official"'));
   assert.ok(html.indexOf('id="official"') < html.indexOf('id="registry"'));
   assert.doesNotMatch(html, /xl:flex|预约参观|服务申请/);

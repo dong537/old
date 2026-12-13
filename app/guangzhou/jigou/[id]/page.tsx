@@ -61,6 +61,7 @@ export default async function InstitutionPage({ params }: Props) {
     </PublicInstitutionHero>
 
     <PublicInstitutionSummary dto={dto} />
+    <PublicInstitutionBottomNav name={item.name} items={toc} />
     <PublicInstitutionDetailSections dto={dto} />
 
     <section id="sources" tabIndex={-1} className="section">
@@ -80,6 +81,5 @@ export default async function InstitutionPage({ params }: Props) {
     <section id="company" tabIndex={-1} className="section"><div id="entity" tabIndex={-1} className="scroll-mt-16"><SectionTitle title="主体信息" /></div><CompanyInfo institutionId={item.id} /></section>
     <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访时，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>能否接收老人的照护需求，当前是否有合适床位。</li><li>床位费、护理费、餐费、押金及其他费用，调价和退费如何约定。</li><li>实际服务场所、运营与签约主体是否一致，服务承诺是否写进合同。</li></ul><p className="m-0 text-[13px] text-sub">本目录用于检索名单资料，不代替现场评估，也不构成服务质量承诺。</p></section>
     <p className="m-0 break-words text-[13px] text-sub">本页展示名单快照，不构成机构服务质量评级。</p>
-    <PublicInstitutionBottomNav name={item.name} items={toc} />
   </div>;
 }

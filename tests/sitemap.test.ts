@@ -3,6 +3,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
+import { metadata as referenceDetailMetadata } from '../app/quanguo/cankao/detail/page';
 import { generateSitemap } from '../scripts/generate-sitemap';
 import { ensureSelfCanonical, hasNoindexRobotsMeta } from '../lib/static-indexing';
 
@@ -17,12 +18,14 @@ async function seedOutput(): Promise<string> {
     'quanguo/gongshang/detail/abc/index.html',
     'quanguo/duibi/index.html',
     'quanguo/mca-preview/index.html',
+    'quanguo/cankao/detail/index.html',
     "quanguo/a'b/index.html",
   ];
   for (const page of pages) {
     const full = path.join(dir, page);
     await mkdir(path.dirname(full), { recursive: true });
-    const noindex = page === 'quanguo/duibi/index.html' || page === 'quanguo/mca-preview/index.html';
+    const noindex = page === 'quanguo/duibi/index.html' || page === 'quanguo/mca-preview/index.html' ||
+      page === 'quanguo/cankao/detail/index.html';
     const previousCanonical = page === 'quanguo/index.html'
       ? '<link rel="canonical" href="https://old.example/quanguo/">'
       : '';
@@ -57,6 +60,7 @@ test('sitemap index splits URLs, applies basePath and drops stale chunks', async
     assert.doesNotMatch(allChunks, /\/404\//);
     assert.doesNotMatch(allChunks, /\/duibi\//);
     assert.doesNotMatch(allChunks, /\/mca-preview\//);
+    assert.doesNotMatch(allChunks, /\/quanguo\/cankao\/detail\//);
     assert.equal((allChunks.match(/<url>/g) ?? []).length, 5);
 
     const home = await readFile(path.join(dir, 'index.html'), 'utf8');
@@ -72,6 +76,10 @@ test('sitemap index splits URLs, applies basePath and drops stale chunks', async
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+test('query-based reference detail uses noindex while keeping links followable', () => {
+  assert.deepEqual(referenceDetailMetadata.robots, { index: false, follow: true });
 });
 
 test('sitemap works without a basePath and accepts a localhost origin', async () => {

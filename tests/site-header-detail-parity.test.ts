@@ -8,11 +8,11 @@ import { SiteHeader } from '../components/SiteHeader';
 
 Object.assign(globalThis, { React });
 
-function renderHeader(pathname: string): string {
+function renderHeader(pathname: string, search = ''): string {
   return renderToStaticMarkup(
     React.createElement(AppRouterContext.Provider, { value: { push: () => undefined } as never },
       React.createElement(PathnameContext.Provider, { value: pathname },
-        React.createElement(SearchParamsContext.Provider, { value: new URLSearchParams() },
+        React.createElement(SearchParamsContext.Provider, { value: new URLSearchParams(search) },
           React.createElement(SiteHeader, { publishedAt: '2026-11-21', showMcaPreview: true })))),
   );
 }
@@ -32,6 +32,27 @@ test('desktop and mobile navigation retain institution, policy and source entry 
   for (const id of ['institutions', 'policy', 'sources', 'help']) {
     assert.ok(html.includes('aria-controls="site-menu-' + id + '"'));
   }
+});
+
+test('policy and industry news dropdowns expose their category links on desktop and mobile', () => {
+  const html = renderHeader('/');
+  const desktopPolicy = html.match(/<div id="site-menu-policy"[\s\S]*?<\/div>/)?.[0] ?? '';
+  const desktopNews = html.match(/<div id="site-menu-news"[\s\S]*?<\/div>/)?.[0] ?? '';
+
+  for (const label of ['政策文件', '法律法规', '标准规范', '全部资料']) {
+    assert.ok(desktopPolicy.includes(label), label);
+    assert.ok((html.match(new RegExp('>' + label + '<\\/a>', 'g')) ?? []).length >= 2, label);
+  }
+  assert.match(desktopNews, /官方资讯动态|全部资讯/);
+  assert.match(html, /class="site-mobile-nav-group"/);
+  assert.match(html, /aria-label="移动端导航"[\s\S]*?行业新闻/);
+});
+
+test('policy category links follow the active query and hash menu links follow their page', () => {
+  const policy = renderHeader('/zhengce/', '?type=fagui');
+  const help = renderHeader('/quanguo/banshi/');
+  assert.match(policy, /<a\b(?=[^>]*href="\/zhengce\/?\?type=fagui")(?=[^>]*aria-current="page")[^>]*>法律法规<\/a>/);
+  assert.match(help, /<a\b(?=[^>]*href="\/quanguo\/banshi\/?#personal-items")(?=[^>]*aria-current="page")[^>]*>办事咨询与官方渠道<\/a>/);
 });
 
 test('desktop dropdown panels are present for motion but not interactive when collapsed', () => {

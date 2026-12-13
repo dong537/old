@@ -13,12 +13,12 @@ const primaryNav = [
   { href: '/quanguo/pingtai/', name: '养老机构' },
   { href: '/quanguo/shangmen/', name: '养老服务' },
   { href: '/quanguo/changhuxian/', name: '长护险指南' },
+  { groupId: 'policy', name: '政策咨询' },
+  { groupId: 'news', name: '行业新闻' },
   { href: '/quanguo/jiage/', name: '价格参考' },
   { href: '/quanguo/bangdan/', name: '养老榜单' },
   { href: '/rules/', name: '信源资料' },
   { href: '/quanguo/banshi/', name: '用户服务' },
-  { href: '/zhengce/', name: '政策咨询' },
-  ...(newsEnabled ? [{ href: '/zixun/', name: '养老资讯' }] : []),
   { href: '/corrections/', name: '资料纠错' },
 ];
 
@@ -39,9 +39,20 @@ const categoryGroups = [
     { href: '/quanguo/changhuxian/', name: '长护险指南' },
   ] },
   { id: 'policy', name: '政策咨询', links: [
-    { href: '/zhengce/', name: '政策文件查询' },
-    { href: '/quanguo/changhuxian/', name: '长护险指南' },
-    { href: '/quanguo/banshi/', name: '机构办事指南' },
+    { href: '/zhengce/?type=zhengce', name: '政策文件' },
+    { href: '/zhengce/?type=fagui', name: '法律法规' },
+    { href: '/zhengce/?type=biaozhun', name: '标准规范' },
+    { href: '/zhengce/?type=all', name: '全部资料' },
+  ] },
+  { id: 'news', name: '行业新闻', links: [
+    ...(newsEnabled ? [
+      { href: '/zixun/', name: '全部资讯' },
+      { href: '/zixun/?category=service', name: '养老服务' },
+      { href: '/zixun/?category=policy', name: '政策解读' },
+      { href: '/zixun/?category=care', name: '照护知识' },
+      { href: '/zixun/?category=site', name: '站点动态' },
+    ] : []),
+    { href: '/zhengce/?type=zixun', name: '官方资讯动态' },
   ] },
   { id: 'prices', name: '价格参考', links: [
     { href: '/quanguo/jiage/', name: '价格参考' },
@@ -91,7 +102,7 @@ export function headerSearchHref(searchRoute: string, q: string, currentPathname
   return searchRoute + (next.size ? '?' + next : '');
 }
 
-function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: string; searchKeyword: string; showMcaPreview: boolean }) {
+function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { publishedAt: string; searchKeyword: string; currentSearch: string; showMcaPreview: boolean }) {
   const pathname = logicalPathname(usePathname());
   const isServiceRoute = pathname === '/guangzhou/shangmen' || pathname.startsWith('/guangzhou/shangmen/');
   const isProvinceRoute = pathname === '/guangdong/jigou' || pathname.startsWith('/guangdong/jigou/');
@@ -105,6 +116,7 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
   const searchPlaceholder = isQccRoute || isNationalQccRoute ? '输入登记主体名称' : '输入机构名称或所在地区';
   const router = useRouter();
   const [q, setQ] = useState(searchKeyword);
+  const currentParams = new URLSearchParams(currentSearch);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const headerRef = useRef<HTMLElement>(null);
   const navRef = useRef<HTMLDivElement>(null);
@@ -186,18 +198,36 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
       desktop.removeEventListener('change', closeOnViewportChange);
     };
   }, [openMenu]);
-  const isCurrent = (href: string) => href === '/' ? pathname === '/' :
-    (href === '/quanguo/pingtai/' && isMcaPreviewRoute) ||
-    pathname === href.slice(0, -1) || pathname.startsWith(href);
+  const isCurrent = (href: string) => {
+    const target = new URL(href, 'https://yanglaoxy.com');
+    const hrefPath = target.pathname;
+    const normalizedPath = hrefPath.length > 1 ? hrefPath.replace(/\/$/, '') : hrefPath;
+    const pathMatches = pathname === normalizedPath || pathname.startsWith(normalizedPath + '/');
+    const mcaPreviewMatches = normalizedPath === '/quanguo/pingtai' && isMcaPreviewRoute;
+    if (!pathMatches && !mcaPreviewMatches) return false;
+    if (normalizedPath === '/zhengce') {
+      const expectedType = target.searchParams.get('type') ?? 'zhengce';
+      return (currentParams.get('type') ?? 'zhengce') === expectedType;
+    }
+    if (normalizedPath === '/zixun') {
+      return (currentParams.get('category') ?? '') === (target.searchParams.get('category') ?? '');
+    }
+    if (href === '/') return pathname === '/';
+    return true;
+  };
   const navLink = (item: { href: string; name: string }, mobile = false) => {
     const current = isCurrent(item.href);
-    const NavLink = item.href === '/zixun/' ? 'a' : Link;
+    const NavLink = item.href.startsWith('/zixun/') ? 'a' : Link;
     return <NavLink key={item.href} href={item.href} aria-current={current ? 'page' : undefined}
       onClick={event => {
         // Close the panel without leaving focus inside the aria-hidden subtree.
         event.currentTarget.blur();
         clearHover(); hoverOpened.current = null; setOpenMenu(null);
-        if (mobile) { const details = event.currentTarget.closest('details'); if (details) details.open = false; }
+        if (mobile) {
+          const mobileMenu = event.currentTarget.closest('.site-nav-mobile') as HTMLDetailsElement | null;
+          mobileMenu?.querySelectorAll<HTMLDetailsElement>('.site-mobile-nav-group[open]').forEach(group => { group.open = false; });
+          if (mobileMenu) mobileMenu.open = false;
+        }
       }} className="site-menu-link site-nav-feedback">{item.name}</NavLink>;
   };
   return <>
@@ -229,22 +259,38 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
               {group.name}<span aria-hidden="true" className="site-nav-chevron">⌄</span>
             </button>
             <div id={'site-menu-' + group.id} data-nav-panel={openMenu === group.id ? 'open' : 'closed'} aria-hidden={openMenu !== group.id} inert={openMenu !== group.id}
-              className={'site-nav-panel site-dropdown' + (index >= 4 ? ' site-dropdown-right' : '')}>
+              className={'site-nav-panel site-dropdown' + (['policy', 'news'].includes(group.id) && group.links.length > 1 ? ' site-dropdown-grid' : '') + (group.links.length === 1 ? ' site-dropdown-single' : '') + (index >= 5 ? ' site-dropdown-right' : '')}>
               {group.links.map(item => navLink(item))}
-              {group.id === 'policy' && newsEnabled && navLink({ href: '/zixun/', name: '养老资讯' })}
               {group.id === 'sources' && showMcaPreview && navLink({ href: '/quanguo/mca-preview/', name: '全国平台本机预览' })}
             </div>
           </div>)}
         </nav>
         <details className="site-nav-mobile" onKeyDown={event => {
           if (event.key !== 'Escape' || event.nativeEvent.isComposing || !event.currentTarget.open) return;
-          event.preventDefault(); event.currentTarget.open = false; event.currentTarget.querySelector('summary')?.focus();
+          event.preventDefault();
+          const openGroup = (event.target as HTMLElement).closest<HTMLDetailsElement>('.site-mobile-nav-group[open]') ??
+            event.currentTarget.querySelector<HTMLDetailsElement>('.site-mobile-nav-group[open]');
+          if (openGroup) {
+            openGroup.open = false;
+            openGroup.querySelector<HTMLElement>('summary')?.focus();
+            return;
+          }
+          event.currentTarget.open = false;
+          event.currentTarget.querySelector<HTMLElement>(':scope > summary')?.focus();
         }}>
           <summary>
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 6h16M4 12h16M4 18h16" /></svg>网站导航<span className="site-nav-chevron" aria-hidden="true">⌄</span>
           </summary>
           <div className="site-mobile-panel">
-            <nav aria-label="移动端导航">{primaryNav.map(item => navLink(item, true))}</nav>
+            <nav aria-label="移动端导航">{primaryNav.map(item => {
+              if (!('groupId' in item)) return navLink(item, true);
+              const group = categoryGroups.find(candidate => candidate.id === item.groupId);
+              if (!group) return null;
+              return <details className="site-mobile-nav-group" key={group.id}>
+                <summary>{group.name}<span aria-hidden="true" className="site-nav-chevron">⌄</span></summary>
+                <div>{group.links.map(link => navLink(link, true))}</div>
+              </details>;
+            })}</nav>
             <nav aria-label="移动端资料入口">{secondaryNav.map(item => navLink(item, true))}</nav>
           </div>
         </details>
@@ -255,12 +301,14 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
 
 function SiteHeaderWithParams({ publishedAt, showMcaPreview }: { publishedAt: string; showMcaPreview: boolean }) {
   const pathname = usePathname();
-  const searchKeyword = useSearchParams().get('q') ?? '';
-  return <SiteHeaderContent key={pathname + ':' + searchKeyword} publishedAt={publishedAt} searchKeyword={searchKeyword} showMcaPreview={showMcaPreview} />;
+  const searchParams = useSearchParams();
+  const searchKeyword = searchParams.get('q') ?? '';
+  const currentSearch = searchParams.toString();
+  return <SiteHeaderContent key={pathname + ':' + currentSearch} publishedAt={publishedAt} searchKeyword={searchKeyword} currentSearch={currentSearch} showMcaPreview={showMcaPreview} />;
 }
 
 export function SiteHeader({ publishedAt, showMcaPreview = false }: { publishedAt: string; showMcaPreview?: boolean }) {
-  return <Suspense fallback={<SiteHeaderContent publishedAt={publishedAt} searchKeyword="" showMcaPreview={showMcaPreview} />}>
+  return <Suspense fallback={<SiteHeaderContent publishedAt={publishedAt} searchKeyword="" currentSearch="" showMcaPreview={showMcaPreview} />}>
     <SiteHeaderWithParams publishedAt={publishedAt} showMcaPreview={showMcaPreview} />
   </Suspense>;
 }

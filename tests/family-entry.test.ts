@@ -114,13 +114,13 @@ test('home starts with nationwide search and separates source types', () => {
   const form = home.match(/<form\b[^>]*action="(?:\/eldercare)?\/quanguo\/pingtai\/?"[^>]*>/)?.[0];
   assert.ok(form, '首页应直接提供民政部平台部分采集快照搜索');
   assert.match(home, /<input\b[^>]*name="q"[^>]*>/);
-  assert.match(home, /与民政部平台快照分开核对/);
+  assert.match(home, /不代表当前在营、空床或实时收费/);
   assert.match(home, /href="(?:\/eldercare)?\/quanguo\/cankao\/?"/);
-  assert.match(home, /企查查来源表中的机构线索/);
+  assert.match(home, /href="(?:\/eldercare)?\/quanguo\/cankao\/detail(?:\?|\/)/);
   assert.match(home, /地方官方来源/);
   assert.match(home, /登记主体候选/);
   assert.doesNotMatch(home, /href="(?:\/eldercare)?\/guangzhou\/jigou\/?"/);
-  assert.match(home, /href="(?:\/eldercare)?\/quanguo\/pingtai\/?"/);
+  assert.match(form, /action="(?:\/eldercare)?\/quanguo\/pingtai\/?"/);
   assert.match(home, /民政部平台部分采集快照/);
 });
 
@@ -134,9 +134,9 @@ test('home follows the observed portal order while keeping unsupported services 
   assert.match(home, /id="online-tab-personal" role="tab"[^>]*aria-selected="true"/);
   assert.match(home, /办理前查机构来源线索/);
   assert.match(home, /办理前核对资料日期/);
-  assert.match(home, /aria-label="省份快捷选择"/);
+  assert.match(home, /role="group" aria-labelledby="home-province-heading"/);
   assert.doesNotMatch(home, /养老地图分类|elderlyCareMap|机构地图点位/);
-  assert.match(home, /本站整理办事事项的办理口径/);
+  assert.doesNotMatch(home, /本站整理机构备案、等级评定等事项口径/);
   assert.doesNotMatch(home, /预约成功|当前空床|立即申领/);
 });
 
@@ -158,14 +158,14 @@ test('header retains category menus and mobile business entry points', () => {
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
   assert.match(header, /<nav aria-label="主导航"[\s\S]*?>[\s\S]*养老机构[\s\S]*养老服务[\s\S]*政策咨询[\s\S]*用户服务/);
-  assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?"[^>]*>政策文件查询<\/a>/);
+  assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?(?:\?type=zhengce)?"[^>]*>政策文件<\/a>/);
   for (const href of ['/quanguo/pingtai', '/quanguo/shangmen', '/quanguo/changhuxian',
     '/quanguo/jiage', '/quanguo/bangdan', '/quanguo/laiyuan', '/corrections']) {
     assert.ok(header.includes('href="' + href + '"'), href);
   }
   assert.doesNotMatch(header, /东营|移动端 App|用户中心|href="#"/);
   const mobile = header.match(/<nav aria-label="移动端导航"[\s\S]*?<\/nav>/)?.[0] ?? '';
-  for (const href of ['/zhengce', '/quanguo/banshi', '/corrections']) {
+  for (const href of ['/zhengce?type=zhengce', '/quanguo/banshi', '/corrections']) {
     assert.ok(mobile.includes('href="' + href + '"'), href);
   }
 });

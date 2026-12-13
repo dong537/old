@@ -218,7 +218,20 @@ export function referenceListHref(params: ReferenceSearchParams): string {
 }
 
 export function safeReferenceReturnPath(from: string | null): string {
+  if (from === '/') return '/';
   if (!from || from.length > 1536) return listPath;
+  if (from.startsWith('/?') && !/[#\r\n]/.test(from)) {
+    const params = new URLSearchParams(from.slice(2));
+    const allowed = new Set(['province', 'city', 'page']);
+    const seen = new Set<string>();
+    for (const [key, value] of params) {
+      if (!allowed.has(key) || seen.has(key)) return listPath;
+      if ((key === 'province' || key === 'city') && (value.length > 80 || !slugPattern.test(value))) return listPath;
+      if (key === 'page' && (!/^[1-9]\d*$/.test(value) || !Number.isSafeInteger(Number(value)))) return listPath;
+      seen.add(key);
+    }
+    return seen.has('province') && seen.has('city') ? from : listPath;
+  }
   const provincePage = /^\/quanguo\/cankao\/sheng\/([a-z0-9]+(?:-[a-z0-9]+)*)(?:\/page\/([1-9]\d*))?\/$/.exec(from);
   if (provincePage) return !provincePage[2] || Number.isSafeInteger(Number(provincePage[2])) ? from : listPath;
   if (!/^\/quanguo\/cankao\/(?:\?[^#\r\n]*)?$/.test(from)) return listPath;

@@ -61,6 +61,7 @@ export default async function ProvinceRecordPage({ params }: Props) {
         {record.sourceStatusNote && <p className="mb-0 mt-2 text-[13px] text-caution">原文状态提示：{record.sourceStatusNote}。不能据此推断当前营业或服务状态。</p>}
       </PublicInstitutionHero>
       <PublicInstitutionSummary dto={dto} />
+      <PublicInstitutionBottomNav name={record.name} items={toc} />
       <PublicInstitutionDetailSections dto={dto} />
       {verification}
       <ProvinceCoverageNote city={record.city} />
@@ -77,6 +78,5 @@ export default async function ProvinceRecordPage({ params }: Props) {
         <section id="sources" tabIndex={-1} className="section"><SectionTitle title="资料来源" /><div className="flex flex-col gap-3 text-[14px]"><InstitutionCitationPanel citation={{ name: record.name, sourceName: record.evidenceType, sourceDate, detailPath: sitePath('/guangdong/jigou/' + record.id + '/') }} /><p className="m-0">原始来源：<ProvinceSourceLink url={record.sourceUrl} /></p><p className="m-0">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: sitePath('/guangdong/jigou/' + record.id + '/') })} className="underlink">填写资料纠错表单 →</a></p><p className="m-0 text-sub">资料日期用于判断时效性；原文未注明时本站不会用归档日期代替。请到原始来源核对最新情况。</p><a href={sitePath('/rules/#sources')} className="underlink">查看本站来源与核验方法 →</a></div></section>
         <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><p className="m-0 text-body">原文条目也可能指长者、社区、居家服务中心或医院，不能统称已登记养老机构。联系或实地探访前，需再核实服务场所、登记身份及当前运营情况。本目录不提供实时空床、价格或预约。</p></section>
     </div>
-    <PublicInstitutionBottomNav name={record.name} items={toc} />
   </div>;
 }

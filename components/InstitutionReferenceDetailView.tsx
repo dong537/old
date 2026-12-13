@@ -52,6 +52,7 @@ function registryCoverageNote(code: string | null): string | null {
 
 export function InstitutionReferenceDetailContent({ manifest, record, officialCandidates, officialError, onOfficialRetry, registryCandidates, registryError, onRegistryRetry, provinceName, cityName, from, detailPath = sitePath('/quanguo/cankao/') }: { manifest: ReferenceManifest; record: ReferenceDetailRecord; officialCandidates?: ReferenceOfficialMatch[]; officialError?: string; onOfficialRetry?: () => void; registryCandidates?: InstitutionRegistryTarget[]; registryError?: string; onRegistryRetry?: () => void; provinceName: string; cityName: string; from: string | null; detailPath?: string }) {
   const listHref = safeReferenceReturnPath(from);
+  const returnsHome = listHref === '/' || listHref.startsWith('/?');
   const dto = mapReferenceInstitutionDetail(record);
   const toc = [
     { id: 'overview', label: '概况' },
@@ -75,12 +76,13 @@ export function InstitutionReferenceDetailContent({ manifest, record, officialCa
     </div>
   </div>;
   return <div className="institution-detail-page">
-    <nav id="top" tabIndex={-1} aria-label="面包屑" className="flex flex-wrap items-center gap-x-2 bg-brand px-5 py-3 text-[13px] text-white sm:px-8 lg:px-20"><a href={sitePath('/quanguo/cankao/')} className="text-white underline-offset-4 hover:text-white hover:underline">全国养老机构来源线索</a><span aria-hidden="true">›</span><span>{provinceName} · {cityName}</span><span aria-hidden="true">›</span><span>机构线索详情</span></nav>
+    <nav id="top" tabIndex={-1} aria-label="面包屑" className="flex flex-wrap items-center gap-x-2 bg-brand px-5 py-3 text-[13px] text-white sm:px-8 lg:px-20"><a href={sitePath(listHref)} className="text-white underline-offset-4 hover:text-white hover:underline">{returnsHome ? '首页' : '全国养老机构来源线索'}</a><span aria-hidden="true">›</span><span>{provinceName} · {cityName}</span><span aria-hidden="true">›</span><span>机构线索详情</span></nav>
     <div className="flex min-w-0 flex-col gap-5">
-    <PublicInstitutionHero dto={dto} sourceLabel="机构线索 · 资料时点未知" sourceTitle={manifest.source.title} sourceDate={null} returnHref={listHref} returnLabel={'返回线索目录' + (listHref !== '/quanguo/cankao/' ? '（保留筛选）' : '')}>
+    <PublicInstitutionHero dto={dto} sourceLabel="机构线索 · 资料时点未知" sourceTitle={manifest.source.title} sourceDate={null} returnHref={listHref} returnLabel={returnsHome ? '返回首页' : '返回线索目录' + (listHref !== '/quanguo/cankao/' ? '（保留筛选）' : '')}>
       <p className="mb-0 mt-3 max-w-[850px] text-[13px] leading-6 text-body">这是来源表中的一条线索，不是官方备案或营业状态证明；此场所与登记主体的关系也未核实。</p>
     </PublicInstitutionHero>
     <PublicInstitutionSummary dto={dto} />
+    <PublicInstitutionBottomNav name={record.name} items={toc} />
     <PublicInstitutionDetailSections dto={dto} extraBasic={<dl className="m-0 border-t border-hair pt-3 text-[14px]"><div className="grid gap-1 sm:grid-cols-[145px_minmax(0,1fr)] sm:gap-5"><dt className="text-sub">统一社会信用代码</dt><dd className="m-0 break-all font-mono">{codeLabel(record)}</dd></div></dl>} />
     <div>{verification}</div>
     <section id="official" tabIndex={-1} className="section">
@@ -96,7 +98,6 @@ export function InstitutionReferenceDetailContent({ manifest, record, officialCa
     </section>
     <section id="sources" tabIndex={-1} className="section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: manifest.source.title, sourceDate: manifest.source.asOf ?? '原文未说明', detailPath }} /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2"><div><dt className="text-sub">真实资料来源</dt><dd className="m-0">{manifest.source.title}</dd></div><div><dt className="text-sub">资料日期</dt><dd className="m-0">{manifest.source.asOf ?? '原文未说明'}</dd></div></dl><p className="mb-0 mt-4 text-sm text-sub">原始资料没有提供可公开访问的逐条链接；本站不会据此补写或推断来源日期。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/rules/#sources')}>查看本站来源与核验方法 →</a></p></section>
     <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul><p className="mb-0 mt-3 text-[14px] text-body">本页的设施、星级、补贴、标签、功能定位、评分、机构介绍、服务内容、收费标准、联系人及用户评价等字段，原始来源表并未提供，页面显示“本来源未提供”是如实标注，不是读取失败。这些字段为空不代表机构不提供相应服务；如需补全，请核对官方登记记录、机构公开资料或实地走访。</p><p className="mb-0 mt-3 text-[13px] text-sub">资料中的地区信息存在不一致时，本站会结合行政区划信息分组，但不会据此推断机构当前状态。线索数量不能当作独立机构数量，未经核实的地址也不能用于导航；含联系方式或明显异常的地址不会直接展示。</p></section>
-      <PublicInstitutionBottomNav name={record.name} items={toc} />
     </div>
   </div>;
 }
