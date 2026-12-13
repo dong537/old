@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { PolicyListTabs } from '@/components/PolicyListTabs';
+import { PolicyDirectoryFallback } from '@/components/PolicyDirectoryFallback';
 import {
   listSection,
   policyManifest,
@@ -10,7 +11,7 @@ import { buildPolicyDirectoryItems, type PolicyDirectoryType } from '@/lib/polic
 import { policySections } from '@/lib/policy-content-types';
 
 export const metadata: Metadata = {
-  title: '政策与资讯 · 养老服务政策文件、法规、标准与动态',
+  title: '政策咨询 · 养老服务政策文件、法规与标准',
   description: '整理全国养老服务信息平台刊载的政策文件、法律法规、标准规范与资讯动态，标注来源与发布时间，全文来自官方平台接口快照。',
 };
 
@@ -23,18 +24,18 @@ export default function PolicyPage() {
   return (
     <div className="policy-page">
       <nav className="policy-breadcrumb" aria-label="面包屑">
-        <Link href="/">首页</Link><span aria-hidden="true">/</span><strong>政策与资讯</strong>
+        <Link href="/">首页</Link><span aria-hidden="true">/</span><strong>政策咨询</strong>
       </nav>
       <header className="policy-page-head">
         <div>
-          <p>政策法规与养老资讯</p>
-          <h1>政策与资讯</h1>
-          <span>按真实栏目组织全国养老服务信息平台公开资料；政策查询与资讯阅读采用不同的信息层级。</span>
+          <p>养老服务政策文件与公开资料</p>
+          <h1>政策咨询</h1>
+          <span>查询养老政策、法律法规与标准规范，核对发文机关和官方原文。</span>
         </div>
         <Link href="/anquan/">进入安全教育专栏</Link>
       </header>
       <div className="policy-shell policy-page-body">
-        <Suspense fallback={<p className="notice" role="status">正在载入政策与资讯目录…</p>}>
+        <Suspense fallback={<PolicyDirectoryFallback items={items} counts={counts} />}>
           <PolicyListTabs items={items} counts={counts} />
         </Suspense>
         <aside className="policy-source-note" aria-label="数据来源说明">

@@ -10,6 +10,7 @@ import {
 import { verifiedSubjectTrustLabel } from '@/lib/verified-subject-dto';
 import { sitePath } from '@/lib/site-path';
 import { DirectoryPager, ListSkeleton } from './DirectoryUi';
+import { DirectoryNavigation } from './DirectoryNavigation';
 
 const listPath = '/quanguo/gongshang/';
 
@@ -70,7 +71,7 @@ export function VerifiedSubjectDirectoryView() {
   const result = index && location ? searchVerifiedSubjects(index.records, query) : null;
   const returnTo = location ? verifiedSubjectListHref(location.province.slug, { ...query, city: location.city.slug }) : listPath;
 
-  return <div className="directory-workspace">
+  return <DirectoryNavigation><div className="directory-workspace">
     <aside className="directory-sidebar" aria-label="查找条件">
       <details open className="filter-panel">
         <summary className="cursor-pointer text-[16px] font-semibold text-ink">查找条件</summary>
@@ -158,5 +159,5 @@ export function VerifiedSubjectDirectoryView() {
       <div className="technical-trace"><p>来源：养老机构主表历史资料，资料日期 {manifest.exportedAt}。仅展示登记渠道为工商且双源同码的记录；联系方式不展示。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p>
       </div>
     </div>
-  </div>;
+  </div></DirectoryNavigation>;
 }

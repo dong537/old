@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { SafetyDirectory } from '@/components/SafetyDirectory';
+import { SafetyDirectoryFallback } from '@/components/SafetyDirectoryFallback';
 import { listSection, policyManifest } from '@/lib/policy-content';
 import { buildPolicyDirectoryItems } from '@/lib/policy-directory';
 
@@ -18,10 +19,10 @@ export default function SafetyPage() {
       <nav className="policy-breadcrumb" aria-label="面包屑"><Link href="/">首页</Link><span aria-hidden="true">/</span><strong>安全教育</strong></nav>
       <header className="safety-page-head">
         <div><p>养老机构消防与日常安全</p><h1>安全教育</h1><span>整理官方平台公开的安全宣传资料，帮助机构从业者与家庭快速定位真实内容。</span></div>
-        <Link href="/zhengce/">返回政策与资讯</Link>
+        <Link href="/zhengce/">返回政策咨询</Link>
       </header>
       <div className="policy-shell safety-page-body">
-        <Suspense fallback={<p className="notice" role="status">正在载入安全教育资料目录…</p>}>
+        <Suspense fallback={<SafetyDirectoryFallback items={items} />}>
           <SafetyDirectory items={items} />
         </Suspense>
         <aside className="safety-source-note" aria-label="安全教育数据说明">

@@ -1,0 +1,63 @@
+/* Leave space for the account control when the document breadcrumb is long. */
+.app-header__step-nav-wrapper {
+  min-width: 0;
+  flex: 1 1 0;
+}
+
+/* Payload 3.96 has no trigger-label slot; keep this visible label local to news. */
+.collection-edit--news .doc-controls__popup > .popup__trigger-wrap > button.popup-button {
+  align-items: center;
+  gap: calc(var(--base) * 0.3);
+  white-space: nowrap;
+}
+
+.collection-edit--news .doc-controls__popup > .popup__trigger-wrap > button.popup-button::after {
+  content: '更多操作';
+}
+
+.news-unpublish-controls__notice,
+.news-unpublish-controls__error {
+  margin: 0;
+  max-inline-size: 36rem;
+  overflow-wrap: anywhere;
+}
+
+.news-unpublish-controls__error {
+  color: var(--theme-error-600);
+}
+
+.news-unpublish-dialog {
+  color: var(--theme-text);
+  background: var(--theme-bg);
+  border: 1px solid var(--theme-elevation-300);
+  border-radius: 4px;
+  inline-size: min(36rem, calc(100% - 2rem));
+  max-block-size: calc(100dvh - 2rem);
+  padding: calc(var(--base) * 1.4);
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+
+.news-unpublish-dialog[open] {
+  display: grid;
+  gap: var(--base);
+}
+
+.news-unpublish-dialog::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+
+.news-unpublish-dialog h2,
+.news-unpublish-dialog p {
+  margin: 0;
+}
+
+.news-unpublish-dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--base) * 0.5);
+}
+
+html:has(.news-unpublish-dialog[open]) {
+  overflow: hidden;
+}

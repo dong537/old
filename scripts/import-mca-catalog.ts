@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSy
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'csv-parse/sync';
-import { MCA_CSV_COLUMNS } from '../lib/mca-catalog-types';
+import { MCA_CSV_COLUMNS, MCA_CATALOG_METADATA } from '../lib/mca-catalog-types';
 import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from '../lib/mca-catalog-release-source';
 import { redactMcaPublicPersonalIdentifiers } from '../lib/mca-public-text';
 import type { McaCatalogChargeItem, McaCatalogCsvDetail, McaCatalogCsvFields,
@@ -306,6 +306,7 @@ export function buildMcaCatalogProjection(source: Buffer, observedManifest: McaP
       observedRecordCount: observedIndex.records.length, overlapCount,
       recordCount: indexRecords.length, detailCount: indexRecords.filter(item => item.hasDetail).length,
       nationalComplete: false, currentStatusVerified: false,
+      metadata: structuredClone(MCA_CATALOG_METADATA),
     },
     index: { schemaVersion: 1, snapshotId, records: indexRecords },
     details,

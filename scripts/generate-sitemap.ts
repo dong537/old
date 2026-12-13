@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
-import { readdir, rm, writeFile } from 'node:fs/promises';
+import { readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { hasNoindexRobotsMeta, ensureSelfCanonical, routeFromHtml } from '../lib/static-indexing';
 
 export type SitemapOptions = {
   outputDir: string;
@@ -39,27 +40,12 @@ function normalizeOrigin(origin: string): string {
   return parsed.origin;
 }
 
-function encodeSegment(segment: string): string {
-  return encodeURIComponent(segment).replace(/[!'()*]/g, (char) =>
-    `%${char.charCodeAt(0).toString(16).toUpperCase()}`);
-}
-
 function escapeXml(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 }
 
-function urlFromHtml(relativePath: string, basePath: string): string | null {
-  if (relativePath === '404.html' || relativePath === '404/index.html') return null;
-  const directory = relativePath === 'index.html' ? '' : relativePath.endsWith('/index.html')
-    ? relativePath.slice(0, -'/index.html'.length) : null;
-  if (directory === null) return null;
-  const segments = directory.split('/').filter(Boolean).map(encodeSegment);
-  const suffix = segments.length ? `${segments.join('/')}/` : '';
-  return `${basePath}/${suffix}`;
-}
-
-async function collectUrls(outputDir: string, basePath: string): Promise<string[]> {
+async function collectUrls(outputDir: string, basePath: string, origin: string): Promise<string[]> {
   const urls: string[] = [];
   async function walk(directory: string): Promise<void> {
     const entries = await readdir(directory, { withFileTypes: true });
@@ -70,8 +56,13 @@ async function collectUrls(outputDir: string, basePath: string): Promise<string[
       if (entry.isDirectory()) { await walk(full); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
       const relative = path.relative(outputDir, full).split(path.sep).join('/');
-      const url = urlFromHtml(relative, basePath);
-      if (url) urls.push(url);
+      const url = routeFromHtml(relative, basePath);
+      if (!url) continue;
+      const html = await readFile(full, 'utf8');
+      if (hasNoindexRobotsMeta(html)) continue;
+      const canonicalized = ensureSelfCanonical(html, origin + url);
+      if (canonicalized !== html) await writeFile(full, canonicalized);
+      urls.push(url);
     }
   }
   await walk(outputDir);
@@ -95,7 +86,7 @@ export async function generateSitemap(options: SitemapOptions): Promise<SitemapR
   }
   if (!existsSync(options.outputDir)) throw new Error('Sitemap 输出目录不存在：' + options.outputDir);
 
-  const urls = await collectUrls(options.outputDir, basePath);
+  const urls = await collectUrls(options.outputDir, basePath, origin);
   if (urls.length === 0) throw new Error('静态导出没有可收录的 HTML 页面，拒绝生成空 sitemap。');
   await removeStaleSitemaps(options.outputDir);
 

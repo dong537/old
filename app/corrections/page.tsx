@@ -8,7 +8,7 @@ export const metadata = {
 };
 
 export default function CorrectionPage() {
-  return <main className="correction-page">
+  return <div className="correction-page">
     <nav aria-label="面包屑" className="portal-breadcrumb"><Link href="/">首页</Link><span>›</span><strong>资料纠错</strong></nav>
     <PageTitle title="资料纠错" lead="发现机构名称、地址、收费、服务或资料日期有误时，可在这里说明问题并提供可核实的参考资料。" />
     <div className="correction-layout">
@@ -27,5 +27,5 @@ export default function CorrectionPage() {
         <p className="correction-guidance-link"><Link href="/rules/#freshness">查看资料日期与更新口径 →</Link></p>
       </aside>
     </div>
-  </main>;
+  </div>;
 }

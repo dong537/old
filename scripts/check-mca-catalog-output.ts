@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { MCA_CATALOG_CSV_FIELDS } from '../lib/mca-catalog-types';
+import { MCA_CATALOG_CSV_FIELDS, MCA_CATALOG_FIELD_DEFINITIONS } from '../lib/mca-catalog-types';
 import { mcaPreviewFields } from '../lib/mca-preview-types';
 import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from '../lib/mca-catalog-release-source';
 import type { McaCatalogCsvFields } from '../lib/mca-catalog-types';
@@ -78,6 +78,45 @@ function parse(files: ReadonlyMap<string, string>, file: string): Record<string,
   try { return object(JSON.parse(raw), file); }
   catch { return fail('JSON无效：' + file); }
 }
+function validateMetadata(value: unknown): void {
+  const metadata = object(value, 'manifest.metadata');
+  exact(metadata, ['description', 'fieldDefinitions', 'coverage', 'distributions', 'license', 'changelog'], 'manifest.metadata');
+  if (!text(metadata.description) || !Array.isArray(metadata.fieldDefinitions) ||
+    metadata.fieldDefinitions.length !== MCA_CATALOG_FIELD_DEFINITIONS.length) fail('manifest.metadata 字段定义数量无效');
+  metadata.fieldDefinitions.forEach((raw, index) => {
+    const field = object(raw, 'manifest.metadata.fieldDefinitions');
+    exact(field, ['name', 'type', 'nullable', 'description', 'semantics'], 'manifest.metadata.fieldDefinitions');
+    if (field.name !== MCA_CATALOG_FIELD_DEFINITIONS[index].name || field.name === 'images_json' ||
+      field.type !== MCA_CATALOG_FIELD_DEFINITIONS[index].type ||
+      field.nullable !== MCA_CATALOG_FIELD_DEFINITIONS[index].nullable ||
+      field.description !== MCA_CATALOG_FIELD_DEFINITIONS[index].description || !text(field.semantics)) fail('manifest.metadata 字段定义无效');
+  });
+  const coverage = object(metadata.coverage, 'manifest.metadata.coverage');
+  exact(coverage, ['included', 'excluded', 'nationalComplete', 'currentStatusVerified', 'notes'], 'manifest.metadata.coverage');
+  if (!text(coverage.included) || !Array.isArray(coverage.excluded) || !coverage.excluded.every(text) ||
+    !coverage.excluded.includes('来源图片资源标识及链接') || coverage.nationalComplete !== false ||
+    coverage.currentStatusVerified !== false || !Array.isArray(coverage.notes) || !coverage.notes.every(text)) {
+    fail('manifest.metadata 覆盖口径无效');
+  }
+  const distributions = metadata.distributions;
+  const paths = ['manifest.v1.json', 'index.v1.json', 'details/{sha256(mcaId)}.v1.json'];
+  if (!Array.isArray(distributions) || distributions.length !== paths.length || distributions.some((raw, index) => {
+    const item = object(raw, 'manifest.metadata.distributions');
+    exact(item, ['path', 'mediaType', 'description'], 'manifest.metadata.distributions');
+    return item.path !== paths[index] || item.mediaType !== 'application/json' || !text(item.description);
+  })) fail('manifest.metadata 分发说明无效');
+  const license = object(metadata.license, 'manifest.metadata.license');
+  exact(license, ['status', 'note'], 'manifest.metadata.license');
+  if (license.status !== 'not-stated' || !text(license.note) || !Array.isArray(metadata.changelog) || metadata.changelog.length === 0) {
+    fail('manifest.metadata 授权或变更记录无效');
+  }
+  for (const raw of metadata.changelog) {
+    const entry = object(raw, 'manifest.metadata.changelog');
+    exact(entry, ['snapshotId', 'csvExportDate', 'generatedAtUtc', 'csvRowCount', 'recordCount'], 'manifest.metadata.changelog');
+    if (!text(entry.snapshotId) || !day.test(String(entry.csvExportDate)) || !utcTime(entry.generatedAtUtc) ||
+      !integer(entry.csvRowCount) || !integer(entry.recordCount)) fail('manifest.metadata 变更记录无效');
+  }
+}
 function resolved(value: unknown, kind: 'text' | 'number', where: string): void {
   const item = object(value, where);
   exact(item, ['state', 'value', 'observationCount'], where);
@@ -148,9 +187,11 @@ export function validateMcaCatalogOutput(files: ReadonlyMap<string, string>,
   observedFiles: ReadonlyMap<string, string>, sourceLock?: McaCatalogSourceLock): void {
   if (files.size < 3) fail('缺失manifest、索引或详情');
   const manifest = parse(files, root + 'manifest.v1.json');
+  if (!Object.hasOwn(manifest, 'metadata')) fail('manifest metadata 缺失');
   exact(manifest, ['schemaVersion', 'scope', 'snapshotId', 'observedSnapshotId', 'sourceCsvSha256',
     'csvExportDate', 'generatedAtUtc', 'csvRowCount', 'csvStaleCount', 'observedRecordCount',
-    'overlapCount', 'recordCount', 'detailCount', 'nationalComplete', 'currentStatusVerified'], 'manifest');
+    'overlapCount', 'recordCount', 'detailCount', 'nationalComplete', 'currentStatusVerified', 'metadata'], 'manifest');
+  validateMetadata(manifest.metadata);
   const observedManifest = parse(observedFiles, 'data/mca-observed/manifest.v1.json');
   const observedIndex = parse(observedFiles, 'data/mca-observed/index.v1.json');
   if (!Array.isArray(observedIndex.records) || !text(observedManifest.snapshotId) ||

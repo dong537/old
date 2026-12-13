@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useMemo } from 'react';
 import { DirectoryPager } from '@/components/DirectoryUi';
+import { DirectoryNavigation } from './DirectoryNavigation';
 import type { PolicyDirectoryItem } from '@/lib/policy-directory';
 import { officialSafetyLink, querySafetyDirectory } from '@/lib/safety-directory';
 import { sitePath } from '@/lib/site-path';
@@ -27,17 +28,17 @@ export function SafetyDirectory({ items }: { items: PolicyDirectoryItem[] }) {
     page: searchParams.get('page') ?? undefined,
   }, 10), [items, searchParams]);
 
-  return <>
+  return <DirectoryNavigation>
     <section className="safety-search" aria-labelledby="safety-search-title">
       <div><p>安全资料检索</p><h2 id="safety-search-title">按资料标题查找</h2></div>
-      <form action={sitePath('/anquan/')} method="get" role="search">
+      <form key={result.q} action={sitePath('/anquan/')} method="get" role="search">
         <label className="sr-only" htmlFor="safety-keyword">安全教育资料关键词</label>
         <input id="safety-keyword" name="q" type="search" defaultValue={result.q} maxLength={80} placeholder="例如：消防、用电、疏散" />
         <button type="submit">查询</button>
       </form>
     </section>
 
-    <div className="safety-results-head">
+    <div data-directory-results className="safety-results-head">
       <div><p>养老机构安全教育</p><h2>公开资料目录</h2></div>
       <p>找到 <strong>{result.total}</strong> 条资料</p>
     </div>
@@ -71,5 +72,5 @@ export function SafetyDirectory({ items }: { items: PolicyDirectoryItem[] }) {
       label="安全教育资料分页"
       hint={`共 ${result.total} 条`}
     />
-  </>;
+  </DirectoryNavigation>;
 }

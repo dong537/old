@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { DirectoryPager } from './DirectoryUi';
+import { DirectoryNavigation } from './DirectoryNavigation';
 import { HomeServiceLazyFacts } from './HomeServiceLazyFacts';
 import { filterHomeServices, homeServiceListHref, isSuspiciousSourceAddress, type HomeServiceSelection, type NationalHomeServiceCatalog } from '@/lib/national-home-services';
 import { mcaOfficialDetailHref, mcaPublicDetailHref } from '@/lib/mca-public-ui';
@@ -22,7 +23,7 @@ export function NationalHomeServiceContent({ catalog, query }: { catalog: Nation
   const active = ([['q', result.selected.q], ['province', result.selected.province], ['city', result.selected.city], ['item', result.selected.item]] as const).filter(([, value]) => value);
   const choice = (selected: boolean) => 'directory-filter-choice' + (selected ? ' is-active' : '');
 
-  return <div className="home-service-directory flex min-w-0 flex-col gap-7">
+  return <DirectoryNavigation><div className="home-service-directory flex min-w-0 flex-col gap-7">
     <div className="directory-filter-panel" id="home-service-filter">
       <form action={sitePath('/quanguo/shangmen/')} method="get" role="search" aria-label="筛选上门养老服务" className="directory-filter-form">
         <input type="hidden" name="province" value={province} /><input type="hidden" name="city" value={city} />
@@ -48,7 +49,7 @@ export function NationalHomeServiceContent({ catalog, query }: { catalog: Nation
     </section>
     <DirectoryPager label="上门服务分页" page={result.page} pageCount={result.pageCount} hrefFor={page => sitePath(homeServiceListHref(result.selected, page))} />
     <section className="home-service-method" aria-labelledby="home-service-method-title"><div><p>数据来源与口径</p><h2 id="home-service-method-title">每条线索都可返回原始来源核对</h2></div><div><p>资料快照日期 <time dateTime={catalog.exportDate}>{catalog.exportDate}</time>。只收录“服务类别”明示上门／居家，或“上门服务项目”有内容的机构；共 {catalog.records.length.toLocaleString('zh-CN')} 家、覆盖 {catalog.provinces.length} 个省级地区。</p><p>未根据名称、标签或零元收费推断服务能力；缺失费用不代表免费。使用前请核对服务地址、人员、项目、价格和合同。</p><nav aria-label="相关资料"><a href={sitePath('/quanguo/changhuxian/')}>长护险指南 →</a><a href={sitePath('/guangzhou/shangmen/')}>广州历史公示记录 →</a><a href={sitePath('/quanguo/pingtai/')}>全部机构资料 →</a></nav></div></section>
-  </div>;
+  </div></DirectoryNavigation>;
 }
 
 export function NationalHomeServiceDirectory({ catalog }: { catalog: NationalHomeServiceCatalog }) {

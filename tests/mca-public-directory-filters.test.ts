@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import type { McaPublicIndexRecord } from '../lib/mca-public-types';
+import { defaultCityForProvince } from '../lib/mca-preview-ui';
 import { filterPublicDirectory, publicDirectoryHref, publicDirectoryReturnHref, removeDirectoryFilter } from '../components/mca-public-directory-filters';
 
 const make=(id:string,region='广东省/深圳市',min:number|null=2000,max:number|null=5000,label='机构服务,日托服务',conflictFields:McaPublicIndexRecord['conflictFields']=[])=>
@@ -32,10 +33,10 @@ test('advanced filtering paginates matches and round-trips filters into details 
  assert.equal(publicDirectoryReturnHref('https://example.test/quanguo/pingtai/?budget=5000'),'/quanguo/pingtai/');
 });
 
-test('removing a filter keeps unrelated criteria, resets page and targets the results', () => {
+test('removing a filter keeps unrelated criteria, resets page and avoids a result hash', () => {
   const selected=new URLSearchParams({province:'广东省',city:'广州市',q:'养老',budget:'5000',service:'day',page:'2'});
   const budget=new URL(removeDirectoryFilter(selected,'budget'),'https://example.test');
-  assert.equal(budget.hash,'#directory-results');
+  assert.equal(budget.hash,'');
   assert.equal(budget.searchParams.get('city'),'广州市');
   assert.equal(budget.searchParams.get('service'),'day');
   assert.equal(budget.searchParams.has('budget'),false);
@@ -53,4 +54,43 @@ test('new low and high reference monthly caps filter inclusively and survive the
     assert.deepEqual(filterPublicDirectory(rows,params).items.map(row=>row.mcaId),expected);
     assert.equal(publicDirectoryReturnHref(publicDirectoryHref(params,1)),'/quanguo/pingtai/?budget='+budget);
   }
+});
+
+test('advanced conditions keep complete scope options and normalize malformed query and page values', () => {
+  const rows = [make('a'), make('b', '北京市/北京市', 1000, 2000, '上门服务'),
+    make('c', '广东省/广州市', 1000, 2000, '日托服务')];
+  const result = filterPublicDirectory(rows, new URLSearchParams('province=广东省&budget=2000&service=day&q=测试&q=机构&page=99'));
+  assert.deepEqual(result.items.map(row => row.mcaId), ['c']);
+  assert.equal(result.total, 1);
+  assert.equal(result.page, 1);
+  assert.equal(result.selected.q, '');
+  assert.deepEqual(result.provinces, ['北京市', '广东省']);
+  assert.deepEqual(result.cities, ['广州市', '深圳市']);
+  assert.deepEqual(result.types, ['养老机构']);
+  assert.deepEqual(result.issues, ['q 条件重复，已忽略。', '页码超出范围，已显示第 1 页。']);
+  const invalidService = filterPublicDirectory(rows,
+    new URLSearchParams('province=广东省&budget=2000&service=invalid&q=测试&q=机构&page=99'));
+  assert.deepEqual(invalidService.items.map(row => row.mcaId), ['c']);
+  assert.deepEqual(invalidService.issues, [
+    'q 条件重复，已忽略。', '服务条件无效或重复，已忽略。', '页码超出范围，已显示第 1 页。',
+  ]);
+});
+
+test('province selection defaults to its first city and lists ten records per page', () => {
+  const rows = [
+    ...Array.from({ length: 12 }, (_, index) => make('guangzhou-' + index, '广东省/广州市')),
+    ...Array.from({ length: 12 }, (_, index) => make('shenzhen-' + index, '广东省/深圳市')),
+  ];
+  const defaultCity = defaultCityForProvince(rows, '广东省');
+  assert.equal(defaultCity, '广州市');
+
+  const firstPage = filterPublicDirectory(rows, new URLSearchParams({ province: '广东省', city: defaultCity }));
+  assert.equal(firstPage.total, 12);
+  assert.equal(firstPage.items.length, 10);
+  assert.ok(firstPage.items.every(row => row.regionPath === '广东省/广州市'));
+
+  const secondPage = filterPublicDirectory(rows,
+    new URLSearchParams({ province: '广东省', city: defaultCity, page: '2' }));
+  assert.equal(secondPage.items.length, 2);
+  assert.equal(secondPage.page, 2);
 });

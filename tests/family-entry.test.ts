@@ -126,7 +126,7 @@ test('home starts with nationwide search and separates source types', () => {
 
 test('home follows the observed portal order while keeping unsupported services explicit', () => {
   const home = renderToStaticMarkup(React.createElement(HomePage));
-  const order = ['id="home-hero"', 'id="home-find"', 'id="online-services"', 'id="home-reading"', 'id="home-verify"'];
+  const order = ['id="home-hero"', 'id="home-find"', 'id="online-services"', 'id="home-policy-title"', 'id="home-verify"'];
   for (let index = 1; index < order.length; index++) {
     assert.ok(home.indexOf(order[index - 1]) < home.indexOf(order[index]), `wrong homepage section order: ${order[index]}`);
   }
@@ -157,7 +157,8 @@ test('header keeps national source links available beside the main navigation', 
 test('header retains category menus and mobile business entry points', () => {
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
-  assert.match(header, /<nav aria-label="主导航"[\s\S]*?>[\s\S]*养老机构[\s\S]*养老服务[\s\S]*政策资讯[\s\S]*用户服务/);
+  assert.match(header, /<nav aria-label="主导航"[\s\S]*?>[\s\S]*养老机构[\s\S]*养老服务[\s\S]*政策咨询[\s\S]*用户服务/);
+  assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?"[^>]*>政策文件查询<\/a>/);
   for (const href of ['/quanguo/pingtai', '/quanguo/shangmen', '/quanguo/changhuxian',
     '/quanguo/jiage', '/quanguo/bangdan', '/quanguo/laiyuan', '/corrections']) {
     assert.ok(header.includes('href="' + href + '"'), href);

@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { lstatSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { MCA_CATALOG_CSV_FIELDS, type McaCatalogCsvDetail, type McaCatalogIndex, type McaCatalogIndexRecord, type McaCatalogManifest } from './mca-catalog-types';
+import { MCA_CATALOG_CSV_FIELDS, MCA_CATALOG_FIELD_DEFINITIONS, type McaCatalogCsvDetail, type McaCatalogIndex, type McaCatalogIndexRecord, type McaCatalogManifest } from './mca-catalog-types';
 import { mcaPublicLoader } from './mca-public-static';
 import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from './mca-catalog-release-source';
 
@@ -18,6 +18,35 @@ function exact(value: Record<string, unknown>, keys: readonly string[]): boolean
 
 function count(value: unknown): value is number {
   return Number.isSafeInteger(value) && (value as number) >= 0;
+}
+
+function text(value: unknown): value is string {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function validMetadata(value: unknown): boolean {
+  if (!object(value) || !exact(value, ['description', 'fieldDefinitions', 'coverage', 'distributions', 'license', 'changelog']) ||
+    !text(value.description) || !Array.isArray(value.fieldDefinitions) || value.fieldDefinitions.length !== MCA_CATALOG_FIELD_DEFINITIONS.length ||
+    !object(value.coverage) || !object(value.license) || !Array.isArray(value.distributions) || !Array.isArray(value.changelog)) return false;
+  for (const [index, raw] of value.fieldDefinitions.entries()) {
+    if (!object(raw) || !exact(raw, ['name', 'type', 'nullable', 'description', 'semantics']) ||
+      raw.name !== MCA_CATALOG_FIELD_DEFINITIONS[index].name || raw.type !== MCA_CATALOG_FIELD_DEFINITIONS[index].type ||
+      raw.nullable !== MCA_CATALOG_FIELD_DEFINITIONS[index].nullable ||
+      raw.description !== MCA_CATALOG_FIELD_DEFINITIONS[index].description || !text(raw.semantics) || raw.name === 'images_json') return false;
+  }
+  if (!exact(value.coverage, ['included', 'excluded', 'nationalComplete', 'currentStatusVerified', 'notes']) ||
+    !text(value.coverage.included) || !Array.isArray(value.coverage.excluded) || !value.coverage.excluded.every(text) ||
+    !value.coverage.excluded.includes('来源图片资源标识及链接') || value.coverage.nationalComplete !== false ||
+    value.coverage.currentStatusVerified !== false || !Array.isArray(value.coverage.notes) || !value.coverage.notes.every(text)) return false;
+  const expectedDistributions = ['manifest.v1.json', 'index.v1.json', 'details/{sha256(mcaId)}.v1.json'];
+  if (value.distributions.length !== expectedDistributions.length || value.distributions.some((raw, index) =>
+    !object(raw) || !exact(raw, ['path', 'mediaType', 'description']) || raw.path !== expectedDistributions[index] ||
+    raw.mediaType !== 'application/json' || !text(raw.description))) return false;
+  if (!exact(value.license, ['status', 'note']) || value.license.status !== 'not-stated' || !text(value.license.note) ||
+    value.changelog.length === 0) return false;
+  return value.changelog.every(raw => object(raw) && exact(raw, ['snapshotId', 'csvExportDate', 'generatedAtUtc', 'csvRowCount', 'recordCount']) &&
+    text(raw.snapshotId) && /^\d{4}-\d{2}-\d{2}$/.test(String(raw.csvExportDate)) &&
+    /^\d{4}-\d{2}-\d{2}T.*Z$/.test(String(raw.generatedAtUtc)) && count(raw.csvRowCount) && count(raw.recordCount));
 }
 
 function readObject(filename: string): Record<string, unknown> {
@@ -43,7 +72,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
     const value = readObject(path.join(root, 'manifest.v1.json'));
     const keys = ['schemaVersion', 'scope', 'snapshotId', 'observedSnapshotId', 'sourceCsvSha256',
       'csvExportDate', 'generatedAtUtc', 'csvRowCount', 'csvStaleCount', 'observedRecordCount',
-      'overlapCount', 'recordCount', 'detailCount', 'nationalComplete', 'currentStatusVerified'];
+      'overlapCount', 'recordCount', 'detailCount', 'nationalComplete', 'currentStatusVerified', 'metadata'];
     if (!exact(value, keys) || value.schemaVersion !== 1 || value.scope !== 'partial_mca_csv_catalog' ||
       typeof value.snapshotId !== 'string' || !/^catalog-[a-f0-9]{24}$/.test(value.snapshotId) ||
       typeof value.observedSnapshotId !== 'string' || !/^observed-[a-f0-9]{24}$/.test(value.observedSnapshotId) ||
@@ -54,7 +83,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
       !count(value.observedRecordCount) || !count(value.overlapCount) || !count(value.recordCount) ||
       !count(value.detailCount) || (value.overlapCount as number) > (value.csvRowCount as number) ||
       value.recordCount !== (value.observedRecordCount as number) + (value.csvRowCount as number) - (value.overlapCount as number) ||
-      value.nationalComplete !== false || value.currentStatusVerified !== false) {
+      value.nationalComplete !== false || value.currentStatusVerified !== false || !validMetadata(value.metadata)) {
       throw new Error('机构目录清单结构或覆盖声明无效。');
     }
     const observed = mcaPublicLoader.getManifest();

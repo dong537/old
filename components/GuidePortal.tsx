@@ -18,7 +18,7 @@ export function GuidePortal({
   toc: TocItem[];
   children: ReactNode;
 }) {
-  return <main className="guide-portal">
+  return <div className="guide-portal">
     <nav className="portal-breadcrumb" aria-label="面包屑">
       <Link href="/">首页</Link><span aria-hidden="true">/</span><span>{title}</span>
     </nav>
@@ -33,5 +33,5 @@ export function GuidePortal({
       {toc.map((item) => <a key={item.id} href={`#${item.id}`}>{item.label}</a>)}
     </nav>
     <div className="guide-body">{children}</div>
-  </main>;
+  </div>;
 }

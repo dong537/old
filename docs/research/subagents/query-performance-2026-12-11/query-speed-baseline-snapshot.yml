@@ -1,0 +1,578 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - link "跳到主要内容" [ref=f1e3] [cursor=pointer]:
+      - /url: /quanguo/pingtai/?province=&q=%E5%85%BB%E8%80%81&budget=&service=&type=#main-content
+    - banner [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link "养老信源，首页" [ref=f1e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f1e7]:
+            - generic [ref=f1e8]: 养老信源暂名
+            - generic [ref=f1e9]: 养老机构与服务信息查询
+        - search "搜索全国养老机构" [ref=f1e10]:
+          - searchbox "搜索全国养老机构" [ref=f1e12]: 养老
+          - button "搜索" [ref=f1e13] [cursor=pointer]
+      - navigation "主导航" [ref=f1e16]:
+        - link "首页" [ref=f1e17] [cursor=pointer]:
+          - /url: /
+        - button "养老机构" [ref=f1e19] [cursor=pointer]:
+          - text: 养老机构
+          - generic [aria-hidden] [ref=f1e20]: ⌄
+        - button "养老服务" [ref=f1e22] [cursor=pointer]:
+          - text: 养老服务
+          - generic [aria-hidden] [ref=f1e23]: ⌄
+        - button "政策资讯" [ref=f1e25] [cursor=pointer]:
+          - text: 政策资讯
+          - generic [aria-hidden] [ref=f1e26]: ⌄
+        - button "价格参考" [ref=f1e28] [cursor=pointer]:
+          - text: 价格参考
+          - generic [aria-hidden] [ref=f1e29]: ⌄
+        - button "养老榜单" [ref=f1e31] [cursor=pointer]:
+          - text: 养老榜单
+          - generic [aria-hidden] [ref=f1e32]: ⌄
+        - button "信源资料" [ref=f1e34] [cursor=pointer]:
+          - text: 信源资料
+          - generic [aria-hidden] [ref=f1e35]: ⌄
+        - button "用户服务" [ref=f1e37] [cursor=pointer]:
+          - text: 用户服务
+          - generic [aria-hidden] [ref=f1e38]: ⌄
+    - main [ref=f1e39]:
+      - generic [ref=f1e40]:
+        - navigation "当前位置" [ref=f1e41]:
+          - generic [ref=f1e42]: 当前位置：
+          - link "首页" [ref=f1e43] [cursor=pointer]:
+            - /url: /
+          - generic [aria-hidden] [ref=f1e44]: ›
+          - generic [ref=f1e45]: 全国养老机构查询
+        - generic [ref=f1e47]:
+          - paragraph [ref=f1e48]: 全国养老服务信息平台资料快照
+          - heading "全国养老机构查询" [level=1] [ref=f1e49]
+          - generic [ref=f1e50]: 按地区、名称、费用与服务筛选，每条记录均标明来源与采集时间。
+        - navigation "养老服务分类" [ref=f1e51]:
+          - link "养老机构" [ref=f1e52] [cursor=pointer]:
+            - /url: /quanguo/pingtai/
+          - link "上门服务" [ref=f1e53] [cursor=pointer]:
+            - /url: /quanguo/shangmen/
+          - link "机构线索" [ref=f1e54] [cursor=pointer]:
+            - /url: /quanguo/cankao/
+          - link "费用对比" [ref=f1e55] [cursor=pointer]:
+            - /url: /quanguo/jiage/
+        - generic [ref=f1e56]:
+          - search "检索民政部平台采集快照" [ref=f1e58]:
+            - group "按地区或名称找机构" [ref=f1e59]:
+              - generic [ref=f1e61]:
+                - generic [ref=f1e62]: 省份
+                - combobox "省份" [ref=f1e63]:
+                  - option "全部省份" [selected]
+                  - option "安徽省"
+                  - option "北京市"
+                  - option "重庆市"
+                  - option "福建省"
+                  - option "甘肃省"
+                  - option "广东省"
+                  - option "广西壮族自治区"
+                  - option "贵州省"
+                  - option "海南省"
+                  - option "河北省"
+                  - option "河南省"
+                  - option "黑龙江省"
+                  - option "湖北省"
+                  - option "湖南省"
+                  - option "吉林省"
+                  - option "江苏省"
+                  - option "江西省"
+                  - option "辽宁省"
+                  - option "内蒙古自治区"
+                  - option "宁夏回族自治区"
+                  - option "青海省"
+                  - option "山东省"
+                  - option "山西省"
+                  - option "陕西省"
+                  - option "上海市"
+                  - option "四川省"
+                  - option "天津市"
+                  - option "西藏自治区"
+                  - option "新疆生产建设兵团"
+                  - option "新疆维吾尔自治区"
+                  - option "云南省"
+                  - option "浙江省"
+              - generic [ref=f1e64]:
+                - generic [ref=f1e65]: 城市 / 地区
+                - combobox "城市 / 地区" [disabled] [ref=f1e66]:
+                  - option "先选省份" [selected]
+              - generic [ref=f1e67]:
+                - generic [ref=f1e68]: 机构名称或地址
+                - searchbox "机构名称或地址" [ref=f1e69]: 养老
+              - button "查询机构" [ref=f1e70] [cursor=pointer]
+            - group "省份" [ref=f1e71]:
+              - generic "省份筛选" [ref=f1e73]:
+                - button "全部" [ref=f1e74] [cursor=pointer]
+                - button "安徽省" [ref=f1e75] [cursor=pointer]
+                - button "北京市" [ref=f1e76] [cursor=pointer]
+                - button "重庆市" [ref=f1e77] [cursor=pointer]
+                - button "福建省" [ref=f1e78] [cursor=pointer]
+                - button "甘肃省" [ref=f1e79] [cursor=pointer]
+                - button "广东省" [ref=f1e80] [cursor=pointer]
+                - button "广西壮族自治区" [ref=f1e81] [cursor=pointer]
+                - button "贵州省" [ref=f1e82] [cursor=pointer]
+                - button "海南省" [ref=f1e83] [cursor=pointer]
+                - button "河北省" [ref=f1e84] [cursor=pointer]
+                - button "河南省" [ref=f1e85] [cursor=pointer]
+                - button "黑龙江省" [ref=f1e86] [cursor=pointer]
+                - button "湖北省" [ref=f1e87] [cursor=pointer]
+                - button "湖南省" [ref=f1e88] [cursor=pointer]
+                - button "吉林省" [ref=f1e89] [cursor=pointer]
+                - button "江苏省" [ref=f1e90] [cursor=pointer]
+                - button "江西省" [ref=f1e91] [cursor=pointer]
+                - button "辽宁省" [ref=f1e92] [cursor=pointer]
+                - button "内蒙古自治区" [ref=f1e93] [cursor=pointer]
+                - button "宁夏回族自治区" [ref=f1e94] [cursor=pointer]
+                - button "青海省" [ref=f1e95] [cursor=pointer]
+                - button "山东省" [ref=f1e96] [cursor=pointer]
+                - button "山西省" [ref=f1e97] [cursor=pointer]
+                - button "陕西省" [ref=f1e98] [cursor=pointer]
+                - button "上海市" [ref=f1e99] [cursor=pointer]
+                - button "四川省" [ref=f1e100] [cursor=pointer]
+                - button "天津市" [ref=f1e101] [cursor=pointer]
+                - button "西藏自治区" [ref=f1e102] [cursor=pointer]
+                - button "新疆生产建设兵团" [ref=f1e103] [cursor=pointer]
+                - button "新疆维吾尔自治区" [ref=f1e104] [cursor=pointer]
+                - button "云南省" [ref=f1e105] [cursor=pointer]
+                - button "浙江省" [ref=f1e106] [cursor=pointer]
+            - group "城市" [ref=f1e107]:
+              - generic "城市筛选" [ref=f1e109]:
+                - button "请先选择省份" [disabled] [ref=f1e110]
+            - group [ref=f1e111]:
+              - generic "更多筛选 月费、服务、类型" [ref=f1e112] [cursor=pointer]
+              - option "不限月费" [selected]
+              - option "≤ 1,000 元"
+              - option "≤ 2,000 元"
+              - option "≤ 3,000 元"
+              - option "≤ 4,000 元"
+              - option "≤ 5,000 元"
+              - option "≤ 6,000 元"
+              - option "≤ 8,000 元"
+              - option "≤ 10,000 元"
+              - option "≤ 12,000 元"
+              - option "≤ 15,000 元"
+              - option "≤ 20,000 元"
+              - option "≤ 30,000 元"
+              - option "缺失或待核对"
+              - option "不限服务" [selected]
+              - option "喘息服务"
+              - option "日托服务"
+              - option "社区养老服务"
+              - option "上门养老服务"
+              - option "全部类型" [selected]
+              - option "养老机构"
+          - note [ref=f1e113]: 民政部平台的部分采集快照，记录不代表全国全量或当前在营。床位、费用和服务均为来源快照值，请到官网和机构核对。
+          - region "机构对比选择" [ref=f1e114]:
+            - generic [ref=f1e116]:
+              - heading "对比养老机构" [level=2] [ref=f1e117]
+              - status [ref=f1e118]: 已选 0/3 家。选满两家即可对比月费、服务和资料来源。
+          - region "养老机构查询结果" [active] [ref=f1e119]:
+            - generic [ref=f1e120]:
+              - generic [ref=f1e121]:
+                - heading "养老机构查询" [level=2] [ref=f1e122]
+                - paragraph [ref=f1e123]: 收录 31,582 条去重平台记录 · 30,814 条有详情 · 768 条仅有索引 · 来源表导入 30,789 行（3 条待刷新）· 来源表导出日期 2026-11-30，并非逐家资料截至日
+              - status [ref=f1e124]:
+                - text: 匹配
+                - strong [ref=f1e125]: 14,141
+                - text: 条 · 第 1/1415 页
+              - link "修改筛选 ↑" [ref=f1e126] [cursor=pointer]:
+                - /url: /quanguo/pingtai/?province=&q=%E5%85%BB%E8%80%81&budget=&service=&type=#directory-filters
+            - generic [ref=f1e127]:
+              - generic [ref=f1e128]: 当前条件：
+              - link "移除筛选：养老" [ref=f1e129] [cursor=pointer]:
+                - /url: /quanguo/pingtai/#directory-results
+                - generic [ref=f1e130]: 养老
+                - generic [aria-hidden] [ref=f1e131]: ×
+              - link "清除条件" [ref=f1e132] [cursor=pointer]:
+                - /url: /quanguo/pingtai/#directory-results
+            - list "民政部平台采集快照列表" [ref=f1e133]:
+              - listitem [ref=f1e134]:
+                - article [ref=f1e135]:
+                  - generic [ref=f1e136]:
+                    - text: 养老信源
+                    - generic [ref=f1e137]: 暂无公开图片
+                  - generic [ref=f1e138]:
+                    - generic [ref=f1e139]:
+                      - heading [level=3] [ref=f1e140]:
+                        - link "巨鹿县康乐养老院" [ref=f1e141] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/0002c8110975400c9128b066403401cd/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e142]: 河北省 / 邢台市 / 巨鹿县 · 养老机构
+                      - paragraph [ref=f1e143]: 详细地址：河北省邢台市巨鹿县观寨乡东铜马村北公路东侧
+                    - generic [ref=f1e144]:
+                      - generic [ref=f1e145]:
+                        - generic [ref=f1e146]: 参考月费
+                        - paragraph [ref=f1e147]: 价格未提供
+                      - paragraph [ref=f1e149]: 平台列表服务类别：机构服务
+                    - group "这家机构的资料来源" [ref=f1e150]:
+                      - generic [ref=f1e151]:
+                        - strong [ref=f1e152]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e153] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=0002c8110975400c9128b066403401cd&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e154]:
+                      - paragraph [ref=f1e155]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e156]: 49 个
+                      - paragraph [ref=f1e157]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e158]: 49 个
+                  - generic [ref=f1e160]:
+                    - button "加入对比：巨鹿县康乐养老院" [ref=f1e161] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e162] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/0002c8110975400c9128b066403401cd/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e163]:
+                - article [ref=f1e164]:
+                  - generic [ref=f1e165]:
+                    - text: 养老信源
+                    - generic [ref=f1e166]: 暂无公开图片
+                  - generic [ref=f1e167]:
+                    - generic [ref=f1e168]:
+                      - heading [level=3] [ref=f1e169]:
+                        - link "乐如家连锁养老院（广东）有限公司和平分院" [ref=f1e170] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/00064a3dbbd048849d461663fdd274c1/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e171]: 广东省 / 肇庆市 / 端州区 · 养老机构
+                      - paragraph [ref=f1e172]: 详细地址：和平路8号
+                    - generic [ref=f1e173]:
+                      - generic [ref=f1e174]:
+                        - generic [ref=f1e175]: 参考月费
+                        - paragraph [ref=f1e176]: ¥3,000–6,200 元/月
+                      - paragraph [ref=f1e178]: 平台列表服务类别：机构服务
+                    - group "这家机构的资料来源" [ref=f1e179]:
+                      - generic [ref=f1e180]:
+                        - strong [ref=f1e181]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e182] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=00064a3dbbd048849d461663fdd274c1&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e183]:
+                      - paragraph [ref=f1e184]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e185]: 128 个
+                      - paragraph [ref=f1e186]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e187]: 102 个
+                  - generic [ref=f1e189]:
+                    - button "加入对比：乐如家连锁养老院（广东）有限公司和平分院" [ref=f1e190] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e191] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/00064a3dbbd048849d461663fdd274c1/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e192]:
+                - article [ref=f1e193]:
+                  - generic [ref=f1e194]:
+                    - text: 养老信源
+                    - generic [ref=f1e195]: 暂无公开图片
+                  - generic [ref=f1e196]:
+                    - generic [ref=f1e197]:
+                      - heading [level=3] [ref=f1e198]:
+                        - link "德庆县居家养老服务中心" [ref=f1e199] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/00074e845e05495b9708d4adf59eac09/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e200]: 广东省 / 肇庆市 / 德庆县 · 养老机构
+                      - paragraph [ref=f1e201]: 详细地址：仁寿南路45号民政局大院内
+                    - generic [ref=f1e202]:
+                      - generic [ref=f1e203]:
+                        - generic [ref=f1e204]: 参考月费
+                        - paragraph [ref=f1e205]: ¥3,000–4,000 元/月
+                      - paragraph [ref=f1e207]: 平台列表服务类别：居家养老上门服务、社区养老服务、机构服务、喘息服务、日托服务
+                    - group "这家机构的资料来源" [ref=f1e208]:
+                      - generic [ref=f1e209]:
+                        - strong [ref=f1e210]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e211] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=00074e845e05495b9708d4adf59eac09&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e212]:
+                      - paragraph [ref=f1e213]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e214]: 96 个
+                      - paragraph [ref=f1e215]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e216]: 50 个
+                  - generic [ref=f1e218]:
+                    - button "加入对比：德庆县居家养老服务中心" [ref=f1e219] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e220] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/00074e845e05495b9708d4adf59eac09/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e221]:
+                - article [ref=f1e222]:
+                  - generic [ref=f1e223]:
+                    - text: 养老信源
+                    - generic [ref=f1e224]: 暂无公开图片
+                  - generic [ref=f1e225]:
+                    - generic [ref=f1e226]:
+                      - heading [level=3] [ref=f1e227]:
+                        - link "长治华丰显微手足创伤骨科医院（日康养老服务中心）" [ref=f1e228] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/00099b9da6d24627a41a791c1f65d442/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e229]: 山西省 / 长治市 / 潞州区 · 养老机构
+                      - paragraph [ref=f1e230]: 详细地址：山西省长治市潞州区东环路北段19号
+                    - generic [ref=f1e231]:
+                      - generic [ref=f1e232]:
+                        - generic [ref=f1e233]: 参考月费
+                        - paragraph [ref=f1e234]: ¥3,840–7,650 元/月
+                      - paragraph [ref=f1e236]: 平台列表服务类别：机构服务、喘息服务、日托服务
+                    - group "这家机构的资料来源" [ref=f1e237]:
+                      - generic [ref=f1e238]:
+                        - strong [ref=f1e239]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e240] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=00099b9da6d24627a41a791c1f65d442&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e241]:
+                      - paragraph [ref=f1e242]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e243]: 29 个
+                      - paragraph [ref=f1e244]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e245]: 29 个
+                  - generic [ref=f1e247]:
+                    - button "加入对比：长治华丰显微手足创伤骨科医院（日康养老服务中心）" [ref=f1e248] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e249] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/00099b9da6d24627a41a791c1f65d442/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e250]:
+                - article [ref=f1e251]:
+                  - generic [ref=f1e252]:
+                    - text: 养老信源
+                    - generic [ref=f1e253]: 暂无公开图片
+                  - generic [ref=f1e254]:
+                    - generic [ref=f1e255]:
+                      - heading [level=3] [ref=f1e256]:
+                        - link "青阳县杜村乡养老服务中心" [ref=f1e257] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/000D7D0072A04059BFD0B1AFB14C1836/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e258]: 安徽省 / 池州市 / 青阳县 · 养老机构
+                      - paragraph [ref=f1e259]: 详细地址：安徽省池州市青阳县杜村乡河东村新丰组
+                    - generic [ref=f1e260]:
+                      - generic [ref=f1e261]:
+                        - generic [ref=f1e262]: 参考月费
+                        - paragraph [ref=f1e263]: ¥3,000–6,000 元/月
+                      - paragraph [ref=f1e265]: 平台列表服务类别：社区养老服务、机构服务
+                    - group "这家机构的资料来源" [ref=f1e266]:
+                      - generic [ref=f1e267]:
+                        - strong [ref=f1e268]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e269] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=000D7D0072A04059BFD0B1AFB14C1836&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e270]:
+                      - paragraph [ref=f1e271]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e272]: 81 个
+                      - paragraph [ref=f1e273]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e274]: 40 个
+                  - generic [ref=f1e276]:
+                    - button "加入对比：青阳县杜村乡养老服务中心" [ref=f1e277] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e278] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/000D7D0072A04059BFD0B1AFB14C1836/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e279]:
+                - article [ref=f1e280]:
+                  - generic [ref=f1e281]:
+                    - text: 养老信源
+                    - generic [ref=f1e282]: 暂无公开图片
+                  - generic [ref=f1e283]:
+                    - generic [ref=f1e284]:
+                      - heading [level=3] [ref=f1e285]:
+                        - link "北京市朝阳区福祐养老院" [ref=f1e286] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/001964B8B21EA53AE063B506A7C03844/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e287]: 北京市 / 朝阳区 · 养老机构
+                      - paragraph [ref=f1e288]: 详细地址：北京市朝阳区豆各庄乡于家围南队临6号
+                    - generic [ref=f1e289]:
+                      - generic [ref=f1e290]:
+                        - generic [ref=f1e291]: 参考月费
+                        - paragraph [ref=f1e292]: 价格未提供
+                      - paragraph [ref=f1e294]: 平台列表服务类别：居家养老上门服务、社区养老服务、机构服务、喘息服务、日托服务
+                    - group "这家机构的资料来源" [ref=f1e295]:
+                      - generic [ref=f1e296]:
+                        - strong [ref=f1e297]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e298] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=001964B8B21EA53AE063B506A7C03844&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e299]:
+                      - paragraph [ref=f1e300]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e301]: 350 个
+                      - paragraph [ref=f1e302]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e303]: 350 个
+                  - generic [ref=f1e305]:
+                    - button "加入对比：北京市朝阳区福祐养老院" [ref=f1e306] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e307] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/001964B8B21EA53AE063B506A7C03844/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e308]:
+                - article [ref=f1e309]:
+                  - generic [ref=f1e310]:
+                    - text: 养老信源
+                    - generic [ref=f1e311]: 暂无公开图片
+                  - generic [ref=f1e312]:
+                    - generic [ref=f1e313]:
+                      - heading "北京市朝阳区将台福寿苑养老照料中心" [level=3] [ref=f1e314]
+                      - paragraph [ref=f1e315]: 北京市 / 朝阳区 · 养老机构
+                      - paragraph [ref=f1e316]: 详细地址：北京市朝阳区将台乡北岗东路2号院8号楼二层
+                    - generic [ref=f1e317]:
+                      - generic [ref=f1e318]:
+                        - generic [ref=f1e319]: 参考月费
+                        - paragraph [ref=f1e320]: ¥5,000–7,500 元/月
+                      - paragraph [ref=f1e322]: 平台列表服务类别：居家养老上门服务、社区养老服务、机构服务、喘息服务、日托服务
+                    - group "这家机构的资料来源" [ref=f1e323]:
+                      - generic [ref=f1e324]:
+                        - strong [ref=f1e325]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e326] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=001964B8B222A53AE063B506A7C03844&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e327]:
+                      - paragraph [ref=f1e328]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e329]: 43 个
+                      - paragraph [ref=f1e330]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e331]: 43 个
+                  - button "加入对比：北京市朝阳区将台福寿苑养老照料中心" [ref=f1e334] [cursor=pointer]: 加入对比
+              - listitem [ref=f1e335]:
+                - article [ref=f1e336]:
+                  - generic [ref=f1e337]:
+                    - text: 养老信源
+                    - generic [ref=f1e338]: 暂无公开图片
+                  - generic [ref=f1e339]:
+                    - generic [ref=f1e340]:
+                      - heading [level=3] [ref=f1e341]:
+                        - link "新华家园养老运营管理（北京）有限公司新华家园颐享社区" [ref=f1e342] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/001964B8B22DA53AE063B506A7C03844/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e343]: 北京市 / 延庆区 · 养老机构
+                      - paragraph [ref=f1e344]: 详细地址：北京市延庆区鸿川北路2号院
+                    - generic [ref=f1e345]:
+                      - generic [ref=f1e346]:
+                        - generic [ref=f1e347]: 参考月费
+                        - paragraph [ref=f1e348]: 价格未提供
+                      - paragraph [ref=f1e350]: 平台列表服务类别：社区养老服务
+                    - group "这家机构的资料来源" [ref=f1e351]:
+                      - generic [ref=f1e352]:
+                        - strong [ref=f1e353]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e354] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=001964B8B22DA53AE063B506A7C03844&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e355]:
+                      - paragraph [ref=f1e356]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e357]: 182 个
+                      - paragraph [ref=f1e358]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e359]: 0 个
+                  - generic [ref=f1e361]:
+                    - button "加入对比：新华家园养老运营管理（北京）有限公司新华家园颐享社区" [ref=f1e362] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e363] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/001964B8B22DA53AE063B506A7C03844/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e364]:
+                - article [ref=f1e365]:
+                  - generic [ref=f1e366]:
+                    - text: 养老信源
+                    - generic [ref=f1e367]: 暂无公开图片
+                  - generic [ref=f1e368]:
+                    - generic [ref=f1e369]:
+                      - heading [level=3] [ref=f1e370]:
+                        - link "兴化市东郊养老服务有限公司" [ref=f1e371] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/0019ec0fd6addd454b82b0085d077bc2/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e372]: 江苏省 / 泰州市 / 兴化市 · 养老机构
+                      - paragraph [ref=f1e373]: 详细地址：兴化市安丰镇东郊村188号
+                    - generic [ref=f1e374]:
+                      - generic [ref=f1e375]:
+                        - generic [ref=f1e376]: 参考月费
+                        - paragraph [ref=f1e377]: 价格未提供
+                      - paragraph [ref=f1e379]: 平台列表服务类别：社区养老服务、机构服务、喘息服务
+                    - group "这家机构的资料来源" [ref=f1e380]:
+                      - generic [ref=f1e381]:
+                        - strong [ref=f1e382]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e383] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=0019ec0fd6addd454b82b0085d077bc2&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e384]:
+                      - paragraph [ref=f1e385]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e386]: 未提供
+                      - paragraph [ref=f1e387]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e388]: 未提供
+                  - generic [ref=f1e390]:
+                    - button "加入对比：兴化市东郊养老服务有限公司" [ref=f1e391] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e392] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/0019ec0fd6addd454b82b0085d077bc2/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+              - listitem [ref=f1e393]:
+                - article [ref=f1e394]:
+                  - generic [ref=f1e395]:
+                    - text: 养老信源
+                    - generic [ref=f1e396]: 暂无公开图片
+                  - generic [ref=f1e397]:
+                    - generic [ref=f1e398]:
+                      - heading [level=3] [ref=f1e399]:
+                        - link "沈阳慈慧爱心养老管理服务有限公司" [ref=f1e400] [cursor=pointer]:
+                          - /url: /quanguo/pingtai/0022eaca550488d070b7b702d05ff060/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+                      - paragraph [ref=f1e401]: 辽宁省 / 沈阳市 / 铁西区 · 养老机构
+                      - paragraph [ref=f1e402]: 详细地址：沈阳市铁西区勋业三路8号
+                    - generic [ref=f1e403]:
+                      - generic [ref=f1e404]:
+                        - generic [ref=f1e405]: 参考月费
+                        - paragraph [ref=f1e406]: ¥2,300–4,500 元/月
+                      - paragraph [ref=f1e408]: 平台列表服务类别：机构服务、喘息服务、日托服务
+                    - group "这家机构的资料来源" [ref=f1e409]:
+                      - generic [ref=f1e410]:
+                        - strong [ref=f1e411]: 资料来源：全国养老服务信息平台
+                        - link "官网原页 ↗" [ref=f1e412] [cursor=pointer]:
+                          - /url: https://yanglao.mca.gov.cn/?#/index/orgServicesDetail?axbe0001=0022eaca550488d070b7b702d05ff060&parentRoute=institutionList&tagValue=3
+                    - generic [ref=f1e413]:
+                      - paragraph [ref=f1e414]:
+                        - text: 平台列示床位：
+                        - strong [ref=f1e415]: 65 个
+                      - paragraph [ref=f1e416]:
+                        - text: 护理型床位：
+                        - strong [ref=f1e417]: 0 个
+                  - generic [ref=f1e419]:
+                    - button "加入对比：沈阳慈慧爱心养老管理服务有限公司" [ref=f1e420] [cursor=pointer]: 加入对比
+                    - link "查看机构详情 →" [ref=f1e421] [cursor=pointer]:
+                      - /url: /quanguo/pingtai/0022eaca550488d070b7b702d05ff060/?from=%2Fquanguo%2Fpingtai%2F%3Fq%3D%25E5%2585%25BB%25E8%2580%2581
+            - navigation "平台记录分页" [ref=f1e422]:
+              - generic [ref=f1e423]:
+                - link "第 1 页" [ref=f1e425] [cursor=pointer]:
+                  - /url: /quanguo/pingtai/?q=%E5%85%BB%E8%80%81
+                  - text: "1"
+                - link "第 2 页" [ref=f1e427] [cursor=pointer]:
+                  - /url: /quanguo/pingtai/?q=%E5%85%BB%E8%80%81&page=2
+                  - text: "2"
+                - generic [ref=f1e428]:
+                  - generic [aria-hidden] [ref=f1e429]: …
+                  - link "第 1415 页" [ref=f1e430] [cursor=pointer]:
+                    - /url: /quanguo/pingtai/?q=%E5%85%BB%E8%80%81&page=1415
+                    - text: "1415"
+                - link "下一页" [ref=f1e431] [cursor=pointer]:
+                  - /url: /quanguo/pingtai/?q=%E5%85%BB%E8%80%81&page=2
+                - link "末页" [ref=f1e432] [cursor=pointer]:
+                  - /url: /quanguo/pingtai/?q=%E5%85%BB%E8%80%81&page=1415
+              - paragraph [ref=f1e433]: 第 1 / 1415 页
+        - paragraph [ref=f1e434]:
+          - text: 若列表加载失败，可到
+          - link "全国养老服务信息平台官网" [ref=f1e435] [cursor=pointer]:
+            - /url: https://yanglao.mca.gov.cn/?#/index/institutionList
+          - text: 查询，或查看本站
+          - link "来源与方法" [ref=f1e436] [cursor=pointer]:
+            - /url: /rules/#sources
+          - text: 。
+    - contentinfo [ref=f1e437]:
+      - navigation "相关政务入口" [ref=f1e438]:
+        - generic [ref=f1e439]:
+          - link "中华人民共和国民政部" [ref=f1e440] [cursor=pointer]:
+            - /url: https://www.mca.gov.cn/
+          - link "全国养老服务信息平台" [ref=f1e441] [cursor=pointer]:
+            - /url: https://yanglao.mca.gov.cn/#/homePage
+          - link "本站地方官方来源" [ref=f1e442] [cursor=pointer]:
+            - /url: /quanguo/laiyuan/
+          - link "本站来源与方法" [ref=f1e443] [cursor=pointer]:
+            - /url: /rules/
+      - generic [ref=f1e444]:
+        - generic [ref=f1e445]:
+          - link "养老信源（暂名）" [ref=f1e446] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e447]: 整理养老机构线索、地方官方来源与登记主体候选。入住前，请核对实际服务、费用与签约主体。
+          - paragraph [ref=f1e448]: 本站为独立资料整理项目；机构状态、床位和收费请以机构及主管部门最新信息为准。
+        - navigation "页脚导航" [ref=f1e449]:
+          - link "返回首页" [ref=f1e450] [cursor=pointer]:
+            - /url: /
+          - link "全国机构线索" [ref=f1e451] [cursor=pointer]:
+            - /url: /quanguo/cankao/
+          - link "官方来源" [ref=f1e452] [cursor=pointer]:
+            - /url: /quanguo/laiyuan/
+          - link "登记主体" [ref=f1e453] [cursor=pointer]:
+            - /url: /quanguo/zhuti/
+          - link "可信工商" [ref=f1e454] [cursor=pointer]:
+            - /url: /quanguo/gongshang/
+          - link "来源与方法" [ref=f1e455] [cursor=pointer]:
+            - /url: /rules/
+          - link "资料纠错" [ref=f1e456] [cursor=pointer]:
+            - /url: /corrections/
+    - button "回到顶部" [ref=f1e457] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f1e466] [cursor=pointer]
+  - alert [ref=f1e470]

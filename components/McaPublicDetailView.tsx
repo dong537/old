@@ -7,11 +7,9 @@ import type { McaPublicDetailRecord, McaPublicIndexRecord, McaPublicManifest } f
 import { mapMcaPublicDetailDisplay, type McaPublicDetailDisplayDto } from '@/lib/mca-public-detail-display';
 import { mapMcaCatalogDisplay, type McaCatalogDisplayDto } from '@/lib/mca-catalog-display';
 import type { McaCatalogCsvDetail, McaCatalogIndexRecord, McaCatalogManifest } from '@/lib/mca-catalog-types';
-import { institutionArticleHref, type InstitutionArticleSummary } from '@/lib/institution-articles';
 import { sitePath } from '@/lib/site-path';
 import { correctionFormHref } from '@/lib/correction-channel';
 import { McaBreadcrumbDirectoryLink, McaDetailReturnLink } from './McaDetailReturnLink';
-import { McaArticleContextLink } from './McaArticleContextLink';
 
 function valueText<T>(field: McaPreviewResolved<T>, format: (value: T) => string): string {
   if (field.state === 'conflict') return '多次观察值冲突，待核对';
@@ -80,24 +78,23 @@ const navItems = [
   { id: 'mca-public-basic', label: '基本信息' },
   { id: 'mca-public-service', label: '服务内容' },
   { id: 'mca-public-facilities', label: '设施条件' },
-  { id: 'mca-public-articles', label: '相关文章' },
   { id: 'mca-public-source', label: '数据来源' },
   { id: 'mca-public-contact', label: '联系方式' },
 ] as const;
 
-export function McaPublicDetailView({ record, detail, manifest, articles = [] }: {
-  record: McaPublicIndexRecord; detail: McaPublicDetailRecord; manifest: McaPublicManifest; articles?: InstitutionArticleSummary[];
+export function McaPublicDetailView({ record, detail, manifest }: {
+  record: McaPublicIndexRecord; detail: McaPublicDetailRecord; manifest: McaPublicManifest;
 }) {
-  return <McaDetailContent dto={mapMcaPublicDetailDisplay(record, detail, manifest)} articles={articles} detailPath={record.detailPath} />;
+  return <McaDetailContent dto={mapMcaPublicDetailDisplay(record, detail, manifest)} detailPath={record.detailPath} />;
 }
 
-export function McaCatalogDetailView({ record, detail, manifest, articles = [] }: {
-  record: McaCatalogIndexRecord; detail: McaCatalogCsvDetail; manifest: McaCatalogManifest; articles?: InstitutionArticleSummary[];
+export function McaCatalogDetailView({ record, detail, manifest }: {
+  record: McaCatalogIndexRecord; detail: McaCatalogCsvDetail; manifest: McaCatalogManifest;
 }) {
-  return <McaDetailContent dto={mapMcaCatalogDisplay(record, detail, manifest)} articles={articles} detailPath={record.detailPath} />;
+  return <McaDetailContent dto={mapMcaCatalogDisplay(record, detail, manifest)} detailPath={record.detailPath} />;
 }
 
-function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailDisplayDto | McaCatalogDisplayDto; articles: InstitutionArticleSummary[]; detailPath: string | null }) {
+function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto | McaCatalogDisplayDto; detailPath: string | null }) {
   const { overview, capacity, source } = dto;
   const csvSource = 'sourceKind' in source ? source : null;
   const observedSource = 'sourceKind' in source ? null : source;
@@ -114,7 +111,7 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
     : observedSource?.detailObservedAtUtc.earliest.slice(0, 10) ?? '原文未说明';
   const sourceDate = sourceDateValue === '原文未说明' ? sourceDateValue : sourceDateValue + '（资料快照日期）';
 
-  const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), ...(articles.length ? [navItems[4]] : []), navItems[5], navItems[6]];
+  const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), navItems[4], navItems[5]];
 
   return <div className="institution-detail-page">
     <div className="detail-breadcrumb-band"><div className="detail-shell">
@@ -227,18 +224,6 @@ function McaDetailContent({ dto, articles, detailPath }: { dto: McaPublicDetailD
               {(dto.subServices.assessment.home.value === 0 || dto.subServices.assessment.site.value === 0) && <p className="mb-0 mt-1 text-xs text-caution">原值为 0，不代表免费。</p>}
             </div>}
           </div>
-        </section>}
-
-        {articles.length > 0 && <section id="mca-public-articles" className="detail-section">
-          <h2 className="m-0 text-xl font-semibold">机构相关文章</h2>
-          <p className="mb-0 mt-2 text-sm leading-6 text-sub">本站依据注明时点的资料整理文章；文章不替代机构档案，也不证明当前在营、空床或最新报价。</p>
-          <ul className="mb-0 mt-4 divide-y divide-hair border-t border-hair pl-0">
-            {articles.map(article => <li key={article.slug} className="list-none py-4">
-              <McaArticleContextLink href={institutionArticleHref(source.mcaId, article.slug)} className="block min-h-11 max-w-full break-words py-2.5 text-base font-semibold leading-6 text-brand-dark underline-offset-4 hover:underline">{article.title}</McaArticleContextLink>
-              <p className="mb-0 mt-1 break-words text-sm leading-6 text-body">{article.summary}</p>
-              <p className="mb-0 mt-2 break-words text-xs leading-5 text-sub">发布于 <time dateTime={article.publishedAt}>{article.publishedAt}</time> · 资料观察于 <time dateTime={article.evidenceAsOf}>{article.evidenceAsOf}</time></p>
-            </li>)}
-          </ul>
         </section>}
 
         <section id="mca-public-source" className="detail-section">

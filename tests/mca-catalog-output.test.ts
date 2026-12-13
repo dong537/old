@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSyn
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { MCA_CATALOG_CSV_FIELDS } from '../lib/mca-catalog-types';
+import { MCA_CATALOG_CSV_FIELDS, MCA_CATALOG_FIELD_DEFINITIONS } from '../lib/mca-catalog-types';
 import { MCA_CATALOG_SOURCE_LOCK, validateMcaCatalogOutput } from '../scripts/check-mca-catalog-output';
 import { scanPublicOutput } from '../scripts/check-public-output';
 import { createMcaCatalogLoader } from '../lib/mca-catalog-static';
@@ -19,6 +19,28 @@ const old = JSON.parse(readFileSync('public/data/mca-observed/index.v1.json', 'u
 const csvId = 'CSV_CATALOG_TEST_1';
 const snapshotId = 'catalog-' + createHash('sha256').update(sourceSha + ':' + observedManifest.snapshotId).digest('hex').slice(0, 24);
 const detailPath = 'details/' + createHash('sha256').update(csvId).digest('hex') + '.v1.json';
+const metadata = {
+  description: '全国养老服务信息平台部分机构历史资料的版本化公开投影。',
+  fieldDefinitions: structuredClone(MCA_CATALOG_FIELD_DEFINITIONS),
+  coverage: {
+    included: 'CSV 详情与既有观察索引的按 ID 合并投影。',
+    excluded: ['全国全量机构', '当前在营状态', '来源图片资源标识及链接'],
+    nationalComplete: false,
+    currentStatusVerified: false,
+    notes: ['缺失值不等于零，零值也不等于免费。'],
+  },
+  distributions: [
+    { path: 'manifest.v1.json', mediaType: 'application/json', description: '本数据集清单。' },
+    { path: 'index.v1.json', mediaType: 'application/json', description: '按机构 ID 编排的公开索引。' },
+    { path: 'details/{sha256(mcaId)}.v1.json', mediaType: 'application/json', description: '按机构 ID 分发的公开详情。' },
+  ],
+  license: { status: 'not-stated', note: '原始来源未说明聚合投影的再分发授权。' },
+  changelog: [
+    { snapshotId: 'catalog-8082485b1df6cabab947878a', csvExportDate: '2026-11-23', generatedAtUtc: '2026-11-23T05:11:48.673Z', csvRowCount: 3497, recordCount: 6520 },
+    { snapshotId: 'catalog-53df6b12f2e8de987de35c0d', csvExportDate: '2026-11-25', generatedAtUtc: '2026-11-25T02:10:18.101Z', csvRowCount: 9436, recordCount: 11771 },
+    { snapshotId: 'catalog-b2a1cec3e46a468eb37f188e', csvExportDate: '2026-11-30', generatedAtUtc: '2026-11-30T08:04:02.267Z', csvRowCount: 30789, recordCount: 31582 },
+  ],
+};
 const oldFiles = new Map<string, string>([
   ['data/mca-observed/manifest.v1.json', JSON.stringify({
     schemaVersion: 1, scope: 'partial_observed_mca_institutions', snapshotId: observedManifest.snapshotId,
@@ -51,7 +73,7 @@ function fixture(id = csvId) {
     csvExportDate: '2026-11-30', generatedAtUtc: '2026-11-30T12:00:00Z',
     csvRowCount: 1, csvStaleCount: 0, observedRecordCount: 1, overlapCount: 0,
     recordCount: 2, detailCount: 1 + Number(old.detailPath !== null),
-    nationalComplete: false, currentStatusVerified: false };
+    nationalComplete: false, currentStatusVerified: false, metadata: structuredClone(metadata) };
   const index = { schemaVersion: 1, snapshotId, records: [oldRecord, csvRecord] };
   const detail = { schemaVersion: 1, snapshotId, mcaId: id, sourceKind: 'csv', fields };
   const files = new Map<string, string>();
@@ -81,6 +103,23 @@ test('catalog release requires exact typed CSV fields and a complete ID union', 
   data.index.records.pop();
   data.save();
   assert.throws(() => validateMcaCatalogOutput(data.files, oldFiles), /索引|数量|缺失/);
+});
+
+test('catalog manifest requires machine-readable metadata and keeps private image identifiers out', () => {
+  const data = fixture();
+  assert.doesNotThrow(() => validateMcaCatalogOutput(data.files, oldFiles));
+
+  delete (data.manifest as Record<string, unknown>).metadata;
+  data.save();
+  assert.throws(() => validateMcaCatalogOutput(data.files, oldFiles), /元数据|metadata|清单/);
+
+  data.manifest.metadata = structuredClone(metadata);
+  const fieldDefinitions = data.manifest.metadata.fieldDefinitions as unknown[];
+  fieldDefinitions.push({
+    name: 'images_json', type: 'string', description: 'private', semantics: 'private',
+  });
+  data.save();
+  assert.throws(() => validateMcaCatalogOutput(data.files, oldFiles), /图片|images_json|私有|字段/);
 });
 
 test('the active release accepts the November 30 source date and rejects the retired batch date', () => {

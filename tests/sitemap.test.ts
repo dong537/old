@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { generateSitemap } from '../scripts/generate-sitemap';
+import { ensureSelfCanonical, hasNoindexRobotsMeta } from '../lib/static-indexing';
 
 async function seedOutput(): Promise<string> {
   const dir = await mkdtemp(path.join(os.tmpdir(), 'eldercare-sitemap-'));
@@ -14,12 +15,19 @@ async function seedOutput(): Promise<string> {
     'quanguo/index.html',
     'quanguo/gongshang/index.html',
     'quanguo/gongshang/detail/abc/index.html',
+    'quanguo/duibi/index.html',
+    'quanguo/mca-preview/index.html',
     "quanguo/a'b/index.html",
   ];
   for (const page of pages) {
     const full = path.join(dir, page);
     await mkdir(path.dirname(full), { recursive: true });
-    await writeFile(full, '<html></html>');
+    const noindex = page === 'quanguo/duibi/index.html' || page === 'quanguo/mca-preview/index.html';
+    const previousCanonical = page === 'quanguo/index.html'
+      ? '<link rel="canonical" href="https://old.example/quanguo/">'
+      : '';
+    await writeFile(full, `<html><head>${previousCanonical}${noindex
+      ? '<meta name="robots" content="noindex, follow">' : ''}</head></html>`);
   }
   await writeFile(path.join(dir, 'sitemap-9.xml'), 'stale');
   return dir;
@@ -47,7 +55,20 @@ test('sitemap index splits URLs, applies basePath and drops stale chunks', async
     assert.match(allChunks, /<loc>https:\/\/yanglaoxy\.com\/eldercare\/quanguo\/gongshang\/detail\/abc\/<\/loc>/);
     assert.match(allChunks, /<loc>https:\/\/yanglaoxy\.com\/eldercare\/quanguo\/a%27b\/<\/loc>/);
     assert.doesNotMatch(allChunks, /\/404\//);
+    assert.doesNotMatch(allChunks, /\/duibi\//);
+    assert.doesNotMatch(allChunks, /\/mca-preview\//);
     assert.equal((allChunks.match(/<url>/g) ?? []).length, 5);
+
+    const home = await readFile(path.join(dir, 'index.html'), 'utf8');
+    assert.match(home, /<link rel="canonical" href="https:\/\/yanglaoxy\.com\/eldercare\/"\/>/);
+    const directory = await readFile(path.join(dir, 'quanguo', 'index.html'), 'utf8');
+    assert.match(directory, /href="https:\/\/yanglaoxy\.com\/eldercare\/quanguo\/"/);
+    assert.equal((directory.match(/rel="canonical"/g) ?? []).length, 1);
+
+    const repeat = await generateSitemap({
+      outputDir: dir, origin: 'https://yanglaoxy.com', basePath: '/eldercare', maxUrlsPerFile: 2,
+    });
+    assert.deepEqual(repeat, result);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
@@ -82,4 +103,16 @@ test('sitemap rejects invalid options and an empty export', async () => {
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+test('robots noindex detection ignores scripts and comments, and canonicalization is idempotent', () => {
+  assert.equal(hasNoindexRobotsMeta('<script>"robots noindex"</script><p>noindex</p>'), false);
+  assert.equal(hasNoindexRobotsMeta('<!-- <meta name="robots" content="noindex"> -->'), false);
+  assert.equal(hasNoindexRobotsMeta('<meta name="robots" content="index, follow">'), false);
+  assert.equal(hasNoindexRobotsMeta('<meta name="googlebot" content="noindex">'), true);
+
+  const html = '<html><head><link rel="canonical" href="https://old.example/"/></head><body></body></html>';
+  const canonical = ensureSelfCanonical(html, 'https://yanglaoxy.com/eldercare/');
+  assert.match(canonical, /href="https:\/\/yanglaoxy\.com\/eldercare\/"/);
+  assert.equal(ensureSelfCanonical(canonical, 'https://yanglaoxy.com/eldercare/'), canonical);
 });

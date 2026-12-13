@@ -7,6 +7,7 @@ import { logicalPathname, sitePath } from '@/lib/site-path';
 import { Logo } from './DirectoryUi';
 import { directoryFilterKeys, directoryFilterValue } from './mca-public-directory-filters';
 
+const newsEnabled = process.env.NEXT_PUBLIC_NEWS_ENABLED === 'true';
 const primaryNav = [
   { href: '/', name: '首页' },
   { href: '/quanguo/pingtai/', name: '养老机构' },
@@ -16,7 +17,8 @@ const primaryNav = [
   { href: '/quanguo/bangdan/', name: '养老榜单' },
   { href: '/rules/', name: '信源资料' },
   { href: '/quanguo/banshi/', name: '用户服务' },
-  { href: '/zhengce/', name: '政策与资讯' },
+  { href: '/zhengce/', name: '政策咨询' },
+  ...(newsEnabled ? [{ href: '/zixun/', name: '养老资讯' }] : []),
   { href: '/corrections/', name: '资料纠错' },
 ];
 
@@ -36,8 +38,8 @@ const categoryGroups = [
     { href: '/quanguo/shangmen/', name: '找上门服务' },
     { href: '/quanguo/changhuxian/', name: '长护险指南' },
   ] },
-  { id: 'policy', name: '政策资讯', links: [
-    { href: '/zhengce/', name: '养老政策' },
+  { id: 'policy', name: '政策咨询', links: [
+    { href: '/zhengce/', name: '政策文件查询' },
     { href: '/quanguo/changhuxian/', name: '长护险指南' },
     { href: '/quanguo/banshi/', name: '机构办事指南' },
   ] },
@@ -105,6 +107,7 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
   const [q, setQ] = useState(searchKeyword);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const headerRef = useRef<HTMLElement>(null);
+  const navRef = useRef<HTMLDivElement>(null);
   const triggerRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const hoverTimer = useRef<number | undefined>(undefined);
   const hoverOpened = useRef<string | null>(null);
@@ -116,7 +119,7 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
   const hasKeyboardFocus = () => {
     const target = document.activeElement;
     if (!target?.matches(':focus-visible')) return false;
-    return headerRef.current?.querySelector('[data-nav-panel="open"]')?.contains(target) ||
+    return navRef.current?.querySelector('[data-nav-panel="open"]')?.contains(target) ||
       target.matches('button[aria-expanded="true"][aria-controls^="site-"]');
   };
   const switchMenu = (id: string, clickedWithPointer: boolean) => {
@@ -188,15 +191,17 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
     pathname === href.slice(0, -1) || pathname.startsWith(href);
   const navLink = (item: { href: string; name: string }, mobile = false) => {
     const current = isCurrent(item.href);
-    return <Link key={item.href} href={item.href} aria-current={current ? 'page' : undefined}
+    const NavLink = item.href === '/zixun/' ? 'a' : Link;
+    return <NavLink key={item.href} href={item.href} aria-current={current ? 'page' : undefined}
       onClick={event => {
+        // Close the panel without leaving focus inside the aria-hidden subtree.
+        event.currentTarget.blur();
         clearHover(); hoverOpened.current = null; setOpenMenu(null);
         if (mobile) { const details = event.currentTarget.closest('details'); if (details) details.open = false; }
-      }} className="site-menu-link site-nav-feedback">{item.name}</Link>;
+      }} className="site-menu-link site-nav-feedback">{item.name}</NavLink>;
   };
-  return <header ref={headerRef} onBlur={event => {
-    if (!event.currentTarget.contains(event.relatedTarget as Node | null)) { clearHover(); hoverOpened.current = null; setOpenMenu(null); }
-  }} className="site-header">
+  return <>
+    <header ref={headerRef} className="site-header">
     <div className="site-brand-row site-shell">
       <Logo />
       {pathname === '/' ? <div className="site-brand-support"><p>查阅公开资料 · 核对服务与费用</p><nav aria-label="本站资料入口" className="site-brand-links"><Link href="/quanguo/laiyuan/">官方来源</Link><Link href="/rules/">来源与方法</Link><Link href="/corrections/">资料纠错</Link></nav></div> :
@@ -210,7 +215,10 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
           <button type="submit">搜索</button>
         </form>}
     </div>
-    <div className="site-nav-bar">
+    </header>
+    <div ref={navRef} className="site-nav-bar" onBlur={event => {
+      if (!event.currentTarget.contains(event.relatedTarget as Node | null)) { clearHover(); hoverOpened.current = null; setOpenMenu(null); }
+    }}>
       <div className="site-shell">
         <nav aria-label="主导航" className="site-desktop-nav">
           <Link href="/" aria-current={pathname === '/' ? 'page' : undefined} className="site-nav-item site-nav-feedback">首页</Link>
@@ -223,6 +231,7 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
             <div id={'site-menu-' + group.id} data-nav-panel={openMenu === group.id ? 'open' : 'closed'} aria-hidden={openMenu !== group.id} inert={openMenu !== group.id}
               className={'site-nav-panel site-dropdown' + (index >= 4 ? ' site-dropdown-right' : '')}>
               {group.links.map(item => navLink(item))}
+              {group.id === 'policy' && newsEnabled && navLink({ href: '/zixun/', name: '养老资讯' })}
               {group.id === 'sources' && showMcaPreview && navLink({ href: '/quanguo/mca-preview/', name: '全国平台本机预览' })}
             </div>
           </div>)}
@@ -241,7 +250,7 @@ function SiteHeaderContent({ searchKeyword, showMcaPreview }: { publishedAt: str
         </details>
       </div>
     </div>
-  </header>;
+  </>;
 }
 
 function SiteHeaderWithParams({ publishedAt, showMcaPreview }: { publishedAt: string; showMcaPreview: boolean }) {

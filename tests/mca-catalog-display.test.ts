@@ -4,7 +4,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { McaCatalogDetailView } from '../components/McaPublicDetailView';
 import { mapMcaCatalogDisplay } from '../lib/mca-catalog-display';
-import { MCA_CATALOG_CSV_FIELDS, type McaCatalogCsvDetail, type McaCatalogCsvFields,
+import { MCA_CATALOG_CSV_FIELDS, MCA_CATALOG_METADATA, type McaCatalogCsvDetail, type McaCatalogCsvFields,
   type McaCatalogIndexRecord, type McaCatalogManifest } from '../lib/mca-catalog-types';
 import { mcaPublicLoader } from '../lib/mca-public-static';
 import { mcaCatalogLoader } from '../lib/mca-catalog-static';
@@ -16,7 +16,8 @@ const record: McaCatalogIndexRecord = { ...original, sourceKind: 'csv', collecto
 const manifest: McaCatalogManifest = { schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId: 'csv-test',
   observedSnapshotId: 'observed-test', sourceCsvSha256: 'a'.repeat(64), csvExportDate: '2026-11-30',
   generatedAtUtc: '2026-11-25T01:00:00Z', csvRowCount: 3497, csvStaleCount: 3, observedRecordCount: 231,
-  overlapCount: 131, recordCount: 3597, detailCount: 3597, nationalComplete: false, currentStatusVerified: false };
+  overlapCount: 131, recordCount: 3597, detailCount: 3597, nationalComplete: false, currentStatusVerified: false,
+  metadata: structuredClone(MCA_CATALOG_METADATA) };
 
 function csvFields(): McaCatalogCsvFields {
   const empty = Object.fromEntries(MCA_CATALOG_CSV_FIELDS.map(key => [key, null])) as unknown as McaCatalogCsvFields;

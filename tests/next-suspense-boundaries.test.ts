@@ -6,19 +6,46 @@ function source(path: string) {
   return readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 }
 
-test('search-param directories use local suspense boundaries with accessible loading text', () => {
+test('search-param directories use real records as their static suspense fallback', () => {
   const safety = source('app/anquan/page.tsx');
   const policy = source('app/zhengce/page.tsx');
+  const institutions = source('app/quanguo/pingtai/page.tsx');
+  const safetyFallback = source('components/SafetyDirectoryFallback.tsx');
+  const policyFallback = source('components/PolicyDirectoryFallback.tsx');
+  const institutionFallback = source('components/McaPublicDirectoryFallback.tsx');
 
   assert.match(safety, /import \{ Suspense \} from 'react';/);
-  assert.match(safety, /<Suspense fallback=\{<p className="notice" role="status">[^<]+<\/p>\}>\s*<SafetyDirectory[^>]*\/>\s*<\/Suspense>/);
+  assert.match(safety, /<Suspense fallback=\{<SafetyDirectoryFallback items=\{items\} \/>\}>\s*<SafetyDirectory items=\{items\} \/>\s*<\/Suspense>/);
   assert.match(policy, /import \{ Suspense \} from 'react';/);
-  assert.match(policy, /<Suspense fallback=\{<p className="notice" role="status">[^<]+<\/p>\}>\s*<PolicyListTabs[^>]*\/>\s*<\/Suspense>/);
+  assert.match(policy, /<Suspense fallback=\{<PolicyDirectoryFallback items=\{items\} counts=\{counts\} \/>\}>\s*<PolicyListTabs items=\{items\} counts=\{counts\} \/>\s*<\/Suspense>/);
+  assert.match(institutions, /const records = mcaCatalogLoader\.getIndex\(\)\.records;/);
+  assert.match(institutions, /<Suspense fallback=\{<McaPublicDirectoryFallback records=\{records\} \/>\}>/);
+  assert.match(safetyFallback, /result\.items\.map\(/);
+  assert.match(policyFallback, /result\.items\.map\(/);
+  assert.match(institutionFallback, /result\.items\.map\(/);
+  assert.match(safetyFallback, /item\.title/);
+  assert.match(policyFallback, /item\.title/);
+  assert.match(institutionFallback, /card\.displayName/);
+});
+
+test('the root layout owns the only page main landmark', () => {
+  const layout = source('app/layout.tsx');
+  assert.match(layout, /<main id="main-content"[\s\S]*?>\{children\}<\/main>/);
+
+  for (const path of [
+    'app/page.tsx',
+    'app/corrections/page.tsx',
+    'app/rules/page.tsx',
+    'components/GuidePortal.tsx',
+    'components/SourcePortalShell.tsx',
+  ]) {
+    assert.doesNotMatch(source(path), /<main\b/);
+  }
 });
 
 test('policy detail return state has a local suspense boundary and usable fallback link', () => {
   const detail = source('app/zhengce/[id]/page.tsx');
 
   assert.match(detail, /import \{ Suspense \} from 'react';/);
-  assert.match(detail, /<Suspense fallback=\{<Link href="\/zhengce\/">← 返回政策与资讯<\/Link>\}>\s*<PolicyReturnLink \/>\s*<\/Suspense>/);
+  assert.match(detail, /<Suspense fallback=\{<Link href="\/zhengce\/">← 返回政策咨询<\/Link>\}>\s*<PolicyReturnLink \/>\s*<\/Suspense>/);
 });

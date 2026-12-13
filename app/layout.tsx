@@ -1,4 +1,5 @@
 import { sitePath } from '@/lib/site-path';
+import { organizationSchema, serializeJsonLd } from '@/lib/site-structured-data';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SiteHeader } from '@/components/SiteHeader';
@@ -15,7 +16,9 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="zh-CN"><body><div id="page-top" tabIndex={-1} className="flex min-h-screen flex-col outline-none">
+  const organizationJsonLd = serializeJsonLd(organizationSchema());
+  return <html lang="zh-CN" data-scroll-behavior="smooth"><body><div id="page-top" tabIndex={-1} className="flex min-h-screen flex-col outline-none">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: organizationJsonLd }} />
     <a href={sitePath("#main-content")} className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:p-3">跳到主要内容</a>
     {privatePreview && <div className="border-b border-caution-line bg-caution-bg px-4 py-2 text-center text-sm text-caution"><strong>本机私有预览</strong> · 含第三方工商快照与全国平台已观察原件，仅在此电脑查看；公开构建不含这些资料。</div>}
     <SiteHeader publishedAt={catalog.source.publishedAt} showMcaPreview={privatePreview} />

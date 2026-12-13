@@ -58,12 +58,13 @@ export function searchQccRecords(records: readonly QccIndexRecord[], params: Qcc
     page = 1;
     issues.push('页码无效，已返回第 1 页。');
   }
-  const terms = q.toLocaleLowerCase('zh-CN').split(' ').filter(Boolean);
+  const terms = q.toLowerCase().split(' ').filter(Boolean);
   const matches = records.filter(record => {
     if (city && record.city !== city) return false;
     if (type && record.subjectType !== type) return false;
     if (status && qccStatusCategory(record.registrationStatus) !== status) return false;
-    const fields = [record.name, record.city, record.district ?? ''].map(value => value.replace(/\s+/gu, '').toLocaleLowerCase('zh-CN'));
+    if (terms.length === 0) return true;
+    const fields = [record.name, record.city, record.district ?? ''].map(value => value.replace(/\s+/gu, '').toLowerCase());
     return terms.every(term => fields.some(value => value.includes(term)));
   });
   const total = matches.length;

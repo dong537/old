@@ -1,8 +1,10 @@
 import React, { Suspense } from 'react';
 import Link from 'next/link';
 import { McaPublicDirectoryView } from '@/components/McaPublicDirectoryView';
-import { mcaCatalogLoader } from '@/lib/mca-catalog-static';
+import { McaPublicDirectoryFallback } from '@/components/McaPublicDirectoryFallback';
 import { sitePath } from '@/lib/site-path';
+import { mcaCatalogLoader } from '@/lib/mca-catalog-static';
+import { mcaCatalogDatasetSchema, serializeJsonLd } from '@/lib/site-structured-data';
 
 export const metadata = {
   title: '全国养老机构资料 · 按地区、月费与服务查找',
@@ -11,13 +13,15 @@ export const metadata = {
 
 export default function McaPublicDirectoryPage() {
   const manifest = mcaCatalogLoader.getManifest();
+  const records = mcaCatalogLoader.getIndex().records;
+  const datasetJsonLd = serializeJsonLd(mcaCatalogDatasetSchema(manifest));
   return <div className="directory-page flex min-w-0 flex-col gap-5">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: datasetJsonLd }} />
     <nav aria-label="当前位置" className="flex flex-wrap items-center gap-2 text-[13px] text-sub"><span>当前位置：</span><Link href="/" className="no-underline hover:underline">首页</Link><span aria-hidden="true">›</span><span>全国养老机构查询</span></nav>
-    <section className="directory-hero"><div><p>全国养老服务信息平台资料快照</p><h1>全国养老机构查询</h1><span>按地区、名称、费用与服务筛选，每条记录均标明来源与采集时间。</span></div></section>
+    <section className="directory-hero" style={{ backgroundImage: `url("${sitePath('/images/eldercare-courtyard-original.png')}")` }}><div><p>全国养老服务信息平台资料快照</p><h1>全国养老机构查询</h1><span>部分历史记录，不代表全国全量或当前在营。</span></div></section>
     <nav className="directory-service-tabs" aria-label="养老服务分类"><Link href="/quanguo/pingtai/" aria-current="page">养老机构</Link><Link href="/quanguo/shangmen/">上门服务</Link><Link href="/quanguo/cankao/">机构线索</Link><Link href="/quanguo/jiage/">费用对比</Link></nav>
-    <Suspense fallback={<div className="notice" role="status">正在载入平台采集记录…</div>}>
+    <Suspense fallback={<McaPublicDirectoryFallback records={records} />}>
       <McaPublicDirectoryView manifest={manifest} />
     </Suspense>
-    <p className="m-0 text-[13px] leading-6 text-sub">若列表加载失败，可到<a href="https://yanglao.mca.gov.cn/?#/index/institutionList" target="_blank" rel="noopener noreferrer" className="underlink">全国养老服务信息平台官网</a>查询，或查看本站<a href={sitePath('/rules/#sources')} className="underlink">来源与方法</a>。</p>
   </div>;
 }

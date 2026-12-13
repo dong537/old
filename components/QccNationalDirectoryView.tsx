@@ -10,7 +10,7 @@ import { isQccStatusCaution, loadQccIndex, qccStatusCategory, searchQccRecords }
 import { GUANGDONG_PROVINCE_SLUG, guangdongCityOptions, unifiedQccListHref } from '@/lib/qcc-unified-search';
 import { sitePath } from '@/lib/site-path';
 import { DirectoryPager, ListSkeleton } from './DirectoryUi';
-import { enterpriseArticleListHref } from '@/lib/enterprise-article-search';
+import { DirectoryNavigation } from './DirectoryNavigation';
 
 type LoadState =
   | { status: 'loading' }
@@ -50,7 +50,7 @@ export function QccNationalDirectoryContent({ manifest, index, guangdongIndex = 
   const types = activeRecords ? distinct(activeRecords.map(item => item.subjectType)) : [];
   const statuses = activeRecords ? distinct(activeRecords.map(item => qccStatusCategory(item.registrationStatus))) : [];
 
-  return <div className="directory-workspace">
+  return <DirectoryNavigation><div className="directory-workspace qcc-national-directory-workspace">
     <aside className="directory-sidebar" aria-label="查找条件">
       <details ref={filterRef} open className="filter-panel">
         <summary className="cursor-pointer text-[16px] font-semibold text-ink">查找条件</summary>
@@ -72,7 +72,6 @@ export function QccNationalDirectoryContent({ manifest, index, guangdongIndex = 
       </details>
     </aside>
     <div className="directory-results">
-    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-3"><span className="text-sm text-sub">登记主体候选与快照资料</span><a href={sitePath(enterpriseArticleListHref(isGuangdong ? {} : { province: query.province, city: query.city, q: query.q }))} className="inline-flex min-h-11 items-center text-sm font-semibold text-brand">企业登记资料说明 →</a></div>
     <div className="notice"><p className="m-0">全国登记主体候选来自两批企查查宽口径导出快照。登记主体不等于备案养老机构，登记状态不证明目前提供养老服务。查询前请核对最新登记与服务状态。<a href={sitePath('/quanguo/laiyuan/')} className="underlink ml-1">查看已收录的官方来源记录</a>。</p></div>
     {invalidLocation && <div className="notice" role="alert">省市参数无效，请重新选择列表中的省份和城市。<a href={sitePath('/quanguo/zhuti/')} className="underlink ml-2">清除地区条件</a></div>}
     {!result && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份和城市</h2><p className="mt-2 text-body">跨省快照选定城市后读取该城市索引；广东可先选省，再筛城市。跨省原始导出共 {manifest.rowCount.toLocaleString('zh-CN')} 行，广东由另一份快照按需读取；这些不是养老机构数量。</p></div>}
@@ -92,7 +91,7 @@ export function QccNationalDirectoryContent({ manifest, index, guangdongIndex = 
     <div className="card p-4"><h2 className="m-0 text-base font-semibold">按省市查登记主体</h2><p className="mb-0 mt-1 text-[14px] text-body">可选大陆 {manifest.provinces.length + 1} 个省级地区。广东与其他省份来自不同来源快照；这些记录不当作去重机构数。</p></div>
     <div className="technical-trace"><p>{isGuangdong && guangdongIndex ? <>来源：广东企查查导出快照，资料日期 <time dateTime={guangdongIndex.exportedAt}>{guangdongIndex.exportedAt}</time>。</> : <>来源：跨省企查查导出快照，资料日期 <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time>。</>} 这不是全国养老机构名录，也不是实时登记数据；不据此计算去重机构总数。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p></div>
     </div>
-  </div>;
+  </div></DirectoryNavigation>;
 }
 
 export function QccNationalDirectoryView() {

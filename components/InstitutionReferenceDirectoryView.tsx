@@ -10,6 +10,7 @@ import type { ReferenceSearchParams } from '@/lib/institution-reference-search';
 import type { ReferenceIndex, ReferenceManifest } from '@/lib/institution-reference-types';
 import { sitePath } from '@/lib/site-path';
 import { DirectoryPager, ListSkeleton, RecordFacts } from './DirectoryUi';
+import { DirectoryNavigation } from './DirectoryNavigation';
 
 type LoadState =
   | { status: 'loading' }
@@ -38,7 +39,7 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
   const returnTo = result ? referenceListHref({ ...result, page: result.page }) : '/quanguo/cankao/';
   const pendingKeyword = [...(query.q ?? '').trim()].slice(0, 80).join('');
 
-  return <div className="flex min-w-0 flex-col gap-5">
+  return <DirectoryNavigation><div className="flex min-w-0 flex-col gap-5">
     <form key={returnTo + '|' + pendingKeyword} action={sitePath('/quanguo/cankao/')} method="get" role="search" aria-label="检索养老机构来源线索" className="border border-line bg-white px-5 py-4 sm:px-6">
       {selectedProvince && <input type="hidden" name="province" value={selectedProvince.slug} />}
       {selectedCity && <input type="hidden" name="city" value={selectedCity.slug} />}
@@ -94,7 +95,7 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
     <details className="card p-4 text-[14px] text-body"><summary className="cursor-pointer font-semibold text-ink">查看来源范围与核对说明</summary><p className="mb-0 mt-3">资料覆盖 {manifest.provinces.length} 个省级分组。重复名称及同一登记代码对应多处场所均保留，不计作独立在营机构数；联系方式不公开。检索和地区分组使用整理后的公开字段。</p><p className="mb-0 mt-2">本站于 <time dateTime={manifest.receivedAt}>{manifest.receivedAt}</time> 接收此文件；接收日不是资料截至日。<a href={sitePath('/rules/#sources')} className="underlink ml-2">查看来源与方法</a></p><a href={sitePath('/quanguo/laiyuan/')} className="mt-3 inline-block font-semibold">查看官方来源记录 →</a></details>
     </div>
     </div>
-  </div>;
+  </div></DirectoryNavigation>;
 }
 
 export function InstitutionReferenceDirectoryView() {

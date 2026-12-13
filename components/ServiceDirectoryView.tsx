@@ -1,4 +1,5 @@
 'use client';
+import { DirectoryNavigation } from './DirectoryNavigation';
 import { sitePath } from '@/lib/site-path';
 
 import { useSearchParams } from 'next/navigation';
@@ -58,9 +59,9 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
   const items = result.items;
   const areas = [...new Set(catalog.records.map(record => record.district).filter((value): value is string => value !== null))];
 
-  return <div className="flex flex-col gap-6">
+  return <DirectoryNavigation><div className="flex flex-col gap-6">
     <section className="card flex flex-col gap-2.5 p-4" aria-label="筛选养老服务公开记录">
-      <form method="get" action={sitePath('/guangzhou/shangmen/')} role="search" aria-label="搜索养老服务公开记录" className="flex flex-wrap gap-2 border-b border-hair pb-3">
+      <form key={result.filters.q} method="get" action={sitePath('/guangzhou/shangmen/')} role="search" aria-label="搜索养老服务公开记录" className="flex flex-wrap gap-2 border-b border-hair pb-3">
         <label className="sr-only" htmlFor="service-q">搜索机构、地址或服务项目</label>
         <input id="service-q" name="q" type="search" maxLength={80} defaultValue={result.filters.q} placeholder="搜机构、地址、类型或服务项目" className="input min-w-[180px] flex-1" />
         {result.filters.district && <input type="hidden" name="district" value={result.filters.district} />}
@@ -74,7 +75,7 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
       {(result.filters.q || result.filters.district || result.filters.recordType || result.filters.grade) && <div className="border-t border-hair pt-2"><a href={sitePath("/guangzhou/shangmen/")} className="text-[13px] text-sub">清空筛选</a></div>}
     </section>
     {result.issues.length > 0 && <div className="notice" role="status"><ul className="m-0 list-disc space-y-1 pl-5">{result.issues.map(issue => <li key={issue}>{issue}</li>)}</ul><a href={sitePath("/guangzhou/shangmen/")} className="underlink">清空筛选并查看全部记录</a></div>}
-    <div className="flex flex-wrap items-baseline justify-between gap-3">
+    <div data-directory-results className="flex flex-wrap items-baseline justify-between gap-3">
       <span className="text-[15px]" role="status" aria-live="polite">共 <b>{result.total}</b> 条记录</span>
       <span className="text-[13px] text-sub">按资料原有顺序展示 · 不合并同名记录</span>
     </div>
@@ -98,5 +99,5 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
       <ul className="m-0 mt-3 flex flex-col gap-2 pl-5">{catalog.sources.map(source => <li key={source.id}><a href={sitePath(source.url)} target="_blank" rel="noopener noreferrer">{source.title}</a> · {source.publisher} · 发布于 <time dateTime={source.publishedAt}>{source.publishedAt}</time> · {source.period}<p className="m-0 text-[13px] text-sub">{source.limitations}</p></li>)}</ul>
       <a href={sitePath('/rules/#sources')} className="mt-3 inline-block">查看来源与方法 →</a>
     </details>
-  </div>;
+  </div></DirectoryNavigation>;
 }

@@ -21,8 +21,8 @@ function regionParts(path: string | null): string[] {
   return path?.split('/').map(part => part.trim()).filter(Boolean) ?? [];
 }
 
-function uniqueSorted(values: (string | null | undefined)[]): string[] {
-  return [...new Set(values.filter((value): value is string => Boolean(value?.trim())))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
+function sorted(values: Set<string>): string[] {
+  return [...values].sort((a, b) => a.localeCompare(b, 'zh-CN'));
 }
 
 interface PrecomputedRow {
@@ -49,36 +49,41 @@ function precompute(records: readonly SearchableRecord[]): PrecomputedIndex {
   const cached = precomputeCache.get(records);
   if (cached) return cached;
   const rows: PrecomputedRow[] = new Array(records.length);
-  const provinces = uniqueSorted(records.map(row => regionParts(row.regionPath)[0]));
-  const citiesByProvince = new Map<string, string[]>();
-  for (const province of provinces) {
-    citiesByProvince.set(province, uniqueSorted(records.map(row => {
-      const parts = regionParts(row.regionPath);
-      return parts[0] === province ? parts[1] : null;
-    })));
-  }
-  const typesByScope = new Map<string, string[]>();
-  const collectTypes = (scopeKey: string, match: (row: SearchableRecord, parts: string[]) => boolean) => {
-    typesByScope.set(scopeKey, uniqueSorted(records.map((row, index) => match(row, [rows[index].province, rows[index].city]) ? row.facilityTypeLabel : null)));
+  const provinceValues = new Set<string>();
+  const cityValues = new Map<string, Set<string>>();
+  const typeValues = new Map<string, Set<string>>();
+  const addType = (scope: string, type: string) => {
+    let values = typeValues.get(scope);
+    if (!values) { values = new Set(); typeValues.set(scope, values); }
+    values.add(type);
   };
+  // 每条记录只拆分一次地区，同时聚合各范围选项，避免按每个城市重新扫描全表。
   for (let index = 0; index < records.length; index++) {
     const row = records[index];
     const parts = regionParts(row.regionPath);
+    const province = parts[0] ?? '';
+    const city = parts[1] ?? '';
+    const type = row.facilityTypeLabel ?? '';
     rows[index] = {
-      province: parts[0] ?? '',
-      city: parts[1] ?? '',
-      type: row.facilityTypeLabel ?? '',
+      province, city, type,
       searchName: (row.name ?? '').toLocaleLowerCase('zh-CN'),
       searchAddress: (row.address ?? '').toLocaleLowerCase('zh-CN'),
     };
-  }
-  collectTypes('', () => true);
-  for (const province of provinces) {
-    collectTypes(province, (_, parts) => parts[0] === province);
-    for (const city of citiesByProvince.get(province) ?? []) {
-      collectTypes(province + '/' + city, (_, parts) => parts[0] === province && parts[1] === city);
+    if (province) {
+      provinceValues.add(province);
+      let cities = cityValues.get(province);
+      if (!cities) { cities = new Set(); cityValues.set(province, cities); }
+      if (city) cities.add(city);
+    }
+    if (type.trim()) {
+      addType('', type);
+      if (province) addType(province, type);
+      if (province && city) addType(province + '/' + city, type);
     }
   }
+  const provinces = sorted(provinceValues);
+  const citiesByProvince = new Map([...cityValues].map(([province, cities]) => [province, sorted(cities)]));
+  const typesByScope = new Map([...typeValues].map(([scope, types]) => [scope, sorted(types)]));
   const index: PrecomputedIndex = { rows, provinces, citiesByProvince, typesByScope };
   precomputeCache.set(records, index);
   return index;
@@ -100,7 +105,9 @@ function one(params: URLSearchParams, key: string, issues: string[]): string {
 }
 
 /** These filters use only observed, human-labelled preview fields. */
-export function filterMcaPreviewRecords<T extends SearchableRecord>(records: readonly T[], params: URLSearchParams): McaPreviewSearchResult<T> {
+export function filterMcaPreviewRecords<T extends SearchableRecord>(
+  records: readonly T[], params: URLSearchParams, acceptRecord?: (record: T) => boolean,
+): McaPreviewSearchResult<T> {
   const issues: string[] = [];
   const precomputed = precompute(records);
   const provinces = precomputed.provinces;
@@ -129,6 +136,7 @@ export function filterMcaPreviewRecords<T extends SearchableRecord>(records: rea
     if (city && row.city !== city) continue;
     if (type && row.type !== type) continue;
     if (words.length > 0 && !words.every(word => row.searchName.includes(word) || row.searchAddress.includes(word))) continue;
+    if (acceptRecord && !acceptRecord(records[index])) continue;
     matched.push(records[index]);
   }
   const total = matched.length;

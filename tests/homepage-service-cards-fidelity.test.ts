@@ -28,10 +28,10 @@ test('首页地区线索与平台历史快照保持来源边界', () => {
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
 });
 
-test('首页保留实际发布的资料解读、政策与可操作的办事页签', () => {
+test('首页隐藏资料解读并提供政策咨询与可操作的办事页签', () => {
   const html = renderToStaticMarkup(React.createElement(HomePage));
-  assert.match(html, /href="[^"]+\/wenzhang\/longtan-zhaoru-bed-fee-source-guide\/?"/);
-  assert.match(html, /依据资料观察于 <time dateTime=/);
+  assert.doesNotMatch(html, /资料解读|longtan-zhaoru-bed-fee-source-guide/);
+  assert.match(html, /<h2 id="home-policy-title">政策咨询<\/h2>/);
   assert.match(html, /href="\/zhengce\/?"/);
   assert.match(html, /href="\/quanguo\/changhuxian\/?"/);
   assert.match(html, /id="online-tab-personal" role="tab"[^>]*aria-selected="true"/);
@@ -44,7 +44,7 @@ test('首页搜索之后提供查机构和费用入口', () => {
   assert.match(quick, /href="\/quanguo\/pingtai\/?"/);
   assert.match(quick, /href="\/quanguo\/jiage\/?"/);
   assert.ok(html.indexOf('</form>') < html.indexOf(quick));
-  assert.ok(html.indexOf('id="home-find"') < html.indexOf('id="home-reading"'));
+  assert.ok(html.indexOf('id="home-find"') < html.indexOf('id="home-policy-title"'));
 });
 
 test('首页采用已确认方案 A 的视觉结构并接入真实入口', () => {

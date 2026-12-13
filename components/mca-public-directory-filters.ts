@@ -56,18 +56,18 @@ export function filterPublicDirectory<T extends DirectoryRow>(rows: readonly T[]
   const base = filterMcaPreviewRecords(rows, baseParams);
   const selected = { ...base.selected, budget, service };
   const wantedService = directoryFilterLabel('service', service);
-  const eligible = rows.filter(row => {
-    const [province, city] = (row.regionPath ?? '').split('/').map(part => part.trim()).filter(Boolean);
-    if ((selected.province && selected.province !== province) || (selected.city && selected.city !== city) ||
-        (selected.type && selected.type !== row.facilityTypeLabel) || (wantedService && !serviceLabels(row).includes(wantedService))) return false;
+  const acceptRecord = (row: T) => {
+    if (wantedService && !serviceLabels(row).includes(wantedService)) return false;
     if (!budget) return true;
     const upper = reliableFeeUpper(row);
     return budget === 'unknown' ? upper === null : upper !== null && upper <= Number(budget);
-  });
+  };
   const resultParams = new URLSearchParams();
-  if (selected.q) resultParams.set('q', selected.q);
+  for (const key of ['province', 'city', 'type', 'q'] as const) {
+    if (selected[key]) resultParams.set(key, selected[key]);
+  }
   for (const page of params.getAll('page')) resultParams.append('page', page);
-  const results = filterMcaPreviewRecords(eligible, resultParams);
+  const results = filterMcaPreviewRecords(rows, resultParams, acceptRecord);
   return { ...base, items: results.items, total: results.total, page: results.page, pageCount: results.pageCount,
     selected, issues: [...base.issues, ...issues, ...results.issues] };
 }
@@ -98,12 +98,11 @@ export function publicDirectoryReturnHref(raw: string | null): string {
   return publicDirectoryHref(url.searchParams, page ? Number(page) : 1);
 }
 
-export const directoryResultsId = 'directory-results';
 export const directoryConditions = ['province','city','type','q',...directoryFilterKeys] as const;
 type DirectoryCondition = typeof directoryConditions[number];
 export function removeDirectoryFilter(params: URLSearchParams, condition: DirectoryCondition): string {
   const query = new URLSearchParams(params);
   query.delete(condition);
   if (condition === 'province') query.delete('city');
-  return publicDirectoryHref(query, 1) + '#' + directoryResultsId;
+  return publicDirectoryHref(query, 1);
 }

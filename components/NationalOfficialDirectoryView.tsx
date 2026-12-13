@@ -11,6 +11,7 @@ import { searchProvinceRecords } from '@/lib/province-search';
 import type { ProvinceCatalog } from '@/lib/province-types';
 import { sitePath } from '@/lib/site-path';
 import { DirectoryPager, ListSkeleton, RecordFacts } from './DirectoryUi';
+import { DirectoryNavigation } from './DirectoryNavigation';
 
 type LoadState =
   | { status: 'loading' }
@@ -38,7 +39,7 @@ function GuangdongOfficialDirectoryContent({ catalog, manifest, query }: { catal
   const returnTo = guangdongOfficialListHref({ city: result.city, q: result.q, page: result.page });
   const pendingKeyword = [...(query.q ?? '').trim()].slice(0, 80).join('');
 
-  return <div className="flex min-w-0 flex-col gap-5">
+  return <DirectoryNavigation><div className="flex min-w-0 flex-col gap-5">
     <form key={returnTo + '|' + pendingKeyword} action={sitePath('/quanguo/laiyuan/')} method="get" role="search" aria-label="检索广东官方来源记录" className="border border-line bg-white px-5 py-4 sm:px-6">
       <input type="hidden" name="province" value="guangdong" />
       {result.city && <input type="hidden" name="city" value={result.city} />}
@@ -54,7 +55,7 @@ function GuangdongOfficialDirectoryContent({ catalog, manifest, query }: { catal
       <button type="submit" className="btn-primary min-h-11 w-full px-5">查看来源记录</button>
     </form></AdaptiveOfficialFilters>
     </aside>
-    <div className="flex min-w-0 flex-col gap-5">
+    <div data-directory-results className="flex min-w-0 flex-col gap-5">
     <div className="flex flex-wrap items-baseline justify-between gap-2"><h2 className="m-0 text-lg font-semibold">广东省 · {result.city || '全部城市'}</h2><span className="text-[13px] text-sub">广东来源批次 {catalog.records.length.toLocaleString('zh-CN')} 条</span></div>
     {result.q && <p className="m-0 text-[13px] text-sub">当前关键词：{result.q} · <a href={sitePath(guangdongOfficialListHref({ city: result.city }))} className="underlink">清除关键词</a></p>}
     {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath(guangdongOfficialListHref({ city: result.city }))} className="underlink">查看当前范围全部记录</a></div>}
@@ -82,7 +83,7 @@ function GuangdongOfficialDirectoryContent({ catalog, manifest, query }: { catal
     <div className="technical-trace"><p>本站于 <time dateTime={catalog.archivedAt}>{catalog.archivedAt}</time> 归档广东来源批次；归档日期不等于每条记录的资料期。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p></div>
     </div>
     </div>
-  </div>;
+  </div></DirectoryNavigation>;
 }
 
 export function NationalOfficialDirectoryContent({ manifest, index, guangdongCatalog = null, query }: { manifest: NationalOfficialManifest; index: NationalOfficialIndex | null; guangdongCatalog?: ProvinceCatalog | null; query: OfficialSearchParams }) {
@@ -98,7 +99,7 @@ export function NationalOfficialDirectoryContent({ manifest, index, guangdongCat
   const returnTo = result ? officialListHref({ ...result, page: result.page }) : '/quanguo/laiyuan/';
   const pendingKeyword = [...(query.q ?? '').trim()].slice(0, 80).join('');
 
-  return <div className="flex min-w-0 flex-col gap-5">
+  return <DirectoryNavigation><div className="flex min-w-0 flex-col gap-5">
     <form key={returnTo + '|' + pendingKeyword} action={sitePath('/quanguo/laiyuan/')} method="get" role="search" aria-label="检索官方来源记录" className="border border-line bg-white px-5 py-4 sm:px-6">
       {selectedProvince && <input type="hidden" name="province" value={selectedProvince.slug} />}
       {selectedCity && <input type="hidden" name="city" value={selectedCity.slug} />}
@@ -114,7 +115,7 @@ export function NationalOfficialDirectoryContent({ manifest, index, guangdongCat
       <button type="submit" className="btn-primary min-h-11 w-full px-5">查看来源记录</button>
     </form></AdaptiveOfficialFilters>
     </aside>
-    <div className="flex min-w-0 flex-col gap-5">
+    <div data-directory-results className="flex min-w-0 flex-col gap-5">
     {!result && <p className="m-0 border-l-2 border-brand bg-brand-tint px-4 py-3 text-[14px] text-body" role="note">本站只展示已取得的官方逐名来源记录，尚非全国完整或当前在营名录；请先选择地区。</p>}
     {invalidLocation && <div className="notice" role="alert">地区参数无效，请重新选择已收录的省市。<a href={sitePath('/quanguo/laiyuan/')} className="underlink ml-2">清除条件</a></div>}
     {!selectedCity && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份和地区范围</h2>{pendingKeyword && <p className="mt-2 text-body" role="status">先选择省份和地区范围，再检索“{pendingKeyword}”。</p>}<p className="mt-2 text-body">选定地区后读取该地区的来源索引。本站仅覆盖已取得的部分地区及历史材料；未收录地区可到<a href="https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html" target="_blank" rel="noopener noreferrer">民政部全国养老机构信息查询</a>自行核对。</p></div>}
@@ -149,7 +150,7 @@ export function NationalOfficialDirectoryContent({ manifest, index, guangdongCat
     <div className="technical-trace"><p>按省份查看官方来源：当前跨省来源 {manifest.rowCount.toLocaleString('zh-CN')} 条；广东公开来源另有独立批次，不合并为机构总数。本地归档于 <time dateTime={manifest.archivedAt}>{manifest.archivedAt}</time>，不是逐条核验日期。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p></div>
     </div>
     </div>
-  </div>;
+  </div></DirectoryNavigation>;
 }
 
 export function NationalOfficialDirectoryView() {

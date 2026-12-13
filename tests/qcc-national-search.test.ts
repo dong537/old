@@ -128,6 +128,7 @@ test('directory and detail show provenance, candidate limits and base-path links
     const query = { province: 'beijing', city: 'beijing-city', q: '福康', type: '个体工商户', status: '注销' };
     const list = renderToStaticMarkup(React.createElement(QccNationalDirectoryContent, { manifest, index, query }));
     assert.match(list, /全国登记主体候选/);
+    assert.match(list, /class="directory-workspace qcc-national-directory-workspace"/);
     assert.ok(list.includes('href="/eldercare/quanguo/zhuti/detail/?province=beijing&amp;city=beijing-city&amp;id=national-6'));
     assert.ok(list.includes('<option value="guangdong">广东省（独立快照）</option>'));
     assert.ok(!list.includes('href="/eldercare/guangdong/zhuti/"'));
@@ -143,7 +144,10 @@ test('directory and detail show provenance, candidate limits and base-path links
     assert.match(content, /资料日期.*2026-11-05/);
     assert.doesNotMatch(content, /北京\.xlsx|原始文件第 7 行|SHA-256/);
     assert.ok(!content.includes('a'.repeat(64)));
-    assert.ok(content.includes('href="/eldercare/quanguo/zhuti/?province=beijing'));
+    const breadcrumb = content.slice(content.indexOf('<nav id="top"'), content.indexOf('<nav aria-label="本页目录"'));
+    const expectedReturnHref = '/eldercare' + nationalListHref(query).replace(/&/g, '&amp;');
+    assert.ok(breadcrumb.includes('href="' + expectedReturnHref + '"'));
+    assert.ok(content.includes('href="' + expectedReturnHref + '"'));
     assert.match(content, /当前这条登记主体与官方来源尚未自动关联/);
     assert.match(content, /aria-label="本页目录"/);
     for (const id of ['overview', 'fields', 'industry', 'identifiers', 'official', 'sources', 'checklist']) {
@@ -158,6 +162,8 @@ test('directory and detail show provenance, candidate limits and base-path links
     assert.ok(content.includes('href="https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html"'));
     assert.match(content, /民政部全国养老机构信息查询/);
     assert.doesNotMatch(content, /运营主体已确认|返回官方来源记录/);
+    assert.doesNotMatch(content, /登记资料说明|阅读登记资料说明/);
+    assert.doesNotMatch(list, /企业登记资料说明|资料解读/);
   } finally {
     if (previous === undefined) delete process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH; else process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH = previous;
   }

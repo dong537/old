@@ -72,24 +72,28 @@ function publicDetail(): McaPublicDetailRecord {
 
 test('公开目录区分已采详情和仅列表观察，后者不产生本地详情链接', () => {
   const html = renderToStaticMarkup(React.createElement(McaPublicDirectoryContent, {
-    records: [record, listOnly], manifest, params: new URLSearchParams(),
+    records: [record, listOnly], params: new URLSearchParams(),
   }));
-  assert.match(html, /已采集 1 条详情/);
-  assert.match(html, /已观察 2 条平台记录/);
   assert.match(html, /\/quanguo\/pingtai\/AD3777D91F431D21E053E897A6C077E1\//);
   assert.doesNotMatch(html, /\/quanguo\/pingtai\/BA7E6A754BB0A66AE053E897A6C0B507\//);
-  assert.match(html, /不代表全国全量或当前在营/);
   assert.match(html, /平台列表服务类别：机构养老/);
   assert.match(html, /详细地址：/);
   assert.match(html, /参考月费/);
-  assert.match(html, /资料来源：全国养老服务信息平台/);
+  assert.match(html, /href="https:\/\/yanglao\.mca\.gov\.cn\/\?\#\/index\/orgServicesDetail/);
   assert.doesNotMatch(html, /更多快照字段|该机构列表最晚采集|平台列表联系电话原值|时效待核/);
-  assert.match(html, /data-filter-layout="horizontal"/);
-  assert.match(html, /aria-label="省份筛选"/);
-  assert.match(html, /aria-label="城市筛选"/);
+  assert.match(html, /mca-directory-search/);
+  assert.match(html, /<input type="hidden" name="province" value=""/);
+  assert.match(html, /<input type="hidden" name="city" value=""/);
+  assert.match(html, /class="mca-directory-layout"/);
+  assert.match(html, /class="directory-filter-panel mca-directory-filter-panel"/);
+  assert.match(html, /class="mca-directory-results-column"/);
+  assert.match(html, /role="group" aria-label="省份筛选"/);
+  assert.match(html, /role="group" aria-label="城市筛选"/);
+  assert.match(html, /aria-pressed="true" class="directory-filter-choice is-active"/);
   assert.match(html, /data-result-layout="horizontal-list"/);
-  assert.match(html, /data-photo-state="missing"/);
-  assert.match(html, /暂无公开图片/);
+  assert.doesNotMatch(html, /href="#directory-(?:filters|results)"/);
+  assert.match(html, /<button[^>]*>修改筛选 ↑<\/button>/);
+  assert.doesNotMatch(html, /data-photo-state|暂无公开图片/);
 });
 
 test('公开目录卡片只保留业务字段，不展示原始码、采集时间和观察次数', () => {
@@ -103,7 +107,7 @@ test('公开目录卡片只保留业务字段，不展示原始码、采集时�
     conflictFields: ['platformTagsRaw'],
   };
   const html = renderToStaticMarkup(React.createElement(McaPublicDirectoryContent, {
-    records: [changed], manifest: { ...manifest, recordCount: 1, listObservedCount: 1 }, params: new URLSearchParams(),
+    records: [changed], params: new URLSearchParams(),
   }));
   assert.match(html, /北京测试养老中心/);
   assert.doesNotMatch(html, /星级原码|补贴原码|功能定位原标签|平台标签原文|平台评价|平台列表联系电话原值|日托床位|全托床位|观察冲突|更多快照字段/);
@@ -128,6 +132,7 @@ test('公开详情显示业务字段和精简信源摘要，隐藏内部采集�
   assert.doesNotMatch(html, /记录编号|采集器记录|来源表日期|资料状态原值|来源原值|来源文件校验值/);
   assert.doesNotMatch(html, /private-photo-file-id|sourceFields|ahae2572|地图|仅供本机/);
   assert.match(html, /快照不代表实时在营、实时空床或最新报价/);
+  assert.doesNotMatch(html, /机构相关文章|资料解读|mca-public-articles/);
 });
 
 test('仅详情观察仍提供可读来源日期且不公开内部观察信息', () => {
@@ -156,7 +161,7 @@ test('detail return context preserves only a safe nationwide list filter', () =>
 
 test('filtered directory links carry their return context into detail', () => {
   const html = renderToStaticMarkup(React.createElement(McaPublicDirectoryContent, {
-    records: [record], manifest: { ...manifest, recordCount: 1, listObservedCount: 1, withDetailCount: 1 },
+    records: [record],
     params: new URLSearchParams({ q: '北京' }),
   }));
   assert.ok(html.includes('from=%2Fquanguo%2Fpingtai%2F%3Fq%3D'), '详情链接应保留筛选来源');

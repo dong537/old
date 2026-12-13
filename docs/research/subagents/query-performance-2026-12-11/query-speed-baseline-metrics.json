@@ -1,0 +1,9 @@
+﻿{
+  "environment": "Windows Edge / Next dev localhost:3100; hot compilation, no network throttle",
+  "phase": "before",
+  "catalog": { "decodedBytes": 40134717, "encodedBytes": 5316505, "records": 31582 },
+  "query": { "transition": "养老 page2 -> 和平 page1", "elapsedMs": 1439, "resultCount": 139, "pages": 14, "fullDocumentNavigation": true, "catalogRequests": 1, "catalogResourceDurationMs": 455.5 },
+  "pagination": { "transition": "养老 page1 -> page2", "elapsedMs": 1403, "fullDocumentNavigation": true, "catalogRequests": 1, "catalogResourceDurationMs": 454.3 },
+  "console": "Existing 404: /eldercare/images/eldercare-courtyard-original.png",
+  "browserSession": "query-speed"
+}

@@ -9,6 +9,7 @@ import { compareUrl, parseCompareSelection, toggleCompareId } from '@/lib/compar
 import { DirectoryFilters } from './DirectoryFilters';
 import { Empty } from './DirectoryUi';
 import { InstitutionList } from './InstitutionList';
+import { DirectoryNavigation } from './DirectoryNavigation';
 
 export function DirectoryView({ institutions, districts }: { institutions: Institution[]; districts: string[] }) {
   const params = useSearchParams();
@@ -67,11 +68,11 @@ export function DirectoryView({ institutions, districts }: { institutions: Insti
     event.currentTarget.href = sitePath(compareUrl(currentSelection().ids, currentUrl));
   };
   const navigationEvents = { onClick: syncSelection, onAuxClick: syncSelection, onContextMenu: syncSelection };
-  return <div className="grid items-start gap-6 lg:grid-cols-[270px_minmax(0,1fr)]">
+  return <DirectoryNavigation><div className="grid items-start gap-6 lg:grid-cols-[270px_minmax(0,1fr)]">
     <aside className="min-w-0 lg:sticky lg:top-4" aria-label="机构查询条件">
-      <DirectoryFilters q={result.q} district={result.district} districts={districts} counts={counts} feeFilters={result.feeFilters} feeCounts={feeCounts} compare={compare} onNavigate={syncSelection} />
+      <DirectoryFilters key={result.q} q={result.q} district={result.district} districts={districts} counts={counts} feeFilters={result.feeFilters} feeCounts={feeCounts} compare={compare} onNavigate={syncSelection} />
     </aside>
-    <div className="flex min-w-0 flex-col gap-5">
+    <div data-directory-results className="flex min-w-0 flex-col gap-5">
     {result.issues.length > 0 && <div className="notice" role="status"><ul className="list-disc space-y-1 pl-5">{result.issues.map(issue => <li key={issue}>{issue}</li>)}</ul><p className="mt-2">可以调整条件或<a href={sitePath(resetUrl)} {...navigationEvents} className="underlink">清空筛选，查看全部机构</a>。</p></div>}
     {(selection.issues.length > 0 || compareIssue) && <div className="notice" role="status">{[...selection.issues, compareIssue].filter(Boolean).join(' ')}</div>}
     <div className="flex flex-wrap items-baseline justify-between gap-3">
@@ -105,5 +106,5 @@ export function DirectoryView({ institutions, districts }: { institutions: Insti
     </>}
     <p className="m-0 text-[13px] text-sub">官方名单没有月费金额数据；押金和会员费仅为原表的是否收取标记，不含金额或存管状态。</p>
     </div>
-  </div>;
+  </div></DirectoryNavigation>;
 }

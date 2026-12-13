@@ -10,7 +10,6 @@ const files = [
   'components/InstitutionReferenceDetailView.tsx',
   'components/QccDetailView.tsx',
   'components/QccNationalDetailView.tsx',
-  'components/EnterpriseArticleView.tsx',
 ];
 
 test('public detail source sections do not render internal provenance fields', () => {

@@ -4,7 +4,6 @@ import { notFound } from 'next/navigation';
 import { McaCatalogDetailView, McaPublicDetailView } from '@/components/McaPublicDetailView';
 import { mcaCatalogLoader } from '@/lib/mca-catalog-static';
 import { mcaPublicLoader } from '@/lib/mca-public-static';
-import { listPublishedInstitutionArticles } from '@/lib/institution-articles';
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -27,13 +26,12 @@ export default async function McaPublicDetailPage({ params }: Props) {
   const { id } = await params;
   const record = mcaCatalogLoader.getRecord(id);
   if (!record || !record.detailPath) notFound();
-  const articles = listPublishedInstitutionArticles(id);
   if (record.sourceKind === 'csv') {
     const detail = mcaCatalogLoader.getCsvDetail(id);
     if (!detail) notFound();
-    return <McaCatalogDetailView record={record} detail={detail} manifest={mcaCatalogLoader.getManifest()} articles={articles} />;
+    return <McaCatalogDetailView record={record} detail={detail} manifest={mcaCatalogLoader.getManifest()} />;
   }
   const detail = mcaPublicLoader.getDetail(id);
   if (!detail) notFound();
-  return <McaPublicDetailView record={record} detail={detail} manifest={mcaPublicLoader.getManifest()} articles={articles} />;
+  return <McaPublicDetailView record={record} detail={detail} manifest={mcaPublicLoader.getManifest()} />;
 }

@@ -6,6 +6,7 @@ import { filterMcaPreviewRecords, mcaOfficialDetailHref, mcaPreviewDetailHref } 
 import type { McaPreviewSearchResult } from '@/lib/mca-preview-ui';
 import type { McaPreviewCardDto } from '@/lib/mca-preview-dto';
 import { sitePath } from '@/lib/site-path';
+import { DirectoryNavigation } from './DirectoryNavigation';
 
 export interface McaPreviewDirectoryProps {
   records: readonly McaPreviewCardDto[];
@@ -68,7 +69,7 @@ function Filters({ records, result, idPrefix }: { records: readonly McaPreviewCa
 /** Pure view kept separate from the URL reader so its output can be tested. */
 export function McaPreviewDirectoryContent({ records, capturedAt, withDetailCount, fieldPathCount, params }: McaPreviewDirectoryProps & { params: URLSearchParams }) {
   const result = filterMcaPreviewRecords(records, params);
-  return <div className="flex flex-col gap-5">
+  return <DirectoryNavigation><div className="flex flex-col gap-5">
     <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-sub">
       <span>镜像封存时间：{capturedAt ?? '未提供'}</span>
       <span>已观察 {records.length.toLocaleString('zh-CN')} 个平台 ID</span>
@@ -80,7 +81,7 @@ export function McaPreviewDirectoryContent({ records, capturedAt, withDetailCoun
       {result.selected.city && <input type="hidden" name="city" value={result.selected.city} />}
       {result.selected.type && <input type="hidden" name="type" value={result.selected.type} />}
       <div className="flex min-w-0 flex-1 flex-col gap-1.5"><label htmlFor="mca-preview-keyword" className="text-sm font-semibold">机构名称或场所地址</label>
-        <input id="mca-preview-keyword" type="search" name="q" defaultValue={result.selected.q} maxLength={80} placeholder="输入机构名称或地址" className="field"
+        <input id="mca-preview-keyword" type="search" name="q" defaultValue={result.selected.q} key={result.selected.q} maxLength={80} placeholder="输入机构名称或地址" className="field"
           onKeyDown={event => {
             if (event.key === 'Enter' && !event.nativeEvent.isComposing && !event.repeat) {
               event.preventDefault();
@@ -136,7 +137,7 @@ export function McaPreviewDirectoryContent({ records, capturedAt, withDetailCoun
         </nav>}
       </div>
     </div>
-  </div>;
+  </div></DirectoryNavigation>;
 }
 
 export function McaPreviewDirectoryView(props: McaPreviewDirectoryProps) {

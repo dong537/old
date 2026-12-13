@@ -1,3 +1,5 @@
+export const SITE_ORIGIN = 'https://yanglaoxy.com';
+
 function basePath(): string {
   return process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH === '/eldercare' ? '/eldercare' : '';
 }

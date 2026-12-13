@@ -121,7 +121,7 @@ export function PolicyListTabs({
   const isEditorialNews = result.type === 'zixun' && !result.q && result.page === 1;
 
   return <>
-    <nav className="policy-category-nav" aria-label="政策与资讯分类">
+    <nav className="policy-category-nav" aria-label="政策咨询分类">
       {tabs.map((tab) => <Link
         key={tab.key}
         href={directoryHref(tab.key)}

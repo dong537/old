@@ -6,6 +6,7 @@ out.stale-*/
 data/private/
 data/generated/
 .env*
+!cms/.env.example
 *.tsbuildinfo
 output/
 .playwright-cli/

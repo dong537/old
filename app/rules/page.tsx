@@ -28,7 +28,7 @@ function Sec({ id, title, children }: { id: string; title: string; children: Rea
 
 export default function RulesPage() {
   const platform = summarizeMcaCatalog(mcaCatalogLoader.getManifest());
-  return <main className="methods-page">
+  return <div className="methods-page">
     <PageTitle title="方法论" lead="养老信源怎么收数据、怎样标明来源，以及哪些资料目前还不知道。这里说明当前目录的实际范围和使用方式。" />
     <div className="methods-layout">
     <aside className="methods-toc"><nav aria-label="来源与方法目录"><b>段落目录</b>{TOC.map(([id, label]) => <a key={id} href={sitePath(`#${id}`)}>{label}</a>)}</nav></aside>
@@ -186,5 +186,5 @@ export default function RulesPage() {
       <div className="flex flex-wrap gap-3"><a href={sitePath("/data/guangzhou-institutions.v1.json")} className="btn-outline btn-sm">原始数据下载</a><Link href="/quanguo/cankao/" className="btn-primary btn-sm">返回查找养老机构</Link></div>
     </Sec>
     </article></div>
-  </main>;
+  </div>;
 }

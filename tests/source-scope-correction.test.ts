@@ -38,16 +38,15 @@ test('首页与方法论使用同一清单并解释非全量、非当前状态',
   }
 });
 
-test('平台目录同样区分有详情与仅有索引的数量', () => {
+test('平台目录优先展示查询结果，不重复显示采集统计', () => {
   const manifest = mcaCatalogLoader.getManifest();
   const scope = summarizeMcaCatalog(manifest);
   const html = renderToStaticMarkup(React.createElement(McaPublicDirectoryContent, {
-    manifest, records: mcaCatalogLoader.getIndex().records, params: new URLSearchParams(),
+    records: mcaCatalogLoader.getIndex().records, params: new URLSearchParams(),
   }));
-  assert.ok(html.includes(scope.recordCount.toLocaleString('zh-CN') + ' 条去重平台记录'));
-  assert.ok(html.includes(scope.detailCount.toLocaleString('zh-CN') + ' 条有详情'));
-  assert.ok(html.includes(scope.indexOnlyCount.toLocaleString('zh-CN') + ' 条仅有索引'));
-  assert.ok(html.includes(scope.csvStaleCount.toLocaleString('zh-CN') + ' 条待刷新'));
+  assert.ok(html.includes('共 <strong'));
+  assert.ok(html.includes(scope.recordCount.toLocaleString('zh-CN')));
+  assert.doesNotMatch(html, /条有详情|条仅有索引|条待刷新/);
 });
 
 test('机构纠错链接留在站内并带入机构、记录编号和页面地址', () => {

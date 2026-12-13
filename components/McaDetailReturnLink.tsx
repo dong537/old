@@ -14,8 +14,7 @@ export function McaDetailReturnLink() {
   </a>;
 }
 
-/** 面包屑里的「养老机构」回到带来时的筛选结果，而不是清空条件的目录首页。 */
+/** 面包屑进入目录首页；独立的返回链接保留筛选上下文。 */
 export function McaBreadcrumbDirectoryLink() {
-  const href = publicDirectoryReturnHref(useSearchParams().get('from'));
-  return <a href={sitePath(href)}>养老机构</a>;
+  return <a href={sitePath('/quanguo/pingtai/')}>养老机构</a>;
 }
