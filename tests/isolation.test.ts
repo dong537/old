@@ -107,6 +107,21 @@ test('public scan rejects private-only schema markers even without private input
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
+test('public scan recognizes the approved registration authority label in the official detail bundle only', async () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'eldercare-official-label-'));
+  const detailChunk = path.join(dir, '_next', 'static', 'chunks', 'app', 'quanguo', 'laiyuan', 'detail',
+    'page-abcdef0123456789.js');
+  try {
+    mkdirSync(path.dirname(detailChunk), { recursive: true });
+    writeFileSync(detailChunk, 'const label = "登记机关";');
+    assert.equal((await scanPublicOutput(dir, [])).filesScanned, 1);
+    writeFileSync(detailChunk, 'const label = "登记机关"; const leaked = "实缴资本";');
+    await assert.rejects(scanPublicOutput(dir, []), /私有/);
+    writeFileSync(path.join(dir, '_next', 'other.js'), 'const label = "登记机关";');
+    await assert.rejects(scanPublicOutput(dir, []), /私有/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('public scan permits reviewed policy prose without masking private leaks', async () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'eldercare-policy-isolation-'));
   const prose = '非营利性养老服务机构可凭登记机关发给的社会服务机构登记证书申请划拨供地。';

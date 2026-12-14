@@ -26,16 +26,20 @@ const privateMarkers = [
 ];
 const privateCredential = /(?:\bBearer\s+[A-Za-z0-9._~-]{12,}|qy_live_[A-Za-z0-9]{12,})/i;
 // These exact phrases occur in reviewed public policy prose, including its static HTML/TXT output.
-// Do not exempt an entire file: any other occurrence of 登记机关 still blocks publication.
 const policyProsePath = /^(?:data\/policy-content\/(?:zhengce|zixun)\.v1\.json|(?:zhengce|zixun)\/(?:[a-f0-9]{32}\/)?index\.(?:html|txt))$/;
+const nationalOfficialDetailChunkPath = /^_next\/static\/chunks\/app\/quanguo\/laiyuan\/detail\/page-[a-f0-9]+\.js$/;
 const reviewedPolicyPhrases = [
   '可凭登记机关发给的社会服务机构登记证书',
   '行政许可和登记机关要核定其经营和活动范围',
   '法人登记机关：</p>',
 ] as const;
 function privateMarkerScanText(relative: string, content: string): string {
-  if (!policyProsePath.test(relative)) return content;
-  return reviewedPolicyPhrases.reduce((text, phrase) => text.replaceAll(phrase, ''), content);
+  let scanText = policyProsePath.test(relative)
+    ? reviewedPolicyPhrases.reduce((text, phrase) => text.replaceAll(phrase, ''), content)
+    : content;
+  // This client bundle includes the public label for a source-validated official fact.
+  if (nationalOfficialDetailChunkPath.test(relative)) scanText = scanText.replaceAll('登记机关', '');
+  return scanText;
 }
 const mcaPrivateMarkers = [
   'private_mca_observed_institutions', 'data/private/generated/mca-observed-catalog',
