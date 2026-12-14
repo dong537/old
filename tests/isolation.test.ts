@@ -107,7 +107,7 @@ test('public scan rejects private-only schema markers even without private input
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
-test('public scan recognizes the approved registration authority label in the official detail bundle only', async () => {
+test('public scan recognizes the approved registration authority label in official route bundles only', async () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'eldercare-official-label-'));
   const detailChunk = path.join(dir, '_next', 'static', 'chunks', 'app', 'quanguo', 'laiyuan', 'detail',
     'page-abcdef0123456789.js');
@@ -126,6 +126,14 @@ test('public scan recognizes the approved registration authority label in the of
     writeFileSync(institutionChunk, `const label = "${authorityLabel}";`);
     assert.equal((await scanPublicOutput(dir, [])).filesScanned, 2);
     writeFileSync(institutionChunk, `const label = "${authorityLabel}"; const leaked = "${capitalLabel}";`);
+    await assert.rejects(scanPublicOutput(dir, []), /私有/);
+    writeFileSync(institutionChunk, `const label = "${authorityLabel}";`);
+    const directoryChunk = path.join(dir, '_next', 'static', 'chunks', 'app', 'quanguo', 'laiyuan',
+      'page-fedcba0987654321.js');
+    mkdirSync(path.dirname(directoryChunk), { recursive: true });
+    writeFileSync(directoryChunk, `const label = "${authorityLabel}";`);
+    assert.equal((await scanPublicOutput(dir, [])).filesScanned, 3);
+    writeFileSync(directoryChunk, `const label = "${authorityLabel}"; const leaked = "${capitalLabel}";`);
     await assert.rejects(scanPublicOutput(dir, []), /私有/);
     writeFileSync(path.join(dir, '_next', 'other.js'), 'const label = "登记机关";');
     await assert.rejects(scanPublicOutput(dir, []), /私有/);
