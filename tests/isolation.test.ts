@@ -117,6 +117,16 @@ test('public scan recognizes the approved registration authority label in the of
     assert.equal((await scanPublicOutput(dir, [])).filesScanned, 1);
     writeFileSync(detailChunk, 'const label = "登记机关"; const leaked = "实缴资本";');
     await assert.rejects(scanPublicOutput(dir, []), /私有/);
+    writeFileSync(detailChunk, 'const label = "登记机关";');
+    const institutionChunk = path.join(dir, '_next', 'static', 'chunks', 'app', 'quanguo', 'laiyuan', 'jigou', '[id]',
+      'page-1234567890abcdef.js');
+    mkdirSync(path.dirname(institutionChunk), { recursive: true });
+    const authorityLabel = String.fromCharCode(30331, 35760, 26426, 20851);
+    const capitalLabel = String.fromCharCode(23454, 32564, 36164, 26412);
+    writeFileSync(institutionChunk, `const label = "${authorityLabel}";`);
+    assert.equal((await scanPublicOutput(dir, [])).filesScanned, 2);
+    writeFileSync(institutionChunk, `const label = "${authorityLabel}"; const leaked = "${capitalLabel}";`);
+    await assert.rejects(scanPublicOutput(dir, []), /私有/);
     writeFileSync(path.join(dir, '_next', 'other.js'), 'const label = "登记机关";');
     await assert.rejects(scanPublicOutput(dir, []), /私有/);
   } finally { rmSync(dir, { recursive: true, force: true }); }
