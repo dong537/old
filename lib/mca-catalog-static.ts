@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { lstatSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { MCA_CATALOG_CSV_FIELDS, MCA_CATALOG_FIELD_DEFINITIONS, type McaCatalogCsvDetail, type McaCatalogIndex, type McaCatalogIndexRecord, type McaCatalogManifest } from './mca-catalog-types';
+import { isValidMcaCatalogDirectoryManifest } from './mca-catalog-shards';
 import { mcaPublicLoader } from './mca-public-static';
 import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from './mca-catalog-release-source';
 
@@ -38,7 +39,8 @@ function validMetadata(value: unknown): boolean {
     !text(value.coverage.included) || !Array.isArray(value.coverage.excluded) || !value.coverage.excluded.every(text) ||
     !value.coverage.excluded.includes('来源图片资源标识及链接') || value.coverage.nationalComplete !== false ||
     value.coverage.currentStatusVerified !== false || !Array.isArray(value.coverage.notes) || !value.coverage.notes.every(text)) return false;
-  const expectedDistributions = ['manifest.v1.json', 'index.v1.json', 'details/{sha256(mcaId)}.v1.json'];
+  const expectedDistributions = ['manifest.v1.json', 'index.v1.json', 'search.v1.json', 'pages/{page}.v1.json',
+    'regions/{region}.v1.json', 'details/{sha256(mcaId)}.v1.json'];
   if (value.distributions.length !== expectedDistributions.length || value.distributions.some((raw, index) =>
     !object(raw) || !exact(raw, ['path', 'mediaType', 'description']) || raw.path !== expectedDistributions[index] ||
     raw.mediaType !== 'application/json' || !text(raw.description))) return false;
@@ -72,7 +74,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
     const value = readObject(path.join(root, 'manifest.v1.json'));
     const keys = ['schemaVersion', 'scope', 'snapshotId', 'observedSnapshotId', 'sourceCsvSha256',
       'csvExportDate', 'generatedAtUtc', 'csvRowCount', 'csvStaleCount', 'observedRecordCount',
-      'overlapCount', 'recordCount', 'detailCount', 'nationalComplete', 'currentStatusVerified', 'metadata'];
+      'overlapCount', 'recordCount', 'detailCount', 'directory', 'nationalComplete', 'currentStatusVerified', 'metadata'];
     if (!exact(value, keys) || value.schemaVersion !== 1 || value.scope !== 'partial_mca_csv_catalog' ||
       typeof value.snapshotId !== 'string' || !/^catalog-[a-f0-9]{24}$/.test(value.snapshotId) ||
       typeof value.observedSnapshotId !== 'string' || !/^observed-[a-f0-9]{24}$/.test(value.observedSnapshotId) ||
@@ -83,6 +85,7 @@ export function createMcaCatalogLoader(root = defaultRoot) {
       !count(value.observedRecordCount) || !count(value.overlapCount) || !count(value.recordCount) ||
       !count(value.detailCount) || (value.overlapCount as number) > (value.csvRowCount as number) ||
       value.recordCount !== (value.observedRecordCount as number) + (value.csvRowCount as number) - (value.overlapCount as number) ||
+      !isValidMcaCatalogDirectoryManifest(value.directory, value.recordCount as number) ||
       value.nationalComplete !== false || value.currentStatusVerified !== false || !validMetadata(value.metadata)) {
       throw new Error('机构目录清单结构或覆盖声明无效。');
     }

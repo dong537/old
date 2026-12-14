@@ -5,14 +5,14 @@ import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
 import type { McaCatalogIndexRecord } from '@/lib/mca-catalog-types';
 import { sitePath } from '@/lib/site-path';
 
-export function McaPublicDirectoryFallback({ records }: { records: McaCatalogIndexRecord[] }) {
+export function McaPublicDirectoryFallback({ records, total }: { records: McaCatalogIndexRecord[]; total: number }) {
   const result = filterPublicDirectory(records, new URLSearchParams());
 
   return <section className="mca-directory-results-column" aria-label="养老机构查询结果">
     <div data-directory-results className="min-w-0">
       <div className="mb-4 flex flex-wrap items-end justify-between gap-3 border-b border-[#dfe5de] pb-3">
         <h2 className="m-0 text-[20px] font-semibold text-ink">养老机构查询</h2>
-        <p className="m-0 text-sm text-body">共 <strong className="text-[20px] text-brand-dark">{result.total.toLocaleString('zh-CN')}</strong> 家</p>
+        <p className="m-0 text-sm text-body">共 <strong className="text-[20px] text-brand-dark">{total.toLocaleString('zh-CN')}</strong> 家</p>
       </div>
       <ul data-result-layout="horizontal-list" className="directory-results-list mca-directory-list" aria-label="民政部平台采集快照列表">
         {result.items.map((record) => {

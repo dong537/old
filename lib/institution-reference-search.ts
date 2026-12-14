@@ -1,7 +1,7 @@
 import { sitePath } from './site-path';
 import type {
   ReferenceChunk, ReferenceCity, ReferenceDetailRecord, ReferenceIndex,
-  ReferenceIndexRecord, ReferenceManifest, ReferenceProvince,
+  ReferenceIndexRecord, ReferenceManifest, ReferenceProvince, ReferenceNationalSearchIndex,
 } from './institution-reference-types';
 import { REFERENCE_SOURCE_FIELD_NAMES } from './institution-reference-types';
 
@@ -12,9 +12,11 @@ const chunkPattern = /^chunk-\d{3,}\.v1\.json$/;
 const creditPattern = /^[0-9A-HJ-NPQRTUWXY]{18}$/;
 const creditChars = '0123456789ABCDEFGHJKLMNPQRTUWXY';
 const creditWeights = [1, 3, 9, 27, 19, 26, 16, 17, 20, 29, 25, 13, 8, 24, 10, 30, 28];
+const defaultFetcher = fetch;
+let nationalSearchIndexCache: { snapshotId: string; index: ReferenceNationalSearchIndex } | null = null;
 
 export interface ReferenceSearchParams { province?: string; city?: string; q?: string; page?: string | number }
-export interface ReferenceSearchItem extends ReferenceIndexRecord { citySlug: string }
+export interface ReferenceSearchItem extends ReferenceIndexRecord { provinceSlug: string; citySlug: string }
 export interface ReferenceSearchResult {
   items: ReferenceSearchItem[];
   total: number;
@@ -78,6 +80,14 @@ function validIndexRecord(value: unknown, rowLimit: number): value is ReferenceI
     count(value.beds) && typeof value.chunk === 'string' && chunkPattern.test(value.chunk);
 }
 
+function validNationalSearchRecord(value: unknown, rowLimit: number): value is ReferenceNationalSearchIndex['records'][number] {
+  if (!object(value) || !exactKeys(value, ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk', 'provinceSlug', 'citySlug'])) return false;
+  const { provinceSlug, citySlug, ...indexRecord } = value;
+  return validIndexRecord(indexRecord, rowLimit) &&
+    typeof provinceSlug === 'string' && slugPattern.test(provinceSlug) &&
+    typeof citySlug === 'string' && slugPattern.test(citySlug);
+}
+
 function validDetailRecord(value: unknown, rowLimit: number): value is ReferenceDetailRecord {
   if (!object(value) || !exactKeys(value, ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'creditCode', 'codeStatus', 'sourceFields']) ||
     !validIndexRecord({
@@ -91,8 +101,8 @@ function validDetailRecord(value: unknown, rowLimit: number): value is Reference
     (value.codeStatus === 'missing' || value.codeStatus === 'placeholder' || value.codeStatus === 'invalid') && value.creditCode === null;
 }
 
-async function readJson(path: string, signal: AbortSignal, fetcher: typeof fetch): Promise<unknown> {
-  const response = await fetcher(sitePath(path), { signal });
+async function readJson(path: string, signal: AbortSignal, fetcher: typeof fetch, cache?: RequestCache): Promise<unknown> {
+  const response = await fetcher(sitePath(path), { signal, ...(cache ? { cache } : {}) });
   if (!response.ok) throw new Error('养老机构线索读取失败（HTTP ' + response.status + '）。');
   return response.json();
 }
@@ -128,13 +138,33 @@ export async function loadReferenceIndex(manifest: ReferenceManifest, provinceSl
 export async function loadReferenceProvinceIndexes(manifest: ReferenceManifest, provinceSlug: string, signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<ReferenceIndex[]> {
   const province = manifest.provinces.find(item => item.slug === provinceSlug);
   if (!slugPattern.test(provinceSlug) || !province) throw new Error('省份参数无效。');
-  const indexes: ReferenceIndex[] = [];
-  for (let start = 0; start < province.cities.length; start += 6) {
-    const batch = await Promise.all(province.cities.slice(start, start + 6).map(city =>
-      loadReferenceIndex(manifest, provinceSlug, city.slug, signal, fetcher)));
-    indexes.push(...batch);
+  return Promise.all(province.cities.map(city =>
+    loadReferenceIndex(manifest, provinceSlug, city.slug, signal, fetcher)));
+}
+
+export async function loadReferenceNationalSearchIndex(manifest: ReferenceManifest, signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<ReferenceNationalSearchIndex> {
+  const cacheResult = fetcher === defaultFetcher;
+  if (cacheResult && nationalSearchIndexCache?.snapshotId === manifest.snapshotId) return nationalSearchIndexCache.index;
+  const path = dataRoot + 'search.v1.json?snapshot=' + encodeURIComponent(manifest.snapshotId);
+  const raw = await readJson(path, signal, fetcher, 'force-cache');
+  if (!object(raw) || !exactKeys(raw, ['schemaVersion', 'snapshotId', 'records']) ||
+    raw.schemaVersion !== 1 || raw.snapshotId !== manifest.snapshotId || !Array.isArray(raw.records) ||
+    raw.records.length !== manifest.rowCount) throw new Error('全国线索搜索索引与清单快照不一致。');
+  const citiesByProvince = new Map(manifest.provinces.map(province => [
+    province.slug, new Set(province.cities.map(city => city.slug)),
+  ]));
+  const ids = new Set<string>();
+  const rows = new Set<number>();
+  for (const record of raw.records) {
+    if (!validNationalSearchRecord(record, manifest.rowCount) ||
+      !citiesByProvince.get(record.provinceSlug)?.has(record.citySlug) ||
+      ids.has(record.id) || rows.has(record.sourceRow)) throw new Error('全国线索搜索索引记录无效。');
+    ids.add(record.id);
+    rows.add(record.sourceRow);
   }
-  return indexes;
+  const index = raw as unknown as ReferenceNationalSearchIndex;
+  if (cacheResult) nationalSearchIndexCache = { snapshotId: manifest.snapshotId, index };
+  return index;
 }
 
 export function findReferenceRecord(records: readonly ReferenceIndexRecord[], id: string): ReferenceIndexRecord | null {
@@ -164,7 +194,7 @@ export async function loadReferenceChunk(manifest: ReferenceManifest, index: Ref
   return raw as unknown as ReferenceChunk;
 }
 
-function searchReferenceItems(records: ReferenceSearchItem[], params: ReferenceSearchParams, province: string, city: string): ReferenceSearchResult {
+function searchReferenceItems(records: readonly ReferenceSearchItem[], params: ReferenceSearchParams, province: string, city: string): ReferenceSearchResult {
   const issues: string[] = [];
   let q = (params.q ?? '').trim().replace(/\s+/gu, ' ');
   if ([...q].length > 80) {
@@ -190,7 +220,7 @@ function searchReferenceItems(records: ReferenceSearchItem[], params: ReferenceS
 
 export function searchReferenceRecords(index: ReferenceIndex, params: ReferenceSearchParams): ReferenceSearchResult {
   if (index.provinceSlug !== params.province || index.citySlug !== params.city) throw new Error('检索地区与城市索引不一致。');
-  return searchReferenceItems(index.records.map(record => ({ ...record, citySlug: index.citySlug })), params, index.provinceSlug, index.citySlug);
+  return searchReferenceItems(index.records.map(record => ({ ...record, provinceSlug: index.provinceSlug, citySlug: index.citySlug })), params, index.provinceSlug, index.citySlug);
 }
 
 export function searchReferenceProvinceRecords(manifest: ReferenceManifest, indexes: ReferenceIndex[], params: ReferenceSearchParams): ReferenceSearchResult {
@@ -201,11 +231,15 @@ export function searchReferenceProvinceRecords(manifest: ReferenceManifest, inde
     const index = byCity.get(city.slug);
     return !index || index.snapshotId !== manifest.snapshotId || index.provinceSlug !== province.slug || index.records.length !== city.count;
   })) throw new Error('检索省份与城市索引不一致。');
-  const records = province.cities.flatMap(city => byCity.get(city.slug)!.records.map(record => ({ ...record, citySlug: city.slug })));
+  const records = province.cities.flatMap(city => byCity.get(city.slug)!.records.map(record => ({ ...record, provinceSlug: province.slug, citySlug: city.slug })));
   if (records.length !== province.count || new Set(records.map(record => record.sourceRow)).size !== records.length ||
     new Set(records.map(record => record.id)).size !== records.length) throw new Error('省级线索索引存在重复或缺失。');
   records.sort((a, b) => a.sourceRow - b.sourceRow);
   return searchReferenceItems(records, params, province.slug, '');
+}
+
+export function searchReferenceNationalRecords(index: ReferenceNationalSearchIndex, params: ReferenceSearchParams): ReferenceSearchResult {
+  return searchReferenceItems(index.records, params, '', '');
 }
 
 export function referenceListHref(params: ReferenceSearchParams): string {

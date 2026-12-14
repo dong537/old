@@ -43,6 +43,11 @@ class WeifangOfficialRow:
     name: str
     address: str
     beds: int
+    district: str
+    star_level: str
+    nursing_beds: int
+    resident_count: int | None
+    statistics_at: str
 
 
 def _check_hash(raw: bytes, expected_sha: str, known_sha: str, known_size: int, label: str) -> None:
@@ -96,16 +101,30 @@ def parse_weifang_rows(
         name, address, district = (row[field].strip() for field in ("机构名称", "地址", "所属区划"))
         if not name or not address or not district:
             raise ValueError(f"Weifang row {row_number}: name, address or district is blank")
-        if CONTACT.search(name) or CONTACT.search(address):
+        if any(CONTACT.search(value) for value in (name, address, district)):
             raise ValueError(f"Weifang row {row_number}: contact data in public field")
-        if row["统计时间"].strip() != STATISTIC_TIME:
+        star_level = row["评估星级"].strip()
+        if not star_level or CONTACT.search(star_level):
+            raise ValueError(f"Weifang row {row_number}: invalid assessment star level")
+        statistics_at = row["统计时间"].strip()
+        if statistics_at != STATISTIC_TIME:
             raise ValueError(f"Weifang row {row_number}: statistics time changed")
         if not row["床位总数"].strip().isdigit() or not 0 < int(row["床位总数"]) <= 10000:
             raise ValueError(f"Weifang row {row_number}: invalid bed count")
+        nursing_beds_text = row["护理型床位数"].strip()
+        if not nursing_beds_text.isdigit() or int(nursing_beds_text) > 10000:
+            raise ValueError(f"Weifang row {row_number}: invalid nursing bed count")
+        resident_count_text = row["入住老年人数"].strip()
+        if resident_count_text and (not resident_count_text.isdigit() or int(resident_count_text) > 10000):
+            raise ValueError(f"Weifang row {row_number}: invalid resident count")
         if name in names:
             raise ValueError(f"Weifang row {row_number}: duplicate name")
         names.add(name)
-        result.append(WeifangOfficialRow(row_number, name, address, int(row["床位总数"])))
+        result.append(WeifangOfficialRow(
+            row_number, name, address, int(row["床位总数"]), district,
+            star_level, int(nursing_beds_text),
+            int(resident_count_text) if resident_count_text else None, statistics_at,
+        ))
     if Counter(tuple(row[column] for column in COLUMNS) for row in current_rows) != Counter(
         tuple(row[column] for column in COLUMNS) for row in prior_rows
     ):

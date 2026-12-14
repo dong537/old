@@ -8,6 +8,7 @@ import { MCA_CATALOG_CSV_FIELDS, MCA_CATALOG_FIELD_DEFINITIONS } from '../lib/mc
 import { MCA_CATALOG_SOURCE_LOCK, validateMcaCatalogOutput } from '../scripts/check-mca-catalog-output';
 import { scanPublicOutput } from '../scripts/check-public-output';
 import { createMcaCatalogLoader } from '../lib/mca-catalog-static';
+import { buildMcaCatalogShardProjection } from '../lib/mca-catalog-shards';
 import { redactMcaPublicText } from '../lib/mca-public-text';
 
 const root = 'data/mca-catalog/';
@@ -32,6 +33,9 @@ const metadata = {
   distributions: [
     { path: 'manifest.v1.json', mediaType: 'application/json', description: '本数据集清单。' },
     { path: 'index.v1.json', mediaType: 'application/json', description: '按机构 ID 编排的公开索引。' },
+    { path: 'search.v1.json', mediaType: 'application/json', description: '按机构列表字段生成的轻量全国搜索索引。' },
+    { path: 'pages/{page}.v1.json', mediaType: 'application/json', description: '按公开列表页码分块的机构索引。' },
+    { path: 'regions/{region}.v1.json', mediaType: 'application/json', description: '按省级地区分块的机构索引。' },
     { path: 'details/{sha256(mcaId)}.v1.json', mediaType: 'application/json', description: '按机构 ID 分发的公开详情。' },
   ],
   license: { status: 'not-stated', note: '原始来源未说明聚合投影的再分发授权。' },
@@ -68,19 +72,31 @@ function fixture(id = csvId) {
     listObservationCount: 0, detailObservationCount: 1, listObservedAtUtc: null,
     sourceKind: 'csv', collectorStatus: 'ok', csvUpdatedAtLocal: '2026-11-23T12:34:56' };
   const oldRecord = { ...old, sourceKind: 'observed', collectorStatus: null, csvUpdatedAtLocal: null };
+  const index = { schemaVersion: 1 as const, snapshotId, records: [oldRecord, csvRecord] };
+  const shardProjection = buildMcaCatalogShardProjection(index);
   const manifest = { schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId,
     observedSnapshotId: observedManifest.snapshotId, sourceCsvSha256: sourceSha,
     csvExportDate: '2026-11-30', generatedAtUtc: '2026-11-30T12:00:00Z',
     csvRowCount: 1, csvStaleCount: 0, observedRecordCount: 1, overlapCount: 0,
     recordCount: 2, detailCount: 1 + Number(old.detailPath !== null),
-    nationalComplete: false, currentStatusVerified: false, metadata: structuredClone(metadata) };
-  const index = { schemaVersion: 1, snapshotId, records: [oldRecord, csvRecord] };
+    directory: shardProjection.directory, nationalComplete: false, currentStatusVerified: false,
+    metadata: structuredClone(metadata) };
   const detail = { schemaVersion: 1, snapshotId, mcaId: id, sourceKind: 'csv', fields };
   const files = new Map<string, string>();
   const save = () => {
+    const projection = buildMcaCatalogShardProjection(index);
+    manifest.directory = projection.directory;
+    files.clear();
     files.set(root + 'manifest.v1.json', JSON.stringify(manifest));
     files.set(root + 'index.v1.json', JSON.stringify(index));
     files.set(root + rowDetailPath, JSON.stringify(detail));
+    files.set(root + projection.directory.searchIndex.path, JSON.stringify(projection.searchIndex));
+    projection.pages.forEach((page, offset) => {
+      files.set(root + projection.directory.pages[offset].path, JSON.stringify(page));
+    });
+    projection.regions.forEach((region, offset) => {
+      files.set(root + projection.directory.regions[offset].path, JSON.stringify(region));
+    });
   };
   save();
   return { files, manifest, index, detail, fields, save };
@@ -175,12 +191,15 @@ test('static loader can read actual short nationwide IDs while preserving all hi
     const csvRecord = data.index.records[1];
     const records = [...observed.records.map((record: Record<string, unknown>) =>
       ({ ...record, sourceKind: 'observed', collectorStatus: null, csvUpdatedAtLocal: null })), csvRecord];
+    const index = { ...data.index, records };
+    const projection = buildMcaCatalogShardProjection(index);
     const manifest = { ...data.manifest, observedRecordCount: observed.records.length,
       recordCount: records.length,
-      detailCount: observed.records.filter((record: { hasDetail: boolean }) => record.hasDetail).length + 1 };
+      detailCount: observed.records.filter((record: { hasDetail: boolean }) => record.hasDetail).length + 1,
+      directory: projection.directory };
     mkdirSync(path.join(dir, 'details'));
     writeFileSync(path.join(dir, 'manifest.v1.json'), JSON.stringify(manifest));
-    writeFileSync(path.join(dir, 'index.v1.json'), JSON.stringify({ ...data.index, records }));
+    writeFileSync(path.join(dir, 'index.v1.json'), JSON.stringify(index));
     writeFileSync(path.join(dir, csvRecord.detailPath), JSON.stringify(data.detail));
     const loader = createMcaCatalogLoader(dir);
     assert.equal(loader.getRecord('ch123')?.mcaId, 'ch123');
@@ -258,14 +277,14 @@ test('public scan permits source prose about registration authority only in the 
   try {
     data.fields.intro = '机构由登记机关备案。' + String.fromCharCode(11);
     data.save(); write();
-    assert.equal((await scanPublicOutput(dir)).filesScanned, 5);
+    assert.equal((await scanPublicOutput(dir)).filesScanned, 8);
 
     data.fields.intro = '机构由登记机关备案。';
     data.save(); write();
     const page = path.join(dir, 'quanguo', 'pingtai', csvId, 'index.html');
     mkdirSync(path.dirname(page), { recursive: true });
     writeFileSync(page, '<p>机构由登记机关备案。</p><script>"机构由登记机关备案。"</script>');
-    assert.equal((await scanPublicOutput(dir)).filesScanned, 6);
+    assert.equal((await scanPublicOutput(dir)).filesScanned, 9);
     writeFileSync(page, '<p>机构由登记机关备案。</p><div>另一处登记机关字段</div>');
     await assert.rejects(scanPublicOutput(dir), /介绍以外|私有/);
     writeFileSync(page, '<p>机构由登记机关备案。</p>');
@@ -304,7 +323,7 @@ test('public scan recognizes a reviewed introduction split across Next flight ch
   };
   try {
     write();
-    assert.equal((await scanPublicOutput(dir)).filesScanned, 6);
+    assert.equal((await scanPublicOutput(dir)).filesScanned, 9);
     write(chunk(JSON.stringify({ children: '另一处登记机关字段不可借用介绍豁免' })));
     await assert.rejects(scanPublicOutput(dir), /介绍以外|私有/);
   } finally { rmSync(dir, { recursive: true, force: true }); }
@@ -345,7 +364,7 @@ test('public scan accepts only the nine individually reviewed source paragraphs'
       const data = fixture(id);
       data.fields[field] = sourceProse(id, field);
       writeScanFixture(dir, data);
-      assert.equal((await scanPublicOutput(dir)).filesScanned, 5);
+      assert.equal((await scanPublicOutput(dir)).filesScanned, 8);
       for (const file of data.files.keys()) rmSync(path.join(dir, file));
     }
   } finally { rmSync(dir, { recursive: true, force: true }); }
@@ -387,7 +406,7 @@ test('rendered source prose is checked across Flight chunks and all remaining pr
   };
   try {
     render();
-    assert.equal((await scanPublicOutput(dir)).filesScanned, 6);
+    assert.equal((await scanPublicOutput(dir)).filesScanned, 9);
     for (const extra of ['<p>另一处登记机关字段</p>', '<p>另一处实缴资本字段</p>',
       '<p>enterpriseType</p>', '<p>Bearer scanner_private_token_123456789</p>',
       chunk('{"children":"companyCredit') + chunk('Code"}')]) {

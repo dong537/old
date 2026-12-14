@@ -16,6 +16,8 @@ import { redactMcaPublicText } from '../lib/mca-public-text';
 import { catalogPrivateMarkerScanText, reviewedMcaCatalogProse } from './mca-catalog-reviewed-prose';
 import { checkEnterpriseArticlesOutput } from './check-enterprise-articles-output';
 import { validateVerifiedSubjectsOutput } from './check-verified-subjects-output';
+import { validateProvinceHistoryOutput } from './check-province-history-output';
+import { validNationalOfficialFacts, type NationalOfficialFact } from '../lib/national-official-facts';
 
 // These belong only to the local ChaQiGO preview, even when QCC registration fields are published.
 const privateMarkers = [
@@ -39,26 +41,19 @@ const mcaPrivateMarkers = [
   'private_mca_observed_institutions', 'data/private/generated/mca-observed-catalog',
   'mca-private-raw-20261119',
 ];
-const mcaCatalogFile = /^data\/mca-catalog\/(?:manifest\.v1\.json|index\.v1\.json|details\/[a-f0-9]{64}\.v1\.json)$/;
+const mcaCatalogFile = /^data\/mca-catalog\/(?:manifest\.v1\.json|index\.v1\.json|search\.v1\.json|details\/[a-f0-9]{64}\.v1\.json|pages\/\d{5}\.v1\.json|regions\/\d{4}\.v1\.json)$/;
 const mcaCatalogDetailFile = /^data\/mca-catalog\/details\/[a-f0-9]{64}\.v1\.json$/;
 function mcaCatalogRenderedDetailId(relative: string): string | null {
   const id = relative.match(/^quanguo\/pingtai\/([^/]+)\/index\.(?:html|txt)$/)?.[1];
   return id && MCA_CATALOG_ID_PATTERN.test(id) ? id : null;
 }
-function removeReviewedCatalogProse(content: string, paragraphs: readonly string[]): string {
-  const representations = paragraphs.flatMap(paragraph => {
-    const escaped = paragraph.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
-    return [paragraph, escaped, JSON.stringify(paragraph).slice(1, -1),
-      JSON.stringify(escaped).slice(1, -1)];
-  });
-  const stripReviewedProse = (text: string) => representations.reduce(
-    (remaining, value) => remaining.replaceAll(value, ''),
-    text.replace(/\\u([\da-f]{4})/gi, (_, hex: string) => String.fromCharCode(Number.parseInt(hex, 16))),
-  );
-  // Next's Flight stream can split a single source intro between adjacent script pushes.
-  // Decode and join only recognized data chunks, then scan the complete stream too. Other
-  // script content remains in the ordinary scan and cannot borrow this exemption.
+function scanRenderedText(content: string,
+  transform: (text: string, format: 'html' | 'flight') => string,
+  ordinaryFormat: 'html' | 'flight' = 'html'): string {
+  const decode = (text: string) => text.replace(/\\u([\da-f]{4})/gi,
+    (_, hex: string) => String.fromCharCode(Number.parseInt(hex, 16)));
+  // Next's Flight stream may split one reviewed field between adjacent script pushes.
+  // Decode only recognized data chunks. Other scripts remain in the ordinary scan.
   const flightChunks: string[] = [];
   const ordinaryContent = content.replace(
     /<script>self\.__next_f\.push\(\[1,("(?:\\.|[^"\\])*")\]\)<\/script>/g,
@@ -71,7 +66,84 @@ function removeReviewedCatalogProse(content: string, paragraphs: readonly string
       } catch { return script; }
     },
   );
-  return stripReviewedProse(ordinaryContent) + '\n' + stripReviewedProse(flightChunks.join(''));
+  return transform(decode(ordinaryContent), ordinaryFormat) + '\n' +
+    transform(decode(flightChunks.join('')), 'flight');
+}
+
+function escapeHtml(value: string): string {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
+}
+
+function removeReviewedCatalogProse(content: string, paragraphs: readonly string[]): string {
+  const representations = paragraphs.flatMap(paragraph => {
+    const escaped = escapeHtml(paragraph);
+    return [paragraph, escaped, JSON.stringify(paragraph).slice(1, -1),
+      JSON.stringify(escaped).slice(1, -1)];
+  });
+  return scanRenderedText(content, text => representations.reduce(
+    (remaining, value) => remaining.replaceAll(value, ''), text));
+}
+
+function officialRenderedDetailId(relative: string): string | null {
+  return relative.match(/^quanguo\/laiyuan\/jigou\/([a-z0-9-]+)\/index\.(?:html|txt)$/)?.[1] ?? null;
+}
+
+// Read one JSON array without consuming adjacent Flight records or script text.
+function renderedJsonArrayEnd(text: string, start: number): number | null {
+  let depth = 0;
+  let quoted = false;
+  let escaped = false;
+  for (let index = start; index < text.length; index++) {
+    const character = text[index];
+    if (quoted) {
+      if (escaped) escaped = false;
+      else if (character === '\\') escaped = true;
+      else if (character === '"') quoted = false;
+    } else if (character === '"') quoted = true;
+    else if (character === '[' || character === '{') depth++;
+    else if (character === ']' || character === '}') {
+      depth--;
+      if (depth === 0) return index + 1;
+    }
+  }
+  return null;
+}
+
+function removeReviewedOfficialAuthority(content: string, authority: string, flightText: boolean): string {
+  return scanRenderedText(content, (text, format) => {
+    if (format === 'html') {
+      return text.split(/(<script\b[^>]*>[\s\S]*?<\/script>)/gi).map(part =>
+        /^<script\b/i.test(part) ? part : part.replace(
+          /<div\b([^<>]*\bdata-official-fact="registrationAuthority"[^<>]*)><dt\b([^<>]*)>登记机关<\/dt><dd\b([^<>]*)>([^<>]*)<\/dd><\/div>/g,
+          (block, attributes: string, dtAttributes: string, ddAttributes: string, value: string) =>
+            value === escapeHtml(authority)
+              ? '<div' + attributes + '><dt' + dtAttributes + '></dt><dd' + ddAttributes + '>' + value + '</dd></div>'
+              : block,
+        )).join('');
+    }
+    const elementStarts = /\["\$","div",/g;
+    const replacements: { start: number; end: number; value: string }[] = [];
+    for (const match of text.matchAll(elementStarts)) {
+      const start = match.index;
+      const end = renderedJsonArrayEnd(text, start);
+      if (end === null) continue;
+      let element: unknown;
+      try { element = JSON.parse(text.slice(start, end)); } catch { continue; }
+      if (!Array.isArray(element) || element.length !== 4 || !element[3] ||
+        element[3]['data-official-fact'] !== 'registrationAuthority') continue;
+      const children: unknown = element[3].children;
+      if (!Array.isArray(children) || children.length !== 2) continue;
+      const [label, value] = children;
+      if (!Array.isArray(label) || label.length !== 4 || label[0] !== '$' || label[1] !== 'dt' ||
+        !label[3] || label[3].children !== '登记机关' || !Array.isArray(value) || value.length !== 4 ||
+        value[0] !== '$' || value[1] !== 'dd' || !value[3] || value[3].children !== authority) continue;
+      label[3].children = '';
+      replacements.push({ start, end, value: JSON.stringify(element) });
+    }
+    return replacements.reverse().reduce((remaining, replacement) =>
+      remaining.slice(0, replacement.start) + replacement.value + remaining.slice(replacement.end), text);
+  }, flightText ? 'flight' : 'html');
 }
 const allowedMcaPreviewFiles = new Set([
   'quanguo/mca-preview/index.html', 'quanguo/mca-preview/index.txt',
@@ -129,7 +201,7 @@ const officialManifestPath = 'data/national-official/manifest.v1.json';
 const officialIndexPath = /^data\/national-official\/([a-z][a-z0-9-]*)\/([a-z][a-z0-9-]*)\/index\.v1\.json$/;
 const officialChunkPath = /^data\/national-official\/([a-z][a-z0-9-]*)\/([a-z][a-z0-9-]*)\/(chunk-\d{3}\.v1\.json)$/;
 const officialIndexFields = ['id', 'sourceId', 'rowNumber', 'name', 'address', 'beds', 'chunk'];
-const officialDetailFields = ['id', 'sourceId', 'rowNumber', 'name', 'address', 'beds', 'residentCount', 'staffCount', 'services'];
+const officialDetailFields = ['id', 'sourceId', 'rowNumber', 'name', 'address', 'beds', 'residentCount', 'staffCount', 'services', 'facts'];
 
 type NationalCity = { slug: string; name: string; count: number; indexPath: string };
 type NationalProvince = { slug: string; name: string; count: number; cities: NationalCity[] };
@@ -173,7 +245,8 @@ type OfficialIndexSummary = {
   records: (OfficialRecordIdentity & { chunk: string })[];
 };
 type OfficialChunkSummary = {
-  snapshotId: string; provinceSlug: string; citySlug: string; records: OfficialRecordIdentity[];
+  snapshotId: string; provinceSlug: string; citySlug: string;
+  records: (OfficialRecordIdentity & { facts: NationalOfficialFact[] })[];
 };
 
 function assertFields(value: unknown, fields: string[], location: string): asserts value is Record<string, unknown> {
@@ -467,7 +540,7 @@ function validateOfficialManifest(data: unknown): OfficialManifest {
       !String(source.scope).includes('仅达州市' + dazhouCounty.county) ||
       !String(source.scope).includes('来源第N条按冻结预览位次，不等于原表序号') ||
       !String(source.scope).includes('不代表全市或该区县当前在营全量') ||
-      !String(source.scope).includes('仅展示名称与地址'))) {
+      !String(source.scope).includes('仅展示原表已核验业务字段，不含联系人与电话'))) {
       throw new Error('达州区县官方来源URL或范围未经批准');
     }
     const approvedPanzhihua = id === 'sc-pzh-20260901' && url.origin === 'https://pzhdata.cn' &&
@@ -583,6 +656,7 @@ function officialIdentity(record: Record<string, unknown>, location: string, det
     officialNumber(record.residentCount, location + ' residentCount', true);
     officialNumber(record.staffCount, location + ' staffCount', true);
     officialNullableText(record.services, location + ' services');
+    if (!validNationalOfficialFacts(record.facts)) throw new Error('官方来源事实字段无效或含联系信息：' + location);
   } else if (typeof record.chunk !== 'string' || !/^chunk-\d{3}\.v1\.json$/.test(record.chunk)) {
     throw new Error('官方来源详情分块路径无效：' + location);
   }
@@ -610,7 +684,10 @@ function validateOfficialChunk(data: unknown, location: string, match: RegExpMat
   }
   const snapshotId = officialText(data.snapshotId, 'chunk snapshotId');
   return { snapshotId, provinceSlug: match[1], citySlug: match[2],
-    records: data.records.map((record: unknown) => officialIdentity(record as Record<string, unknown>, location, true)) };
+    records: data.records.map((record: unknown) => ({
+      ...officialIdentity(record as Record<string, unknown>, location, true),
+      facts: (record as { facts: NationalOfficialFact[] }).facts,
+    })) };
 }
 
 function validateQccProjection(relative: string, text: string): void {
@@ -665,7 +742,9 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
   const mcaObservedFiles = new Map<string, string>();
   const mcaCatalogFiles = new Map<string, string>();
   const renderedCatalogProse = new Map<string, string>();
+  const renderedOfficialFacts = new Map<string, string>();
   let guangdongReferenceContent: string | undefined;
+  let guangdongHistoryContent: string | undefined;
   const officialRawHashes = new Set(officialLock?.sources.map(source => source.sha256) ?? []);
   async function walk(folder: string): Promise<void> {
     const entries = await readdir(folder, { withFileTypes: true });
@@ -700,6 +779,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
         throw new Error('公开输出发现MCA私有快照标记，停止发布：' + relative);
       }
       if (relative === 'data/guangdong-source-records.v1.json') guangdongReferenceContent = content;
+      if (relative === 'data/guangdong-official-history.v1.json') guangdongHistoryContent = fileContent;
       if (relative.startsWith('data/mca-observed/')) {
         mcaObservedFiles.set(relative, content);
       } else if (relative.startsWith('data/mca-catalog/')) {
@@ -747,6 +827,24 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
       } else if (relative.startsWith('data/qcc-institutions/')) {
         validateReferenceContacts(content, relative);
         institutionReferenceFiles.set(relative, content);
+      } else if (relative === 'data/guangdong-official-history.v1.json') {
+        // Exact schema and source associations are checked after all files are read.
+        // Credit codes are an approved historical fact in this one public file.
+        const history = JSON.parse(fileContent) as { records?: Record<string, unknown>[] };
+        const historyScanText = JSON.stringify({ ...history, records: Array.isArray(history.records)
+          ? history.records.map(record => ({ ...record, creditCode: null })) : history.records });
+        if (privateMarkers.some(marker => historyScanText.includes(marker)) || privateCredential.test(historyScanText) ||
+          privateIdentifiers.some(identifier => identifier.length > 0 && historyScanText.includes(identifier))) {
+          throw new Error('官方历史资料包含未经批准的私有字段或标识，停止发布');
+        }
+        if (Array.isArray(history.records) && history.records.some(record => record &&
+          ['name', 'city', 'address', 'district', 'institutionNature', 'starLevel', 'statusAsPublished',
+            'medicalCareIntegration', 'designatedMedicalInsurance'].some(key => {
+              const value = record[key];
+              return (typeof value === 'string' || typeof value === 'number') && containsContact(value);
+            }))) {
+          throw new Error('官方历史资料包含未经批准的联系信息，停止发布');
+        }
       } else if (relative.startsWith('data/qcc-institution-links/')) {
         institutionLinkFiles.set(relative, content);
       } else if (relative.startsWith('data/qcc-institution-registry-links/')) {
@@ -760,13 +858,18 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
           throw new Error('公开输出发现私有工商字段或标识，停止发布：' + relative);
         }
         const renderedId = mcaCatalogRenderedDetailId(relative);
-        const renderedScanText = renderedId ? removeReviewedCatalogProse(fileContent, []) : privateScanContent;
+        const officialRenderedId = officialRenderedDetailId(relative);
+        const renderedScanText = renderedId || officialRenderedId
+          ? scanRenderedText(fileContent, text => text) : privateScanContent;
         if (privateMarkers.some(marker => renderedScanText.includes(marker)) || privateCredential.test(renderedScanText) ||
           (renderedId && redactMcaPublicText(renderedScanText) !== renderedScanText)) {
-          if (!renderedId) {
+          if (officialRenderedId) {
+            renderedOfficialFacts.set(relative, fileContent);
+          } else if (renderedId) {
+            renderedCatalogProse.set(relative, fileContent);
+          } else {
             throw new Error('公开输出发现私有工商字段或标识，停止发布：' + relative);
           }
-          renderedCatalogProse.set(relative, fileContent);
         }
       }
       const rawFieldSet = /^data\/qcc\/chunk-\d{3}\.v1\.json$/.test(relative) || nationalChunkPath.test(relative)
@@ -961,8 +1064,24 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
         })) throw new Error('官方来源详情分块与索引不一致：' + chunkPath);
     }
   }
+  // Only a fully linked, typed source row may allow its exact rendered authority label.
+  const officialDetails = new Map([...officialChunks.values()].flatMap(chunk =>
+    chunk.records.map(record => [record.id, record] as const)));
+  for (const [relative, content] of renderedOfficialFacts) {
+    const id = officialRenderedDetailId(relative);
+    const record = id && officialDetails.get(id);
+    const authority = record && record.facts.find(fact => fact.key === 'registrationAuthority')?.value;
+    if (typeof authority !== 'string') throw new Error('官方详情缺少同一来源行的已校验登记机关：' + relative);
+    const remaining = removeReviewedOfficialAuthority(content, authority, relative.endsWith('.txt'));
+    if (privateMarkers.some(marker => remaining.includes(marker)) || privateCredential.test(remaining)) {
+      throw new Error('官方详情含已校验事实标签以外的私有工商标记：' + relative);
+    }
+  }
   if (institutionReferenceFiles.size > 0 || requireInstitutionReference) {
     validateInstitutionReferenceFiles(institutionReferenceFiles, institutionReferenceLock);
+  }
+  if (guangdongHistoryContent !== undefined || requireInstitutionReference) {
+    validateProvinceHistoryOutput(guangdongHistoryContent, guangdongReferenceContent, institutionReferenceFiles);
   }
   if (institutionLinkFiles.size > 0 || requireInstitutionLinks) {
     validateInstitutionReferenceLinks(institutionLinkFiles, institutionReferenceFiles, officialReferenceFiles, guangdongReferenceContent);

@@ -40,8 +40,26 @@ class ShijiazhuangOfficialRowsTests(unittest.TestCase):
         self.assertTrue(all(row.beds is None for row in rows))
         self.assertEqual(set(asdict(rows[0])), {
             "row_number", "source_serial", "is_unnumbered_site",
-            "district", "name", "address", "city_name", "city_slug", "beds",
+            "district", "name", "address", "grade_validity", "city_name", "city_slug", "beds",
         })
+
+    def test_preserves_each_physical_rows_grade_and_validity_text(self) -> None:
+        rows = project_shijiazhuang_tables(self.tables)
+        self.assertEqual(getattr(rows[0], "grade_validity", None), "★ ★ ★ ★ ★（2025.01-2027.12）")
+        self.assertEqual(rows[1].grade_validity, "无")
+        self.assertEqual(rows[153].grade_validity, "★ ★（2024.01-2026.12）")
+        self.assertEqual(rows[154].grade_validity, "无")
+        self.assertEqual(rows[155].grade_validity, "无")
+        self.assertEqual(rows[-1].grade_validity, "无")
+        self.assertEqual(sum(row.grade_validity is not None for row in rows), 268)
+
+    def test_blank_grade_is_missing_and_contact_in_grade_is_rejected(self) -> None:
+        changed = copy.deepcopy(self.tables)
+        changed[0][1][3] = " \n "
+        self.assertIsNone(getattr(project_shijiazhuang_tables(changed)[0], "grade_validity", "missing-field"))
+        changed[0][1][3] = "★（2025.01-2027.12） 13800000000"
+        with self.assertRaisesRegex(ValueError, "contact"):
+            project_shijiazhuang_tables(changed)
 
     def test_rejects_pdf_byte_drift(self) -> None:
         with self.assertRaisesRegex(ValueError, "size|SHA-256"):

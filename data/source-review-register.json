@@ -180,6 +180,21 @@
       "decision": null,
       "releaseSha": null,
       "reviewedManifestSha256": null
+    },
+    {
+      "id": "guangdong-official-history",
+      "label": "广东官方历史字段资料",
+      "manifestPath": "public/data/guangdong-official-history.v1.json",
+      "revisionField": "snapshotId",
+      "reviewScope": "核对官方原件字段、资料时点、逐行身份及信用代码与地址关联；历史值与线索值分别保留",
+      "ownerRole": "项目所有者（用户本人）",
+      "lastReviewedOn": null,
+      "nextReviewDueOn": null,
+      "reviewedRevision": null,
+      "evidenceRefs": [],
+      "decision": null,
+      "releaseSha": null,
+      "reviewedManifestSha256": null
     }
   ]
 }

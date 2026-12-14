@@ -42,6 +42,12 @@ class CountySource:
     county_field: str | None = None
     sequence_field: str | None = None
     county_in_name: bool = False
+    district_field: str | None = None
+    beds_field: str | None = None
+    nature_field: str | None = None
+    registration_authority_field: str | None = None
+    filing_authority_field: str | None = None
+    resident_count_field: str | None = None
 
     @property
     def url(self) -> str:
@@ -79,6 +85,8 @@ SOURCES = {
         75477, "2f416d0cad1980afc3452b31b5d17814bcebff5253723b7cca24150a9011ac81",
         8871, "55b7d23917bd47ff2aa10aa8c4ea53db988b5632bebb15bc50a528cb50ffd8c8",
         "JGMC", "XXDZ", COMMON_ITEMS, county_field="QY", sequence_field="XH",
+        district_field="QY", beds_field="CWS", nature_field="JGXZ",
+        registration_authority_field="DJJG", filing_authority_field="BAJG",
     ),
     "dazhu": CountySource(
         "sc-dz-dazhu-20260722", "2bba3e7042374a84bf1c479e066a5c0f",
@@ -86,6 +94,8 @@ SOURCES = {
         75478, "b9a079402f2004a35a6466b67ac37923745ea14c41d61d93eb16dcab5817115f",
         8792, "7f85369ab2e72aa28054fd5d31272c3887b49119930566a6f7ad733c26dc6d90",
         "JGMC", "XXDZ", COMMON_ITEMS, county_field="QY", sequence_field="XH",
+        district_field="QY", beds_field="CWS", nature_field="JGXZ",
+        registration_authority_field="DJJG", filing_authority_field="BAJG",
     ),
     "kaijiang": CountySource(
         "sc-dz-kaijiang-20260722", "3583b17b10e544e080458b8107e9364c",
@@ -96,6 +106,7 @@ SOURCES = {
             ("yljgmc", "养老机构名称"), ("dz", "地址"),
             ("cw", "床位(张）"), ("rz", "入住"),
         ), county_in_name=True,
+        beds_field="cw", resident_count_field="rz",
     ),
 }
 
@@ -106,6 +117,12 @@ class DazhouCountyOfficialRow:
     name: str
     address: str
     county: str
+    district: str | None
+    beds: int | None
+    resident_count: int | None
+    institution_nature: str | None
+    registration_authority: str | None
+    filing_authority: str | None
 
 
 def _check_hash(raw: bytes, expected_sha: str, frozen_sha: str, frozen_bytes: int, label: str) -> None:
@@ -141,6 +158,22 @@ def _public_text(value: object, row_number: int, field: str) -> str:
     if CONTACT.search(text):
         raise ValueError(f"Dazhou county row {row_number}: contact data in {field}")
     return text
+
+
+def _optional_public_text(value: object, row_number: int, field: str) -> str | None:
+    if value in (None, ""):
+        return None
+    return _public_text(value, row_number, field)
+
+
+def _optional_nonnegative_integer(value: object, row_number: int, field: str) -> int | None:
+    if value in (None, ""):
+        return None
+    if isinstance(value, int) and not isinstance(value, bool) and value >= 0:
+        return value
+    if isinstance(value, str) and re.fullmatch(r"\d+", value.strip()):
+        return int(value)
+    raise ValueError(f"Dazhou county row {row_number}: invalid {field}")
 
 
 def parse_dazhou_county_rows(
@@ -180,7 +213,49 @@ def parse_dazhou_county_rows(
             if not isinstance(sequence, int) or isinstance(sequence, bool) or sequence < 1:
                 raise ValueError(f"Dazhou {source.county} row {row_number}: sequence changed")
             sequences.append(sequence)
-        rows.append(DazhouCountyOfficialRow(row_number, name, address, source.county))
+        district = None
+        if source.district_field is not None:
+            district = _optional_public_text(
+                item[source.district_field], row_number, "district",
+            )
+            if district != source.county:
+                raise ValueError(f"Dazhou {source.county} row {row_number}: district changed")
+        rows.append(DazhouCountyOfficialRow(
+            row_number=row_number,
+            name=name,
+            address=address,
+            county=source.county,
+            district=district,
+            beds=(
+                _optional_nonnegative_integer(item[source.beds_field], row_number, "beds")
+                if source.beds_field is not None else None
+            ),
+            resident_count=(
+                _optional_nonnegative_integer(
+                    item[source.resident_count_field], row_number, "resident count",
+                )
+                if source.resident_count_field is not None else None
+            ),
+            institution_nature=(
+                _optional_public_text(
+                    item[source.nature_field], row_number, "institution nature",
+                )
+                if source.nature_field is not None else None
+            ),
+            registration_authority=(
+                _optional_public_text(
+                    item[source.registration_authority_field], row_number,
+                    "registration authority",
+                )
+                if source.registration_authority_field is not None else None
+            ),
+            filing_authority=(
+                _optional_public_text(
+                    item[source.filing_authority_field], row_number, "filing authority",
+                )
+                if source.filing_authority_field is not None else None
+            ),
+        ))
     if len({row.name for row in rows}) != source.row_count:
         raise ValueError(f"Dazhou {source.county} duplicate names changed")
     if len(set(sequences)) != len(sequences):

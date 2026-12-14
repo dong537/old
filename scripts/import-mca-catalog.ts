@@ -5,6 +5,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'csv-parse/sync';
 import { MCA_CSV_COLUMNS, MCA_CATALOG_METADATA } from '../lib/mca-catalog-types';
+import { buildMcaCatalogShardProjection, isValidMcaCatalogDirectoryManifest,
+  mcaCatalogSearchTuple, type McaCatalogSearchIndex } from '../lib/mca-catalog-shards';
 import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from '../lib/mca-catalog-release-source';
 import { redactMcaPublicPersonalIdentifiers } from '../lib/mca-public-text';
 import type { McaCatalogChargeItem, McaCatalogCsvDetail, McaCatalogCsvFields,
@@ -22,6 +24,7 @@ const LOCAL_TIMESTAMP_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$
 export interface McaCatalogProjection {
   manifest: McaCatalogManifest;
   index: McaCatalogIndex;
+  shards: ReturnType<typeof buildMcaCatalogShardProjection>;
   /** CSV details only. Existing observed details remain in their own source directory. */
   details: McaCatalogCsvDetail[];
 }
@@ -297,6 +300,8 @@ export function buildMcaCatalogProjection(source: Buffer, observedManifest: McaP
     details.push({ schemaVersion: 1, snapshotId, mcaId: row.org_id, sourceKind: 'csv', fields: row });
   }
   const indexRecords = [...records.values()].sort((a, b) => a.mcaId < b.mcaId ? -1 : a.mcaId > b.mcaId ? 1 : 0);
+  const index: McaCatalogIndex = { schemaVersion: 1, snapshotId, records: indexRecords };
+  const shards = buildMcaCatalogShardProjection(index);
   return {
     manifest: {
       schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId,
@@ -305,10 +310,12 @@ export function buildMcaCatalogProjection(source: Buffer, observedManifest: McaP
       csvStaleCount: fields.filter(item => item.status === 'stale').length,
       observedRecordCount: observedIndex.records.length, overlapCount,
       recordCount: indexRecords.length, detailCount: indexRecords.filter(item => item.hasDetail).length,
+      directory: shards.directory,
       nationalComplete: false, currentStatusVerified: false,
       metadata: structuredClone(MCA_CATALOG_METADATA),
     },
-    index: { schemaVersion: 1, snapshotId, records: indexRecords },
+    index,
+    shards,
     details,
   };
 }
@@ -326,14 +333,36 @@ export function publishMcaCatalogProjection(projection: McaCatalogProjection, ou
   let movedExisting = false;
   try {
     mkdirSync(path.join(stage, 'details'));
+    mkdirSync(path.join(stage, 'pages'));
+    mkdirSync(path.join(stage, 'regions'));
     writeJson(path.join(stage, 'manifest.v1.json'), projection.manifest);
     writeJson(path.join(stage, 'index.v1.json'), projection.index);
+    writeJson(path.join(stage, projection.manifest.directory.searchIndex.path), projection.shards.searchIndex);
+    for (const shard of projection.shards.pages) {
+      const reference = projection.manifest.directory.pages[shard.page - 1];
+      writeJson(path.join(stage, reference.path), shard);
+    }
+    for (const [index, shard] of projection.shards.regions.entries()) {
+      const reference = projection.manifest.directory.regions[index];
+      writeJson(path.join(stage, reference.path), shard);
+    }
     for (const detail of projection.details) {
       writeJson(path.join(stage, 'details', hash(detail.mcaId) + '.v1.json'), detail);
     }
     if (existsSync(outputDir)) {
       const entries = readdirSync(outputDir).sort();
-      if (entries.join(',') !== 'details,index.v1.json,manifest.v1.json') {
+      const currentManifest = JSON.parse(readFileSync(path.join(outputDir, 'manifest.v1.json'), 'utf8')) as Record<string, unknown>;
+      const hasPageDirectory = entries.includes('pages');
+      const hasRegionDirectory = entries.includes('regions');
+      const hasSearchIndex = entries.includes('search.v1.json');
+      if (hasPageDirectory !== hasRegionDirectory ||
+        entries.join(',') !== (hasPageDirectory
+          ? hasSearchIndex
+          ? 'details,index.v1.json,manifest.v1.json,pages,regions,search.v1.json'
+          : 'details,index.v1.json,manifest.v1.json,pages,regions'
+          : hasSearchIndex
+            ? 'details,index.v1.json,manifest.v1.json,search.v1.json'
+            : 'details,index.v1.json,manifest.v1.json')) {
         throw new Error('Refusing to overwrite non-catalog files in ' + outputDir);
       }
       const previous = JSON.parse(readFileSync(path.join(outputDir, 'index.v1.json'), 'utf8')) as McaCatalogIndex;
@@ -343,6 +372,31 @@ export function publishMcaCatalogProjection(projection: McaCatalogProjection, ou
       if (expectedDetails.length !== actualDetails.length ||
         expectedDetails.some((name, index) => name !== actualDetails[index])) {
         throw new Error('Refusing to overwrite unexpected or unreviewed catalog detail files');
+      }
+      if (hasPageDirectory) {
+        const directory = currentManifest.directory;
+        const validCurrentDirectory = hasSearchIndex && isValidMcaCatalogDirectoryManifest(directory, previous.records.length);
+        const legacy = directory as { pages?: { path?: unknown }[]; regions?: { path?: unknown }[] } | undefined;
+        const validLegacyDirectory = !hasSearchIndex && !!legacy && Array.isArray(legacy.pages) && Array.isArray(legacy.regions) &&
+          legacy.pages.length > 0 && legacy.pages.every(item => typeof item.path === 'string' && /^pages\/\d{5}\.v1\.json$/.test(item.path)) &&
+          legacy.regions.length > 0 && legacy.regions.every(item => typeof item.path === 'string' && /^regions\/\d{4}\.v1\.json$/.test(item.path));
+        if (!validCurrentDirectory && !validLegacyDirectory) {
+          throw new Error('Refusing to overwrite catalog shards with an invalid manifest');
+        }
+        const pageNames = legacy!.pages!.map(item => path.basename(item.path as string)).sort();
+        const regionNames = legacy!.regions!.map(item => path.basename(item.path as string)).sort();
+        if (readdirSync(path.join(outputDir, 'pages')).sort().join(',') !== pageNames.join(',') ||
+          readdirSync(path.join(outputDir, 'regions')).sort().join(',') !== regionNames.join(',')) {
+          throw new Error('Refusing to overwrite unexpected or unreviewed catalog shard files');
+        }
+      }
+      if (hasSearchIndex) {
+        const currentSearch = JSON.parse(readFileSync(path.join(outputDir, 'search.v1.json'), 'utf8')) as McaCatalogSearchIndex;
+        if (currentSearch.schemaVersion !== 1 || currentSearch.snapshotId !== previous.snapshotId ||
+            currentSearch.records.length !== previous.records.length ||
+            JSON.stringify(currentSearch.records) !== JSON.stringify(previous.records.map(mcaCatalogSearchTuple))) {
+          throw new Error('Refusing to overwrite an invalid or mismatched catalog search index');
+        }
       }
       renameSync(outputDir, backup);
       movedExisting = true;
@@ -359,7 +413,28 @@ export function publishMcaCatalogProjection(projection: McaCatalogProjection, ou
 
 function cli(): void {
   const args = process.argv.slice(2);
-  if (args.length !== 2 || args[0] !== '--input') throw new Error('Usage: tsx scripts/import-mca-catalog.ts --input <CSV path>');
+  if (args.length === 1 && args[0] === '--rebuild-current-output') {
+    const oldManifest = JSON.parse(readFileSync(path.join(MCA_CATALOG_PUBLIC_DIR, 'manifest.v1.json'), 'utf8')) as Omit<McaCatalogManifest, 'directory'> & { directory?: McaCatalogManifest['directory'] };
+    const index = JSON.parse(readFileSync(path.join(MCA_CATALOG_PUBLIC_DIR, 'index.v1.json'), 'utf8')) as McaCatalogIndex;
+    if (index.snapshotId !== oldManifest.snapshotId || index.records.length !== oldManifest.recordCount) {
+      throw new Error('Current catalog manifest/index mismatch');
+    }
+    const shards = buildMcaCatalogShardProjection(index);
+    const manifest: McaCatalogManifest = {
+      ...oldManifest,
+      directory: shards.directory,
+      metadata: { ...oldManifest.metadata, distributions: structuredClone(MCA_CATALOG_METADATA.distributions) },
+    };
+    const details = index.records.filter(record => record.sourceKind === 'csv').map(record =>
+      JSON.parse(readFileSync(path.join(MCA_CATALOG_PUBLIC_DIR, record.detailPath), 'utf8')) as McaCatalogCsvDetail);
+    publishMcaCatalogProjection({ manifest, index, shards, details }, MCA_CATALOG_PUBLIC_DIR);
+    console.log('MCA catalog shards rebuilt: ' + index.records.length + ' index records, ' +
+      shards.pages.length + ' page shards, ' + shards.regions.length + ' region shards.');
+    return;
+  }
+  if (args.length !== 2 || args[0] !== '--input') {
+    throw new Error('Usage: tsx scripts/import-mca-catalog.ts --input <CSV path> | --rebuild-current-output');
+  }
   const source = readFileSync(args[1]);
   const actualSha256 = hash(source);
   if (actualSha256 !== MCA_CATALOG_SOURCE_SHA256) throw new Error('CSV SHA-256 differs from reviewed source');

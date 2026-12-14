@@ -1,6 +1,15 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { officialNameCaution } from '../lib/national-official-presentation';
+import { officialAddressLabel, officialNameCaution } from '../lib/national-official-presentation';
+
+test('Hunan incomplete address is described accurately', () => {
+  assert.equal(officialAddressLabel({
+    sourceId: 'hn-mzt-20260112', rowNumber: 708, name: '邵阳县黄亭市区域性敬老院', address: '169',
+  }), '原表仅填“169”，详细地址无法确定');
+  assert.equal(officialAddressLabel({
+    sourceId: 'hn-mzt-20260112', rowNumber: 707, name: '示例机构', address: '详细地址',
+  }), '详细地址');
+});
 
 test('all four Chongqing source test units are explicitly marked', () => {
   for (const [rowNumber, name] of [

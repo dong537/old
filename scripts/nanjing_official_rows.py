@@ -27,6 +27,7 @@ HEADERS = (
 MOBILE = re.compile(r"(?<!\d)(?:(?:\+86|0086)[\s-]*)?1[3-9](?:[\s-]*\d){9}(?!\d)")
 LANDLINE = re.compile(r"(?<!\d)0\d{2,3}[- ]?\d{7,8}(?!\d)")
 EMAIL = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.IGNORECASE)
+NATURE_LABELS = {"1": "公办公营", "2": "公办民营", "3": "民营"}
 
 
 def _cell_text(cell: html.HtmlElement) -> str:
@@ -72,10 +73,27 @@ def parse_nanjing_rows(raw: bytes) -> list[dict[str, str | int]]:
         address = _safe_public_text(cells[4], number, "address")
         if not re.fullmatch(r"[0-9]+", cells[7]):
             raise ValueError(f"Nanjing row {number}: beds invalid")
-        records.append({
+        district = _safe_public_text(cells[1], number, "district")
+        nature = _safe_public_text(cells[5], number, "institution nature")
+        if nature not in NATURE_LABELS and nature != "国企":
+            raise ValueError(f"Nanjing row {number}: institution nature invalid")
+        record: dict[str, str | int] = {
             "rowNumber": number, "name": name, "address": address,
             "beds": int(cells[7]), "citySlug": "nanjing", "cityName": "南京",
-        })
+            "district": district,
+            "subdistrict": _safe_public_text(cells[2], number, "subdistrict"),
+            "institutionNature": f"{nature}（{NATURE_LABELS[nature]}）" if nature in NATURE_LABELS else nature,
+            "fullCareBeds": int(cells[7]),
+        }
+        grade = cells[6].strip()
+        medical_facility_type = cells[9].strip()
+        if grade:
+            record["grade"] = _safe_public_text(grade, number, "grade")
+        if medical_facility_type:
+            record["medicalFacilityType"] = _safe_public_text(
+                medical_facility_type, number, "medical facility type",
+            )
+        records.append(record)
     return records
 
 

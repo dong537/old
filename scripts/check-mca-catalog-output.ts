@@ -1,5 +1,7 @@
 import { createHash } from 'node:crypto';
+import { isDeepStrictEqual } from 'node:util';
 import { MCA_CATALOG_CSV_FIELDS, MCA_CATALOG_FIELD_DEFINITIONS } from '../lib/mca-catalog-types';
+import { isValidMcaCatalogDirectoryManifest, mcaCatalogRegionKey, mcaCatalogSearchTuple } from '../lib/mca-catalog-shards';
 import { mcaPreviewFields } from '../lib/mca-preview-types';
 import { MCA_CATALOG_ID_PATTERN, MCA_CATALOG_RELEASE_SOURCE } from '../lib/mca-catalog-release-source';
 import type { McaCatalogCsvFields } from '../lib/mca-catalog-types';
@@ -7,6 +9,8 @@ import { redactMcaPublicPersonalIdentifiers } from '../lib/mca-public-text';
 
 const root = 'data/mca-catalog/';
 const detailFile = /^data\/mca-catalog\/details\/([a-f0-9]{64})\.v1\.json$/;
+const pageFile = /^data\/mca-catalog\/pages\/\d{5}\.v1\.json$/;
+const regionFile = /^data\/mca-catalog\/regions\/\d{4}\.v1\.json$/;
 const sha256 = /^[a-f0-9]{64}$/;
 const localTime = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/;
 const day = /^\d{4}-\d{2}-\d{2}$/;
@@ -99,7 +103,8 @@ function validateMetadata(value: unknown): void {
     fail('manifest.metadata 覆盖口径无效');
   }
   const distributions = metadata.distributions;
-  const paths = ['manifest.v1.json', 'index.v1.json', 'details/{sha256(mcaId)}.v1.json'];
+  const paths = ['manifest.v1.json', 'index.v1.json', 'search.v1.json', 'pages/{page}.v1.json',
+    'regions/{region}.v1.json', 'details/{sha256(mcaId)}.v1.json'];
   if (!Array.isArray(distributions) || distributions.length !== paths.length || distributions.some((raw, index) => {
     const item = object(raw, 'manifest.metadata.distributions');
     exact(item, ['path', 'mediaType', 'description'], 'manifest.metadata.distributions');
@@ -190,7 +195,7 @@ export function validateMcaCatalogOutput(files: ReadonlyMap<string, string>,
   if (!Object.hasOwn(manifest, 'metadata')) fail('manifest metadata 缺失');
   exact(manifest, ['schemaVersion', 'scope', 'snapshotId', 'observedSnapshotId', 'sourceCsvSha256',
     'csvExportDate', 'generatedAtUtc', 'csvRowCount', 'csvStaleCount', 'observedRecordCount',
-    'overlapCount', 'recordCount', 'detailCount', 'nationalComplete', 'currentStatusVerified', 'metadata'], 'manifest');
+    'overlapCount', 'recordCount', 'detailCount', 'directory', 'nationalComplete', 'currentStatusVerified', 'metadata'], 'manifest');
   validateMetadata(manifest.metadata);
   const observedManifest = parse(observedFiles, 'data/mca-observed/manifest.v1.json');
   const observedIndex = parse(observedFiles, 'data/mca-observed/index.v1.json');
@@ -219,6 +224,7 @@ export function validateMcaCatalogOutput(files: ReadonlyMap<string, string>,
   exact(index, ['schemaVersion', 'snapshotId', 'records'], '索引');
   if (index.schemaVersion !== 1 || index.snapshotId !== manifest.snapshotId ||
     !Array.isArray(index.records) || index.records.length !== manifest.recordCount) fail('索引快照或数量无效');
+  if (!isValidMcaCatalogDirectoryManifest(manifest.directory, index.records.length)) fail('目录分片清单无效');
   const rows = new Map<string, Record<string, unknown>>();
   const csvIds = new Set<string>();
   let stale = 0;
@@ -246,12 +252,79 @@ export function validateMcaCatalogOutput(files: ReadonlyMap<string, string>,
     csvIds.size !== manifest.csvRowCount || stale !== manifest.csvStaleCount ||
     overlap !== manifest.overlapCount || detailCount !== manifest.detailCount ||
     manifest.recordCount !== oldById.size + csvIds.size - overlap) fail('索引合并或详情数量不一致');
+  const directory = manifest.directory as {
+    searchIndex: { recordCount: number; path: string };
+    pages: { page: number; start: number; recordCount: number; path: string }[];
+    regions: { key: string | null; defaultCity: string | null; cities: string[]; recordCount: number; path: string }[];
+  };
+  const expectedShards = new Set<string>();
+  const searchFile = root + directory.searchIndex.path;
+  expectedShards.add(searchFile);
+  const searchIndex = parse(files, searchFile);
+  exact(searchIndex, ['schemaVersion', 'snapshotId', 'records'], '轻量搜索索引');
+  if (searchIndex.schemaVersion !== 1 || searchIndex.snapshotId !== manifest.snapshotId ||
+      !Array.isArray(searchIndex.records) || searchIndex.records.length !== directory.searchIndex.recordCount) {
+    fail('轻量搜索索引快照或数量无效');
+  }
+  for (const [offset, raw] of searchIndex.records.entries()) {
+    if (!isDeepStrictEqual(raw, mcaCatalogSearchTuple(index.records[offset]))) {
+      fail('轻量搜索索引与权威索引字段或顺序不一致：' + searchFile);
+    }
+  }
+  for (const reference of directory.pages) {
+    const file = root + reference.path;
+    expectedShards.add(file);
+    const shard = parse(files, file);
+    exact(shard, ['schemaVersion', 'snapshotId', 'page', 'start', 'records'], '分页分片');
+    if (shard.schemaVersion !== 1 || shard.snapshotId !== manifest.snapshotId ||
+      shard.page !== reference.page || shard.start !== reference.start || !Array.isArray(shard.records) ||
+      shard.records.length !== reference.recordCount) fail('分页分片快照或范围无效：' + file);
+    const expectedRecords = index.records.slice(reference.start, reference.start + reference.recordCount);
+    for (const [offset, raw] of shard.records.entries()) {
+      const row = object(raw, '分页分片记录');
+      validateIndexRecord(row);
+      if (!isDeepStrictEqual(row, expectedRecords[offset])) fail('分页分片与主索引顺序或内容不一致：' + file);
+    }
+  }
+  const regionIds = new Set<string>();
+  for (const reference of directory.regions) {
+    const file = root + reference.path;
+    expectedShards.add(file);
+    const shard = parse(files, file);
+    exact(shard, ['schemaVersion', 'snapshotId', 'key', 'records'], '地区分片');
+    if (shard.schemaVersion !== 1 || shard.snapshotId !== manifest.snapshotId ||
+      shard.key !== reference.key || !Array.isArray(shard.records) || shard.records.length !== reference.recordCount) {
+      fail('地区分片快照、归属或数量无效：' + file);
+    }
+    const expectedRecords = index.records.filter(row => mcaCatalogRegionKey(row) === reference.key);
+    if (expectedRecords.length !== reference.recordCount) fail('地区分片清单计数与主索引不一致：' + file);
+    const cities = [...new Set(expectedRecords.flatMap(row => {
+      const city = row.regionPath?.split('/')[1]?.trim();
+      return city ? [city] : [];
+    }))].sort((left, right) => left.localeCompare(right, 'zh-CN'));
+    if (!isDeepStrictEqual(reference.cities, cities) || reference.defaultCity !== (cities[0] ?? null)) {
+      fail('地区城市清单与主索引不一致：' + file);
+    }
+    for (const [offset, raw] of shard.records.entries()) {
+      const row = object(raw, '地区分片记录');
+      validateIndexRecord(row);
+      if (mcaCatalogRegionKey(row as unknown as { regionPath: string | null }) !== reference.key ||
+        !isDeepStrictEqual(row, expectedRecords[offset]) || regionIds.has(String(row.mcaId))) {
+        fail('地区分片与主索引归属、顺序或唯一性不一致：' + file);
+      }
+      regionIds.add(String(row.mcaId));
+    }
+  }
+  if (regionIds.size !== index.records.length || index.records.some(row => !regionIds.has(row.mcaId))) {
+    fail('地区分片未完整覆盖主索引');
+  }
   const expectedDetails = new Set([...csvIds].map(id => root + 'details/' + sha(id) + '.v1.json'));
-  if (files.size !== expectedDetails.size + 2 || [...expectedDetails].some(file => !files.has(file))) {
-    fail('CSV详情文件缺失或多余');
+  const expectedFiles = new Set([root + 'manifest.v1.json', root + 'index.v1.json', ...expectedDetails, ...expectedShards]);
+  if (files.size !== expectedFiles.size || [...expectedFiles].some(file => !files.has(file))) {
+    fail('CSV详情或目录分片文件缺失或多余');
   }
   for (const [file, content] of files) {
-    if (file === root + 'manifest.v1.json' || file === root + 'index.v1.json') continue;
+    if (file === root + 'manifest.v1.json' || file === root + 'index.v1.json' || expectedShards.has(file)) continue;
     if (!detailFile.test(file) || !expectedDetails.has(file)) fail('未经批准的详情路径：' + file);
     if (privateToken.test(content)) fail('详情含凭据令牌：' + file);
     const detail = parse(files, file);

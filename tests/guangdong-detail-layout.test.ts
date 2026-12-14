@@ -5,7 +5,7 @@ import test from 'node:test';
 test('Guangdong source record uses the nationwide full-width official-style detail shell', () => {
   const source = readFileSync('app/guangdong/jigou/[id]/page.tsx', 'utf8');
   assert.match(source, /<PublicInstitutionBottomNav name=\{record\.name\} items=\{toc\} \/>/);
-  assert.match(source, /mapProvinceSourceDetail\(record\)/);
+  assert.match(source, /mapProvinceSourceDetail\(record, history\)/);
   assert.match(source, /<PublicInstitutionHero/);
   assert.match(source, /<PublicInstitutionSummary dto=\{dto\}/);
   assert.match(source, /<PublicInstitutionDetailSections dto=\{dto\}/);

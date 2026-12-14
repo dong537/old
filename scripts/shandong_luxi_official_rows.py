@@ -41,6 +41,10 @@ class LuxiOfficialRow:
     row_number: int
     name: str
     address: str
+    credit_code: str
+    institution_nature: str
+    facility_type: str
+    operator_category: str
 
 
 def _check_hash(raw: bytes, expected_sha: str, expected_bytes: int, actual_sha: str, label: str) -> None:
@@ -88,11 +92,21 @@ def parse_luxi_rows(
     result: list[LuxiOfficialRow] = []
     for row_number, row in enumerate(old_rows, 1):
         name, address = row["机构名称"].strip(), row["机构地址"].strip()
+        credit_code = row["统一社会信用代码"].strip()
+        institution_nature = row["法人性质"].strip()
+        facility_type = row["机构类别"].strip()
+        operator_category = row["运营方式"].strip()
         if not name or not address:
             raise ValueError(f"Luxi row {row_number}: name or address is blank")
-        if CONTACT.search(name) or CONTACT.search(address):
-            raise ValueError(f"Luxi row {row_number}: contact data in public field")
-        result.append(LuxiOfficialRow(row_number, name, address))
+        if not re.fullmatch(r"[A-Z0-9]{18}", credit_code):
+            raise ValueError(f"Luxi row {row_number}: invalid entity credit code")
+        public_fields = (name, address, institution_nature, facility_type, operator_category)
+        if any(not value or CONTACT.search(value) for value in public_fields):
+            raise ValueError(f"Luxi row {row_number}: blank or contact data in public field")
+        result.append(LuxiOfficialRow(
+            row_number, name, address, credit_code, institution_nature,
+            facility_type, operator_category,
+        ))
     older_by_code = {row["统一社会信用代码"].strip(): row for row in old_rows}
     if any(older_by_code.get(row["统一社会信用代码"].strip()) != row for row in new_rows):
         raise ValueError("Luxi 2026 revision is not an exact subset of the 2025 CSV")

@@ -1,8 +1,9 @@
 import type { ReferenceDetailRecord } from './institution-reference-types';
-import type { NationalOfficialDetailRecord, NationalOfficialSource } from './national-official-types';
+import type { NationalOfficialDetailRecord, NationalOfficialFactKey, NationalOfficialSource } from './national-official-types';
 import { officialAddressLabel } from './national-official-presentation';
 import type { Institution } from './types';
 import type { ProvinceSourceRecord } from './province-types';
+import type { ProvinceOfficialHistoryRecord } from './province-history-types';
 
 export type DetailSource = 'reference' | 'official' | 'guangzhou' | 'province';
 export type DetailAvailability = 'recorded' | 'source_missing';
@@ -151,33 +152,65 @@ export function mapReferenceInstitutionDetail(record: ReferenceDetailRecord): Pu
 
 export function mapOfficialInstitutionDetail(record: NationalOfficialDetailRecord, source: NationalOfficialSource): PublicInstitutionDetailDto {
   const missing = unavailableFields('official');
+  const values = new Map(record.facts.map(item => [item.key, item.value]));
+  const text = (key: NationalOfficialFactKey) => {
+    const value = values.get(key);
+    return typeof value === 'string' ? value : null;
+  };
+  const beds = (key: NationalOfficialFactKey) => {
+    const value = values.get(key);
+    return typeof value === 'number' ? value : null;
+  };
   return {
     kind: 'official', name: record.name, region: [source.province, source.city].filter(Boolean).join(' · '),
-    profile: missing.profile,
+    profile: {
+      ...missing.profile,
+      starLevel: fact('原文机构星级', text('starLevel'), 'official'),
+      facilityType: fact('原文设施类型', text('facilityType'), 'official'),
+    },
     address: fact('原表地址', record.address === null ? null : officialAddressLabel(record), 'official'),
     introduction: missing.introduction,
     beds: {
       total: fact('原表床位数', record.beds, 'official'),
       ...missing.beds,
+      nursing: fact('原文护理型床位数', beds('nursingBeds'), 'official'),
+      fullCare: fact('原文全托床位数', beds('fullCareBeds'), 'official'),
+      dayCare: fact('原文日托床位数', beds('dayCareBeds'), 'official'),
       residents: fact('入住老年人总数', record.residentCount, 'official'),
       staff: fact('从业人员数', record.staffCount, 'official'),
     },
     monthlyFees: missing.monthlyFees,
     monthlyFeeNotes: missing.monthlyFeeNotes,
-    services: { ...missing.services, content: fact('提供服务内容', record.services, 'official') },
+    services: {
+      ...missing.services,
+      content: fact('提供服务内容', record.services, 'official'),
+      range: fact('原文服务范围', text('serviceRange'), 'official'),
+    },
     chargeItems: missing.chargeItems, reviews: missing.reviews,
   };
 }
 
 /** A province name-only observation is not evidence of a registered or operating care facility. */
-export function mapProvinceSourceDetail(record: ProvinceSourceRecord): PublicInstitutionDetailDto {
+export function mapProvinceSourceDetail(record: ProvinceSourceRecord, history?: ProvinceOfficialHistoryRecord): PublicInstitutionDetailDto {
+  if (history && (history.recordId !== record.id || history.name !== record.name || history.city !== record.city || history.sourceUrl !== record.sourceUrl)) {
+    throw new Error('官方历史资料与来源记录不一致。');
+  }
   const missing = unavailableFields('province');
   return {
     kind: 'province', name: record.name, region: '广东省 · ' + record.city,
-    profile: missing.profile,
-    address: fact<string>('原文地址', null, 'province'),
+    profile: {
+      ...missing.profile,
+      starLevel: fact('原文机构星级', history?.starLevel ?? null, 'province'),
+      areaSqm: fact('原文建筑面积', history?.buildingAreaSquareMeters ?? null, 'province'),
+    },
+    address: fact<string>('原文地址', history?.address ?? null, 'province'),
     introduction: missing.introduction,
-    beds: { total: fact<number>('原文床位数', null, 'province'), ...missing.beds },
+    beds: {
+      ...missing.beds,
+      total: fact<number>('原文床位数', history?.totalBeds ?? null, 'province'),
+      nursing: fact<number>('原文护理型床位数', history?.nursingBeds ?? null, 'province'),
+      residents: fact<number>('原文入住人数', history?.residentCount ?? null, 'province'),
+    },
     monthlyFees: missing.monthlyFees, monthlyFeeNotes: missing.monthlyFeeNotes,
     services: missing.services, chargeItems: missing.chargeItems, reviews: missing.reviews,
   };

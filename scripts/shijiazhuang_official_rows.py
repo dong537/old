@@ -46,6 +46,7 @@ class ShijiazhuangOfficialRow:
     city_name: str = "石家庄"
     city_slug: str = "shijiazhuang"
     beds: None = None
+    grade_validity: str | None = None
 
 
 def _text(value: str | None) -> str:
@@ -129,11 +130,13 @@ def project_shijiazhuang_tables(
                 raise ValueError(f"Shijiazhuang row {row_number}: unnumbered site structure changed")
             unnumbered.append(row_number)
             is_unnumbered_site = True
+        grade_validity = _text(name_cells[3])
         output.append(ShijiazhuangOfficialRow(
             row_number=row_number, source_serial=source_serial,
             is_unnumbered_site=is_unnumbered_site, district=district,
             name=_public_text(name_cells[2], row_number, "name"),
             address=_public_text(address_cells[0], row_number, "address"),
+            grade_validity=_public_text(grade_validity, row_number, "grade and validity") if grade_validity else None,
         ))
     if source_serial != 265 or tuple(unnumbered) != UNNUMBERED_ROW_NUMBERS:
         raise ValueError("Shijiazhuang source serial or unnumbered site rows changed")

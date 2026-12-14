@@ -63,6 +63,14 @@ class Wenzhou6724Row:
     name: str
     region: str
     beds: int  # Source's total; 10 rows disagree with ordinary+nursing components.
+    institution_nature: str | None
+    building_area: str | None
+    land_area: str | None
+    ordinary_beds: int
+    nursing_beds: int
+    service_range: str | None
+    established_at: str | None
+    facility_type: str | None
 
 
 def _check(raw: bytes, size: int, sha256: str, label: str) -> None:
@@ -95,6 +103,15 @@ def _bed(value: object, field: str, source_row: int) -> int:
     if not isinstance(value, str) or not value.strip().isdecimal():
         raise ValueError(f'Wenzhou 6724 XLS row {source_row}: invalid {field}')
     return int(value.strip())
+
+
+def _public_text(value: object, field: str, source_row: int) -> str | None:
+    text = str(value).strip() if value is not None else ""
+    if not text:
+        return None
+    if CONTACT.search(text):
+        raise ValueError(f'Wenzhou 6724 XLS row {source_row}: contact data in {field}')
+    return text
 
 
 def parse_wenzhou_6724_rows(raw: bytes, *, expected_sha: str = ARCHIVE_SHA256) -> list[Wenzhou6724Row]:
@@ -131,7 +148,16 @@ def parse_wenzhou_6724_rows(raw: bytes, *, expected_sha: str = ARCHIVE_SHA256) -
         nursing = _bed(cells[5], 'nursing beds', source_row)
         beds = _bed(cells[6], 'total beds', source_row)
         components_mismatch += ordinary + nursing != beds
-        rows.append(Wenzhou6724Row(source_row, name, region, beds))
+        rows.append(Wenzhou6724Row(
+            source_row, name, region, beds,
+            _public_text(cells[1], 'institution nature', source_row),
+            _public_text(cells[2], 'building area', source_row),
+            _public_text(cells[3], 'land area', source_row),
+            ordinary, nursing,
+            _public_text(cells[8], 'service range', source_row),
+            _public_text(cells[9], 'established date', source_row),
+            _public_text(cells[10], 'facility type', source_row),
+        ))
     if Counter(row.region for row in rows) != REGION_COUNTS or components_mismatch != BED_COMPONENT_MISMATCH_COUNT:
         raise ValueError('Wenzhou 6724 XLS coverage or bed inconsistencies changed')
     return rows

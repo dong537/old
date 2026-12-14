@@ -29,10 +29,14 @@ class JinanOfficialRowsTests(unittest.TestCase):
         rows = parse_jinan_rows(OLDER.read_bytes(), LATEST.read_bytes())
         self.assertEqual(len(rows), ROW_COUNT)
         self.assertEqual([item.row_number for item in rows], list(range(1, 136)))
+        source_rows = list(csv.DictReader(io.StringIO(OLDER.read_bytes().decode('gb18030'))))
+        source_regions = [next(iter(row.values())).strip() for row in source_rows]
+        self.assertEqual([row.district for row in rows], source_regions)
+        self.assertEqual(len(set(source_regions)), 21)
         self.assertEqual([rows[i].name for i in (0, 67, 134)], [
             '济南市社会福利院', '济南市长清区归德街道敬老院', '济阳县孙耿街道敬老院',
         ])
-        self.assertEqual(set(vars(rows[0])), {'row_number', 'name', 'address', 'beds'})
+        self.assertEqual(set(vars(rows[0])), {'row_number', 'name', 'address', 'beds', 'district'})
         self.assertEqual(len({item.name for item in rows}), ROW_COUNT)
 
     def test_hash_header_count_and_license_drift_fail_closed(self):

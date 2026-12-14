@@ -51,7 +51,7 @@ test('static snapshot validation rejects missing, duplicate, cross-province, and
   assert.throws(() => validateReferenceStaticSnapshot(manifest, [indexes[0], index('p-south', 'c-two', [{ ...indexes[1].records[0], id: 'qi-6bc157e26959-999' }])]), /ID/);
 });
 
-test('institution detail keeps raw source columns in data without exposing them to ordinary users', () => {
+test('institution detail displays permitted source district, administrative code and valid coordinates', () => {
   const record = {
     ...indexes[0].records[0], creditCode: null, codeStatus: 'invalid' as const,
     sourceFields: {
@@ -67,7 +67,8 @@ test('institution detail keeps raw source columns in data without exposing them 
   assert.equal(Object.keys(record.sourceFields).length, 11);
   assert.match(html, /资料来源/);
   assert.match(html, /资料时点未知/);
-  assert.doesNotMatch(html, /行政区划代码|110105000000|原始机构名|原始地区|补充省|补充市|补充区县|121\.5|31\.2|\[已遮蔽\]|020 12345678/);
+  for (const text of ['原表区县（未核实）', '补充区县', '原表行政区划代码', '110105000000', '原表坐标（未核实）', '121.5', '31.2']) assert.ok(html.includes(text), text);
+  assert.doesNotMatch(html, /原始机构名|原始地区|补充省|补充市|\[已遮蔽\]|020 12345678|地图导航/);
   assert.doesNotMatch(html, /企查查导出字段|工作表行号|原始字段/);
   assert.match(html, /资料时点未知/);
   assert.match(html, /不代表当前空床/);

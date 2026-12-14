@@ -19,7 +19,8 @@ test('search-param directories use real records as their static suspense fallbac
   assert.match(policy, /import \{ Suspense \} from 'react';/);
   assert.match(policy, /<Suspense fallback=\{<PolicyDirectoryFallback items=\{items\} counts=\{counts\} \/>\}>\s*<PolicyListTabs items=\{items\} counts=\{counts\} \/>\s*<\/Suspense>/);
   assert.match(institutions, /const records = mcaCatalogLoader\.getIndex\(\)\.records;/);
-  assert.match(institutions, /<Suspense fallback=\{<McaPublicDirectoryFallback records=\{records\} \/>\}>/);
+  assert.match(institutions, /const initialDirectory = \{[\s\S]*?records: initialResult\.items,[\s\S]*?total: initialResult\.total,/);
+  assert.match(institutions, /<Suspense fallback=\{<McaPublicDirectoryFallback records=\{initialDirectory\.records\} total=\{initialDirectory\.total\} \/>\}>/);
   assert.match(safetyFallback, /result\.items\.map\(/);
   assert.match(policyFallback, /result\.items\.map\(/);
   assert.match(institutionFallback, /result\.items\.map\(/);

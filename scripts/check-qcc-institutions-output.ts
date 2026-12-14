@@ -12,9 +12,10 @@ export type InstitutionReferenceLock = {
 
 const prefix = 'data/qcc-institutions/';
 const manifestPath = prefix + 'manifest.v1.json';
+const searchPath = prefix + 'search.v1.json';
 const indexPattern = /^data\/qcc-institutions\/(p-[a-f0-9]{12})\/(c-[a-f0-9]{12})\/index\.v1\.json$/;
 const chunkPattern = /^data\/qcc-institutions\/(p-[a-f0-9]{12})\/(c-[a-f0-9]{12})\/(chunk-\d{3}\.v1\.json)$/;
-const indexFields = ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk'];
+const indexFields: (keyof Summary)[] = ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk'];
 const detailFields = ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'creditCode', 'codeStatus', 'sourceFields'];
 const mobile = /(?<!\d)(?:(?:\+|00)86[\s-]*)?1[3-9](?:[\s-]*\d){9}(?!\d)/;
 const landline = /(?<!\d)0\d{2,3}[- ]?\d{7,8}(?!\d)/;
@@ -144,6 +145,7 @@ export function validateInstitutionReferenceFiles(
   if (provinceRows !== rowCount) fail('总行数不一致');
 
   const expectedChunks = new Map<string, Map<string, Summary>>();
+  const expectedSearchRecords = new Map<string, Summary & { provinceSlug: string; citySlug: string }>();
   const seenRows = new Set<number>();
   const seenIds = new Set<string>();
   for (const [indexPath, location] of expectedIndexes) {
@@ -160,6 +162,7 @@ export function validateInstitutionReferenceFiles(
       }
       if (seenRows.has(record.sourceRow) || seenIds.has(record.id)) fail('重复来源行或ID：' + record.id);
       seenRows.add(record.sourceRow); seenIds.add(record.id);
+      expectedSearchRecords.set(record.id, { ...record, provinceSlug: location.p, citySlug: location.c });
       const chunkPath = path.posix.join(path.posix.dirname(indexPath), record.chunk);
       let chunkRecords = expectedChunks.get(chunkPath);
       if (!chunkRecords) { chunkRecords = new Map(); expectedChunks.set(chunkPath, chunkRecords); }
@@ -168,7 +171,33 @@ export function validateInstitutionReferenceFiles(
   }
   if (seenRows.size !== rowCount) fail('来源行未被完整覆盖');
 
-  const expectedFiles = new Set([manifestPath, ...expectedIndexes.keys(), ...expectedChunks.keys()]);
+  const hasSearchIndex = files.has(searchPath);
+  if (lock && !hasSearchIndex) fail('全国搜索索引缺失');
+  if (hasSearchIndex) {
+    const search = fields(parseFile(files, searchPath), ['schemaVersion', 'snapshotId', 'records'], searchPath);
+    if (search.schemaVersion !== 1 || search.snapshotId !== snapshotId || !Array.isArray(search.records) || search.records.length !== rowCount) {
+      fail('全国搜索索引与清单不一致');
+    }
+    const searchIds = new Set<string>();
+    const searchRows = new Set<number>();
+    for (const raw of search.records) {
+      const record = fields(raw, [...indexFields, 'provinceSlug', 'citySlug'], searchPath);
+      const sourceRow = safeCount(record.sourceRow, searchPath + ' 来源行号');
+      const expectedId = 'qi-' + sourceSha.slice(0, 12) + '-' + sourceRow;
+      if (record.id !== expectedId || searchIds.has(String(record.id)) || searchRows.has(sourceRow) ||
+        typeof record.provinceSlug !== 'string' || typeof record.citySlug !== 'string') {
+        fail('全国搜索索引记录重复或来源行无效');
+      }
+      const expected = expectedSearchRecords.get(String(record.id));
+      if (!expected || record.provinceSlug !== expected.provinceSlug || record.citySlug !== expected.citySlug ||
+        [...indexFields].some(field => record[field] !== expected[field])) fail('全国搜索索引与地区索引不一致');
+      searchIds.add(String(record.id));
+      searchRows.add(sourceRow);
+    }
+    if (searchIds.size !== rowCount) fail('全国搜索索引未完整覆盖来源行');
+  }
+
+  const expectedFiles = new Set([manifestPath, ...(hasSearchIndex ? [searchPath] : []), ...expectedIndexes.keys(), ...expectedChunks.keys()]);
   if (files.size !== expectedFiles.size || [...files.keys()].some(file => !expectedFiles.has(file))) {
     fail('目录含未经批准文件或分块缺失');
   }
@@ -208,6 +237,6 @@ export function validateInstitutionReferenceFiles(
     }
   }
   for (const file of files.keys()) {
-    if (file !== manifestPath && !indexPattern.test(file) && !chunkPattern.test(file)) fail('路径未经批准：' + file);
+    if (file !== manifestPath && file !== searchPath && !indexPattern.test(file) && !chunkPattern.test(file)) fail('路径未经批准：' + file);
   }
 }

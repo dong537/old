@@ -52,6 +52,8 @@ class HunanOfficialRow:
     name: str
     city_name: str
     city_slug: str
+    administrative_path: str
+    district: str | None
     address: str | None
     beds: int  # Zero is a source value and must not become unknown.
 
@@ -113,6 +115,8 @@ def parse_hunan_rows(raw: bytes, *, expected_sha: str = HUNAN_SHA256) -> list[Hu
         output.append(HunanOfficialRow(
             row_number=excel_row - 2, excel_row=excel_row, name=name,
             city_name=city_name, city_slug=CITY_SLUGS[city_name],
+            administrative_path=region,
+            district=parts[2] if len(parts) >= 3 else None,
             address=address, beds=beds,
         ))
     if len(output) != HUNAN_ROWS or cities != CITY_COUNTS:

@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createMcaCatalogIndexLoader } from '../lib/mca-catalog-client';
+import { createMcaCatalogIndexLoader, createMcaCatalogSearchIndexLoader } from '../lib/mca-catalog-client';
 import { CatalogSnapshotMismatchError } from '../lib/mca-catalog-release';
 import { mcaCatalogLoader } from '../lib/mca-catalog-static';
+import { buildMcaCatalogShardProjection } from '../lib/mca-catalog-shards';
 import type { McaCatalogIndex, McaCatalogManifest } from '../lib/mca-catalog-types';
 
 const record = mcaCatalogLoader.getIndex().records.find(row => row.sourceKind === 'csv' && row.collectorStatus === 'ok')!;
@@ -63,4 +64,47 @@ test('只保留最近快照，切回已被替换的快照必须重新校验', as
   await load({ ...manifest, snapshotId: published.snapshotId });
   await assert.rejects(load(manifest), CatalogSnapshotMismatchError);
   assert.equal(requests, 3);
+});
+
+test('compact search loader validates snapshot, record count, deduplicates concurrent reads, and retries failures', async () => {
+  const directory = buildMcaCatalogShardProjection(index).directory;
+  const searchManifest: McaCatalogManifest = {
+    ...manifest,
+    directory,
+  };
+  const tuple = [
+    record.mcaId, record.detailPath, record.name, record.facilityTypeLabel, record.regionLabel,
+    record.regionPath, record.address, record.listedBeds, record.nursingBeds,
+    record.listedMonthlyFeeMin, record.listedMonthlyFeeMax, record.platformStarCode,
+    record.evaluationCount, record.overallEvaluation, record.hasDetail, record.listObservationCount,
+    record.detailObservationCount, record.conflictFields, record.serviceCategoryLabel,
+    record.listObservedAtUtc, record.sourceKind, record.collectorStatus, record.csvUpdatedAtLocal,
+  ];
+  const payload = { schemaVersion: 1, snapshotId: searchManifest.snapshotId, records: [tuple] };
+  const requests: string[] = [];
+  let searchRequestInit: RequestInit | undefined;
+  let failFirst = true;
+  const load = createMcaCatalogSearchIndexLoader(async (input, init) => {
+    requests.push(String(input));
+    searchRequestInit = init;
+    if (failFirst) {
+      failFirst = false;
+      return new Response('unavailable', { status: 503 });
+    }
+    return Response.json(payload);
+  });
+
+  await assert.rejects(load(searchManifest), /HTTP 503/);
+  const [first, concurrent] = await Promise.all([load(searchManifest), load(searchManifest)]);
+  assert.equal(first.length, 1);
+  assert.equal(first, concurrent);
+  assert.equal(first[0].mcaId, record.mcaId);
+  assert.equal(requests.length, 2);
+  assert.match(requests[1], /\/data\/mca-catalog\/search\.v1\.json\?snapshot=/);
+  assert.equal(searchRequestInit?.cache, 'force-cache', 'snapshot-bound indexes can be reused across full-page searches');
+
+  const invalid = createMcaCatalogSearchIndexLoader(async () => Response.json({
+    ...payload, records: [[...tuple.slice(0, -1)]],
+  }));
+  await assert.rejects(invalid(searchManifest), /格式|字段/);
 });

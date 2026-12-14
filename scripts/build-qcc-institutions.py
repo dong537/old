@@ -301,6 +301,7 @@ def build(source_path: Path, source_manifest_path: Path
                                 "projectionPolicy": PROJECTION_POLICY})
     snapshot_id = "v1-" + hashlib.sha256(snapshot_seed).hexdigest()[:16]
     outputs: dict[str, bytes] = {}
+    national_search: list[dict[str, object]] = []
     provinces: list[dict[str, object]] = []
     for province in sorted(province_to_cities):
         province_slug = "p-" + slug(province)
@@ -322,6 +323,8 @@ def build(source_path: Path, source_manifest_path: Path
                 "provinceSlug": province_slug, "citySlug": city_slug,
                 "records": indexes,
             })
+            national_search.extend({**record, "provinceSlug": province_slug, "citySlug": city_slug}
+                                   for record in indexes)
             for offset in range(0, len(details), CHUNK_SIZE):
                 chunk_number = offset // CHUNK_SIZE + 1
                 outputs[root + f"chunk-{chunk_number:03d}.v1.json"] = json_bytes({
@@ -336,10 +339,13 @@ def build(source_path: Path, source_manifest_path: Path
         provinces.append({"slug": province_slug, "name": province,
                           "count": province_count, "cities": cities})
     public_source = {"title": SOURCE_TITLE, "sha256": source["sha256"], "asOf": None}
+    national_search.sort(key=lambda record: int(record["sourceRow"]))
     outputs = {"manifest.v1.json": json_bytes({
         "schemaVersion": 1, "snapshotId": snapshot_id,
         "receivedAt": RECEIVED_AT,
         "rowCount": total, "source": public_source, "provinces": provinces,
+    }), "search.v1.json": json_bytes({
+        "schemaVersion": 1, "snapshotId": snapshot_id, "records": national_search,
     }), **outputs}
     audit = {
         "schemaVersion": 1, "snapshotId": snapshot_id, "rowCount": total,

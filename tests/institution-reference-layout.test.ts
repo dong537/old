@@ -67,7 +67,7 @@ test('QCC source detail offers an explicitly unverified MCA name search', () => 
     sourceFields: Object.fromEntries(REFERENCE_SOURCE_FIELD_NAMES.map(key => [key, null])),
   };
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
-    manifest, record, officialCandidates: [], registryCandidates: [],
+    manifest, record,
     provinceName: '河北省', cityName: '石家庄市', from: null,
   }));
   assert.match(html, /href="(?:\/eldercare)?\/quanguo\/pingtai\/\?q=%E7%94%B2%E5%85%BB%E8%80%81%E9%99%A2"/);
@@ -77,4 +77,5 @@ test('QCC source detail offers an explicitly unverified MCA name search', () => 
   assert.match(html, /填写资料纠错表单/);
   assert.doesNotMatch(html, /资料核对与高级信息|文件校验值|工作表第|快照记录/);
   assert.doesNotMatch(html, /已关联民政部平台机构/);
+  assert.doesNotMatch(html, /id="(?:official|registry)"|href="#(?:official|registry)"|同省同名官方来源候选|同代码登记主体候选/);
 });

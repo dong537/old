@@ -5,8 +5,21 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { scanPublicOutput } from '../scripts/check-public-output';
+import type {
+  NationalOfficialChunk,
+  NationalOfficialIndex,
+  NationalOfficialManifest,
+} from '../lib/national-official-types';
 
-function fixture() {
+function fixture(): {
+  root: string;
+  base: string;
+  city: string;
+  manifest: NationalOfficialManifest;
+  index: NationalOfficialIndex;
+  chunk: NationalOfficialChunk;
+  write: () => void;
+} {
   const root = mkdtempSync(path.join(tmpdir(), 'eldercare-official-output-'));
   const base = path.join(root, 'data', 'national-official');
   const city = path.join(base, 'chongqing', 'chongqing');
@@ -16,7 +29,7 @@ function fixture() {
     title: '养老服务机构', url: 'https://mzj.cq.gov.cn/example.html',
     publishedAt: '2025-12-22', asOf: null, sha256: 'a'.repeat(64), rowCount: 1,
   };
-  const manifest = {
+  const manifest: NationalOfficialManifest = {
     schemaVersion: 1, snapshotId: 'official-test-1', archivedAt: '2026-11-17',
     rowCount: 1, sources: [source], provinces: [{
       slug: 'chongqing', name: '重庆市', count: 1, cities: [{
@@ -29,13 +42,13 @@ function fixture() {
     address: '重庆市测试路1号', beds: 100, chunk: 'chunk-001.v1.json',
   };
   const { chunk: _chunk, ...detailRecord } = indexRecord;
-  const index = {
+  const index: NationalOfficialIndex = {
     schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'chongqing',
     citySlug: 'chongqing', records: [indexRecord],
   };
-  const chunk = {
+  const chunk: NationalOfficialChunk = {
     schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'chongqing',
-    citySlug: 'chongqing', records: [{ ...detailRecord, residentCount: 20, staffCount: 10, services: '生活照料' }],
+    citySlug: 'chongqing', records: [{ ...detailRecord, residentCount: 20, staffCount: 10, services: '生活照料', facts: [] }],
   };
   const write = () => {
     writeFileSync(path.join(base, 'manifest.v1.json'), JSON.stringify(manifest));
@@ -52,22 +65,163 @@ test('official projection accepts only a complete, linked source snapshot', asyn
   finally { rmSync(files.root, { recursive: true, force: true }); }
 });
 
-test('Wenzhou ZIP source rows start at 2 because row 1 is the header', async () => {
+test('official projection publishes reviewed facts with zero beds and an intact credit code', async () => {
+  const files = fixture();
+  try {
+    Object.assign(files.chunk.records[0], { facts: [
+      { key: 'ordinaryBeds', value: 0 },
+      { key: 'creditCode', value: 'A13800000000ABCDEF' },
+      { key: 'buildingArea', value: '1200' },
+    ] });
+    files.write();
+    assert.equal((await scanPublicOutput(files.root)).filesScanned, 3);
+  } finally { rmSync(files.root, { recursive: true, force: true }); }
+});
+
+test('official publication rejects missing, malformed and contact-bearing facts', async () => {
+  const invalidFacts: unknown[] = [
+    undefined,
+    [{ key: 'unknown', value: '未经批准' }],
+    [{ key: 'district', value: '测试区' }, { key: 'district', value: '另一区' }],
+    [{ key: 'ordinaryBeds', value: '50' }],
+    [{ key: 'nursingBeds', value: -1 }],
+    [{ key: 'district', value: '测试区', label: '自行新增标签' }],
+    [{ key: 'registrationAuthority', value: '13800000000' }],
+    [{ key: 'serviceRange', value: '电话010-12345678' }],
+    [{ key: 'institutionNature', value: 'test@example.com' }],
+  ];
+  const files = fixture();
+  try {
+    for (const facts of invalidFacts) {
+      Object.assign(files.chunk.records[0], { facts });
+      files.write();
+      await assert.rejects(scanPublicOutput(files.root), /官方来源.*(?:字段|联系信息)/);
+    }
+  } finally { rmSync(files.root, { recursive: true, force: true }); }
+});
+
+function authorityHtml(value: string): string {
+  return '<div data-official-fact="registrationAuthority"><dt>登记机关</dt><dd>' + value + '</dd></div>';
+}
+
+function authorityFlight(value: string): string {
+  return JSON.stringify(['$', 'div', 'registrationAuthority', {
+    'data-official-fact': 'registrationAuthority', children: [
+      ['$', 'dt', null, { children: '登记机关' }], ['$', 'dd', null, { children: value }],
+    ],
+  }]);
+}
+
+test('official detail publication allows the exact registration authority of its verified source row', async () => {
+  const files = fixture();
+  try {
+    const authority = '重庆市测试区民政局';
+    Object.assign(files.chunk.records[0], { facts: [{ key: 'registrationAuthority', value: authority }] });
+    files.write();
+    const directory = path.join(files.root, 'quanguo', 'laiyuan', 'jigou', files.chunk.records[0].id);
+    mkdirSync(directory, { recursive: true });
+    const flight = authorityFlight(authority);
+    const splitAt = flight.indexOf('登记机关') - 10;
+    const chunk = (value: string) => '<script>self.__next_f.push([1,' + JSON.stringify(value) + '])</script>';
+    writeFileSync(path.join(directory, 'index.html'), authorityHtml(authority) +
+      chunk(flight.slice(0, splitAt)) + chunk(flight.slice(splitAt)));
+    writeFileSync(path.join(directory, 'index.txt'), flight);
+    assert.equal((await scanPublicOutput(files.root)).filesScanned, 5);
+  } finally { rmSync(files.root, { recursive: true, force: true }); }
+});
+
+test('official registration authority allowance cannot cover another row or unrelated private text', async () => {
+  const files = fixture();
+  try {
+    const authority = '重庆市测试区民政局';
+    Object.assign(files.chunk.records[0], { facts: [{ key: 'registrationAuthority', value: authority }] });
+    files.write();
+    const directory = path.join(files.root, 'quanguo', 'laiyuan', 'jigou', files.chunk.records[0].id);
+    mkdirSync(directory, { recursive: true });
+    const page = path.join(directory, 'index.html');
+    for (const content of [
+      authorityHtml('另一登记部门'),
+      authorityHtml(authority) + '<p>另一处登记机关</p>',
+      authorityHtml(authority) + '<p>实缴资本</p>',
+      '<div data-official-fact="registrationAuthority"><dt>登记机关</dt><dd>companyCreditCode</dd></div>',
+      '<p>登记机关</p>',
+      '<script>const unrelated = ' + authorityFlight(authority) + '</script>',
+      '<script type="application/json">' + authorityFlight(authority) + '</script>',
+      '<script>const unrelated = ' + JSON.stringify(authorityHtml(authority)) + '</script>',
+    ]) {
+      writeFileSync(page, content);
+      await assert.rejects(scanPublicOutput(files.root), /官方详情|私有/);
+    }
+    writeFileSync(page, authorityHtml(authority));
+    Object.assign(files.chunk.records[0], { facts: [] });
+    files.write();
+    await assert.rejects(scanPublicOutput(files.root), /官方详情|私有/);
+    Object.assign(files.chunk.records[0], { facts: [{ key: 'registrationAuthority', value: authority }] });
+    files.write();
+    const other = path.join(files.root, 'quanguo', 'laiyuan', 'jigou', 'official-other-1');
+    mkdirSync(other, { recursive: true });
+    writeFileSync(path.join(other, 'index.html'), authorityHtml(authority));
+    await assert.rejects(scanPublicOutput(files.root), /官方详情|私有/);
+  } finally { rmSync(files.root, { recursive: true, force: true }); }
+});
+
+test('official authority allowance retains private markers in the verified field value', async () => {
+  const files = fixture();
+  try {
+    const authority = '测试登记机关';
+    Object.assign(files.chunk.records[0], { facts: [{ key: 'registrationAuthority', value: authority }] });
+    files.write();
+    const directory = path.join(files.root, 'quanguo', 'laiyuan', 'jigou', files.chunk.records[0].id);
+    mkdirSync(directory, { recursive: true });
+    const page = path.join(directory, 'index.html');
+    writeFileSync(page, authorityHtml(authority));
+    await assert.rejects(scanPublicOutput(files.root), /官方详情|私有/);
+    writeFileSync(page, authorityFlight(authority));
+    await assert.rejects(scanPublicOutput(files.root), /官方详情|私有/);
+  } finally { rmSync(files.root, { recursive: true, force: true }); }
+});
+
+test('Wenzhou ZIP source rows accept only physical rows 2 through 197', async () => {
   const files = fixture();
   try {
     files.manifest.sources[0].id = 'zj-wz-20220826';
-    files.index.records[0].sourceId = 'zj-wz-20220826';
-    files.chunk.records[0].sourceId = 'zj-wz-20220826';
-    files.index.records[0].rowNumber = 2;
-    files.chunk.records[0].rowNumber = 2;
+    files.manifest.sources[0].rowCount = 196;
+    files.manifest.rowCount = 196;
+    files.manifest.provinces[0].count = 196;
+    files.manifest.provinces[0].cities[0].count = 196;
+    files.index.records = Array.from({ length: 196 }, (_, index) => {
+      const rowNumber = index + 2;
+      return {
+        id: 'official-wz-' + rowNumber, sourceId: 'zj-wz-20220826', rowNumber,
+        name: '温州养老机构' + rowNumber, address: '温州市', beds: null,
+        chunk: index < 100 ? 'chunk-001.v1.json' : 'chunk-002.v1.json',
+      };
+    });
+    files.chunk.records = files.index.records.map(({ chunk: _chunk, ...record }) => ({
+      ...record, residentCount: null, staffCount: null, services: null, facts: [],
+    }));
+    files.write = () => {
+      writeFileSync(path.join(files.base, 'manifest.v1.json'), JSON.stringify(files.manifest));
+      writeFileSync(path.join(files.city, 'index.v1.json'), JSON.stringify(files.index));
+      writeFileSync(path.join(files.city, 'chunk-001.v1.json'), JSON.stringify({
+        schemaVersion: 1, snapshotId: files.manifest.snapshotId, provinceSlug: 'chongqing',
+        citySlug: 'chongqing', records: files.chunk.records.slice(0, 100),
+      }));
+      writeFileSync(path.join(files.city, 'chunk-002.v1.json'), JSON.stringify({
+        schemaVersion: 1, snapshotId: files.manifest.snapshotId, provinceSlug: 'chongqing',
+        citySlug: 'chongqing', records: files.chunk.records.slice(100),
+      }));
+    };
     files.write();
-    assert.equal((await scanPublicOutput(files.root)).filesScanned, 3);
+    assert.equal((await scanPublicOutput(files.root)).filesScanned, 4);
     files.index.records[0].rowNumber = 1;
     files.chunk.records[0].rowNumber = 1;
     files.write();
     await assert.rejects(scanPublicOutput(files.root), /来源行号无效|超范围/);
-    files.index.records[0].rowNumber = 3;
-    files.chunk.records[0].rowNumber = 3;
+    files.index.records[0].rowNumber = 2;
+    files.chunk.records[0].rowNumber = 2;
+    files.index.records[195].rowNumber = 198;
+    files.chunk.records[195].rowNumber = 198;
     files.write();
     await assert.rejects(scanPublicOutput(files.root), /来源行号无效|超范围/);
   } finally { rmSync(files.root, { recursive: true, force: true }); }
@@ -287,7 +441,7 @@ test('official projection pins four Dazhou county previews and their narrow scop
       source.city = '达州';
       source.title = county.title;
       source.publishedAt = county.date;
-      source.scope = '仅达州市' + county.county + '；来源第N条按冻结预览位次，不等于原表序号；不代表全市或该区县当前在营全量；仅展示名称与地址';
+      source.scope = '仅达州市' + county.county + '；来源第N条按冻结预览位次，不等于原表序号；不代表全市或该区县当前在营全量；仅展示原表已核验业务字段，不含联系人与电话';
       source.url = 'https://www.dazhoudata.cn/oportal/catalog/' + county.catalog;
       files.manifest.provinces[0].name = '四川省';
       files.manifest.provinces[0].cities[0].name = '达州';
@@ -376,7 +530,7 @@ test('official projection pins Zhejiang raw count while preserving sparse public
         writeFileSync(path.join(city, 'chunk-' + String(i + 1).padStart(3, '0') + '.v1.json'), JSON.stringify({
           schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'zhejiang', citySlug: 'hangzhou',
           records: records.slice(i * 100, (i + 1) * 100).map(({ chunk: _chunk, ...record }) => ({
-            ...record, residentCount: null, staffCount: null, services: null,
+            ...record, residentCount: null, staffCount: null, services: null, facts: [],
           })),
         }));
       }

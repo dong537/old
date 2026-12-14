@@ -127,8 +127,7 @@ export function NationalOfficialDirectoryContent({ manifest, index, guangdongCat
       <p className="m-0 border-l-2 border-brand bg-brand-tint px-4 py-3 text-[13px] text-body" role="note">官方逐名来源记录不等于完整或当前在营机构名录；原表可能包含社区服务中心、医院等类型。床位数是来源快照，不等于当前空床。逐条核对原文与资料期。</p>
       {result.total === 0 ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到来源记录</h2><p className="mt-2 text-body">缩短关键词后重试。</p><a href={sitePath(officialListHref({ province: result.province, city: result.city }))} className="btn-outline mt-3">查看当前地区全部记录</a></div> : <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="全国官方来源记录列表">{result.items.map(record => {
         const source = sourceById.get(record.sourceId);
-        const query = new URLSearchParams({ province: result.province, city: result.city, id: record.id, from: returnTo });
-        const href = sitePath('/quanguo/laiyuan/detail/?' + query);
+        const href = sitePath('/quanguo/laiyuan/jigou/' + record.id + '/?from=' + encodeURIComponent(returnTo));
         return <li key={record.id} className="min-w-0"><article className="card flex flex-col gap-3 p-5">
           <h2 className="m-0 break-words text-[17px] font-semibold leading-snug"><a href={href} className="text-ink no-underline hover:text-brand">{record.name}</a></h2>
           {officialNameCaution(record) && <p className="m-0 text-[13px] text-caution">{officialNameCaution(record)}</p>}

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
 import { QccCandidateLinks } from '@/components/QccCandidateLinks';
+import { GuangdongOfficialHistoryFacts } from '@/components/GuangdongOfficialHistoryFacts';
 import { ProvinceCoverageNote } from '@/components/ProvinceCoverageNote';
 import { ProvinceReturnToList } from '@/components/ProvinceReturnToList';
 import { ProvinceSourceLink } from '@/components/ProvinceSourceLink';
@@ -9,7 +10,7 @@ import { SectionTitle } from '@/components/DirectoryUi';
 import { InstitutionCitationPanel } from '@/components/InstitutionCitationPanel';
 import { PublicInstitutionBottomNav, PublicInstitutionDetailSections, PublicInstitutionHero, PublicInstitutionSummary } from '@/components/PublicInstitutionDetailSections';
 import { mapProvinceSourceDetail } from '@/lib/institution-detail-dto';
-import { provinceCatalog } from '@/lib/province-public';
+import { provinceCatalog, provinceOfficialHistory } from '@/lib/province-public';
 import { sitePath } from '@/lib/site-path';
 import { correctionFormHref } from '@/lib/correction-channel';
 
@@ -21,9 +22,10 @@ type Props = { params: Promise<{ id: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const record = provinceCatalog.records.find(item => item.id === id);
+  const history = provinceOfficialHistory.records.find(item => item.recordId === id);
   return record ? {
     title: record.name + ' · 全国官方来源记录',
-    description: record.city + '公开来源中的原文名称条目；展示证据类型、来源日期和原始链接，不作为当前在营或登记身份的证明。',
+    description: record.city + (history ? '官方历史资料，展示原文记载的机构信息、资料时点和官方来源。' : '公开来源中的名称条目，展示来源日期和官方链接。') + '请结合资料时点核对当前情况。',
   } : { title: '未找到来源记录' };
 }
 
@@ -31,16 +33,19 @@ export default async function ProvinceRecordPage({ params }: Props) {
   const { id } = await params;
   const record = provinceCatalog.records.find(item => item.id === id);
   if (!record) notFound();
-  const dto = mapProvinceSourceDetail(record);
+  const history = provinceOfficialHistory.records.find(item => item.recordId === record.id);
+  const dto = mapProvinceSourceDetail(record, history);
   const nameKey = record.name.replace(/\s+/gu, '');
   const sameName = provinceCatalog.records.filter(item => item.city === record.city && item.name.replace(/\s+/gu, '') === nameKey);
-  const sourceDate = record.sourceAsOf ?? record.sourcePublishedAt ?? '原文未说明';
+  const sourceAsOf = history?.sourceAsOf ?? record.sourceAsOf;
+  const sourceDate = sourceAsOf ?? record.sourcePublishedAt ?? '原文未说明';
   const toc = [
     { id: 'overview', label: '概况' },
     { id: 'fields', label: '基本信息' },
     { id: 'services', label: '服务信息' },
     { id: 'care', label: '机构养老' },
     { id: 'reviews', label: '用户评价' },
+    ...(history ? [{ id: 'official-history', label: '官方历史资料' }] : []),
     { id: 'record', label: '原文条目' },
     ...(sameName.length > 1 ? [{ id: 'same-name', label: '同名记录' }] : []),
     { id: 'sources', label: '来源' },
@@ -48,29 +53,30 @@ export default async function ProvinceRecordPage({ params }: Props) {
   ];
   const verification = <div className="card flex flex-col gap-3 p-5 text-[14px]">
     <h2 className="m-0 text-lg font-semibold">核对这条官方记录</h2>
-    <p className="m-0 text-body">这条记录只提供原文名称、地区和来源信息，不能作为当前在营、空床或签约主体的证明。</p>
+    <p className="m-0 text-body">{history ? '这条记录展示官方原文在对应时点记载的资料，请进一步核对当前情况。' : '这条记录只提供原文名称、地区和来源信息，不能作为当前在营、空床或签约主体的证明。'}</p>
     <ProvinceSourceLink url={record.sourceUrl} />
-    <a href={sitePath('#sources')} className="text-[13px]">查看来源与时间 →</a>
+    <a href="#sources" className="text-[13px]">查看来源与时间 →</a>
   </div>;
 
   return <div className="institution-detail-page">
     <nav id="top" tabIndex={-1} aria-label="面包屑" className="flex flex-wrap gap-x-2 bg-brand px-5 py-3 text-[13px] text-white sm:px-8 lg:px-20"><a href={sitePath('/quanguo/laiyuan/')} className="text-white hover:text-white">全国官方来源记录</a><span aria-hidden="true">›</span><span>广东省 · {record.city}</span><span aria-hidden="true">›</span><span>来源记录详情</span></nav>
     <div className="flex min-w-0 flex-col gap-5">
-      <PublicInstitutionHero dto={dto} sourceLabel="官方来源记录 · 历史资料" sourceTitle={record.evidenceType} sourceDate={record.sourceAsOf} sourceLink={<ProvinceSourceLink url={record.sourceUrl} />} returnHref="/guangdong/jigou/" returnLink={<Suspense fallback={<a href={sitePath('/quanguo/laiyuan/')} className="underlink text-sm">← 返回全国官方来源</a>}><ProvinceReturnToList /></Suspense>}>
-        <p className="mb-0 mt-3 max-w-[850px] text-[13px] leading-6 text-body">这是官方来源中的一条原文名称记录，不证明当前在营、空床或签约主体。</p>
+      <PublicInstitutionHero dto={dto} sourceLabel="官方来源记录 · 历史资料" sourceTitle={record.evidenceType} sourceDate={sourceAsOf} sourceLink={<ProvinceSourceLink url={record.sourceUrl} />} returnHref="/guangdong/jigou/" returnLink={<Suspense fallback={<a href={sitePath('/quanguo/laiyuan/')} className="underlink text-sm">← 返回全国官方来源</a>}><ProvinceReturnToList /></Suspense>}>
+        <p className="mb-0 mt-3 max-w-[850px] text-[13px] leading-6 text-body">{history ? '以下信息来自对应时点的官方原文，当前床位和运营情况请向机构核对。' : '官方原文仅提供名称和来源信息，当前服务场所和运营情况请进一步核对。'}</p>
         {record.sourceStatusNote && <p className="mb-0 mt-2 text-[13px] text-caution">原文状态提示：{record.sourceStatusNote}。不能据此推断当前营业或服务状态。</p>}
       </PublicInstitutionHero>
       <PublicInstitutionSummary dto={dto} />
       <PublicInstitutionBottomNav name={record.name} items={toc} />
       <PublicInstitutionDetailSections dto={dto} />
+      {history && <GuangdongOfficialHistoryFacts record={history} />}
       {verification}
       <ProvinceCoverageNote city={record.city} />
-      <section id="record" tabIndex={-1} className="section"><SectionTitle title="原文条目" extra="仅展示这条公开来源已核准投影的字段" /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2">
+      <section id="record" tabIndex={-1} className="section"><SectionTitle title="原文条目" /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2">
       <div><dt className="text-sub">原文名称</dt><dd className="m-0 break-words font-semibold">{record.name}</dd></div>
       <div><dt className="text-sub">所属城市</dt><dd className="m-0">{record.city}</dd></div>
       <div><dt className="text-sub">证据类型</dt><dd className="m-0 break-words">{record.evidenceType}</dd></div>
       <div><dt className="text-sub">来源发布日期</dt><dd className="m-0">{record.sourcePublishedAt ?? '原文未说明'}</dd></div>
-      <div><dt className="text-sub">资料期</dt><dd className="m-0 break-words">{record.sourceAsOf ?? '原文未说明'}</dd></div>
+      <div><dt className="text-sub">资料期</dt><dd className="m-0 break-words">{sourceAsOf ?? '原文未说明'}</dd></div>
       <div className="sm:col-span-2"><dt className="text-sub">原文状态提示</dt><dd className={'m-0 break-words ' + (record.sourceStatusNote ? 'text-caution' : '')}>{record.sourceStatusNote ?? '原文未说明'}。不能据此推断当前营业或服务状态。</dd></div>
         </dl></section>
         <QccCandidateLinks sourceRecordId={record.id} />

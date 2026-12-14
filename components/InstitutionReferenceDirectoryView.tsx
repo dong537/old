@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import {
-  findReferenceCity, loadReferenceIndex, loadReferenceManifest, loadReferenceProvinceIndexes,
-  referenceListHref, searchReferenceProvinceRecords, searchReferenceRecords,
+  findReferenceCity, loadReferenceIndex, loadReferenceNationalSearchIndex, loadReferenceProvinceIndexes,
+  referenceListHref, searchReferenceNationalRecords, searchReferenceProvinceRecords, searchReferenceRecords,
 } from '@/lib/institution-reference-search';
 import type { ReferenceSearchParams } from '@/lib/institution-reference-search';
 import type { ReferenceIndex, ReferenceManifest } from '@/lib/institution-reference-types';
@@ -13,18 +13,19 @@ import { DirectoryPager, ListSkeleton, RecordFacts } from './DirectoryUi';
 import { DirectoryNavigation } from './DirectoryNavigation';
 
 type LoadState =
-  | { status: 'loading' }
-  | { status: 'error'; message: string }
-  | { status: 'ready'; manifest: ReferenceManifest; index: ReferenceIndex | null; provinceIndexes: ReferenceIndex[] | null; locationKey: string };
+	| { status: 'loading'; dataKey: string }
+	| { status: 'error'; dataKey: string; message: string }
+  | { status: 'ready'; dataKey: string; index: ReferenceIndex | null; provinceIndexes: ReferenceIndex[] | null; nationalIndex: Awaited<ReturnType<typeof loadReferenceNationalSearchIndex>> | null };
 
-export function InstitutionReferenceDirectoryContent({ manifest, index, provinceIndexes = null, query }: { manifest: ReferenceManifest; index: ReferenceIndex | null; provinceIndexes?: ReferenceIndex[] | null; query: ReferenceSearchParams }) {
+export function InstitutionReferenceDirectoryContent({ manifest, index, provinceIndexes = null, nationalIndex = null, query }: { manifest: ReferenceManifest; index: ReferenceIndex | null; provinceIndexes?: ReferenceIndex[] | null; nationalIndex?: Awaited<ReturnType<typeof loadReferenceNationalSearchIndex>> | null; query: ReferenceSearchParams }) {
   const selectedProvince = manifest.provinces.find(item => item.slug === query.province);
   const selectedCity = selectedProvince?.cities.find(item => item.slug === query.city);
   const [draftProvince, setDraftProvince] = useState(selectedProvince?.slug ?? '');
   const draftCities = manifest.provinces.find(item => item.slug === draftProvince)?.cities ?? [];
   const invalidLocation = Boolean((query.province && !selectedProvince) || (query.city && !selectedCity));
   const result = selectedCity && index ? searchReferenceRecords(index, query) :
-    selectedProvince && !query.city && provinceIndexes ? searchReferenceProvinceRecords(manifest, provinceIndexes, query) : null;
+    selectedProvince && !query.city && provinceIndexes ? searchReferenceProvinceRecords(manifest, provinceIndexes, query) :
+    !query.province && !query.city && nationalIndex ? searchReferenceNationalRecords(nationalIndex, query) : null;
   const filterRef = useRef<HTMLDetailsElement>(null);
   const hasResult = Boolean(result);
   useEffect(() => {
@@ -63,15 +64,15 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
     <div className="directory-results">
     {!result && <p className="m-0 border-l-2 border-brand bg-brand-tint px-4 py-3 text-[14px] text-body" role="note">这是企查查来源线索，不是官方备案名单；资料时点未知，当前在营与床位情况需另行核实。</p>}
     {invalidLocation && <div className="notice" role="alert">地区参数无效，请重新选择省市。<a href={sitePath('/quanguo/cankao/')} className="underlink ml-2">清除条件</a></div>}
-    {!selectedProvince && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份</h2>{pendingKeyword && <p className="mt-2 text-body" role="status">先选择省份，再检索“{pendingKeyword}”。</p>}<p className="mt-2 text-body">选定省份后查看该省的机构线索；可进一步限定城市或资料中的地区分组。资料未标明地区的记录会单独列出。</p></div>}
+    {!result && !selectedProvince && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份</h2><p className="mt-2 text-body">选定省份后查看该省的机构线索；也可直接输入机构名称或地址检索全国线索。</p></div>}
     {result && <>
-      <div className="results-heading"><h2 className="m-0 text-lg font-semibold">{selectedProvince?.name} · {selectedCity?.name ?? '全部地区'}</h2><span className="text-[13px] text-sub">此范围 {(selectedCity?.count ?? selectedProvince?.count ?? 0).toLocaleString('zh-CN')} 条机构线索</span></div>
+      <div className="results-heading"><h2 className="m-0 text-lg font-semibold">{selectedProvince ? selectedProvince.name + ' · ' + (selectedCity?.name ?? '全部地区') : '全国线索'}</h2><span className="text-[13px] text-sub">此范围 {(selectedCity?.count ?? selectedProvince?.count ?? manifest.rowCount).toLocaleString('zh-CN')} 条机构线索</span></div>
       {result.q && <p className="m-0 text-[13px] text-sub">当前关键词：{result.q} · <a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="underlink">清除关键词</a></p>}
       {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="underlink">查看当前地区全部线索</a></div>}
       <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">匹配 <b>{result.total}</b> 条来源线索</p><span className="text-[13px] text-sub">按资料原有顺序展示 · 同名不合并</span></div>
       <p className="source-rule m-0" role="note">{manifest.source.title} · 资料时点未知。线索数量不是已核实机构数，资料中的床位数不等于当前空床。列表地址可能因资料空白、含联系方式或以机构名称占位而不展示；地址和位置数据未经核实，不能用于导航。</p>
       {result.total === 0 ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到线索</h2><p className="mt-2 text-body">缩短关键词或换一个地区重试。</p><a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="btn-outline mt-3">查看当前地区全部线索</a></div> : <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="全国养老机构来源线索列表">{result.items.map(record => {
-        const search = new URLSearchParams({ province: result.province, city: record.citySlug, id: record.id, from: returnTo });
+        const search = new URLSearchParams({ province: record.provinceSlug, city: record.citySlug, id: record.id, from: returnTo });
         const href = sitePath('/quanguo/cankao/detail/?' + search);
         return <li key={record.id} className="min-w-0"><article className="record-card">
           <div className="flex flex-col gap-3 px-5 py-4 sm:py-5">
@@ -98,27 +99,39 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
   </div></DirectoryNavigation>;
 }
 
-export function InstitutionReferenceDirectoryView() {
+export function InstitutionReferenceDirectoryView({ manifest }: { manifest: ReferenceManifest }) {
   const params = useSearchParams();
   const query: ReferenceSearchParams = { province: params.get('province') ?? '', city: params.get('city') ?? '', q: params.get('q') ?? '', page: params.get('page') ?? '1' };
   const locationKey = (query.province ?? '') + ':' + (query.city ?? '');
-  const [state, setState] = useState<LoadState>({ status: 'loading' });
+  const needsNationalSearch = !query.province && !query.city && Boolean(query.q?.trim());
+  const dataKey = locationKey + ':' + (needsNationalSearch ? 'national-search' : 'region-data');
+  const [state, setState] = useState<LoadState>({ status: 'loading', dataKey });
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     const controller = new AbortController();
-    setState({ status: 'loading' });
-    loadReferenceManifest(controller.signal).then(async manifest => {
-      const location = findReferenceCity(manifest, query.province ?? '', query.city ?? '');
-      const province = manifest.provinces.find(item => item.slug === query.province);
-      const index = location ? await loadReferenceIndex(manifest, location.province.slug, location.city.slug, controller.signal) : null;
-      const provinceIndexes = !query.city && province ? await loadReferenceProvinceIndexes(manifest, province.slug, controller.signal) : null;
-      if (!controller.signal.aborted) setState({ status: 'ready', manifest, index, provinceIndexes, locationKey });
-    }).catch(error => {
-      if (!controller.signal.aborted) setState({ status: 'error', message: error instanceof Error ? error.message : '养老机构线索读取失败。' });
-    });
+    setState({ status: 'loading', dataKey });
+    const load = async () => {
+      try {
+        const explicitLocation = findReferenceCity(manifest, query.province ?? '', query.city ?? '');
+        const province = manifest.provinces.find(item => item.slug === query.province);
+        const index = explicitLocation
+          ? await loadReferenceIndex(manifest, explicitLocation.province.slug, explicitLocation.city.slug, controller.signal)
+          : null;
+        const provinceIndexes = !query.city && province
+          ? await loadReferenceProvinceIndexes(manifest, province.slug, controller.signal)
+          : null;
+        const nationalIndex = needsNationalSearch
+          ? await loadReferenceNationalSearchIndex(manifest, controller.signal)
+          : null;
+        if (!controller.signal.aborted) setState({ status: 'ready', dataKey, index, provinceIndexes, nationalIndex });
+      } catch (error) {
+        if (!controller.signal.aborted) setState({ status: 'error', dataKey, message: error instanceof Error ? error.message : '养老机构线索读取失败。' });
+      }
+    };
+    void load();
     return () => controller.abort();
-  }, [locationKey, attempt]);
-  if (state.status === 'loading' || (state.status === 'ready' && state.locationKey !== locationKey)) return <ListSkeleton label="正在加载来源线索…" />;
+  }, [dataKey, attempt, manifest, query.province, query.city, needsNationalSearch]);
+  if (state.dataKey !== dataKey || state.status === 'loading') return <ListSkeleton label="正在加载来源线索…" />;
   if (state.status === 'error') return <div className="notice" role="alert"><p className="m-0">{state.message}</p><button type="button" className="btn-outline mt-3" onClick={() => setAttempt(value => value + 1)}>重试读取</button><a href={sitePath('/quanguo/cankao/')} className="underlink ml-4">返回地区选择</a></div>;
-  return <InstitutionReferenceDirectoryContent key={locationKey} manifest={state.manifest} index={state.index} provinceIndexes={state.provinceIndexes} query={query} />;
+  return <InstitutionReferenceDirectoryContent key={locationKey} manifest={manifest} index={state.index} provinceIndexes={state.provinceIndexes} nationalIndex={state.nationalIndex} query={query} />;
 }

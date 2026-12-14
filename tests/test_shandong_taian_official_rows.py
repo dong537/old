@@ -30,8 +30,54 @@ class TaianOfficialRowsTests(unittest.TestCase):
         self.assertEqual([row.row_number for row in rows], list(range(1, 94)))
         self.assertEqual(rows[0].name, "山东和圣园康养医疗有限公司")
         self.assertEqual(rows[-1].name, "新泰市放城镇敬老院")
-        self.assertEqual(set(vars(rows[0])), {"row_number", "name", "address"})
+        self.assertEqual(set(vars(rows[0])), {
+            "row_number", "name", "address", "district", "administrative_code", "established_at",
+        })
         self.assertEqual(len({row.name for row in rows}), ROW_COUNT)
+
+    def test_preserves_source_district_code_and_opening_date(self):
+        rows = parse_taian_rows(OLDER.read_bytes(), NEWER.read_bytes())
+        self.assertEqual(getattr(rows[0], "district", None), "山东省泰安市新泰市宫里镇")
+        self.assertEqual(rows[0].administrative_code, "3381C301078F439FE05319003C0A0897")
+        self.assertEqual(rows[0].established_at, "2024-05-28")
+        source_rows = list(csv.DictReader(io.StringIO(OLDER.read_bytes().decode("gb18030"))))
+        self.assertEqual([row.district for row in rows], [row["所属区划名称"] for row in source_rows])
+        self.assertEqual([row.administrative_code for row in rows], [row["所属区划代码"] for row in source_rows])
+        self.assertEqual([row.established_at for row in rows], [row["开办时间"] for row in source_rows])
+        self.assertIn("2024-12-1", [row.established_at for row in rows])
+
+    def test_blank_optional_source_fields_remain_missing(self):
+        def clear_fields(rows):
+            for row in rows:
+                for field in ("所属区划名称", "所属区划代码", "开办时间"):
+                    row[field] = " "
+
+        older = changed_csv(OLDER.read_bytes(), clear_fields)
+        newer = changed_csv(NEWER.read_bytes(), clear_fields)
+        rows = parse_taian_rows(
+            older, newer,
+            expected_older_sha=hashlib.sha256(older).hexdigest(),
+            expected_newer_sha=hashlib.sha256(newer).hexdigest(),
+        )
+        self.assertIsNone(getattr(rows[0], "district", "missing-field"))
+        self.assertIsNone(rows[0].administrative_code)
+        self.assertIsNone(rows[0].established_at)
+
+    def test_contact_in_added_public_fields_is_rejected(self):
+        for field in ("所属区划名称", "所属区划代码", "开办时间"):
+            with self.subTest(field=field):
+                def inject_contact(rows):
+                    for row in rows:
+                        row[field] = "13800000000"
+
+                older = changed_csv(OLDER.read_bytes(), inject_contact)
+                newer = changed_csv(NEWER.read_bytes(), inject_contact)
+                with self.assertRaisesRegex(ValueError, "contact"):
+                    parse_taian_rows(
+                        older, newer,
+                        expected_older_sha=hashlib.sha256(older).hexdigest(),
+                        expected_newer_sha=hashlib.sha256(newer).hexdigest(),
+                    )
 
     def test_hash_license_header_and_count_drift_fail_closed(self):
         with self.assertRaisesRegex(ValueError, "SHA-256"):

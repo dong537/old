@@ -26,7 +26,7 @@ const index: NationalOfficialIndex = {
 };
 const chunk: NationalOfficialChunk = {
   schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'chongqing', citySlug: 'chongqing',
-  records: index.records.map(({ chunk: _chunk, ...record }) => ({ ...record, residentCount: 12, staffCount: 4, services: '照护' })),
+  records: index.records.map(({ chunk: _chunk, ...record }) => ({ ...record, residentCount: 12, staffCount: 4, services: '照护', facts: [] })),
 };
 
 function jsonFetch(files: Record<string, unknown>, requested: string[]): typeof fetch {
@@ -47,6 +47,27 @@ test('official source search preserves rows and distinguishes unknown beds', () 
   assert.throws(() => searchOfficialRecords(index, { province: 'jiangsu', city: 'suzhou' }), /地区/);
 });
 
+test('official detail loading rejects missing facts and malformed fact values', async () => {
+  const signal = new AbortController().signal;
+  const prefix = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH ?? '';
+  const location = prefix + '/data/national-official/chongqing/chongqing/chunk-001.v1.json';
+  const invalidFacts: unknown[] = [
+    undefined,
+    [{ key: 'phone', value: '13800000000' }],
+    [{ key: 'ordinaryBeds', value: -1 }],
+    [{ key: 'ordinaryBeds', value: '0' }],
+    [{ key: 'institutionNature', value: '电话 13800000000' }],
+    [{ key: 'district', value: '甲区' }, { key: 'district', value: '乙区' }],
+    [{ key: 'district', value: '甲区', source: 'unreviewed' }],
+  ];
+  for (const facts of invalidFacts) {
+    const changed = structuredClone(chunk);
+    Object.assign(changed.records[0], { facts });
+    await assert.rejects(loadOfficialChunk(manifest, index, 'chunk-001.v1.json', signal,
+      jsonFetch({ [location]: changed }, [])), /详情/);
+  }
+});
+
 test('Zhejiang public rows retain original CSV ordinals beyond the displayed row count', async () => {
   const zhejiang: NationalOfficialManifest = {
     ...manifest, rowCount: 1,
@@ -55,7 +76,7 @@ test('Zhejiang public rows retain original CSV ordinals beyond the displayed row
   };
   const record = { id: 'zj-prov-20260902-1147', sourceId: 'zj-prov-20260902', rowNumber: 1147, name: '测试养老机构', address: null, beds: 100, chunk: 'chunk-001.v1.json' };
   const cityIndex: NationalOfficialIndex = { schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'zhejiang', citySlug: 'hangzhou', records: [record] };
-  const cityChunk: NationalOfficialChunk = { schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'zhejiang', citySlug: 'hangzhou', records: [{ ...record, residentCount: null, staffCount: null, services: null }] };
+  const cityChunk: NationalOfficialChunk = { schemaVersion: 1, snapshotId: manifest.snapshotId, provinceSlug: 'zhejiang', citySlug: 'hangzhou', records: [{ ...record, residentCount: null, staffCount: null, services: null, facts: [] }] };
   const prefix = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH ?? '';
   const files = {
     [prefix + '/data/national-official/manifest.v1.json']: zhejiang,
@@ -69,6 +90,55 @@ test('Zhejiang public rows retain original CSV ordinals beyond the displayed row
   assert.equal((await loadOfficialChunk(loaded, selected, 'chunk-001.v1.json', signal, jsonFetch(files, []))).records[0].rowNumber, 1147);
   const invalid = { ...cityIndex, records: [{ ...record, rowNumber: 1148, id: 'zj-prov-20260902-1148' }] };
   await assert.rejects(loadOfficialIndex(loaded, 'zhejiang', 'hangzhou', signal, jsonFetch({ ...files, [prefix + '/data/national-official/zhejiang/hangzhou/index.v1.json']: invalid }, [])), /索引格式无效/);
+});
+
+test('Wenzhou public rows accept the exact physical archive range 2 through 197', async () => {
+  const source = {
+    ...manifest.sources[0], id: 'zj-wz-20220826', province: '浙江省', city: '温州', rowCount: 196,
+    url: 'https://data.wenzhou.gov.cn/jdop_front/detail/data.do?iid=6724',
+  };
+  const wenzhou: NationalOfficialManifest = {
+    ...manifest, rowCount: 196, sources: [source],
+    provinces: [{ slug: 'zhejiang', name: '浙江省', count: 196, cities: [{
+      slug: 'wenzhou', name: '温州', count: 196, indexPath: 'zhejiang/wenzhou/index.v1.json',
+    }] }],
+  };
+  const records = Array.from({ length: 196 }, (_, index) => {
+    const rowNumber = index + 2;
+    return {
+      id: 'zj-wz-20220826-' + rowNumber, sourceId: source.id, rowNumber,
+      name: '温州养老机构' + rowNumber, address: null, beds: null, chunk: 'chunk-001.v1.json',
+    };
+  });
+  const cityIndex: NationalOfficialIndex = {
+    schemaVersion: 1, snapshotId: wenzhou.snapshotId, provinceSlug: 'zhejiang', citySlug: 'wenzhou', records,
+  };
+  const cityChunk: NationalOfficialChunk = {
+    schemaVersion: 1, snapshotId: wenzhou.snapshotId, provinceSlug: 'zhejiang', citySlug: 'wenzhou',
+    records: records.map(({ chunk: _chunk, ...record }) => ({
+      ...record, residentCount: null, staffCount: null, services: null, facts: [],
+    })),
+  };
+  const prefix = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH ?? '';
+  const manifestPath = prefix + '/data/national-official/manifest.v1.json';
+  const indexPath = prefix + '/data/national-official/zhejiang/wenzhou/index.v1.json';
+  const chunkPath = prefix + '/data/national-official/zhejiang/wenzhou/chunk-001.v1.json';
+  const signal = new AbortController().signal;
+  const loaded = await loadOfficialManifest(signal, jsonFetch({ [manifestPath]: wenzhou }, []));
+  const selected = await loadOfficialIndex(loaded, 'zhejiang', 'wenzhou', signal, jsonFetch({ [indexPath]: cityIndex }, []));
+  assert.equal(selected.records[0].rowNumber, 2);
+  assert.equal(selected.records[195].rowNumber, 197);
+  const details = await loadOfficialChunk(loaded, selected, 'chunk-001.v1.json', signal,
+    jsonFetch({ [chunkPath]: cityChunk }, []));
+  assert.equal(details.records[195].rowNumber, 197);
+  for (const rowNumber of [1, 198]) {
+    const invalid: NationalOfficialIndex = {
+      ...cityIndex,
+      records: cityIndex.records.map((record, index) => index === 0 ? { ...record, rowNumber } : record),
+    };
+    await assert.rejects(loadOfficialIndex(loaded, 'zhejiang', 'wenzhou', signal,
+      jsonFetch({ [indexPath]: invalid }, [])), /索引格式无效/);
+  }
 });
 
 test('provincewide undated source keeps unknown address distinct from zero beds', async () => {
@@ -187,7 +257,8 @@ test('official source pages expose scope, dated provenance and unknown values', 
     const selected = renderToStaticMarkup(React.createElement(NationalOfficialDirectoryContent, { manifest, index, query: { province: 'chongqing', city: 'chongqing', q: '乙' } }));
     assert.match(selected, /乙敬老院/);
     assert.match(selected, /本来源未提供：床位数/);
-    assert.ok(selected.includes('href="/eldercare/quanguo/laiyuan/detail/?province=chongqing'));
+    assert.ok(selected.includes('href="/eldercare/quanguo/laiyuan/jigou/' + index.records[1].id + '/?from=' +
+      encodeURIComponent(officialListHref({ province: 'chongqing', city: 'chongqing', q: '乙' })) + '"'));
     const detail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest, record: chunk.records[1], from: officialListHref({ province: 'chongqing', city: 'chongqing', q: '乙' }) }));
     assert.match(detail, /aria-label="本页目录"/);
     for (const section of ['overview', 'fields', 'services', 'care', 'reviews', 'sources', 'checklist']) {
@@ -209,6 +280,7 @@ test('official source pages expose scope, dated provenance and unknown values', 
     assert.match(hero, /打开官方原文核对/);
     assert.doesNotMatch(detail, /原始发布单位与标题/);
     assert.match(detail, /2025-12-22/);
+    assert.match(detail, /<dt[^>]*>资料时点<\/dt><dd[^>]*>原文未说明<\/dd>/);
     assert.doesNotMatch(detail, /来源第 2 条|工作表第|记录编号|文件校验值/);
     assert.match(detail, /原表床位数.*本来源未提供/);
     assert.match(detail, /提供服务内容.*照护/);
@@ -237,10 +309,10 @@ test('Hunan source anomalies keep raw values but do not present them as verified
   assert.doesNotMatch(list, /来源第 708 条/);
   assert.match(list, /原表仅填“169”，详细地址无法确定/);
   assert.match(list, /原表名称以冒号开头/);
-  const addressDetail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest: hunanManifest, record: { ...records[0], residentCount: null, staffCount: null, services: null }, from: null }));
+  const addressDetail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest: hunanManifest, record: { ...records[0], residentCount: null, staffCount: null, services: null, facts: [] }, from: null }));
   assert.doesNotMatch(addressDetail, /来源第 708 条|工作表第 710 行/);
   assert.match(addressDetail, /原表仅填“169”，详细地址无法确定/);
-  const nameDetail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest: hunanManifest, record: { ...records[1], residentCount: null, staffCount: null, services: null }, from: null }));
+  const nameDetail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest: hunanManifest, record: { ...records[1], residentCount: null, staffCount: null, services: null, facts: [] }, from: null }));
   assert.match(nameDetail, /:涟源正弘健康养老服务有限公司/);
   assert.match(nameDetail, /原表名称以冒号开头/);
   assert.doesNotMatch(nameDetail, /工作表第 1669 行/);

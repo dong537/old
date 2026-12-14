@@ -28,7 +28,19 @@ class NanjingOfficialRowsTests(unittest.TestCase):
         self.assertEqual(rows[-1]["name"], "南京悦象养老院")
         self.assertEqual(rows[0]["beds"], 1290)
         self.assertEqual(rows[-1]["beds"], 100)
-        self.assertTrue(all(set(item) == {"rowNumber", "name", "address", "beds", "citySlug", "cityName"} for item in rows))
+        first = rows[0]
+        self.assertEqual(first["district"], "市属")
+        self.assertEqual(first["institutionNature"], "1（公办公营）")
+        self.assertEqual(first["grade"], "五级")
+        self.assertEqual(first["fullCareBeds"], 1290)
+        self.assertEqual(first["medicalFacilityType"], "否")
+        third = rows[2]
+        self.assertEqual(third["district"], "玄武区")
+        self.assertEqual(third["institutionNature"], "3（民营）")
+        self.assertEqual(third["medicalFacilityType"], "护理院")
+        self.assertNotIn("grade", third)
+        self.assertTrue(all({"rowNumber", "name", "address", "beds", "citySlug", "cityName"}.issubset(item)
+                            for item in rows))
         self.assertTrue(all(item["citySlug"] == "nanjing" and item["cityName"] == "南京" for item in rows))
         self.assertNotIn("58498208", str(rows))
         self.assertNotIn("025-69518399", str(rows))
@@ -57,6 +69,21 @@ class NanjingOfficialRowsTests(unittest.TestCase):
                                           "南京市江北新区点将台路56号 025-69518399".encode(), 1)
         with self.assertRaisesRegex(ValueError, "contact"):
             parse_nanjing_rows(changed_address)
+        changed_medical_type = self.raw.replace(
+            "否".encode(), "否 025-69518399".encode(), 1,
+        )
+        with self.assertRaisesRegex(ValueError, "contact"):
+            parse_nanjing_rows(changed_medical_type)
+
+    def test_structure_rejects_unknown_nature_code(self) -> None:
+        from lxml import html
+
+        document = html.fromstring(self.raw)
+        first_row = document.xpath("//table//tr")[2].xpath("./td|./th")
+        first_row[5].text = "4"
+        changed_nature = html.tostring(document, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "institution nature"):
+            parse_nanjing_rows(changed_nature)
 
     def test_structure_requires_original_publication_and_as_of_precision(self) -> None:
         changed_date = self.raw.replace(b"2026-03-10", b"2025-03-10")

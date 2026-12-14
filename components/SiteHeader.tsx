@@ -7,69 +7,42 @@ import { logicalPathname, sitePath } from '@/lib/site-path';
 import { Logo } from './DirectoryUi';
 import { directoryFilterKeys, directoryFilterValue } from './mca-public-directory-filters';
 
-const newsEnabled = process.env.NEXT_PUBLIC_NEWS_ENABLED === 'true';
-const primaryNav = [
-  { href: '/', name: '首页' },
-  { href: '/quanguo/pingtai/', name: '养老机构' },
-  { href: '/quanguo/shangmen/', name: '养老服务' },
-  { href: '/quanguo/changhuxian/', name: '长护险指南' },
-  { groupId: 'policy', name: '政策咨询' },
-  { groupId: 'news', name: '行业新闻' },
-  { href: '/quanguo/jiage/', name: '价格参考' },
-  { href: '/quanguo/bangdan/', name: '养老榜单' },
-  { href: '/rules/', name: '信源资料' },
-  { href: '/quanguo/banshi/', name: '用户服务' },
-  { href: '/corrections/', name: '资料纠错' },
-];
-
-const supportNav = [
-  { href: '/quanguo/cankao/', name: '企查查机构线索' },
-  { href: '/quanguo/laiyuan/', name: '官方来源' },
-  { href: '/quanguo/zhuti/', name: '登记主体' },
-  { href: '/rules/', name: '来源与方法' },
-];
-
 const categoryGroups = [
-  { id: 'institutions', name: '养老机构', links: [
-    { href: '/quanguo/pingtai/', name: '找养老机构' },
-    { href: '/quanguo/cankao/', name: '企查查机构线索' },
+  { id: 'institutions', name: '机构查询', links: [
+    { href: '/quanguo/pingtai/', name: '全国机构资料' },
+    { href: '/guangzhou/jigou/', name: '广州机构名录' },
+    { href: '/quanguo/jiage/', name: '价格参考' },
+    { href: '/quanguo/duibi/', name: '机构对比' },
+    { href: '/quanguo/cankao/', name: '机构线索' },
   ] },
-  { id: 'services', name: '养老服务', links: [
-    { href: '/quanguo/shangmen/', name: '找上门服务' },
+  { id: 'services', name: '服务与办事', links: [
+    { href: '/quanguo/shangmen/', name: '全国上门服务' },
     { href: '/quanguo/changhuxian/', name: '长护险指南' },
+    { href: '/guangzhou/shangmen/', name: '广州服务记录' },
+    { href: '/quanguo/banshi/#personal-items', name: '个人办事事项' },
+    { href: '/butie/', name: '养老补贴指南' },
+    { href: '/rencai/', name: '养老人才指南' },
   ] },
   { id: 'policy', name: '政策咨询', links: [
     { href: '/zhengce/?type=zhengce', name: '政策文件' },
     { href: '/zhengce/?type=fagui', name: '法律法规' },
     { href: '/zhengce/?type=biaozhun', name: '标准规范' },
-    { href: '/zhengce/?type=all', name: '全部资料' },
-  ] },
-  { id: 'news', name: '行业新闻', links: [
-    ...(newsEnabled ? [
-      { href: '/zixun/', name: '全部资讯' },
-      { href: '/zixun/?category=service', name: '养老服务' },
-      { href: '/zixun/?category=policy', name: '政策解读' },
-      { href: '/zixun/?category=care', name: '照护知识' },
-      { href: '/zixun/?category=site', name: '站点动态' },
-    ] : []),
     { href: '/zhengce/?type=zixun', name: '官方资讯动态' },
+    { href: '/anquan/', name: '安全教育' },
   ] },
-  { id: 'prices', name: '价格参考', links: [
-    { href: '/quanguo/jiage/', name: '价格参考' },
-  ] },
-  { id: 'ranking', name: '养老榜单', links: [
-    { href: '/quanguo/bangdan/', name: '查看养老榜单' },
-  ] },
-  { id: 'sources', name: '信源资料', links: [
+  { id: 'resources', name: '资料核验', links: [
     { href: '/quanguo/laiyuan/', name: '官方来源' },
-    { href: '/quanguo/zhuti/', name: '登记主体' },
+    { href: '/quanguo/zhuti/', name: '登记主体候选' },
+    { href: '/quanguo/gongshang/', name: '已核对登记资料' },
     { href: '/rules/', name: '来源与方法' },
-  ] },
-  { id: 'help', name: '用户服务', links: [
-    { href: '/quanguo/banshi/#personal-items', name: '办事咨询与官方渠道' },
     { href: '/corrections/', name: '资料纠错' },
   ] },
 ] as const;
+
+const primaryNav: Array<{ href: string; name: string } | { groupId: string; name: string }> = [
+  { href: '/', name: '首页' },
+  ...categoryGroups.map(({ id, name }) => ({ groupId: id, name })),
+];
 
 export function headerSearchHref(searchRoute: string, q: string, currentPathname: string, currentSearch: string): string {
   const live = new URLSearchParams(currentSearch);
@@ -107,7 +80,6 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
   const isServiceRoute = pathname === '/guangzhou/shangmen' || pathname.startsWith('/guangzhou/shangmen/');
   const isProvinceRoute = pathname === '/guangdong/jigou' || pathname.startsWith('/guangdong/jigou/');
   const isNationalOfficialRoute = pathname === '/quanguo/laiyuan' || pathname.startsWith('/quanguo/laiyuan/');
-  const isMcaPreviewRoute = pathname === '/quanguo/mca-preview' || pathname.startsWith('/quanguo/mca-preview/');
   const isInstitutionReferenceRoute = pathname === '/quanguo/cankao' || pathname.startsWith('/quanguo/cankao/');
   const isQccRoute = pathname === '/guangdong/zhuti' || pathname.startsWith('/guangdong/zhuti/');
   const isNationalQccRoute = pathname === '/quanguo/zhuti' || pathname.startsWith('/quanguo/zhuti/');
@@ -117,6 +89,13 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
   const router = useRouter();
   const [q, setQ] = useState(searchKeyword);
   const currentParams = new URLSearchParams(currentSearch);
+  const linksForGroup = (groupId: string) => {
+    const group = categoryGroups.find(candidate => candidate.id === groupId);
+    if (!group) return [];
+    return group.id === 'institutions' && showMcaPreview
+      ? [...group.links, { href: '/quanguo/mca-preview/', name: '全国平台本机预览' }]
+      : group.links;
+  };
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const headerRef = useRef<HTMLElement>(null);
   const navRef = useRef<HTMLDivElement>(null);
@@ -164,7 +143,6 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
   });
   useEffect(() => () => window.clearTimeout(hoverTimer.current), []);
 
-  const secondaryNav = showMcaPreview ? [...supportNav, { href: '/quanguo/mca-preview/', name: '全国平台本机预览' }] : supportNav;
   useEffect(() => {
     const closeOutside = (event: PointerEvent) => {
       const target = event.target as Node;
@@ -203,22 +181,17 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
     const hrefPath = target.pathname;
     const normalizedPath = hrefPath.length > 1 ? hrefPath.replace(/\/$/, '') : hrefPath;
     const pathMatches = pathname === normalizedPath || pathname.startsWith(normalizedPath + '/');
-    const mcaPreviewMatches = normalizedPath === '/quanguo/pingtai' && isMcaPreviewRoute;
-    if (!pathMatches && !mcaPreviewMatches) return false;
+    if (!pathMatches) return false;
     if (normalizedPath === '/zhengce') {
       const expectedType = target.searchParams.get('type') ?? 'zhengce';
       return (currentParams.get('type') ?? 'zhengce') === expectedType;
-    }
-    if (normalizedPath === '/zixun') {
-      return (currentParams.get('category') ?? '') === (target.searchParams.get('category') ?? '');
     }
     if (href === '/') return pathname === '/';
     return true;
   };
   const navLink = (item: { href: string; name: string }, mobile = false) => {
     const current = isCurrent(item.href);
-    const NavLink = item.href.startsWith('/zixun/') ? 'a' : Link;
-    return <NavLink key={item.href} href={item.href} aria-current={current ? 'page' : undefined}
+    return <Link key={item.href} href={item.href} aria-current={current ? 'page' : undefined}
       onClick={event => {
         // Close the panel without leaving focus inside the aria-hidden subtree.
         event.currentTarget.blur();
@@ -228,14 +201,13 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
           mobileMenu?.querySelectorAll<HTMLDetailsElement>('.site-mobile-nav-group[open]').forEach(group => { group.open = false; });
           if (mobileMenu) mobileMenu.open = false;
         }
-      }} className="site-menu-link site-nav-feedback">{item.name}</NavLink>;
+      }} className="site-menu-link site-nav-feedback">{item.name}</Link>;
   };
   return <>
     <header ref={headerRef} className="site-header">
     <div className="site-brand-row site-shell">
       <Logo />
-      {pathname === '/' ? <div className="site-brand-support"><p>查阅公开资料 · 核对服务与费用</p><nav aria-label="本站资料入口" className="site-brand-links"><Link href="/quanguo/laiyuan/">官方来源</Link><Link href="/rules/">来源与方法</Link><Link href="/corrections/">资料纠错</Link></nav></div> :
-        <form action={sitePath(searchRoute)} method="get" role="search" aria-label={searchLabel} className="site-header-search"
+      {pathname !== '/' && <form action={sitePath(searchRoute)} method="get" role="search" aria-label={searchLabel} className="site-header-search"
           onSubmit={event => {
             event.preventDefault();
             router.push(headerSearchHref(searchRoute, q, logicalPathname(window.location.pathname), window.location.search));
@@ -252,18 +224,22 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
       <div className="site-shell">
         <nav aria-label="主导航" className="site-desktop-nav">
           <Link href="/" aria-current={pathname === '/' ? 'page' : undefined} className="site-nav-item site-nav-feedback">首页</Link>
-          {categoryGroups.map((group, index) => <div key={group.id} {...hoverBoundary(group.id)} className="site-nav-group">
-            <button type="button" ref={node => { triggerRefs.current[group.id] = node; }} aria-expanded={openMenu === group.id} aria-controls={'site-menu-' + group.id}
-              onClick={event => switchMenu(group.id, event.detail > 0)}
-              className={'site-nav-item site-nav-feedback' + (group.links.some(item => isCurrent(item.href)) ? ' is-current' : '')}>
-              {group.name}<span aria-hidden="true" className="site-nav-chevron">⌄</span>
-            </button>
-            <div id={'site-menu-' + group.id} data-nav-panel={openMenu === group.id ? 'open' : 'closed'} aria-hidden={openMenu !== group.id} inert={openMenu !== group.id}
-              className={'site-nav-panel site-dropdown' + (['policy', 'news'].includes(group.id) && group.links.length > 1 ? ' site-dropdown-grid' : '') + (group.links.length === 1 ? ' site-dropdown-single' : '') + (index >= 5 ? ' site-dropdown-right' : '')}>
-              {group.links.map(item => navLink(item))}
-              {group.id === 'sources' && showMcaPreview && navLink({ href: '/quanguo/mca-preview/', name: '全国平台本机预览' })}
-            </div>
-          </div>)}
+          {categoryGroups.map((group, index) => {
+            const links = linksForGroup(group.id);
+            return (
+              <div key={group.id} {...hoverBoundary(group.id)} className="site-nav-group">
+                <button type="button" ref={node => { triggerRefs.current[group.id] = node; }} aria-expanded={openMenu === group.id} aria-controls={'site-menu-' + group.id}
+                  onClick={event => switchMenu(group.id, event.detail > 0)}
+                  className={'site-nav-item site-nav-feedback' + (links.some(item => isCurrent(item.href)) ? ' is-current' : '')}>
+                  {group.name}<span aria-hidden="true" className="site-nav-chevron">⌄</span>
+                </button>
+                <div id={'site-menu-' + group.id} data-nav-panel={openMenu === group.id ? 'open' : 'closed'} aria-hidden={openMenu !== group.id} inert={openMenu !== group.id}
+                  className={'site-nav-panel site-dropdown site-dropdown-list' + (index === categoryGroups.length - 1 ? ' site-dropdown-right' : '')}>
+                  {links.map(item => navLink(item))}
+                </div>
+              </div>
+            );
+          })}
         </nav>
         <details className="site-nav-mobile" onKeyDown={event => {
           if (event.key !== 'Escape' || event.nativeEvent.isComposing || !event.currentTarget.open) return;
@@ -288,10 +264,11 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
               if (!group) return null;
               return <details className="site-mobile-nav-group" key={group.id}>
                 <summary>{group.name}<span aria-hidden="true" className="site-nav-chevron">⌄</span></summary>
-                <div>{group.links.map(link => navLink(link, true))}</div>
+                <div>
+                  {linksForGroup(group.id).map(link => navLink(link, true))}
+                </div>
               </details>;
             })}</nav>
-            <nav aria-label="移动端资料入口">{secondaryNav.map(item => navLink(item, true))}</nav>
           </div>
         </details>
       </div>

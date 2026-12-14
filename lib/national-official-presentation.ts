@@ -19,12 +19,19 @@ export function officialAddressLabel(record: DisplayRecord): string {
 
 export function officialNameCaution(record: DisplayRecord): string | null {
   if (record.sourceId === 'cq-mzj-20251222' && CHONGQING_TEST_ROWS[record.rowNumber] === record.name) {
-    return '原表该条名称为“' + record.name + '”，疑似测试记录，不能作为机构信息使用；请向重庆市民政局核实。';
+    return `原表该条名称为“${record.name}”，疑似测试记录，不能作为机构信息使用；请向重庆市民政局核实。`;
   }
   if (record.sourceId === HUNAN_2025_SOURCE && record.rowNumber === 1667 && record.name.startsWith(':')) {
-    return '原表名称以冒号开头，本站按原文展示，尚未核实是否笔误。';
+    return '原表名称以冒号开头，本网站按原文展示，尚未核实是否为笔误。';
   }
   return null;
+}
+
+export function officialDetailMetadata(name: string, city: string): { title: string; description: string } {
+  return {
+    title: name + ' - 官方来源详情',
+    description: city + '官方历史资料，展示原文记录的信息、资料时点与官方来源。请结合资料日期核对当前情况。',
+  };
 }
 
 export function officialWorkbookRow(record: DisplayRecord): number | null {

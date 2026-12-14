@@ -26,9 +26,20 @@ class HunanOfficialRowsTests(unittest.TestCase):
         self.assertEqual(rows[710 - 3].address, '169')  # Numeric source cell, not a guessed street address.
         self.assertTrue(all(isinstance(row.beds, int) and row.beds >= 0 for row in rows))
         self.assertEqual(Counter(row.city_name for row in rows), CITY_COUNTS)
+        sheet = load_workbook(io.BytesIO(HUNAN_XLSX.read_bytes()), read_only=True, data_only=True).active
+        source_regions = [region for _, region in sheet.iter_rows(min_row=3, max_col=2, values_only=True)]
+        depths = Counter(len(region.split('/')) for region in source_regions)
+        self.assertEqual(depths, {2: 3, 3: 1565, 4: 80, 5: 120})
+        self.assertEqual(
+            [row.district for row in rows],
+            [region.split('/')[2] if len(region.split('/')) >= 3 else None for region in source_regions],
+        )
+        self.assertEqual([row.administrative_path for row in rows], source_regions)
+        self.assertEqual([rows[row - 3].district for row in (210, 470, 1200)], [None, None, None])
         self.assertEqual(len({row.row_number for row in rows}), 1768)
         self.assertEqual(set(asdict(rows[0])), {
-            'row_number', 'excel_row', 'name', 'city_name', 'city_slug', 'address', 'beds',
+            'row_number', 'excel_row', 'name', 'city_name', 'city_slug',
+            'administrative_path', 'district', 'address', 'beds',
         })
         self.assertEqual(rows[1669 - 3].name, ':涟源正弘健康养老服务有限公司')
 

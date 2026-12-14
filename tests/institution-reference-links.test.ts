@@ -2,21 +2,15 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import * as React from 'react';
-import { renderToStaticMarkup } from 'react-dom/server';
-import { InstitutionReferenceDetailContent } from '../components/InstitutionReferenceDetailView';
 import {
   loadReferenceCityLinks, loadReferenceLinksManifest, officialCandidateHref,
 } from '../lib/institution-reference-links';
 import { loadReferenceIndex, loadReferenceManifest } from '../lib/institution-reference-search';
 import { sitePath } from '../lib/site-path';
-import { REFERENCE_SOURCE_FIELD_NAMES } from '../lib/institution-reference-types';
 import type {
-  ReferenceDetailRecord, ReferenceIndex, ReferenceLinksCityFile, ReferenceLinksManifest,
+  ReferenceIndex, ReferenceLinksCityFile, ReferenceLinksManifest,
   ReferenceManifest, ReferenceOfficialMatch,
 } from '../lib/institution-reference-types';
-
-Object.assign(globalThis, { React });
 
 const referenceManifest: ReferenceManifest = {
   schemaVersion: 1, snapshotId: 'v1-reference', receivedAt: '2026-11-17', rowCount: 1,
@@ -28,11 +22,6 @@ const referenceManifest: ReferenceManifest = {
 const referenceIndex: ReferenceIndex = {
   schemaVersion: 1, snapshotId: 'v1-reference', provinceSlug: 'p-test', citySlug: 'c-test',
   records: [{ id: 'qi-test-2', sourceRow: 2, name: '甲养老院', region: '重庆市', address: null, beds: 0, chunk: 'chunk-001.v1.json' }],
-};
-const record: ReferenceDetailRecord = {
-  id: 'qi-test-2', sourceRow: 2, name: '甲养老院', region: '重庆市', address: null,
-  beds: 0, creditCode: null, codeStatus: 'missing',
-  sourceFields: Object.fromEntries(REFERENCE_SOURCE_FIELD_NAMES.map(key => [key, null])),
 };
 const nationalMatch: ReferenceOfficialMatch = {
   kind: 'nationalOfficial', id: 'cq-source-1', provinceSlug: 'chongqing', citySlug: 'chongqing',
@@ -98,41 +87,6 @@ test('candidate loader rejects stale snapshots, wrong region, orphan IDs, unsafe
   await assert.rejects(loadCity({ ...cityLinks, links: [{ referenceId: 'qi-test-2', matches: [nationalMatch, nationalMatch] }] }), /重复|格式/);
   await assert.rejects(loadCity({ ...cityLinks, links: [] , extra: true }), /格式/);
   await assert.rejects(loadReferenceCityLinks(linksManifest, referenceManifest, referenceIndex, signal, jsonFetch({}, [])), /HTTP/);
-});
-
-test('candidate section labels a match as unverified and distinguishes a verified empty file', async () => {
-  const matched = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
-    manifest: referenceManifest, record, provinceName: '重庆市', cityName: '重庆市', from: null,
-    officialCandidates: [nationalMatch],
-  }));
-  assert.match(matched, /同省同名官方来源候选/);
-  assert.match(matched, /重庆民政局名录/);
-  assert.match(matched, /候选匹配.*身份未核实/);
-  assert.ok(matched.includes(`href="${officialCandidateHref(nationalMatch).replaceAll('&', '&amp;')}"`));
-  const emptyCity = await loadReferenceCityLinks(linksManifest, referenceManifest, referenceIndex, new AbortController().signal, jsonFetch({ [sitePath(cityPath)]: { ...cityLinks, links: [] } }, []));
-  const unmatched = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
-    manifest: referenceManifest, record, provinceName: '重庆市', cityName: '重庆市', from: null,
-    officialCandidates: emptyCity.links.find(item => item.referenceId === record.id)?.matches ?? [],
-  }));
-  assert.match(unmatched, /本站已收录的官方来源中未发现同省同名记录/);
-  assert.match(unmatched, /不证明机构不存在/);
-});
-
-test('registry section explains why a civil-affairs credit code cannot be matched', () => {
-  const ngoRecord: ReferenceDetailRecord = {
-    ...record,
-    id: 'qi-test-3',
-    creditCode: '52411502MJG622959Y',
-    codeStatus: 'valid',
-  };
-  const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
-    manifest: referenceManifest, record: ngoRecord, provinceName: '重庆市', cityName: '重庆市', from: null,
-    registryCandidates: [],
-  }));
-  assert.match(html, /民政登记的社会组织代码/);
-  assert.match(html, /不会命中候选/);
-  assert.match(html, /候选池范围：全国工商登记主体/);
-  assert.doesNotMatch(html, /本次公开快照未找到符合上述条件的同省唯一登记主体候选/);
 });
 
 test('real candidate projection validates every city and reconciles manifest totals', async () => {

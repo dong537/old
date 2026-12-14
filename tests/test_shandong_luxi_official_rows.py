@@ -30,8 +30,16 @@ class LuxiOfficialRowsTests(unittest.TestCase):
         self.assertEqual([row.row_number for row in rows], list(range(1, 24)))
         self.assertEqual(rows[0].name, "菏泽华升养老服务有限公司")
         self.assertEqual(rows[-1].name, "菏泽中智养老护理有限公司")
-        self.assertEqual(set(vars(rows[0])), {"row_number", "name", "address"})
+        self.assertEqual((rows[0].credit_code, rows[0].institution_nature,
+                          rows[0].facility_type, rows[0].operator_category),
+                         ("91371700MAC1A6K16D", "民办非企业法人", "民办养老机构", "民办民营"))
+        self.assertEqual(set(vars(rows[0])), {
+            "row_number", "name", "address", "credit_code", "institution_nature",
+            "facility_type", "operator_category",
+        })
         self.assertTrue(all(row.name and row.address for row in rows))
+        self.assertNotIn("张继转", str(rows))
+        self.assertNotIn("法定代表人", str(rows))
 
     def test_source_hash_and_catalog_licence_are_locked(self):
         with self.assertRaisesRegex(ValueError, "SHA-256"):
@@ -56,6 +64,9 @@ class LuxiOfficialRowsTests(unittest.TestCase):
         contact = changed_csv(older, lambda rows: rows[0].__setitem__("机构地址", rows[0]["机构地址"] + " 13800000000"))
         with self.assertRaisesRegex(ValueError, "contact|联系信息"):
             parse_luxi_rows(contact, newer, expected_older_sha=hashlib.sha256(contact).hexdigest())
+        invalid_code = changed_csv(older, lambda rows: rows[0].__setitem__("统一社会信用代码", "无"))
+        with self.assertRaisesRegex(ValueError, "entity credit code"):
+            parse_luxi_rows(invalid_code, newer, expected_older_sha=hashlib.sha256(invalid_code).hexdigest())
 
     def test_rejects_new_version_that_is_not_an_exact_subset(self):
         newer = changed_csv(NEWER.read_bytes(), lambda rows: rows[0].__setitem__("机构地址", "山东省菏泽市别处"))

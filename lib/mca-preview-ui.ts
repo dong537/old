@@ -15,7 +15,7 @@ export interface McaPreviewSearchResult<T extends SearchableRecord> {
   issues: string[];
 }
 
-const PAGE_SIZE = 10;
+export const MCA_PREVIEW_PAGE_SIZE = 10;
 
 function regionParts(path: string | null): string[] {
   return path?.split('/').map(part => part.trim()).filter(Boolean) ?? [];
@@ -140,7 +140,7 @@ export function filterMcaPreviewRecords<T extends SearchableRecord>(
     matched.push(records[index]);
   }
   const total = matched.length;
-  const pageCount = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  const pageCount = Math.max(1, Math.ceil(total / MCA_PREVIEW_PAGE_SIZE));
   const rawPage = one(params, 'page', issues);
   let page = 1;
   if (rawPage) {
@@ -150,7 +150,7 @@ export function filterMcaPreviewRecords<T extends SearchableRecord>(
     else page = numeric;
   }
   return {
-    items: matched.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE), total, page, pageCount,
+    items: matched.slice((page - 1) * MCA_PREVIEW_PAGE_SIZE, page * MCA_PREVIEW_PAGE_SIZE), total, page, pageCount,
     selected: { province, city, type, q }, provinces, cities, types, issues,
   };
 }

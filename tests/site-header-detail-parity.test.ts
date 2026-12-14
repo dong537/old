@@ -17,47 +17,59 @@ function renderHeader(pathname: string, search = ''): string {
   );
 }
 
-test('national platform institution detail keeps the institution category active in the shared navigation', () => {
+test('national platform preview detail keeps the institution category and correct entry active', () => {
   const html = renderHeader('/quanguo/mca-preview/detail/');
   const desktop = html.match(/<nav aria-label="主导航"[\s\S]*?<\/nav>/)?.[0] ?? '';
-  assert.match(desktop, /<a\b(?=[^>]*aria-current="page")(?=[^>]*href="\/quanguo\/pingtai")[^>]*>找养老机构<\/a>/);
+  assert.doesNotMatch(desktop, /<a\b(?=[^>]*aria-current="page")(?=[^>]*href="\/quanguo\/pingtai")[^>]*>全国机构资料<\/a>/);
+  assert.match(desktop, /<button\b(?=[^>]*aria-controls="site-menu-institutions")(?=[^>]*class="site-nav-item site-nav-feedback is-current")[^>]*>/);
+  assert.match(desktop, /<a\b(?=[^>]*aria-current="page")(?=[^>]*href="\/quanguo\/mca-preview")[^>]*>全国平台本机预览<\/a>/);
   assert.doesNotMatch(desktop, /<a\b(?=[^>]*aria-current="page")(?=[^>]*href="\/")[^>]*>首页<\/a>/);
 });
 
-test('desktop and mobile navigation retain institution, policy and source entry points', () => {
+test('desktop and mobile navigation share one set of available entry points', () => {
   const html = renderHeader('/');
-  for (const name of ['主导航', '移动端导航', '移动端资料入口']) {
+  for (const name of ['主导航', '移动端导航']) {
     assert.ok(html.includes('aria-label="' + name + '"'));
   }
-  for (const id of ['institutions', 'policy', 'sources', 'help']) {
+  for (const id of ['institutions', 'services', 'policy', 'resources']) {
     assert.ok(html.includes('aria-controls="site-menu-' + id + '"'));
   }
+  assert.equal((html.match(/href="\/quanguo\/mca-preview"/g) ?? []).length, 2);
+  const institutionMenu = html.match(/<div id="site-menu-institutions"[\s\S]*?<\/div>/)?.[0] ?? '';
+  const resourcesMenu = html.match(/<div id="site-menu-resources"[\s\S]*?<\/div>/)?.[0] ?? '';
+  assert.match(institutionMenu, /全国平台本机预览/);
+  assert.doesNotMatch(resourcesMenu, /全国平台本机预览/);
+  assert.match(html, /site-menu-resources"[^>]*class="site-nav-panel site-dropdown site-dropdown-list site-dropdown-right/);
 });
 
-test('policy and industry news dropdowns expose their category links on desktop and mobile', () => {
+test('available policy materials share a vertical menu without an all-materials or news placeholder link', () => {
   const html = renderHeader('/');
   const desktopPolicy = html.match(/<div id="site-menu-policy"[\s\S]*?<\/div>/)?.[0] ?? '';
-  const desktopNews = html.match(/<div id="site-menu-news"[\s\S]*?<\/div>/)?.[0] ?? '';
 
-  for (const label of ['政策文件', '法律法规', '标准规范', '全部资料']) {
+  for (const label of ['政策文件', '法律法规', '标准规范', '官方资讯动态', '安全教育']) {
     assert.ok(desktopPolicy.includes(label), label);
     assert.ok((html.match(new RegExp('>' + label + '<\\/a>', 'g')) ?? []).length >= 2, label);
   }
-  assert.match(desktopNews, /官方资讯动态|全部资讯/);
+  assert.match(desktopPolicy, /site-dropdown-list/);
+  assert.doesNotMatch(html, /全部资料/);
+  assert.doesNotMatch(html, /\/zixun\//);
+  assert.doesNotMatch(html, /行业新闻/);
   assert.match(html, /class="site-mobile-nav-group"/);
-  assert.match(html, /aria-label="移动端导航"[\s\S]*?行业新闻/);
+  assert.match(html, /aria-label="移动端导航"[\s\S]*?资料核验/);
+  assert.match(html, /id="site-menu-services"[\s\S]*?广州服务记录[\s\S]*?个人办事事项[\s\S]*?养老补贴指南[\s\S]*?养老人才指南/);
+  assert.match(html, /aria-label="移动端导航"[\s\S]*?全国平台本机预览/);
 });
 
 test('policy category links follow the active query and hash menu links follow their page', () => {
   const policy = renderHeader('/zhengce/', '?type=fagui');
   const help = renderHeader('/quanguo/banshi/');
   assert.match(policy, /<a\b(?=[^>]*href="\/zhengce\/?\?type=fagui")(?=[^>]*aria-current="page")[^>]*>法律法规<\/a>/);
-  assert.match(help, /<a\b(?=[^>]*href="\/quanguo\/banshi\/?#personal-items")(?=[^>]*aria-current="page")[^>]*>办事咨询与官方渠道<\/a>/);
+  assert.match(help, /<a\b(?=[^>]*href="\/quanguo\/banshi\/?#personal-items")(?=[^>]*aria-current="page")[^>]*>个人办事事项<\/a>/);
 });
 
 test('desktop dropdown panels are present for motion but not interactive when collapsed', () => {
   const html = renderHeader('/');
-  for (const id of ['site-menu-institutions', 'site-menu-policy', 'site-menu-sources']) {
+  for (const id of ['site-menu-institutions', 'site-menu-policy', 'site-menu-resources']) {
     const tag = html.match(new RegExp('<div id="' + id + '"[^>]*>'))?.[0] ?? '';
     assert.match(tag, /data-nav-panel="closed"/);
     assert.match(tag, /aria-hidden="true"/);
@@ -70,7 +82,7 @@ test('desktop dropdown panels are present for motion but not interactive when co
 
 test('desktop category triggers share a hover boundary with their panels', () => {
   const html = renderHeader('/');
-  for (const [key, id] of [['institutions', 'site-menu-institutions'], ['policy', 'site-menu-policy'], ['sources', 'site-menu-sources']]) {
+  for (const [key, id] of [['institutions', 'site-menu-institutions'], ['policy', 'site-menu-policy'], ['resources', 'site-menu-resources']]) {
     const wrapper = html.indexOf('data-nav-hover="' + key + '"');
     const button = html.indexOf('aria-controls="' + id + '"');
     const panel = html.indexOf('id="' + id + '"');

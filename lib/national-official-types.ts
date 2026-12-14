@@ -1,3 +1,6 @@
+import type { NationalOfficialFact } from './national-official-facts';
+export type { NationalOfficialFact, NationalOfficialFactKey } from './national-official-facts';
+
 export interface NationalOfficialSource {
   id: string;
   province: string;
@@ -56,6 +59,7 @@ export interface NationalOfficialDetailRecord extends Omit<NationalOfficialIndex
   residentCount: number | null;
   staffCount: number | null;
   services: string | null;
+  facts: NationalOfficialFact[];
 }
 
 export interface NationalOfficialChunk {

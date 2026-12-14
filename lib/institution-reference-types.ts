@@ -38,6 +38,17 @@ export interface ReferenceIndexRecord {
   chunk: string;
 }
 
+export interface ReferenceNationalSearchRecord extends ReferenceIndexRecord {
+  provinceSlug: string;
+  citySlug: string;
+}
+
+export interface ReferenceNationalSearchIndex {
+  schemaVersion: 1;
+  snapshotId: string;
+  records: ReferenceNationalSearchRecord[];
+}
+
 export interface ReferenceIndex {
   schemaVersion: 1;
   snapshotId: string;

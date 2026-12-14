@@ -44,7 +44,7 @@ export function PublicInstitutionHero({ dto, sourceLabel, sourceTitle, sourceDat
       <dl className="mb-0 mt-4 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-4 text-[13px] text-body">
         <div className="flex gap-1"><dt>评价：</dt><dd className="m-0">{dto.reviews.count.availability === 'recorded' && dto.reviews.count.value !== null ? dto.reviews.count.value.toLocaleString('zh-CN') + ' 条（来源记录）' : '评价未提供'}</dd></div>
         <div className="flex gap-1"><dt>评分：</dt><dd className="m-0">{valueText(dto.reviews.score, value => value.toLocaleString('zh-CN'))}</dd></div>
-        <div className="flex gap-1"><dt>机构面积：</dt><dd className="m-0">{valueText(profile.areaSqm, value => value.toLocaleString('zh-CN') + ' ㎡')}</dd></div>
+        <div className="flex gap-1"><dt>{profile.areaSqm.label}：</dt><dd className="m-0">{valueText(profile.areaSqm, value => value.toLocaleString('zh-CN') + ' ㎡')}</dd></div>
         <div className="flex gap-1"><dt>联系人：</dt><dd className="m-0">{valueText(profile.contactName, String)}</dd></div>
         <div className="flex gap-1"><dt>联系电话：</dt><dd className="m-0">{contactPhoneNode ?? valueText(profile.contactPhone, String)}</dd></div>
         <div className="flex min-w-0 gap-1"><dt className="shrink-0">详细地址：</dt><dd className="m-0 min-w-0 break-words">{valueText(dto.address, String)}</dd></div>

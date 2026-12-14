@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 
 from lxml import html
@@ -47,6 +48,18 @@ class DazhouOfficialRow:
     name: str
     address: str
     beds: int | None
+    district: str | None
+    established_at: str | None
+    full_care_beds: int | None
+    day_care_beds: int | None
+    nursing_beds: int | None
+    building_area: str | None
+    land_area: str | None
+    institution_nature: str | None
+    hardship_support: str | None
+    organizer: str | None
+    resident_count: int | None
+    staff_count: int | None
 
 
 def _check_hash(raw: bytes, expected_sha: str, expected_bytes: int, label: str) -> None:
@@ -79,6 +92,48 @@ def _public_text(value: object, row_number: int, field: str) -> str:
     return result
 
 
+def _optional_public_text(value: object, row_number: int, field: str) -> str | None:
+    if value in (None, ""):
+        return None
+    return _public_text(value, row_number, field)
+
+
+def _optional_nonnegative_integer(value: object, row_number: int, field: str) -> int | None:
+    if value in (None, ""):
+        return None
+    if isinstance(value, int) and not isinstance(value, bool) and value >= 0:
+        return value
+    if isinstance(value, str) and re.fullmatch(r"\d+", value.strip()):
+        return int(value)
+    raise ValueError(f"Dazhou row {row_number}: invalid {field}")
+
+
+def _established_at(item: dict[str, object], row_number: int) -> str | None:
+    parts = (item["dwjlrqn"], item["dwjlrqy"], item["dwjlrqr"])
+    if all(value in (None, "") for value in parts):
+        return None
+    if any(value in (None, "") for value in parts):
+        raise ValueError(f"Dazhou row {row_number}: incomplete established date")
+    if not all(isinstance(value, str) and re.fullmatch(r"\d+", value.strip()) for value in parts):
+        raise ValueError(f"Dazhou row {row_number}: invalid established date")
+    year, month, day = (int(value) for value in parts)
+    try:
+        date(year, month, day)
+    except ValueError as error:
+        raise ValueError(f"Dazhou row {row_number}: invalid established date") from error
+    return f"{year}年{month}月{day}日"
+
+
+def _institution_nature(item: dict[str, object], row_number: int) -> str | None:
+    primary = _optional_public_text(item["yjdwxz"], row_number, "institution nature")
+    secondary = _optional_public_text(item["ejdwxz"], row_number, "institution nature")
+    if primary is None:
+        return f"二级：{secondary}" if secondary is not None else None
+    if secondary is None:
+        return primary
+    return f"一级：{primary}；二级：{secondary}"
+
+
 def parse_dazhou_rows(raw: bytes, *, expected_sha: str = PREVIEW_SHA256) -> list[DazhouOfficialRow]:
     _check_hash(raw, expected_sha, PREVIEW_BYTES, "preview")
     payload = json.loads(raw.decode("utf-8", errors="strict"))
@@ -98,14 +153,43 @@ def parse_dazhou_rows(raw: bytes, *, expected_sha: str = PREVIEW_SHA256) -> list
             raise ValueError(f"Dazhou row {row_number}: geography changed")
         name = _public_text(item["dwmc"], row_number, "name")
         address = _public_text(item["dwtxxxdz"], row_number, "address")
-        raw_beds = item["cwzsl"]
-        if raw_beds in (None, ""):
-            beds = None
-        elif isinstance(raw_beds, str) and re.fullmatch(r"\d+", raw_beds):
-            beds = int(raw_beds)
-        else:
-            raise ValueError(f"Dazhou row {row_number}: invalid beds")
-        rows.append(DazhouOfficialRow(row_number, name, address, beds))
+        beds = _optional_nonnegative_integer(item["cwzsl"], row_number, "beds")
+        district = _optional_public_text(item["qu"], row_number, "district")
+        if district not in (None, "通川区", "达川区"):
+            raise ValueError(f"Dazhou row {row_number}: district changed")
+        hardship_support = _optional_public_text(
+            item["sfwtkjzgyjg"], row_number, "hardship support",
+        )
+        if hardship_support not in (None, "是", "否"):
+            raise ValueError(f"Dazhou row {row_number}: hardship support changed")
+        rows.append(DazhouOfficialRow(
+            row_number=row_number,
+            name=name,
+            address=address,
+            beds=beds,
+            district=district,
+            established_at=_established_at(item, row_number),
+            full_care_beds=_optional_nonnegative_integer(
+                item["qtcwsl"], row_number, "full-care beds",
+            ),
+            day_care_beds=_optional_nonnegative_integer(
+                item["rtcwsl"], row_number, "day-care beds",
+            ),
+            nursing_beds=_optional_nonnegative_integer(
+                item["hlxcwsl"], row_number, "nursing beds",
+            ),
+            building_area=_optional_public_text(item["jzmj"], row_number, "building area"),
+            land_area=_optional_public_text(item["zdmj"], row_number, "land area"),
+            institution_nature=_institution_nature(item, row_number),
+            hardship_support=hardship_support,
+            organizer=_optional_public_text(item["xbzt"], row_number, "organizer"),
+            resident_count=_optional_nonnegative_integer(
+                item["szlnrs"], row_number, "resident count",
+            ),
+            staff_count=_optional_nonnegative_integer(
+                item["cyryrs"], row_number, "staff count",
+            ),
+        ))
     if len({row.name for row in rows}) != ROW_COUNT:
         raise ValueError("Dazhou preview duplicate names changed")
     return rows

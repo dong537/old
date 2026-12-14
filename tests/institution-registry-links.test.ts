@@ -2,17 +2,11 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import * as React from 'react';
-import { renderToStaticMarkup } from 'react-dom/server';
-import { InstitutionReferenceDetailContent } from '../components/InstitutionReferenceDetailView';
 import { loadReferenceIndex, loadReferenceManifest } from '../lib/institution-reference-search';
 import { institutionRegistryCandidateHref, loadInstitutionRegistryCityLinks, loadInstitutionRegistryLinksManifest } from '../lib/institution-registry-links';
 import { sitePath } from '../lib/site-path';
-import { REFERENCE_SOURCE_FIELD_NAMES } from '../lib/institution-reference-types';
-import type { ReferenceIndex, ReferenceManifest, ReferenceDetailRecord } from '../lib/institution-reference-types';
+import type { ReferenceIndex, ReferenceManifest } from '../lib/institution-reference-types';
 import type { InstitutionRegistryCityLinks, InstitutionRegistryLinksManifest, InstitutionRegistryTarget } from '../lib/institution-registry-types';
-
-Object.assign(globalThis, { React });
 
 const p = 'p-aaaaaaaaaaaa';
 const c = 'c-bbbbbbbbbbbb';
@@ -32,11 +26,6 @@ const referenceIndex: ReferenceIndex = {
   schemaVersion: 1, snapshotId: 'v1-reference', provinceSlug: p, citySlug: c,
   records: [{ id: refId, sourceRow: 2, name: '甲养老院', region: '广东省广州市',
     address: null, beds: 0, chunk: 'chunk-001.v1.json' }],
-};
-const record: ReferenceDetailRecord = {
-  id: refId, sourceRow: 2, name: '甲养老院', region: '广东省广州市',
-  address: null, beds: 0, creditCode: '91440101MA0000001X', codeStatus: 'valid',
-  sourceFields: Object.fromEntries(REFERENCE_SOURCE_FIELD_NAMES.map(key => [key, null])),
 };
 const manifest: InstitutionRegistryLinksManifest = {
   schemaVersion: 1, snapshotId: 'v1-links', referenceSnapshotId: 'v1-reference',
@@ -107,27 +96,6 @@ test('registry candidate loader rejects stale snapshots, wrong province, orphan 
   await assert.rejects(loadCity({ ...cityLinks, links: [{ referenceId: refId, target }, { referenceId: refId, target }] }), /引用/);
   await assert.rejects(loadCity({ ...cityLinks, links: [] , extra: true }), /格式/);
   await assert.rejects(loadInstitutionRegistryCityLinks(manifest, referenceManifest, referenceIndex, signal, jsonFetch({}, [])), /HTTP/);
-});
-
-test('failed candidate sections preserve the core reference detail and offer retry', () => {
-  const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
-    manifest: referenceManifest, record, provinceName: '广东省', cityName: '广州市', from: null,
-    officialError: '官方快照暂不可用', onOfficialRetry: () => {},
-    registryError: '主体快照暂不可用', onRegistryRetry: () => {},
-  }));
-  assert.match(html, /原表床位数/);
-  assert.doesNotMatch(html, /工作表第 2 行|来源行号/);
-  assert.match(html, /真实资料来源/);
-  assert.match(html, /官方来源候选暂时不可用/);
-  assert.match(html, /登记主体候选暂时不可用/);
-  assert.equal((html.match(/重试候选关联/g) ?? []).length, 2);
-  const matched = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, {
-    manifest: referenceManifest, record, provinceName: '广东省', cityName: '广州市', from: null,
-    officialCandidates: [], registryCandidates: [target],
-  }));
-  assert.match(matched, /名称不同，仅说明代码相同/);
-  assert.match(matched, /查看登记主体记录/);
-  assert.match(matched, /本站已收录的官方来源中未发现同省同名记录/);
 });
 
 test('real registry projection covers every city and reconciles the published totals', async () => {

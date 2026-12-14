@@ -9,8 +9,8 @@ import { InstitutionReferenceDetailContent } from '../components/InstitutionRefe
 import { sitePath } from '../lib/site-path';
 import {
   findReferenceCity, findReferenceRecord, loadReferenceChunk, loadReferenceIndex,
-  loadReferenceManifest, loadReferenceProvinceIndexes, referenceListHref,
-  safeReferenceReturnPath, searchReferenceProvinceRecords, searchReferenceRecords,
+  loadReferenceManifest, loadReferenceNationalSearchIndex, loadReferenceProvinceIndexes, referenceListHref,
+  safeReferenceReturnPath, searchReferenceNationalRecords, searchReferenceProvinceRecords, searchReferenceRecords,
 } from '../lib/institution-reference-search';
 import type { ReferenceChunk, ReferenceIndex, ReferenceManifest } from '../lib/institution-reference-types';
 import { REFERENCE_SOURCE_FIELD_NAMES } from '../lib/institution-reference-types';
@@ -40,10 +40,11 @@ const chunk: ReferenceChunk = {
   ],
 };
 
-function jsonFetch(files: Record<string, unknown>, requested: string[]): typeof fetch {
-  return (async (input: RequestInfo | URL) => {
+function jsonFetch(files: Record<string, unknown>, requested: string[], inits?: (RequestInit | undefined)[]): typeof fetch {
+  return (async (input: RequestInfo | URL, init?: RequestInit) => {
     const url = String(input);
     requested.push(url);
+    inits?.push(init);
     return url in files ? new Response(JSON.stringify(files[url]), { status: 200 }) : new Response('missing', { status: 404 });
   }) as typeof fetch;
 }
@@ -71,6 +72,54 @@ test('reference search preserves source rows, filters region, and keeps zero bed
   assert.throws(() => searchReferenceRecords(index, { province: 'hunan', city: 'shijiazhuang' }), /地区/);
 });
 
+test('national reference search keeps the record province and does not infer a region from its name', () => {
+  const national = {
+    schemaVersion: 1 as const, snapshotId: 'v1-test', records: index.records.map(record => ({
+      ...record, provinceSlug: 'hebei', citySlug: 'shijiazhuang',
+    })),
+  };
+  const result = searchReferenceNationalRecords(national, { q: '甲养老院' });
+  assert.deepEqual(result.items.map(item => item.sourceRow), [2, 4]);
+  assert.equal(result.items[0].provinceSlug, 'hebei');
+  assert.equal(result.province, '');
+});
+
+test('national reference loader checks the snapshot and every record region', async () => {
+  const records = index.records.map(record => ({ ...record, provinceSlug: 'hebei', citySlug: 'shijiazhuang' }));
+  const path = sitePath('/data/qcc-institutions/search.v1.json?snapshot=' + manifest.snapshotId);
+  const requested: string[] = [];
+  const requestInits: (RequestInit | undefined)[] = [];
+  const nationalIndex = { schemaVersion: 1, snapshotId: manifest.snapshotId, records };
+  const loaded = await loadReferenceNationalSearchIndex(manifest, new AbortController().signal,
+    jsonFetch({ [path]: nationalIndex }, requested, requestInits));
+  assert.deepEqual(requested, [path]);
+  assert.equal(loaded.records.length, manifest.rowCount);
+  assert.equal(requestInits[0]?.cache, 'force-cache');
+
+  await assert.rejects(loadReferenceNationalSearchIndex(manifest, new AbortController().signal,
+    jsonFetch({ [path]: { ...nationalIndex, snapshotId: 'v1-old' } }, [])), /快照/);
+  await assert.rejects(loadReferenceNationalSearchIndex(manifest, new AbortController().signal,
+    jsonFetch({ [path]: { ...nationalIndex, records: records.map(record => ({ ...record, provinceSlug: 'unknown' })) } }, [])), /记录无效/);
+  await assert.rejects(loadReferenceNationalSearchIndex(manifest, new AbortController().signal,
+    jsonFetch({ [path]: { ...nationalIndex, records: records.map(record => ({ ...record, citySlug: 'unknown' })) } }, [])), /记录无效/);
+  await assert.rejects(loadReferenceNationalSearchIndex(manifest, new AbortController().signal,
+    jsonFetch({ [path]: { ...nationalIndex, records: records.map((record, at) => at === 1 ? { ...record, id: records[0].id, sourceRow: records[0].sourceRow } : record) } }, [])), /记录无效/);
+});
+
+test('national reference results do not display a prompt to choose a province', () => {
+  const nationalIndex = {
+    schemaVersion: 1 as const, snapshotId: manifest.snapshotId,
+    records: index.records.map(record => ({ ...record, provinceSlug: 'hebei', citySlug: 'shijiazhuang' })),
+  };
+  for (const q of ['甲', '不存在的机构']) {
+    const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDirectoryContent, {
+      manifest, index: null, nationalIndex, query: { q },
+    }));
+    assert.match(html, /全国线索/);
+    assert.doesNotMatch(html, /先选择省份|<h2[^>]*>选择省份<\/h2>/);
+  }
+});
+
 test('reference URLs preserve only local bounded search state', () => {
   const from = referenceListHref({ province: 'hebei', city: 'shijiazhuang', q: '养老', page: 2 });
   assert.equal(from, '/quanguo/cankao/?province=hebei&city=shijiazhuang&q=%E5%85%BB%E8%80%81&page=2');
@@ -87,6 +136,13 @@ test('reference URLs preserve only local bounded search state', () => {
     assert.equal(safeReferenceReturnPath(bad), '/quanguo/cankao/');
   }
   assert.equal(safeReferenceReturnPath('/quanguo/cankao/sheng/p-hebei/page/9007199254740992/'), '/quanguo/cankao/');
+});
+
+test('reference directory reuses loaded data across keyword changes and passes the current URL query to results', () => {
+  const source = readFileSync(new URL('../components/InstitutionReferenceDirectoryView.tsx', import.meta.url), 'utf8');
+  assert.match(source, /const dataKey = locationKey \+ .*national-search.*region-data/);
+  assert.match(source, /query=\{query\}/);
+  assert.doesNotMatch(source, /queryKey = locationKey \+ .*query\.q/);
 });
 
 test('province loader reads only that province and rejects missing or mismatched city indexes', async () => {
@@ -118,6 +174,33 @@ test('province loader reads only that province and rejects missing or mismatched
     jsonFetch({}, [])), /省份/);
 });
 
+test('province loader starts every city request together and retains manifest order', async () => {
+  const cities = Array.from({ length: 8 }, (_, at) => ({
+    slug: 'city-' + at, name: '城市' + at, count: 1, indexPath: 'hebei/city-' + at + '/index.v1.json',
+  }));
+  const provinceManifest: ReferenceManifest = {
+    ...manifest, rowCount: cities.length,
+    provinces: [{ ...manifest.provinces[0], count: cities.length, cities }],
+  };
+  const pending: { path: string; resolve: (response: Response) => void }[] = [];
+  const fetcher = ((input: RequestInfo | URL) => new Promise<Response>(resolve => {
+    pending.push({ path: String(input), resolve });
+  })) as typeof fetch;
+  const loading = loadReferenceProvinceIndexes(provinceManifest, 'hebei', new AbortController().signal, fetcher);
+  const requestedBeforeResponse = pending.length;
+  for (const request of pending.toReversed()) {
+    const city = cities.find(item => request.path.endsWith(item.indexPath))!;
+    const at = cities.indexOf(city);
+    request.resolve(new Response(JSON.stringify({
+      ...index, citySlug: city.slug,
+      records: [{ ...index.records[0], id: 'qref-a1-' + (at + 2), sourceRow: at + 2 }],
+    })));
+  }
+  assert.equal(requestedBeforeResponse, cities.length, 'all city requests should start before any response');
+  const indexes = await loading;
+  assert.deepEqual(indexes.map(item => item.citySlug), cities.map(city => city.slug));
+});
+
 test('reference area selection keeps a keyword entered before choosing a province', () => {
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDirectoryContent, {
     manifest, index: null, query: { q: '养老' },
@@ -126,7 +209,7 @@ test('reference area selection keeps a keyword entered before choosing a provinc
   assert.ok(selectionForm);
   assert.ok(selectionForm.includes('action="' + sitePath('/quanguo/cankao/') + '"'));
   assert.match(selectionForm, /<input type="hidden" name="q" value="养老"\/>/);
-  assert.match(html, /先选择省份，再检索“养老”/);
+  assert.match(html, /也可直接输入机构名称或地址检索全国线索/);
   assert.match(selectionForm, /<option value=""[^>]*>全部地区<\/option>/);
 });
 
@@ -199,15 +282,15 @@ test('reference directory and detail state the source limits and missing fields'
   const missingAddressList = renderToStaticMarkup(React.createElement(InstitutionReferenceDirectoryContent, { manifest, index, query: { province: 'hebei', city: 'shijiazhuang', q: '乙' } }));
   assert.match(missingAddressList, /原表地址字段（未核实）：暂无可公开地址/);
   assert.match(missingAddressList, /资料空白、含联系方式或以机构名称占位/);
-  const detail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], officialCandidates: [], provinceName: '河北省', cityName: '石家庄市', from: referenceListHref({ province: 'hebei', city: 'shijiazhuang', q: '乙' }) }));
-  const homepageReturnDetail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], officialCandidates: [], provinceName: '河北省', cityName: '石家庄市', from: '/' }));
+  const detail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], provinceName: '河北省', cityName: '石家庄市', from: referenceListHref({ province: 'hebei', city: 'shijiazhuang', q: '乙' }) }));
+  const homepageReturnDetail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], provinceName: '河北省', cityName: '石家庄市', from: '/' }));
   assert.match(homepageReturnDetail, /href="\/">← 返回首页/);
   assert.match(detail, /aria-label="本页目录"/);
-  for (const section of ['overview', 'fields', 'services', 'care', 'reviews', 'official', 'registry', 'sources', 'checklist']) {
+  for (const section of ['overview', 'fields', 'services', 'care', 'reviews', 'sources', 'checklist']) {
     assert.ok(detail.includes('id="' + section + '"'), section + ' must have a matching section');
     assert.ok(detail.includes('href="#' + section + '"'), section + ' must be reachable from the archive TOC');
   }
-  const readingOrder = ['overview', 'fields', 'services', 'care', 'reviews', 'official', 'registry', 'sources', 'checklist'];
+  const readingOrder = ['overview', 'fields', 'services', 'care', 'reviews', 'sources', 'checklist'];
   for (let at = 1; at < readingOrder.length; at++) {
     assert.ok(detail.indexOf('<section id="' + readingOrder[at - 1] + '"') < detail.indexOf('<section id="' + readingOrder[at] + '"'),
       readingOrder[at] + ' should follow ' + readingOrder[at - 1]);
@@ -216,6 +299,7 @@ test('reference directory and detail state the source limits and missing fields'
   assert.ok(detail.indexOf('<section aria-label="床位与费用摘要"') < detail.indexOf('<section id="fields"'));
   assert.ok(detail.indexOf('<section id="reviews"') < detail.indexOf('核对这条机构线索'));
   assert.match(detail, /机构线索 · 资料时点未知/);
+  assert.doesNotMatch(detail, /id="(?:official|registry)"|href="#(?:official|registry)"/);
   assert.doesNotMatch(detail, /机构已认证|提交资料|阅读本站文章/);
   assert.match(detail, /核对这条机构线索/);
   assert.doesNotMatch(detail, /在线预约暂未开放|预约探访/);

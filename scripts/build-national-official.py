@@ -13,9 +13,11 @@ import re
 import shutil
 import sys
 import tempfile
+import unicodedata
 import uuid
 from collections import Counter
 from pathlib import Path
+from typing import Mapping
 
 from lxml import html
 
@@ -62,6 +64,7 @@ from zhejiang_official_rows import (
     AS_OF as ZHEJIANG_AS_OF, CATALOG_URL as ZHEJIANG_SOURCE_URL,
     CSV_BYTES as ZHEJIANG_BYTES, CSV_SHA256 as ZHEJIANG_SHA256,
     PUBLIC_ROW_COUNT as ZHEJIANG_PUBLIC_ROWS, ROW_COUNT as ZHEJIANG_ROWS,
+    SOURCE_UPDATED_AT as ZHEJIANG_SOURCE_UPDATED_AT,
     load_zhejiang_rows, project_public_zhejiang_rows,
 )
 from wenzhou_6724_official_rows import (
@@ -117,6 +120,41 @@ SOURCE_MANIFEST = ROOT / "data/raw/national-official-source-manifest.json"
 OUTPUT_DIR = ROOT / "public/data/national-official"
 ARCHIVED_AT = "2026-11-17"
 CHUNK_SIZE = 100
+PROJECTION_REVISION = "national-official-facts-4"
+FACT_VALUE_TYPES = {
+    "district": str,
+    "administrativePath": str,
+    "subdistrict": str,
+    "institutionNature": str,
+    "facilityType": str,
+    "starLevel": str,
+    "grade": str,
+    "registrationType": str,
+    "creditCode": str,
+    "filingAuthority": str,
+    "registrationAuthority": str,
+    "establishedAt": str,
+    "registeredCapital": str,
+    "buildingArea": str,
+    "landArea": str,
+    "ordinaryBeds": int,
+    "nursingBeds": int,
+    "fullCareBeds": int,
+    "dayCareBeds": int,
+    "serviceRange": str,
+    "medicalFacilityType": str,
+    "operationMode": str,
+    "organizer": str,
+    "hardshipSupport": str,
+    "gradeValidity": str,
+    "sourceUpdatedAt": str,
+    "statisticsAt": str,
+    "administrativeCode": str,
+    "bedComponentNote": str,
+    "sourceSerial": str,
+    "sourceEntryType": str,
+}
+FACT_KEYS = tuple(FACT_VALUE_TYPES)
 DAZHOU_COUNTY_BY_ID = {source.source_id: source for source in DAZHOU_COUNTY_SOURCES.values()}
 SHUCHENG_SOURCE_ID = "ah-sc-20261014"
 SHUCHENG_PREVIEW_BYTES = 7206
@@ -442,6 +480,37 @@ def safe_text(value: str, source_id: str, row_number: int, field: str) -> str:
     return value
 
 
+def facts(values: Mapping[str, object]) -> list[dict[str, object]]:
+    """Validate and serialize the small, public source-fact vocabulary."""
+    result: list[dict[str, object]] = []
+    seen: set[str] = set()
+    for key, value in values.items():
+        if value is None:
+            continue
+        if key not in FACT_VALUE_TYPES or key in seen:
+            raise ValueError(f"invalid official fact key: {key!r}")
+        expected = FACT_VALUE_TYPES[key]
+        if expected is int:
+            if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+                raise ValueError(f"invalid official fact count: {key!r}")
+        elif not isinstance(value, str) or not value.strip():
+            raise ValueError(f"invalid official fact text: {key!r}")
+        elif any(pattern.search(unicodedata.normalize("NFKC", value)) for pattern in (MOBILE, LANDLINE, EMAIL)):
+            raise ValueError(f"contact data in official fact: {key!r}")
+        if key == "creditCode" and (not isinstance(value, str) or re.fullmatch(r"[A-Z0-9]{18}", value) is None):
+            raise ValueError("invalid official credit code")
+        result.append({"key": key, "value": value})
+        seen.add(key)
+    if len(result) > len(FACT_KEYS):
+        raise ValueError("too many official facts")
+    return result
+
+
+def add_facts(record: dict, values: Mapping[str, object]) -> dict:
+    record["facts"] = facts(values)
+    return record
+
+
 def validate_shucheng_catalog(raw: bytes) -> None:
     if (len(raw) != SHUCHENG_CATALOG_BYTES
             or hashlib.sha256(raw).hexdigest() != SHUCHENG_CATALOG_SHA256):
@@ -481,14 +550,28 @@ def parse_shucheng_rows(raw: bytes) -> list[dict]:
         if (cells[3] != "舒城县民政局"
                 or re.fullmatch(r"[0-9A-Z]{18}", cells[7]) is None):
             raise ValueError(f"Shucheng preview row {number} registration evidence changed")
-        # Only the place name and address are projected. In particular, the
-        # source representative and telephone columns never leave this parser.
+        # Keep only public registration fields. The representative and
+        # telephone columns never leave this parser.
+        registration_type = safe_text(cells[1], SHUCHENG_SOURCE_ID, number, "registration type")
+        filing_authority = safe_text(cells[3], SHUCHENG_SOURCE_ID, number, "filing authority")
+        credit_code = cells[7].strip()
+        established_at = safe_text(cells[8], SHUCHENG_SOURCE_ID, number, "established date")
+        registered_capital = safe_text(cells[9], SHUCHENG_SOURCE_ID, number, "registered capital")
+        if re.fullmatch(r"[0-9A-Z]{18}", credit_code) is None:
+            raise ValueError(f"{SHUCHENG_SOURCE_ID} row {number}: credit code changed")
         records.append({
             "id": f"{SHUCHENG_SOURCE_ID}-{number:04d}", "sourceId": SHUCHENG_SOURCE_ID,
             "rowNumber": number,
             "name": safe_text(cells[2], SHUCHENG_SOURCE_ID, number, "name"),
             "address": safe_text(cells[4], SHUCHENG_SOURCE_ID, number, "address"),
             "beds": None, "residentCount": None, "staffCount": None, "services": None,
+            "_facts": {
+                "registrationType": registration_type,
+                "filingAuthority": filing_authority,
+                "creditCode": credit_code,
+                "establishedAt": established_at,
+                "registeredCapital": registered_capital,
+            },
         })
     if len({record["name"] for record in records}) != SHUCHENG_ROWS:
         raise ValueError("Shucheng preview duplicate names changed")
@@ -545,12 +628,23 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": None, "beds": item.beds,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "district": item.region, "institutionNature": item.institution_nature,
+                "buildingArea": item.building_area, "landArea": item.land_area,
+                "ordinaryBeds": item.ordinary_beds, "nursingBeds": item.nursing_beds,
+                "serviceRange": item.service_range, "establishedAt": item.established_at,
+                "facilityType": item.facility_type,
+                "bedComponentNote": "原表普通床位与护理床位之和与养老总床位不一致，保留原表总床位"
+                if item.ordinary_beds + item.nursing_beds != item.beds else None,
+            })
             rows.append((record, "wenzhou", "温州"))
         return rows, {"missingAddress": len(rows), "districtGroups": 11, "bedComponentMismatches": 10}
     if source_id == SHUCHENG_SOURCE_ID:
         records = parse_shucheng_rows(raw)
         if len(records) != expected_count:
             raise ValueError("Shucheng frozen row count differs from source manifest")
+        for record in records:
+            add_facts(record, record.pop("_facts", {}))
         return [(record, "luan", "六安") for record in records], {
             "missingBeds": SHUCHENG_ROWS, "previewRows": SHUCHENG_ROWS,
             "catalogClaimedRows": SHUCHENG_ROWS,
@@ -565,11 +659,18 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
             record = {
                 "id": f"{source_id}-{item.row_number:04d}", "sourceId": source_id,
                 "rowNumber": item.row_number, "name": item.name,
-                "address": item.address, "beds": None,
-                "residentCount": None, "staffCount": None, "services": None,
+                "address": item.address, "beds": item.beds,
+                "residentCount": item.resident_count, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "district": item.district,
+                "institutionNature": item.institution_nature,
+                "registrationAuthority": item.registration_authority,
+                "filingAuthority": item.filing_authority,
+            })
             rows.append((record, "dazhou", "达州"))
-        return rows, {"previewRows": len(rows), "missingBeds": len(rows),
+        return rows, {"previewRows": len(rows),
+                      "missingBeds": sum(item.beds is None for item in source_rows),
                       "catalogClaimedRows": county.row_count}
     if source_id == "sc-pzh-20260901":
         source_rows = parse_panzhihua_rows(raw)
@@ -583,6 +684,7 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": None, "beds": item.beds,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {"district": item.district, "institutionNature": item.nature})
             rows.append((record, "panzhihua", "攀枝花"))
         return rows, {"missingAddress": len(rows), "minimumBeds": 100, "districtGroups": 6}
     if source_id == "zj-prov-20260902":
@@ -598,6 +700,7 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": item.beds,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {"sourceUpdatedAt": ZHEJIANG_SOURCE_UPDATED_AT})
             rows.append((record, item.city_slug, item.city_name))
         return rows, {
             "rawRows": len(source_rows), "uniqueRows": 884, "publicRows": len(rows),
@@ -617,6 +720,7 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": None,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {"sourceSerial": item.source_serial})
             rows.append((record, "tianjin", "天津"))
         return rows, {"missingBeds": len(rows), "previewRows": len(rows), "catalogClaimedRows": 42}
     if source_id == "sd-hz-luxi-20250627":
@@ -633,6 +737,12 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": None,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "creditCode": item.credit_code,
+                "institutionNature": item.institution_nature,
+                "facilityType": item.facility_type,
+                "operationMode": item.operator_category,
+            })
             rows.append((record, "heze", "菏泽"))
         return rows, {"missingBeds": len(rows), "revisionRows": LUXI_NEWER_ROWS}
     if source_id == "sd-taian-20250724":
@@ -649,6 +759,11 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": None,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "district": item.district,
+                "administrativeCode": item.administrative_code,
+                "establishedAt": item.established_at,
+            })
             rows.append((record, "taian", "泰安"))
         return rows, {"missingBeds": len(rows), "revisionRows": TAIAN_NEWER_ROWS}
     if source_id == "sd-jinan-20250721":
@@ -663,6 +778,7 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": item.beds,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {"administrativePath": item.district})
             rows.append((record, "jinan", "济南"))
         return rows, {"missingBeds": 0, "newerSubsetRows": JINAN_LATEST_ROWS}
     if source_id == "sd-weifang-20261110":
@@ -675,8 +791,14 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "id": f"{source_id}-{item.row_number:04d}", "sourceId": source_id,
                 "rowNumber": item.row_number, "name": item.name,
                 "address": item.address, "beds": item.beds,
-                "residentCount": None, "staffCount": None, "services": None,
+                "residentCount": item.resident_count, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "district": item.district,
+                "starLevel": item.star_level,
+                "nursingBeds": item.nursing_beds,
+                "statisticsAt": item.statistics_at,
+            })
             rows.append((record, "weifang", "潍坊"))
         return rows, {"statisticTimeRows": len(rows), "missingBeds": 0}
     if source_id == "sc-dz-20260814":
@@ -689,8 +811,20 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "id": f"{source_id}-{item.row_number:04d}", "sourceId": source_id,
                 "rowNumber": item.row_number, "name": item.name,
                 "address": item.address, "beds": item.beds,
-                "residentCount": None, "staffCount": None, "services": None,
+                "residentCount": item.resident_count, "staffCount": item.staff_count, "services": None,
             }
+            add_facts(record, {
+                "district": item.district,
+                "establishedAt": item.established_at,
+                "fullCareBeds": item.full_care_beds,
+                "dayCareBeds": item.day_care_beds,
+                "nursingBeds": item.nursing_beds,
+                "buildingArea": item.building_area,
+                "landArea": item.land_area,
+                "institutionNature": item.institution_nature,
+                "hardshipSupport": item.hardship_support,
+                "organizer": item.organizer,
+            })
             rows.append((record, "dazhou", "达州"))
         return rows, {"missingBeds": sum(item.beds is None for item in source_rows),
                       "previewRows": len(source_rows), "catalogClaimedRows": 179}
@@ -706,6 +840,7 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": None, "beds": None,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {})
             rows.append((record, "nanchong", "南充"))
         return rows, {"missingAddress": len(source_rows), "missingBeds": len(source_rows)}
     if source_id == "bj-mzj-20260210":
@@ -720,6 +855,7 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": None, "beds": None,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {"starLevel": f"{item.star_level}星级"})
             rows.append((record, item.city_slug, item.city_name))
         return rows, {"missingAddress": len(source_rows), "missingBeds": len(source_rows),
                       "starGroups": 5}
@@ -735,6 +871,12 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": item.beds,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "district": item.district,
+                "gradeValidity": item.grade_validity,
+                "sourceSerial": str(item.source_serial) if not item.is_unnumbered_site else None,
+                "sourceEntryType": "未编号院区" if item.is_unnumbered_site else None,
+            })
             rows.append((record, item.city_slug, item.city_name))
         return rows, {"missingAddress": 0, "missingBeds": len(source_rows),
                       "numberedRows": 265,
@@ -751,6 +893,7 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": item.beds,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {})
             rows.append((record, item.city_slug, item.city_name))
         return rows, {"missingAddress": 0, "missingBeds": len(source_rows),
                       "cityGroups": len({item.city_slug for item in source_rows})}
@@ -766,6 +909,10 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item.address, "beds": item.beds,
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "administrativePath": item.administrative_path,
+                "district": item.district,
+            })
             rows.append((record, item.city_slug, item.city_name))
         return rows, {
             "missingAddress": sum(item.address is None for item in source_rows),
@@ -784,16 +931,26 @@ def projected_rows(raw: bytes, source_id: str, expected_count: int, *, luxi_revi
                 "address": item["address"], "beds": item["beds"],
                 "residentCount": None, "staffCount": None, "services": None,
             }
+            add_facts(record, {
+                "district": item["district"],
+                "subdistrict": item["subdistrict"],
+                "institutionNature": item["institutionNature"],
+                "grade": item.get("grade"),
+                "fullCareBeds": item["fullCareBeds"],
+                "medicalFacilityType": item.get("medicalFacilityType"),
+            })
             rows.append((record, item["citySlug"], item["cityName"]))
         return rows, {"missingAddress": 0, "missingBeds": 0}
     records, audit = parse_source(raw, source_id, expected_count)
     info = SOURCE_INFO[source_id]
+    for record in records:
+        add_facts(record, {})
     return [(record, info["citySlug"], info.get("cityDisplay", info["city"])) for record in records], audit
 
 
 def project(source_dir: Path, source_manifest_path: Path) -> tuple[dict[str, bytes], dict[str, dict[str, int]]]:
     sources = load_source_manifest(source_manifest_path)
-    snapshot_material = [(item["id"], item["sha256"], item["rowCount"]) for item in sources]
+    snapshot_material = [PROJECTION_REVISION, *[(item["id"], item["sha256"], item["rowCount"]) for item in sources]]
     snapshot_id = "v1-" + hashlib.sha256(json_bytes(snapshot_material)).hexdigest()[:16]
     files: dict[str, bytes] = {}
     audits: dict[str, dict[str, int]] = {}

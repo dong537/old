@@ -10,7 +10,10 @@ import unittest
 from pathlib import Path
 
 from lxml import html
-from scripts.dazhou_county_official_rows import SOURCES as DAZHOU_COUNTY_SOURCES
+from scripts.dazhou_county_official_rows import (
+    SOURCES as DAZHOU_COUNTY_SOURCES, parse_dazhou_county_rows,
+)
+from scripts.dazhou_official_rows import PREVIEW as DAZHOU_CITY_PREVIEW, parse_dazhou_rows
 from scripts.hunan_official_rows import CITY_COUNTS
 from scripts.hubei_official_rows import CITY_COUNTS as HUBEI_CITY_COUNTS
 from scripts.shijiazhuang_official_rows import PDF_PATH, extract_shijiazhuang_tables
@@ -23,6 +26,90 @@ SOURCE_MANIFEST = ROOT / "data/raw/national-official-source-manifest.json"
 
 
 class NationalOfficialProjectionTests(unittest.TestCase):
+    def test_frozen_business_fields_survive_the_detail_projection(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "public"
+            run = self.run_builder(output)
+            self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+            records = [record for path in output.rglob("chunk-*.json")
+                       for record in json.loads(path.read_text(encoding="utf-8"))["records"]]
+            self.assertTrue(all(isinstance(record.get("facts"), list) for record in records))
+            by_id = {record["id"]: record for record in records}
+            facts = lambda record_id: {item["key"]: item["value"]
+                                       for item in by_id[record_id]["facts"]}
+            self.assertEqual(facts("bj-mzj-20260210-0001")["starLevel"], "5星级")
+            hunan = facts("hn-mzt-20260112-0001")
+            self.assertEqual(hunan["administrativePath"], "湖南省/长沙市/芙蓉区")
+            self.assertEqual(hunan["district"], "芙蓉区")
+            nanjing = facts("js-nj-20260310-0001")
+            self.assertEqual(nanjing["subdistrict"], "顶山街道")
+            self.assertEqual(nanjing["fullCareBeds"], 1290)
+            self.assertEqual(nanjing["grade"], "五级")
+            self.assertEqual(nanjing["medicalFacilityType"], "否")
+            self.assertEqual(facts("he-sjz-20260320-0001")["gradeValidity"],
+                             "★ ★ ★ ★ ★（2025.01-2027.12）")
+            tianjin = by_id["tj-nankai-20220411-0002"]
+            self.assertEqual(tianjin["rowNumber"], 2)
+            self.assertEqual(facts(tianjin["id"])["sourceSerial"], "10")
+            shijiazhuang = by_id["he-sjz-20260320-0001"]
+            self.assertEqual(facts(shijiazhuang["id"])["sourceSerial"], "1")
+            for row_number in (2, 155, 156):
+                unnumbered = by_id[f"he-sjz-20260320-{row_number:04d}"]
+                unnumbered_facts = facts(unnumbered["id"])
+                self.assertEqual(unnumbered_facts["sourceEntryType"], "未编号院区")
+                self.assertNotIn("sourceSerial", unnumbered_facts)
+            wenzhou = facts("zj-wz-20220826-0002")
+            self.assertEqual((wenzhou["ordinaryBeds"], wenzhou["nursingBeds"]), (80, 20))
+            self.assertEqual(wenzhou["buildingArea"], "1633")
+            self.assertEqual(wenzhou["establishedAt"], "2016-04-07")
+            self.assertEqual(sum(item["key"] == "bedComponentNote" for record in records
+                                 for item in record["facts"]), 10)
+            self.assertEqual(sum(item["key"] == "ordinaryBeds" and item["value"] == 0
+                                 for record in records if record["sourceId"] == "zj-wz-20220826"
+                                 for item in record["facts"]), 8)
+            dazhou = by_id["sc-dz-20260814-0001"]
+            self.assertEqual((dazhou["residentCount"], dazhou["staffCount"]), (8, 23))
+            dazhou_facts = facts(dazhou["id"])
+            self.assertEqual(dazhou_facts["dayCareBeds"], 0)
+            self.assertEqual(dazhou_facts["establishedAt"], "2022年5月7日")
+            self.assertEqual(dazhou_facts["buildingArea"], "14869.2")
+            self.assertNotIn("otherBeds", dazhou_facts)
+            wanyuan = by_id["sc-dz-wanyuan-20260722-0001"]
+            self.assertEqual(wanyuan["beds"], 120)
+            self.assertEqual(facts(wanyuan["id"])["filingAuthority"], "万源市民政局")
+            dazhu = by_id["sc-dz-dazhu-20260722-0001"]
+            self.assertEqual(dazhu["beds"], 100)
+            self.assertEqual(facts(dazhu["id"])["registrationAuthority"], "大竹县民政局")
+            kaijiang = by_id["sc-dz-kaijiang-20260722-0001"]
+            self.assertEqual((kaijiang["beds"], kaijiang["residentCount"]), (162, 97))
+            self.assertEqual(facts("sd-weifang-20261110-0001")["nursingBeds"], 50)
+            self.assertEqual(by_id["sd-weifang-20261110-0001"]["residentCount"], 40)
+            weifang_facts = facts("sd-weifang-20261110-0001")
+            self.assertEqual(weifang_facts["statisticsAt"], "2025-04-10 00:00:00")
+            luxi_facts = facts("sd-hz-luxi-20250627-0001")
+            self.assertEqual(luxi_facts["creditCode"], "91371700MAC1A6K16D")
+            self.assertEqual(luxi_facts["operationMode"], "民办民营")
+            taian_facts = facts("sd-taian-20250724-0001")
+            self.assertEqual(taian_facts["administrativeCode"], "3381C301078F439FE05319003C0A0897")
+            self.assertEqual(taian_facts["establishedAt"], "2024-05-28")
+            self.assertEqual(facts("sd-jinan-20250721-0001")["administrativePath"], "山东省济南市")
+            self.assertEqual(facts("zj-prov-20260902-0001")["sourceUpdatedAt"],
+                             "2026-08-21 09:31:12")
+            shucheng_facts = facts("ah-sc-20261014-0001")
+            self.assertEqual(shucheng_facts["filingAuthority"], "舒城县民政局")
+            self.assertEqual(shucheng_facts["creditCode"], "91341523MA2RLNJB3D")
+            self.assertIn("registrationType", shucheng_facts)
+            self.assertIn("registeredCapital", shucheng_facts)
+            empty_fact_sources = {
+                "cq-mzj-20251222", "js-zjg-20261029", "fj-mzt-undated",
+                "hb-qj-20260615", "sc-ncgp-20250220", "sc-dz-xuanhan-20260722",
+            }
+            self.assertTrue(all(record["facts"] == [] for record in records
+                                if record["sourceId"] in empty_fact_sources))
+            indexes = [record for path in output.rglob("index.v1.json")
+                       for record in json.loads(path.read_text(encoding="utf-8"))["records"]]
+            self.assertTrue(all("facts" not in record for record in indexes))
+
     def run_builder(self, output, *, source_dir=SOURCE_DIR, source_manifest=SOURCE_MANIFEST, check=False):
         command = [sys.executable, str(SCRIPT), "--source-dir", str(source_dir),
                    "--source-manifest", str(source_manifest), "--output-dir", str(output)]
@@ -208,7 +295,7 @@ class NationalOfficialProjectionTests(unittest.TestCase):
                 details.extend(chunk["records"])
             self.assertEqual(len(details), 196)
             self.assertTrue(all(set(row) == {"id", "sourceId", "rowNumber", "name", "address",
-                                              "beds", "residentCount", "staffCount", "services"}
+                                              "beds", "residentCount", "staffCount", "services", "facts"}
                                 and row["address"] is None and row["residentCount"] is None
                                 and row["staffCount"] is None and row["services"] is None for row in details))
             self.assertEqual(sum(row["beds"] for row in rows), 17786)
@@ -351,8 +438,11 @@ class NationalOfficialProjectionTests(unittest.TestCase):
             self.assertEqual(index["records"][0]["name"], "潍坊市潍城区康华老年会所")
             self.assertEqual(index["records"][-1]["name"], "潍坊峡山生态经济开发区绿康源养老康复中心")
             self.assertEqual(sum(row["beds"] for row in details), 31748)
-            self.assertTrue(all(row["residentCount"] is None and row["staffCount"] is None
-                                and row["services"] is None for row in details))
+            self.assertEqual(sum(row["residentCount"] is None for row in details), 5)
+            first_detail = next(row for row in details if row["id"] == "sd-weifang-20261110-0001")
+            self.assertEqual(first_detail["residentCount"], 40)
+            self.assertTrue(all(row["staffCount"] is None and row["services"] is None
+                                for row in details))
 
     def test_panzhihua_preview_adds_twenty_one_bed_threshold_rows(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -380,6 +470,7 @@ class NationalOfficialProjectionTests(unittest.TestCase):
             output = Path(directory) / "public"
             run = self.run_builder(output)
             self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+            audits = json.loads(run.stdout.split("audit=", 1)[1])
             manifest = json.loads((output / "manifest.v1.json").read_text(encoding="utf-8"))
             county_counts = {source.source_id: source.row_count for source in DAZHOU_COUNTY_SOURCES.values()}
             self.assertEqual({item["id"]: item["rowCount"] for item in manifest["sources"]
@@ -391,6 +482,11 @@ class NationalOfficialProjectionTests(unittest.TestCase):
             self.assertEqual(len(index["records"]), 113)
             self.assertEqual({record["chunk"] for record in index["records"]},
                              {"chunk-001.v1.json", "chunk-002.v1.json"})
+            details = []
+            for chunk_name in {record["chunk"] for record in index["records"]}:
+                chunk = json.loads((output / "sichuan" / "dazhou" / chunk_name)
+                                   .read_text(encoding="utf-8"))
+                details.extend(chunk["records"])
             for source in DAZHOU_COUNTY_SOURCES.values():
                 published_source = next(item for item in manifest["sources"] if item["id"] == source.source_id)
                 self.assertEqual((published_source["city"], published_source["publishedAt"],
@@ -400,7 +496,18 @@ class NationalOfficialProjectionTests(unittest.TestCase):
                 records = [row for row in index["records"] if row["sourceId"] == source.source_id]
                 self.assertEqual(len(records), source.row_count)
                 self.assertEqual({row["rowNumber"] for row in records}, set(range(1, source.row_count + 1)))
-                self.assertTrue(all(row["name"] and row["address"] and row["beds"] is None for row in records))
+                self.assertTrue(all(row["name"] and row["address"] for row in records))
+                source_rows = parse_dazhou_county_rows(source, source.preview.read_bytes())
+                source_details = sorted(
+                    (row for row in details if row["sourceId"] == source.source_id),
+                    key=lambda row: row["rowNumber"],
+                )
+                self.assertEqual(audits[source.source_id]["missingBeds"],
+                                 sum(row.beds is None for row in source_rows))
+                self.assertEqual([row["beds"] for row in records],
+                                 [row.beds for row in source_rows])
+                self.assertEqual([row["residentCount"] for row in source_details],
+                                 [row.resident_count for row in source_rows])
             self.assertEqual(index["records"][-1]["id"], "sc-dz-kaijiang-20260722-0014")
 
     def test_real_sources_project_public_rows_without_contact_fields(self):
@@ -518,7 +625,7 @@ class NationalOfficialProjectionTests(unittest.TestCase):
                                               "address", "beds", "chunk"})
             self.assertEqual(set(detailed[0]), {"id", "sourceId", "rowNumber", "name",
                                                "address", "beds", "residentCount",
-                                               "staffCount", "services"})
+                                               "staffCount", "services", "facts"})
             self.assertNotIn("phone", json.dumps(manifest) + json.dumps(indexed) + json.dumps(detailed))
             self.assertNotIn("0512-58111516", json.dumps(detailed))
             self.assertNotIn("15206200290", json.dumps(detailed))
@@ -573,12 +680,15 @@ class NationalOfficialProjectionTests(unittest.TestCase):
             self.assertEqual(by_id["sc-dz-20260814-0030"]["name"], "达州市达川区赵家镇敬老院")
             self.assertEqual(by_id["sc-dz-20260814-0001"]["beds"], 200)
             self.assertIsNone(by_id["sc-dz-20260814-0020"]["beds"])
-            self.assertTrue(all(by_id[f"sc-dz-20260814-{row:04d}"][field] is None
-                                for row in range(1, 31)
-                                for field in ("residentCount", "staffCount", "services")))
+            dazhou_source_rows = parse_dazhou_rows(DAZHOU_CITY_PREVIEW.read_bytes())
+            for source_row in dazhou_source_rows:
+                projected = by_id[f"sc-dz-20260814-{source_row.row_number:04d}"]
+                self.assertEqual(projected["residentCount"], source_row.resident_count)
+                self.assertEqual(projected["staffCount"], source_row.staff_count)
+                self.assertIsNone(projected["services"])
             self.assertTrue(all(by_id[f"fj-mzt-undated-{row:04d}"]["beds"] is None
                                 for row in range(1, 945)))
-            self.assertEqual(sum(record["beds"] is None for record in detailed), 2702)
+            self.assertEqual(sum(record["beds"] is None for record in detailed), 2646)
             self.assertEqual(sum(record["address"] is None for record in detailed), 764)
             self.assertEqual(sum(record["beds"] == 0 for record in detailed), 6)
             self.assertTrue(all(by_id[f"js-zjg-20261029-{row:04d}"]["services"] is None

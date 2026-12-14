@@ -166,3 +166,11 @@ test('filtered directory links carry their return context into detail', () => {
   }));
   assert.ok(html.includes('from=%2Fquanguo%2Fpingtai%2F%3Fq%3D'), '详情链接应保留筛选来源');
 });
+
+test('empty MCA search offers the separate QCC source directory and preserves its keyword', () => {
+  const html = renderToStaticMarkup(React.createElement(McaPublicDirectoryContent, {
+    records: [record], params: new URLSearchParams({ q: '东莞市企石医院' }),
+  }));
+  assert.match(html, /企查查来源线索/);
+  assert.match(html, /href="\/quanguo\/cankao\/\?q=%E4%B8%9C%E8%8E%9E%E5%B8%82%E4%BC%81%E7%9F%B3%E5%8C%BB%E9%99%A2"/);
+});

@@ -6,11 +6,29 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { PublicInstitutionDetailSections, PublicInstitutionSummary, PublicInstitutionHero, PublicInstitutionBottomNav } from '../components/PublicInstitutionDetailSections';
 import { NationalOfficialDetailContent } from '../components/NationalOfficialDetailView';
 import { InstitutionReferenceDetailContent } from '../components/InstitutionReferenceDetailView';
-import { mapOfficialInstitutionDetail, mapReferenceInstitutionDetail } from '../lib/institution-detail-dto';
+import { mapOfficialInstitutionDetail, mapProvinceSourceDetail, mapReferenceInstitutionDetail } from '../lib/institution-detail-dto';
+import { provinceCatalog, provinceOfficialHistory } from '../lib/province-public';
 import type { ReferenceDetailRecord, ReferenceManifest } from '../lib/institution-reference-types';
 import type { NationalOfficialDetailRecord, NationalOfficialManifest, NationalOfficialSource } from '../lib/national-official-types';
 
 Object.assign(globalThis, { React });
+
+test('Guangdong historical building area appears in both header and basic information', () => {
+  const history = provinceOfficialHistory.records.find(item => item.buildingAreaSquareMeters !== null);
+  const record = provinceCatalog.records.find(item => item.id === history?.recordId);
+  assert.ok(record);
+  assert.ok(history);
+  for (const area of [0, 123.45]) {
+    const dto = mapProvinceSourceDetail(record, { ...history, buildingAreaSquareMeters: area });
+    const hero = renderToStaticMarkup(React.createElement(PublicInstitutionHero, {
+      dto, sourceLabel: '官方历史资料', sourceTitle: history.sourceTitle,
+      sourceDate: history.sourceAsOf, returnHref: '/guangdong/jigou/',
+    }));
+    const sections = renderToStaticMarkup(React.createElement(PublicInstitutionDetailSections, { dto }));
+    assert.ok(hero.replace(/<[^>]+>/g, '').includes('原文建筑面积：' + area + ' ㎡'));
+    assert.ok(sections.replace(/<[^>]+>/g, '').includes('原文建筑面积' + area + ' ㎡'));
+  }
+});
 
 const source: NationalOfficialSource = {
   id: 'city-list', province: '河北省', city: '石家庄市', scope: '石家庄市',
@@ -19,8 +37,26 @@ const source: NationalOfficialSource = {
 };
 const official: NationalOfficialDetailRecord = {
   id: 'item-1', sourceId: 'city-list', rowNumber: 1, name: '甲养老院',
-  address: '甲路 1 号', beds: 0, residentCount: null, staffCount: null, services: '日间照护',
+  address: '甲路 1 号', beds: 0, residentCount: null, staffCount: null, services: '日间照护', facts: [],
 };
+
+test('official facts preserve zero, original units and separate source dates in initial HTML', () => {
+  const manifest: NationalOfficialManifest = {
+    schemaVersion: 1, snapshotId: 'test', archivedAt: '2026-01-02', rowCount: 1,
+    sources: [{ ...source, asOf: null }], provinces: [],
+  };
+  const html = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, {
+    manifest, from: null, record: { ...official, facts: [
+      { key: 'ordinaryBeds', value: 0 }, { key: 'buildingArea', value: '14869.2' },
+      { key: 'institutionNature', value: '公建民营' },
+      { key: 'sourceUpdatedAt', value: '2026-08-21 09:31:12' },
+    ] },
+  }));
+  const text = html.replace(/<[^>]+>/g, '');
+  for (const value of ['普通床位0 张', '建筑面积14869.2（原文未注明单位）', '性质（原表）公建民营',
+    '资料时点原文未说明', '发布日期2026-01-01', '原表更新时间2026-08-21 09:31:12']) assert.ok(text.includes(value), value);
+  assert.doesNotMatch(html, /14869\.2 ㎡/);
+});
 const reference: ReferenceDetailRecord = {
   id: 'ref-1', sourceRow: 2, name: '乙养老院', region: '河北省石家庄市', address: null,
   beds: 0, creditCode: null, codeStatus: 'missing', sourceFields: { 经度: 114.5, 纬度: 38.1 },
@@ -227,7 +263,7 @@ test('detail section anchors clear the fixed header and the 60px sticky director
   assert.match(css, /\.detail-section\s*\{\s*scroll-margin-top:\s*calc\(var\(--site-header-h\) \+ var\(--detail-section-nav-h\) \+ 8px\)/);
 });
 
-test('reference detail page keeps candidate evidence after the official-style read-only profile', () => {
+test('reference detail page keeps source verification after the read-only profile without candidate sections', () => {
   const manifest: ReferenceManifest = {
     schemaVersion: 1, snapshotId: 'test', receivedAt: '2026-01-02', rowCount: 1,
     source: { title: '来源线索表', sha256: 'a'.repeat(64), asOf: null }, provinces: [],
@@ -240,7 +276,8 @@ test('reference detail page keeps candidate evidence after the official-style re
   assert.match(html, /aria-label="本页目录"[^>]*class="[^"]*detail-section-nav/);
   assert.ok(html.indexOf('aria-label="床位与费用摘要"') < html.indexOf('aria-label="本页目录"'));
   assert.ok(html.indexOf('aria-label="本页目录"') < html.indexOf('id="fields"'));
-  assert.ok(html.indexOf('id="reviews"') < html.indexOf('id="official"'));
-  assert.ok(html.indexOf('id="official"') < html.indexOf('id="registry"'));
+  assert.ok(html.indexOf('id="reviews"') < html.indexOf('核对这条机构线索'));
+  assert.ok(html.indexOf('核对这条机构线索') < html.indexOf('id="sources"'));
+  assert.doesNotMatch(html, /id="(?:official|registry)"|href="#(?:official|registry)"/);
   assert.doesNotMatch(html, /xl:flex|预约参观|服务申请/);
 });

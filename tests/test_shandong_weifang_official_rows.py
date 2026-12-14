@@ -6,7 +6,8 @@ import io
 import unittest
 
 from scripts.shandong_weifang_official_rows import (
-    CATALOG, LATEST, PRIOR, ROW_COUNT, parse_weifang_rows, validate_weifang_catalog,
+    CATALOG, LATEST, PRIOR, ROW_COUNT, STATISTIC_TIME,
+    parse_weifang_rows, validate_weifang_catalog,
 )
 
 
@@ -32,7 +33,17 @@ class WeifangOfficialRowsTests(unittest.TestCase):
         self.assertEqual((rows[-1].name, rows[-1].beds), ("潍坊峡山生态经济开发区绿康源养老康复中心", 322))
         self.assertEqual(sum(row.beds for row in rows), 31748)
         self.assertEqual(len({row.name for row in rows}), ROW_COUNT)
-        self.assertEqual(set(vars(rows[0])), {"row_number", "name", "address", "beds"})
+        self.assertEqual((rows[0].district, rows[0].star_level, rows[0].nursing_beds,
+                          rows[0].resident_count, rows[0].statistics_at),
+                         ("潍城区", "1星", 50, 40, STATISTIC_TIME))
+        zero = rows[175]
+        self.assertEqual((zero.name, zero.nursing_beds, zero.resident_count, zero.star_level),
+                         ("昌邑青山兴元养老院", 0, 3, "未参加评估"))
+        self.assertIsNone(rows[2].resident_count)
+        self.assertEqual(set(vars(rows[0])), {
+            "row_number", "name", "address", "beds", "district", "star_level",
+            "nursing_beds", "resident_count", "statistics_at",
+        })
 
     def test_fails_on_source_or_license_drift(self):
         with self.assertRaisesRegex(ValueError, "SHA-256"):
@@ -57,6 +68,12 @@ class WeifangOfficialRowsTests(unittest.TestCase):
         date = changed_csv(raw, lambda rows: rows[0].__setitem__("统计时间", "2026-11-10 00:00:00"))
         with self.assertRaisesRegex(ValueError, "statistics|统计时间"):
             parse_weifang_rows(date, PRIOR.read_bytes(), expected_latest_sha=hashlib.sha256(date).hexdigest())
+        nursing = changed_csv(raw, lambda rows: rows[0].__setitem__("护理型床位数", "未知"))
+        with self.assertRaisesRegex(ValueError, "nursing bed"):
+            parse_weifang_rows(nursing, PRIOR.read_bytes(), expected_latest_sha=hashlib.sha256(nursing).hexdigest())
+        star_contact = changed_csv(raw, lambda rows: rows[0].__setitem__("评估星级", "1星 13800000000"))
+        with self.assertRaisesRegex(ValueError, "star level"):
+            parse_weifang_rows(star_contact, PRIOR.read_bytes(), expected_latest_sha=hashlib.sha256(star_contact).hexdigest())
         contact = changed_csv(raw, lambda rows: rows[0].__setitem__("地址", rows[0]["地址"] + " 13800000000"))
         with self.assertRaisesRegex(ValueError, "contact|联系信息"):
             parse_weifang_rows(contact, PRIOR.read_bytes(), expected_latest_sha=hashlib.sha256(contact).hexdigest())

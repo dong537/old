@@ -26,6 +26,7 @@ class PanzhihuaOfficialRowsTests(unittest.TestCase):
         self.assertEqual(rows[0].name, "攀枝花市社会福利院")
         self.assertEqual(rows[-1].name, "盐边县永兴镇敬老院")
         self.assertEqual(rows[0].beds, 170)
+        self.assertEqual((rows[0].district, rows[0].nature), ("市级", "公办"))
         self.assertEqual({row.district for row in rows}, {
             "市级", "东区", "西区", "仁和区", "米易县", "盐边县",
         })

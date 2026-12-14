@@ -43,6 +43,7 @@ class JinanOfficialRow:
     name: str
     address: str
     beds: int
+    district: str
 
 
 def _check_hash(raw: bytes, expected_sha: str, known_sha: str, known_size: int, label: str) -> None:
@@ -103,7 +104,7 @@ def parse_jinan_rows(
         if name in names:
             raise ValueError(f'Jinan row {row_number}: duplicate name')
         names.add(name)
-        result.append(JinanOfficialRow(row_number, name, address, int(beds_text)))
+        result.append(JinanOfficialRow(row_number, name, address, int(beds_text), region))
     old_content = Counter(tuple(row[column] for column in COLUMNS) for row in old_rows)
     new_content = Counter(tuple(row[column] for column in COLUMNS) for row in new_rows)
     if new_content - old_content:

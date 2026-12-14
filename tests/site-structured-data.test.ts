@@ -20,6 +20,9 @@ test('public structured data names the dataset, version, fields, and base-path d
     assert.deepEqual(dataset.distribution.map(item => item.contentUrl), [
       'https://yanglaoxy.com/eldercare/data/mca-catalog/manifest.v1.json',
       'https://yanglaoxy.com/eldercare/data/mca-catalog/index.v1.json',
+      'https://yanglaoxy.com/eldercare/data/mca-catalog/search.v1.json',
+      'https://yanglaoxy.com/eldercare/data/mca-catalog/pages/%7Bpage%7D.v1.json',
+      'https://yanglaoxy.com/eldercare/data/mca-catalog/regions/%7Bregion%7D.v1.json',
     ]);
     assert.equal(organizationSchema().name, '养老信源');
     assert.equal(organizationSchema().url, 'https://yanglaoxy.com/eldercare/');

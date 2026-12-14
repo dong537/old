@@ -1,4 +1,4 @@
-"""Validate two frozen Tai'an CSV versions; publish only historical names/addresses."""
+"""Validate two frozen Tai'an CSV versions and project historical business fields."""
 
 from __future__ import annotations
 
@@ -41,6 +41,9 @@ class TaianOfficialRow:
     row_number: int
     name: str
     address: str
+    district: str | None = None
+    administrative_code: str | None = None
+    established_at: str | None = None
 
 
 def _check_hash(raw: bytes, expected_sha: str, expected_bytes: int, actual_sha: str, label: str) -> None:
@@ -84,12 +87,18 @@ def parse_taian_rows(
     new_rows = _read_csv(newer, "2026", NEWER_ROW_COUNT)
     result = []
     for row_number, row in enumerate(old_rows, 1):
-        name, address = row["机构名称"].strip(), row["机构详细地址"].strip()
+        public_fields = {field: value.strip() for field, value in row.items()}
+        name, address = public_fields["机构名称"], public_fields["机构详细地址"]
         if not name or not address:
             raise ValueError(f"Tai'an row {row_number}: name or address is blank")
-        if CONTACT.search(name) or CONTACT.search(address):
+        if any(CONTACT.search(value) for value in public_fields.values()):
             raise ValueError(f"Tai'an row {row_number}: contact data in public field")
-        result.append(TaianOfficialRow(row_number, name, address))
+        result.append(TaianOfficialRow(
+            row_number=row_number, name=name, address=address,
+            district=public_fields["所属区划名称"] or None,
+            administrative_code=public_fields["所属区划代码"] or None,
+            established_at=public_fields["开办时间"] or None,
+        ))
     if len({row.name for row in result}) != ROW_COUNT:
         raise ValueError("Tai'an source names are no longer unique")
     if any(row not in old_rows for row in new_rows):

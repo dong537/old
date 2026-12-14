@@ -1,4 +1,5 @@
 import { sitePath } from './site-path';
+import { validNationalOfficialFacts } from './national-official-facts';
 import type { NationalOfficialChunk, NationalOfficialCity, NationalOfficialDetailRecord, NationalOfficialIndex, NationalOfficialIndexRecord, NationalOfficialManifest, NationalOfficialProvince, NationalOfficialSource } from './national-official-types';
 
 const root = '/data/national-official/';
@@ -30,8 +31,13 @@ function nullableCount(value: unknown): value is number | null {
   return value === null || count(value);
 }
 
+function sourceOrdinalStart(source: NationalOfficialSource): number {
+  return source.id === 'zj-wz-20220826' ? 2 : 1;
+}
+
 function sourceOrdinalLimit(source: NationalOfficialSource): number {
-  return source.id === 'zj-prov-20260902' ? 1147 : source.rowCount;
+  if (source.id === 'zj-prov-20260902') return 1147;
+  return source.rowCount + sourceOrdinalStart(source) - 1;
 }
 
 function validSource(value: unknown): value is NationalOfficialSource {
@@ -75,18 +81,19 @@ function validIndexRecord(value: unknown, sources: ReadonlyMap<string, NationalO
     typeof value.name !== 'string' || !value.name || (value.address !== null && (typeof value.address !== 'string' || !value.address)) ||
     !nullableCount(value.beds) || typeof value.chunk !== 'string' || !chunkPattern.test(value.chunk)) return false;
   const source = sources.get(value.sourceId)!;
-  return source.province === province && (source.city === null || source.city === city) && (value.rowNumber as number) <= sourceOrdinalLimit(source);
+  return source.province === province && (source.city === null || source.city === city) &&
+    (value.rowNumber as number) >= sourceOrdinalStart(source) && (value.rowNumber as number) <= sourceOrdinalLimit(source);
 }
 
 function validDetailRecord(value: unknown, sources: ReadonlyMap<string, NationalOfficialSource>, province: string, city: string): value is NationalOfficialDetailRecord {
   return object(value) && typeof value.id === 'string' && slugPattern.test(value.id) &&
     typeof value.sourceId === 'string' && sources.has(value.sourceId) &&
     sources.get(value.sourceId)!.province === province && (sources.get(value.sourceId)!.city === null || sources.get(value.sourceId)!.city === city) &&
-    Number.isSafeInteger(value.rowNumber) && (value.rowNumber as number) >= 1 &&
+    Number.isSafeInteger(value.rowNumber) && (value.rowNumber as number) >= sourceOrdinalStart(sources.get(value.sourceId)!) &&
     (value.rowNumber as number) <= sourceOrdinalLimit(sources.get(value.sourceId)!) &&
     typeof value.name === 'string' && Boolean(value.name) && (value.address === null || (typeof value.address === 'string' && Boolean(value.address))) &&
     nullableCount(value.beds) && nullableCount(value.residentCount) && nullableCount(value.staffCount) &&
-    (value.services === null || typeof value.services === 'string');
+    (value.services === null || typeof value.services === 'string') && validNationalOfficialFacts(value.facts);
 }
 
 async function readJson(path: string, signal: AbortSignal, fetcher: typeof fetch): Promise<unknown> {

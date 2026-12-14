@@ -1,5 +1,6 @@
 import type { McaPublicIndexRecord } from './mca-public-types';
 import type { MCA_CATALOG_RELEASE_SOURCE } from './mca-catalog-release-source';
+import type { McaCatalogDirectoryManifest } from './mca-catalog-shards';
 
 /** The locked input layout; images_json stays private until image URLs can be reviewed. */
 export const MCA_CSV_COLUMNS = [
@@ -143,6 +144,9 @@ export const MCA_CATALOG_METADATA: McaCatalogMetadata = {
   distributions: [
     { path: 'manifest.v1.json', mediaType: 'application/json', description: '数据集清单、字段定义、口径和版本历史。' },
     { path: 'index.v1.json', mediaType: 'application/json', description: '按机构 ID 编排的公开索引。' },
+    { path: 'search.v1.json', mediaType: 'application/json', description: '按机构列表字段生成的轻量全国搜索索引。' },
+    { path: 'pages/{page}.v1.json', mediaType: 'application/json', description: '按公开列表页码分块的机构索引。' },
+    { path: 'regions/{region}.v1.json', mediaType: 'application/json', description: '按省级地区分块的机构索引，未归属地区单独列出。' },
     { path: 'details/{sha256(mcaId)}.v1.json', mediaType: 'application/json', description: '按机构 ID 分发的公开详情。' },
   ],
   license: { status: 'not-stated', note: '原始来源未说明聚合投影的再分发授权。' },
@@ -229,6 +233,7 @@ export interface McaCatalogManifest {
   overlapCount: number;
   recordCount: number;
   detailCount: number;
+  directory: McaCatalogDirectoryManifest;
   nationalComplete: false;
   currentStatusVerified: false;
   metadata: McaCatalogMetadata;

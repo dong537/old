@@ -16,7 +16,15 @@ const record: McaCatalogIndexRecord = { ...original, sourceKind: 'csv', collecto
 const manifest: McaCatalogManifest = { schemaVersion: 1, scope: 'partial_mca_csv_catalog', snapshotId: 'csv-test',
   observedSnapshotId: 'observed-test', sourceCsvSha256: 'a'.repeat(64), csvExportDate: '2026-11-30',
   generatedAtUtc: '2026-11-25T01:00:00Z', csvRowCount: 3497, csvStaleCount: 3, observedRecordCount: 231,
-  overlapCount: 131, recordCount: 3597, detailCount: 3597, nationalComplete: false, currentStatusVerified: false,
+  overlapCount: 131, recordCount: 3597, detailCount: 3597,
+  directory: {
+    pageSize: 100,
+    searchIndex: { recordCount: 3597, path: 'search.v1.json' },
+    pages: Array.from({ length: 36 }, (_, index) => ({ page: index + 1, start: index * 100,
+      recordCount: Math.min(100, 3597 - index * 100), path: 'pages/' + String(index + 1).padStart(5, '0') + '.v1.json' })),
+    regions: [{ key: '山西省', defaultCity: '长治市', cities: ['长治市'], recordCount: 3597, path: 'regions/0001.v1.json' }],
+  },
+  nationalComplete: false, currentStatusVerified: false,
   metadata: structuredClone(MCA_CATALOG_METADATA) };
 
 function csvFields(): McaCatalogCsvFields {

@@ -28,7 +28,18 @@ class Wenzhou6724OfficialRowsTests(unittest.TestCase):
         self.assertEqual(Counter(row.region for row in rows), REGION_COUNTS)
         self.assertEqual(len({row.name for row in rows}), 186)
         self.assertEqual(len({row.source_row for row in rows}), 196)
-        self.assertEqual(set(asdict(rows[0])), {'source_row', 'name', 'region', 'beds'})
+        self.assertEqual(set(asdict(rows[0])), {
+            'source_row', 'name', 'region', 'beds', 'institution_nature',
+            'building_area', 'land_area', 'ordinary_beds', 'nursing_beds',
+            'service_range', 'established_at', 'facility_type',
+        })
+        self.assertEqual((rows[0].institution_nature, rows[0].building_area,
+                          rows[0].land_area, rows[0].ordinary_beds,
+                          rows[0].nursing_beds, rows[0].service_range,
+                          rows[0].established_at, rows[0].facility_type), (
+            '租赁', '1633', '3096', 80, 20,
+            '机构养老,日间照料,居家上门服务', '2016-04-07', '民办非营利性',
+        ))
         self.assertTrue(all(isinstance(row.beds, int) and row.beds >= 0 for row in rows))
         self.assertEqual(BED_COMPONENT_MISMATCH_COUNT, 10)
 
