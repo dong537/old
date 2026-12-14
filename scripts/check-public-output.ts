@@ -530,11 +530,11 @@ function validateOfficialManifest(data: unknown): OfficialManifest {
     try { url = new URL(source.url); } catch { throw new Error('官方来源URL无效'); }
     const approvedOpenData = id === 'sc-dz-20260814' && url.origin === 'https://www.dazhoudata.cn' &&
       url.pathname === '/oportal/catalog/8295bd1137254b6699c69992f30de94d' && !url.search && !url.hash;
-    const dazhouCounties: Record<string, { catalogId: string; county: string; title: string; publishedAt: string }> = {
-      'sc-dz-xuanhan-20260722': { catalogId: '98c83f7a84a0488290df5a2025ad6932', county: '宣汉县', title: '宣汉县养老机构信息', publishedAt: '2024-10-30' },
-      'sc-dz-wanyuan-20260722': { catalogId: '567ef5ba62324c16a39e16dfe43094bd', county: '万源市', title: '万源市养老机构信息', publishedAt: '2022-04-21' },
-      'sc-dz-dazhu-20260722': { catalogId: '2bba3e7042374a84bf1c479e066a5c0f', county: '大竹县', title: '大竹县养老机构信息', publishedAt: '2024-10-30' },
-      'sc-dz-kaijiang-20260722': { catalogId: '3583b17b10e544e080458b8107e9364c', county: '开江县', title: '开江县养老机构地址信息', publishedAt: '2021-12-07' },
+    const dazhouCounties: Record<string, { catalogId: string; county: string; title: string; publishedAt: string; publicFields: string }> = {
+      'sc-dz-xuanhan-20260722': { catalogId: '98c83f7a84a0488290df5a2025ad6932', county: '宣汉县', title: '宣汉县养老机构信息', publishedAt: '2024-10-30', publicFields: '机构名称、地址' },
+      'sc-dz-wanyuan-20260722': { catalogId: '567ef5ba62324c16a39e16dfe43094bd', county: '万源市', title: '万源市养老机构信息', publishedAt: '2022-04-21', publicFields: '机构名称、地址、区县、床位数、机构性质、登记机关、备案机关' },
+      'sc-dz-dazhu-20260722': { catalogId: '2bba3e7042374a84bf1c479e066a5c0f', county: '大竹县', title: '大竹县养老机构信息', publishedAt: '2024-10-30', publicFields: '机构名称、地址、区县、床位数、机构性质、登记机关、备案机关' },
+      'sc-dz-kaijiang-20260722': { catalogId: '3583b17b10e544e080458b8107e9364c', county: '开江县', title: '开江县养老机构地址信息', publishedAt: '2021-12-07', publicFields: '机构名称、地址、床位数、入住人数' },
     };
     const dazhouCounty = dazhouCounties[id];
     const approvedDazhouCounty = Boolean(dazhouCounty) && url.origin === 'https://www.dazhoudata.cn' &&
@@ -544,7 +544,7 @@ function validateOfficialManifest(data: unknown): OfficialManifest {
       !String(source.scope).includes('仅达州市' + dazhouCounty.county) ||
       !String(source.scope).includes('来源第N条按冻结预览位次，不等于原表序号') ||
       !String(source.scope).includes('不代表全市或该区县当前在营全量') ||
-      !String(source.scope).includes('仅展示原表已核验业务字段，不含联系人与电话'))) {
+      !String(source.scope).includes('本站仅展示来源已核验的' + dazhouCounty.publicFields + '字段；不展示联系人、电话、法人或主要负责人姓名。'))) {
       throw new Error('达州区县官方来源URL或范围未经批准');
     }
     const approvedPanzhihua = id === 'sc-pzh-20260901' && url.origin === 'https://pzhdata.cn' &&

@@ -40,6 +40,7 @@ from dazhou_official_rows import (
     parse_dazhou_rows, validate_dazhou_catalog,
 )
 from dazhou_county_official_rows import (
+    CountySource,
     SOURCES as DAZHOU_COUNTY_SOURCES,
     parse_dazhou_county_rows, validate_dazhou_county_catalog,
 )
@@ -171,6 +172,28 @@ HEADERS = {
     "js-zjg-20261029": ("序号", "单位名称", "单位地址", "机构床位数", "机构联系电话"),
     "fj-mzt-undated": ("序号", "机构名称", "通讯地址"),
 }
+
+
+def dazhou_county_public_scope(source: CountySource) -> str:
+    fields = ["机构名称", "地址"]
+    if source.district_field is not None:
+        fields.append("区县")
+    if source.beds_field is not None:
+        fields.append("床位数")
+    if source.resident_count_field is not None:
+        fields.append("入住人数")
+    if source.nature_field is not None:
+        fields.append("机构性质")
+    if source.registration_authority_field is not None:
+        fields.append("登记机关")
+    if source.filing_authority_field is not None:
+        fields.append("备案机关")
+    return (
+        "本站仅展示来源已核验的" + "、".join(fields)
+        + "字段；不展示联系人、电话、法人或主要负责人姓名。"
+    )
+
+
 SOURCE_INFO = {
     "cq-mzj-20251222": {
         "filename": "chongqing-20251222.html",
@@ -268,8 +291,8 @@ SOURCE_INFO = {
                 "来源第N条按冻结预览位次，不等于原表序号。"
                 "目录更新于2026-07-22，逐家资料截至日未知；"
                 "不代表全市或该区县当前在营全量，也不证明当前空床。"
-                "原表含个人或联系字段，本站仅展示名称与地址；"
-                "依据达州公共数据开放许可注明来源，并需定期反馈利用情况。"
+                + dazhou_county_public_scope(source)
+                + "依据达州公共数据开放许可注明来源，并需定期反馈利用情况。"
             ),
             "title": source.title, "url": source.url,
             "publishedAt": source.published_at, "asOf": None,

@@ -487,12 +487,29 @@ class NationalOfficialProjectionTests(unittest.TestCase):
                 chunk = json.loads((output / "sichuan" / "dazhou" / chunk_name)
                                    .read_text(encoding="utf-8"))
                 details.extend(chunk["records"])
-            for source in DAZHOU_COUNTY_SOURCES.values():
+            public_fields = {
+                "xuanhan": "机构名称、地址",
+                "wanyuan": "机构名称、地址、区县、床位数、机构性质、登记机关、备案机关",
+                "dazhu": "机构名称、地址、区县、床位数、机构性质、登记机关、备案机关",
+                "kaijiang": "机构名称、地址、床位数、入住人数",
+            }
+            expected_fact_keys = {
+                "xuanhan": set(),
+                "wanyuan": {"district", "institutionNature", "registrationAuthority", "filingAuthority"},
+                "dazhu": {"district", "institutionNature", "registrationAuthority", "filingAuthority"},
+                "kaijiang": set(),
+            }
+            for source_key, source in DAZHOU_COUNTY_SOURCES.items():
                 published_source = next(item for item in manifest["sources"] if item["id"] == source.source_id)
                 self.assertEqual((published_source["city"], published_source["publishedAt"],
                                   published_source["asOf"]), ("达州", source.published_at, None))
                 self.assertIn("仅达州市" + source.county, published_source["scope"])
                 self.assertIn("来源第N条按冻结预览位次", published_source["scope"])
+                self.assertIn(
+                    "本站仅展示来源已核验的" + public_fields[source_key]
+                    + "字段；不展示联系人、电话、法人或主要负责人姓名。",
+                    published_source["scope"],
+                )
                 records = [row for row in index["records"] if row["sourceId"] == source.source_id]
                 self.assertEqual(len(records), source.row_count)
                 self.assertEqual({row["rowNumber"] for row in records}, set(range(1, source.row_count + 1)))
@@ -502,6 +519,8 @@ class NationalOfficialProjectionTests(unittest.TestCase):
                     (row for row in details if row["sourceId"] == source.source_id),
                     key=lambda row: row["rowNumber"],
                 )
+                fact_keys = {fact["key"] for row in source_details for fact in row["facts"]}
+                self.assertTrue(expected_fact_keys[source_key].issubset(fact_keys))
                 self.assertEqual(audits[source.source_id]["missingBeds"],
                                  sum(row.beds is None for row in source_rows))
                 self.assertEqual([row["beds"] for row in records],

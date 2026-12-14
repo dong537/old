@@ -427,10 +427,10 @@ test('official projection pins Panzhihua open-data URL and the 100-bed limit', a
 
 test('official projection pins four Dazhou county previews and their narrow scopes', async () => {
   const counties = [
-    { id: 'sc-dz-xuanhan-20260722', county: '宣汉县', title: '宣汉县养老机构信息', date: '2024-10-30', catalog: '98c83f7a84a0488290df5a2025ad6932' },
-    { id: 'sc-dz-wanyuan-20260722', county: '万源市', title: '万源市养老机构信息', date: '2022-04-21', catalog: '567ef5ba62324c16a39e16dfe43094bd' },
-    { id: 'sc-dz-dazhu-20260722', county: '大竹县', title: '大竹县养老机构信息', date: '2024-10-30', catalog: '2bba3e7042374a84bf1c479e066a5c0f' },
-    { id: 'sc-dz-kaijiang-20260722', county: '开江县', title: '开江县养老机构地址信息', date: '2021-12-07', catalog: '3583b17b10e544e080458b8107e9364c' },
+    { id: 'sc-dz-xuanhan-20260722', county: '宣汉县', title: '宣汉县养老机构信息', date: '2024-10-30', catalog: '98c83f7a84a0488290df5a2025ad6932', publicFields: '机构名称、地址' },
+    { id: 'sc-dz-wanyuan-20260722', county: '万源市', title: '万源市养老机构信息', date: '2022-04-21', catalog: '567ef5ba62324c16a39e16dfe43094bd', publicFields: '机构名称、地址、区县、床位数、机构性质、登记机关、备案机关' },
+    { id: 'sc-dz-dazhu-20260722', county: '大竹县', title: '大竹县养老机构信息', date: '2024-10-30', catalog: '2bba3e7042374a84bf1c479e066a5c0f', publicFields: '机构名称、地址、区县、床位数、机构性质、登记机关、备案机关' },
+    { id: 'sc-dz-kaijiang-20260722', county: '开江县', title: '开江县养老机构地址信息', date: '2021-12-07', catalog: '3583b17b10e544e080458b8107e9364c', publicFields: '机构名称、地址、床位数、入住人数' },
   ];
   for (const county of counties) {
     const files = fixture();
@@ -441,7 +441,7 @@ test('official projection pins four Dazhou county previews and their narrow scop
       source.city = '达州';
       source.title = county.title;
       source.publishedAt = county.date;
-      source.scope = '仅达州市' + county.county + '；来源第N条按冻结预览位次，不等于原表序号；不代表全市或该区县当前在营全量；仅展示原表已核验业务字段，不含联系人与电话';
+      source.scope = '仅达州市' + county.county + '；来源第N条按冻结预览位次，不等于原表序号；不代表全市或该区县当前在营全量；本站仅展示来源已核验的' + county.publicFields + '字段；不展示联系人、电话、法人或主要负责人姓名。';
       source.url = 'https://www.dazhoudata.cn/oportal/catalog/' + county.catalog;
       files.manifest.provinces[0].name = '四川省';
       files.manifest.provinces[0].cities[0].name = '达州';
