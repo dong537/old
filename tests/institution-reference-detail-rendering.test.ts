@@ -60,7 +60,7 @@ test('registry errors have a recovery action and no fabricated registry facts', 
   assert.doesNotMatch(html, /法定代表人|注册资本/);
 });
 
-test('requested Dongguan hospital renders its real address and 50 beds from the cleaned snapshot', async () => {
+test('requested Dongguan hospital preserves its address and conflicting bed rows', async () => {
   const fetcher: typeof fetch = async input => new Response(await readFile(join(process.cwd(), 'public', String(input).replace(/^\/eldercare/, '')), 'utf8'));
   const signal = new AbortController().signal;
   const currentManifest = await loadReferenceManifest(signal, fetcher);
@@ -73,7 +73,8 @@ test('requested Dongguan hospital renders its real address and 50 beds from the 
   const text = html.replace(/<[^>]+>/g, '');
   assert.match(text, /东莞市企石医院/);
   assert.match(text, /东莞市企石镇宝华路115号/);
-  assert.match(text, /原表床位数：50 张/);
+  assert.match(text, /来源记录 0 床（来源行 32157）/);
+  assert.match(text, /来源记录 50 床（来源行 32175）/);
   assert.doesNotMatch(text, /本来源未提供/);
   assert.doesNotMatch(html, /id="registry-snapshots"/);
 });

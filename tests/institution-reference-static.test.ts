@@ -8,7 +8,7 @@ import { InstitutionReferenceProvinceLinks } from '../components/InstitutionRefe
 import { InstitutionReferenceProvincePage } from '../components/InstitutionReferenceProvincePage';
 import { InstitutionReferenceDetailContent } from '../components/InstitutionReferenceDetailView';
 import {
-  getReferenceProvincePage, getReferenceProvinceRouteParams,
+  getReferenceCityIndex, getReferenceProvincePage, getReferenceProvinceRouteParams,
   referenceProvinceHref, referenceProvinceRecordHref, validateReferenceStaticSnapshot,
 } from '../lib/institution-reference-static';
 import type { ReferenceManifest, ReferenceIndex } from '../lib/institution-reference-types';
@@ -141,7 +141,12 @@ test('published source snapshot exposes 31 provinces and pages every row once wi
 
   let total = 0;
   const sourceRows = new Set<number>();
-  const targets = new Map(allIndexes.flatMap(index => referenceRecordsWithDetailIds(index.records).map(record => [record.id, record.detailId] as const)));
+  const targets = new Map<string, string>();
+  for (const index of allIndexes) {
+    const hydratedIndex = getReferenceCityIndex(index.provinceSlug, index.citySlug);
+    assert.ok(hydratedIndex);
+    for (const record of referenceRecordsWithDetailIds(hydratedIndex.records)) targets.set(record.id, record.detailId);
+  }
   for (const province of actual.provinces) {
     const pageCount = Math.ceil(province.count / 20);
     for (let page = 1; page <= pageCount; page++) {

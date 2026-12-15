@@ -1,7 +1,5 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { InstitutionRegistrySnapshotFacts } from '../components/InstitutionRegistrySnapshotFacts';
@@ -12,7 +10,6 @@ import type { InstitutionRegistryCityLinks, InstitutionRegistryTarget } from '..
 import type { QccDetailRecord } from '../lib/qcc-types';
 import { QCC_SOURCE_FIELD_NAMES } from '../lib/qcc-types';
 import { sitePath } from '../lib/site-path';
-import { findReferenceRecord, loadReferenceChunk, loadReferenceIndex, loadReferenceManifest } from '../lib/institution-reference-search';
 
 Object.assign(globalThis, { React });
 
@@ -55,7 +52,8 @@ const registry: QccDetailRecord = {
 };
 const cityPath = `/data/qcc-institution-registry-links/${p}/${c}/links.v1.json`;
 const guangdongChunkPath = '/data/qcc/chunk-001.v1.json';
-const nationalChunkPath = `/data/qcc-national/${p}/${c}/chunk-001.v1.json`;
+const nationalDistractorChunkPath = `/data/qcc-national/${p}/${c}/chunk-001.v1.json`;
+const nationalChunkPath = `/data/qcc-national/${p}/${c}/chunk-003.v1.json`;
 
 function fixture(target: InstitutionRegistryTarget) {
   const cityLinks: InstitutionRegistryCityLinks = {
@@ -84,7 +82,11 @@ function fixture(target: InstitutionRegistryTarget) {
     },
     [`/data/qcc-national/${p}/${c}/index.v1.json`]: {
       schemaVersion: 1, snapshotId: 'v1-national', provinceSlug: p, citySlug: c,
-      records: [{ ...registry, id: nationalTarget.id, province: '广东省', sourceId: 'source-1', chunk: 'chunk-001.v1.json' }],
+      records: [{ ...registry, id: nationalTarget.id, province: '广东省', sourceId: 'source-1', chunk: 'chunk-003.v1.json' }],
+    },
+    [nationalDistractorChunkPath]: {
+      schemaVersion: 1, snapshotId: 'v1-national', provinceSlug: p, citySlug: c,
+      records: [{ ...registry, id: 'qcc-n-distractor', province: '广东省', sourceId: 'source-1' }],
     },
     [nationalChunkPath]: {
       schemaVersion: 1, snapshotId: 'v1-national', provinceSlug: p, citySlug: c,
@@ -112,6 +114,10 @@ test('reference registry detail reads explicit Guangdong and national targets wi
     assert.deepEqual(items[0].referenceIds, [refId]);
     assert.deepEqual(items[0].sourceRows, [2]);
     assert.ok(requested.includes(sitePath(target.kind === 'nationalRegistry' ? nationalChunkPath : guangdongChunkPath)));
+    if (target.kind === 'nationalRegistry') {
+      assert.ok(!requested.includes(sitePath(nationalDistractorChunkPath)));
+      assert.equal(items[0].record.id, nationalTarget.id);
+    }
     assert.equal(requested.filter(request => request === sitePath('/data/qcc-national/manifest.v1.json')).length, 1);
     assert.equal(
       requested.filter(request => request === sitePath('/data/qcc/index.v1.json')).length,
@@ -142,6 +148,32 @@ test('redirect aliases and canonical links resolve once and retain the associate
     [{ ...reference, id: alias, sourceRow: 3 }], signal, fetcher);
   assert.deepEqual(redirected[0].referenceIds, [alias]);
   assert.deepEqual(redirected[0].sourceRows, [3]);
+});
+
+test('merged source aliases resolve through referenceId and redirectedFrom links', async () => {
+  const { files, cityLinks, fetcher } = fixture(guangdongTarget);
+  const mergedAliasId = 'qi-aaaaaaaaaaaa-3';
+  const redirectedAliasId = 'qi-aaaaaaaaaaaa-4';
+  const mergedReference: ReferenceDetailRecord = {
+    ...reference,
+    mergedFrom: [
+      { id: mergedAliasId, sourceRow: 3, reason: 'duplicate', creditCode: reference.creditCode },
+      { id: redirectedAliasId, sourceRow: 4, reason: 'duplicate', creditCode: reference.creditCode },
+    ],
+  };
+  cityLinks.links.push(
+    { referenceId: refId, redirectedFrom: mergedAliasId, target: guangdongTarget },
+    { referenceId: refId, redirectedFrom: redirectedAliasId, target: guangdongTarget },
+  );
+  Object.assign(files['/data/qcc-institution-registry-links/manifest.v1.json'] as object,
+    { referenceRowCount: 3, eligibleReferenceCount: 3, uniqueCodeHitCount: 3, linkedReferenceCount: 3 });
+
+  const items = await loadReferenceRegistrySnapshots(manifest, index, [mergedReference], signal, fetcher);
+
+  assert.equal(items.length, 1);
+  assert.equal(items[0].record.id, guangdongTarget.id);
+  assert.deepEqual(items[0].referenceIds, [refId, mergedAliasId, redirectedAliasId]);
+  assert.deepEqual(items[0].sourceRows, [2, 3, 4]);
 });
 
 test('registry enrichment rejects code, target and detail snapshot mismatches', async () => {
@@ -265,34 +297,5 @@ test('registry source fields mark pseudo addresses and retain redaction markers 
     assert.match(text, /更多电话\[已遮蔽\]/);
     assert.doesNotMatch(text, /13800138000|test@example\.com/);
     assert.ok(text.includes('企业简介提供养老服务'));
-  }
-});
-
-test('real reference snapshots resolve a Guangdong target, a redirected national target and an unlinked hospital', async () => {
-  const publicRoot = join(process.cwd(), 'public');
-  const prefix = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH ?? '';
-  const fetcher = (async (input: RequestInfo | URL) => {
-    const path = String(input);
-    assert.ok(path.startsWith(prefix + '/data/'));
-    return new Response(readFileSync(join(publicRoot, path.slice(prefix.length + 1))));
-  }) as typeof fetch;
-  const sourceManifest = await loadReferenceManifest(signal, fetcher);
-  for (const sample of [
-    { province: 'p-ee410024807c', city: 'c-82a1c1f6deb7', id: 'qi-6bc157e26959-32158', target: 'gd-qcc-5fde2f8643c49af27bd7' },
-    { province: 'p-2e9414cac2ca', city: 'c-e8be3ae868e3', id: 'qi-6bc157e26959-10758', target: 'qcc-n-ed362e29c3497aa19dd4' },
-    { province: 'p-ee410024807c', city: 'c-82a1c1f6deb7', id: 'qi-6bc157e26959-32175', target: null },
-  ]) {
-    const sourceIndex = await loadReferenceIndex(sourceManifest, sample.province, sample.city, signal, fetcher);
-    const indexed = findReferenceRecord(sourceIndex.records, sample.id);
-    assert.ok(indexed);
-    const chunk = await loadReferenceChunk(sourceManifest, sourceIndex, indexed.chunk, signal, fetcher);
-    const record = chunk.records.find(item => item.id === sample.id);
-    assert.ok(record);
-    const items = await loadReferenceRegistrySnapshots(sourceManifest, sourceIndex, [record], signal, fetcher);
-    assert.deepEqual(items.map(item => item.record.id), sample.target ? [sample.target] : []);
-    for (const item of items) {
-      assert.equal(item.record.creditCode, record.creditCode);
-      assert.deepEqual(item.sourceRows, [record.sourceRow, ...(record.mergedFrom ?? []).map(alias => alias.sourceRow)].sort((a, b) => a - b));
-    }
   }
 });
