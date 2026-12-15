@@ -753,6 +753,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
   const nationalIndexes = new Map<string, NationalIndexSummary>();
   const nationalChunks = new Map<string, NationalChunkSummary>();
   let officialManifest: OfficialManifest | null = null;
+  const officialSources = new Map<string, OfficialSource>();
   const officialIndexes = new Map<string, OfficialIndexSummary>();
   const officialChunks = new Map<string, OfficialChunkSummary>();
   const institutionReferenceFiles = new Map<string, string>();
@@ -838,7 +839,9 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
         }
         try { data = JSON.parse(content); } catch { throw new Error('官方来源投影不是有效JSON：' + relative); }
         if (relative === officialManifestPath) {
-          officialManifest = validateOfficialManifest(data);
+          const manifest = validateOfficialManifest(data);
+          officialManifest = manifest;
+          for (const source of manifest.sources) officialSources.set(source.id, source);
         } else {
           const indexMatch = relative.match(officialIndexPath);
           const chunkMatch = relative.match(officialChunkPath);
@@ -1093,7 +1096,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
     const record = id && officialDetails.get(id);
     const authority = record && record.facts.find(fact => fact.key === 'registrationAuthority')?.value;
     if (typeof authority !== 'string') throw new Error('官方详情缺少同一来源行的已校验登记机关：' + relative);
-    const source = record && officialManifest?.sources.find(item => item.id === record.sourceId);
+    const source = record && officialSources.get(record.sourceId);
     let remaining = removeReviewedOfficialAuthority(content, authority, relative.endsWith('.txt'));
     if (source && (source.id === 'sc-dz-wanyuan-20260722' || source.id === 'sc-dz-dazhu-20260722')) {
       remaining = removeReviewedOfficialScope(remaining, source.scope);
