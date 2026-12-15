@@ -140,6 +140,19 @@ test('public scan recognizes the approved registration authority label in offici
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
+test('public scan allows the reviewed registration authority field name on the methodology page', async () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'eldercare-methodology-isolation-'));
+  const page = path.join(dir, 'rules', 'index.html');
+  try {
+    mkdirSync(path.dirname(page), { recursive: true });
+    writeFileSync(page, '<p>公开来源字段包括登记机关。</p>');
+    assert.equal((await scanPublicOutput(dir, [])).filesScanned, 1);
+
+    writeFileSync(page, '<p>公开来源字段包括登记机关。</p><span>实缴资本</span>');
+    await assert.rejects(scanPublicOutput(dir, []), /私有/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('public scan permits reviewed policy prose without masking private leaks', async () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'eldercare-policy-isolation-'));
   const prose = '非营利性养老服务机构可凭登记机关发给的社会服务机构登记证书申请划拨供地。';
