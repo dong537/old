@@ -8,34 +8,54 @@ import { Logo } from './DirectoryUi';
 import { directoryFilterKeys, directoryFilterValue } from './mca-public-directory-filters';
 
 const categoryGroups = [
-  { id: 'institutions', name: '机构查询', links: [
-    { href: '/quanguo/pingtai/', name: '全国机构资料' },
-    { href: '/guangzhou/jigou/', name: '广州机构名录' },
-    { href: '/quanguo/jiage/', name: '价格参考' },
-    { href: '/quanguo/duibi/', name: '机构对比' },
-    { href: '/quanguo/cankao/', name: '机构线索' },
+  { id: 'institutions', name: '查询', sections: [
+    { name: '机构目录', links: [
+      { href: '/quanguo/pingtai/', name: '全国机构查询' },
+      { href: '/guangzhou/jigou/', name: '广州机构名录' },
+    ] },
+    { name: '机构参考', links: [
+      { href: '/quanguo/cankao/', name: '机构线索' },
+      { href: '/quanguo/jiage/', name: '价格参考' },
+      { href: '/quanguo/duibi/', name: '机构对比' },
+    ] },
   ] },
-  { id: 'services', name: '服务与办事', links: [
-    { href: '/quanguo/shangmen/', name: '全国上门服务' },
-    { href: '/quanguo/changhuxian/', name: '长护险指南' },
-    { href: '/guangzhou/shangmen/', name: '广州服务记录' },
-    { href: '/quanguo/banshi/#personal-items', name: '个人办事事项' },
-    { href: '/butie/', name: '养老补贴指南' },
-    { href: '/rencai/', name: '养老人才指南' },
+  { id: 'policy', name: '政策资讯', sections: [
+    { name: '政策与规范', links: [
+      { href: '/zhengce/?type=zhengce', name: '政策文件' },
+      { href: '/zhengce/?type=fagui', name: '法律法规' },
+      { href: '/zhengce/?type=biaozhun', name: '标准规范' },
+    ] },
+    { name: '公开资讯', links: [
+      { href: '/zhengce/?type=zixun', name: '官方资讯动态' },
+    ] },
   ] },
-  { id: 'policy', name: '政策咨询', links: [
-    { href: '/zhengce/?type=zhengce', name: '政策文件' },
-    { href: '/zhengce/?type=fagui', name: '法律法规' },
-    { href: '/zhengce/?type=biaozhun', name: '标准规范' },
-    { href: '/zhengce/?type=zixun', name: '官方资讯动态' },
-    { href: '/anquan/', name: '安全教育' },
+  { id: 'services', name: '养老服务', sections: [
+    { name: '找服务', links: [
+      { href: '/quanguo/shangmen/', name: '全国上门服务' },
+      { href: '/guangzhou/shangmen/', name: '广州服务记录' },
+    ] },
+    { name: '办事与保障', links: [
+      { href: '/quanguo/changhuxian/', name: '长护险指南' },
+      { href: '/quanguo/banshi/#personal-items', name: '个人办事事项' },
+      { href: '/butie/', name: '养老补贴指南' },
+    ] },
+    { name: '人才与安全', links: [
+      { href: '/rencai/', name: '养老人才指南' },
+      { href: '/anquan/', name: '安全教育' },
+    ] },
   ] },
-  { id: 'resources', name: '资料核验', links: [
-    { href: '/quanguo/laiyuan/', name: '官方来源' },
-    { href: '/quanguo/zhuti/', name: '登记主体候选' },
-    { href: '/quanguo/gongshang/', name: '已核对登记资料' },
-    { href: '/rules/', name: '来源与方法' },
-    { href: '/corrections/', name: '资料纠错' },
+  { id: 'resources', name: '信源核验', sections: [
+    { name: '官方来源', links: [
+      { href: '/quanguo/laiyuan/', name: '官方来源目录' },
+    ] },
+    { name: '登记资料', links: [
+      { href: '/quanguo/zhuti/', name: '登记主体候选' },
+      { href: '/quanguo/gongshang/', name: '已核对登记资料' },
+    ] },
+    { name: '维护与方法', links: [
+      { href: '/rules/', name: '来源与方法' },
+      { href: '/corrections/', name: '资料纠错' },
+    ] },
   ] },
 ] as const;
 
@@ -89,13 +109,16 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
   const router = useRouter();
   const [q, setQ] = useState(searchKeyword);
   const currentParams = new URLSearchParams(currentSearch);
-  const linksForGroup = (groupId: string) => {
+  const sectionsForGroup = (groupId: string) => {
     const group = categoryGroups.find(candidate => candidate.id === groupId);
     if (!group) return [];
     return group.id === 'institutions' && showMcaPreview
-      ? [...group.links, { href: '/quanguo/mca-preview/', name: '全国平台本机预览' }]
-      : group.links;
+      ? group.sections.map((section, index) => index === 0
+        ? { ...section, links: [...section.links, { href: '/quanguo/mca-preview/', name: '全国平台本机预览' }] }
+        : section)
+      : group.sections;
   };
+  const linksForGroup = (groupId: string) => sectionsForGroup(groupId).flatMap(section => section.links);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const headerRef = useRef<HTMLElement>(null);
   const navRef = useRef<HTMLDivElement>(null);
@@ -234,8 +257,11 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
                   {group.name}<span aria-hidden="true" className="site-nav-chevron">⌄</span>
                 </button>
                 <div id={'site-menu-' + group.id} data-nav-panel={openMenu === group.id ? 'open' : 'closed'} aria-hidden={openMenu !== group.id} inert={openMenu !== group.id}
-                  className={'site-nav-panel site-dropdown site-dropdown-list' + (index === categoryGroups.length - 1 ? ' site-dropdown-right' : '')}>
-                  {links.map(item => navLink(item))}
+                  className={'site-nav-panel site-dropdown site-dropdown-list' + (index < 2 ? ' site-dropdown-left' : index === 2 ? ' site-dropdown-center' : ' site-dropdown-right')}>
+                  {sectionsForGroup(group.id).map(section => <section className="site-dropdown-section" key={section.name}>
+                    <h3>{section.name}</h3>
+                    <div>{section.links.map(item => navLink(item))}</div>
+                  </section>)}
                 </div>
               </div>
             );
@@ -264,8 +290,11 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
               if (!group) return null;
               return <details className="site-mobile-nav-group" key={group.id}>
                 <summary>{group.name}<span aria-hidden="true" className="site-nav-chevron">⌄</span></summary>
-                <div>
-                  {linksForGroup(group.id).map(link => navLink(link, true))}
+                <div className="site-mobile-nav-sections">
+                  {sectionsForGroup(group.id).map(section => <section key={section.name}>
+                    <h3>{section.name}</h3>
+                    <div>{section.links.map(link => navLink(link, true))}</div>
+                  </section>)}
                 </div>
               </details>;
             })}</nav>

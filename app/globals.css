@@ -206,7 +206,13 @@
 .site-nav-item .site-nav-chevron { font-size: 14px; }
 .site-dropdown { position: absolute; top: 100%; left: 0; z-index: 40; width: max-content; min-width: 205px; max-width: 300px; border: 1px solid #e5e2df; border-top: 3px solid #cf1322; background: #fff; padding: 8px 0; }
 .site-dropdown-right { left: auto; right: 0; }
-.site-dropdown-list { display: grid; width: min(280px,calc(100vw - 32px)); max-height: min(70svh,420px); grid-template-columns: 1fr; overflow-y: auto; overscroll-behavior: contain; }
+.site-dropdown-left { left: 0; }
+.site-dropdown-center { left: 50%; translate: -50% 0; }
+.site-dropdown-list { display: grid; width: min(760px,calc(100vw - 32px)); max-width: min(760px,calc(100vw - 32px)); max-height: min(70svh,420px); grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); overflow-y: auto; overscroll-behavior: contain; padding: 12px 8px; }
+.site-dropdown-section { min-width: 0; padding: 0 10px; }
+.site-dropdown-section + .site-dropdown-section { border-left: 1px solid #eee4e1; }
+.site-dropdown-section h3, .site-mobile-nav-sections h3 { margin: 0; padding: 5px 12px 8px; color: #806d62; font-size: 13px; font-weight: 600; line-height: 1.4; }
+.site-dropdown-section > div, .site-mobile-nav-sections section > div { display: grid; grid-template-columns: 1fr; }
 .site-menu-link { display: flex; align-items: center; min-height: 44px; padding: 10px 22px; color: #444; font-size: 16px; text-decoration: none; }
 .site-menu-link:hover, .site-menu-link[aria-current="page"] { background: #fcf3f1; color: #cf1322; }
 .site-nav-mobile { display: none; }
@@ -335,7 +341,9 @@
   .site-mobile-nav-group > summary:focus-visible { outline-offset: -3px; }
   .site-mobile-nav-group[open] > summary { color: #a80f1c; background: #fff8f7; }
   .site-mobile-nav-group[open] > summary > .site-nav-chevron { transform: rotate(180deg); }
-  .site-mobile-nav-group > div { display: grid; grid-column: 1 / -1; grid-template-columns: 1fr; padding: 0 8px 8px; }
+  .site-mobile-nav-group > .site-mobile-nav-sections { display: grid; grid-column: 1 / -1; grid-template-columns: 1fr; gap: 10px; padding: 0 8px 12px; }
+  .site-mobile-nav-sections section { min-width: 0; }
+  .site-mobile-nav-sections h3 { padding: 8px 10px 3px; }
   .site-mobile-nav-group .site-menu-link { min-width: 0; min-height: 46px; border-top: 1px solid #f1e8e5; padding: 9px 10px; line-height: 1.45; }
   .site-footer-main { gap: 32px; }
 }
