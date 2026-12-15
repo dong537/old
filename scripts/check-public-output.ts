@@ -38,7 +38,7 @@ function privateMarkerScanText(relative: string, content: string): string {
     ? reviewedPolicyPhrases.reduce((text, phrase) => text.replaceAll(phrase, ''), content)
     : content;
   // The methodology page lists public source fields by label, including the authority name.
-  if (relative === 'rules/index.html') scanText = scanText.replaceAll('登记机关', '');
+  if (relative === 'rules/index.html' || relative === 'rules/index.txt') scanText = scanText.replaceAll('登记机关', '');
   // This client bundle includes the public label for a source-validated official fact.
   if (nationalOfficialFactChunkPath.test(relative)) scanText = scanText.replaceAll('登记机关', '');
   return scanText;

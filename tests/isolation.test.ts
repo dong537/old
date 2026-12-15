@@ -140,16 +140,21 @@ test('public scan recognizes the approved registration authority label in offici
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
-test('public scan allows the reviewed registration authority field name on the methodology page', async () => {
+test('public scan allows the reviewed registration authority field name on methodology HTML and text exports', async () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'eldercare-methodology-isolation-'));
-  const page = path.join(dir, 'rules', 'index.html');
+  const directory = path.join(dir, 'rules');
   try {
-    mkdirSync(path.dirname(page), { recursive: true });
-    writeFileSync(page, '<p>公开来源字段包括登记机关。</p>');
-    assert.equal((await scanPublicOutput(dir, [])).filesScanned, 1);
+    mkdirSync(directory, { recursive: true });
 
-    writeFileSync(page, '<p>公开来源字段包括登记机关。</p><span>实缴资本</span>');
-    await assert.rejects(scanPublicOutput(dir, []), /私有/);
+    for (const extension of ['html', 'txt']) {
+      const page = path.join(directory, `index.${extension}`);
+      writeFileSync(page, '公开来源字段包括登记机关。');
+      assert.equal((await scanPublicOutput(dir, [])).filesScanned, extension === 'html' ? 1 : 2);
+
+      writeFileSync(page, '公开来源字段包括登记机关。实缴资本');
+      await assert.rejects(scanPublicOutput(dir, []), /私有/);
+      writeFileSync(page, '公开来源字段包括登记机关。');
+    }
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
