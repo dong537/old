@@ -48,7 +48,7 @@ function jsonFetch(files: Record<string, unknown>, requested: string[]): typeof 
   }) as typeof fetch;
 }
 
-test('registry candidate loader verifies all three snapshots and keeps site base path', async () => {
+test('registry candidate loader verifies link and national snapshots and keeps site base path', async () => {
   const previous = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH;
   process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH = '/eldercare';
   try {
@@ -56,7 +56,6 @@ test('registry candidate loader verifies all three snapshots and keeps site base
     const files = {
       ['/eldercare' + manifestPath]: manifest,
       '/eldercare/data/qcc-national/manifest.v1.json': { schemaVersion: 1, snapshotId: 'v1-national' },
-      '/eldercare/data/qcc/index.v1.json': { schemaVersion: 1, snapshotId: 'v1-guangdong' },
       ['/eldercare' + cityPath]: cityLinks,
     };
     const fetcher = jsonFetch(files, requested);
@@ -94,11 +93,40 @@ test('registry candidate loader rejects stale snapshots, wrong province, orphan 
   await assert.rejects(loadCity({ ...cityLinks, links: [{ referenceId: refId, target: { ...target, citySlug: '../escape' } }] }), /目标/);
   await assert.rejects(loadCity({ ...cityLinks, links: [{ referenceId: refId, target: { ...target, phone: '13800000000' } }] }), /目标/);
   await assert.rejects(loadCity({ ...cityLinks, links: [{ referenceId: refId, target }, { referenceId: refId, target }] }), /引用/);
+  await assert.rejects(loadCity({ ...cityLinks, links: [{ referenceId: refId, redirectedFrom: refId, target }] }), /引用/);
+  await assert.rejects(loadCity({ ...cityLinks, links: [{ referenceId: refId, redirectedFrom: '../invalid', target }] }), /引用/);
   await assert.rejects(loadCity({ ...cityLinks, links: [] , extra: true }), /格式/);
   await assert.rejects(loadInstitutionRegistryCityLinks(manifest, referenceManifest, referenceIndex, signal, jsonFetch({}, [])), /HTTP/);
 });
 
-test('real registry projection covers every city and reconciles the published totals', async () => {
+test('registry links retain snapshot checks after row cleanup and accept explicit redirected IDs', async () => {
+  const signal = new AbortController().signal;
+  const sourceFiles = {
+    [sitePath(manifestPath)]: { ...manifest, referenceRowCount: 2 },
+    [sitePath('/data/qcc-national/manifest.v1.json')]: { schemaVersion: 1, snapshotId: 'v1-national' },
+    [sitePath('/data/qcc/index.v1.json')]: { schemaVersion: 1, snapshotId: 'v1-guangdong' },
+  };
+  const loaded = await loadInstitutionRegistryLinksManifest(referenceManifest, signal, jsonFetch(sourceFiles, []));
+  const redirected = { ...cityLinks, links: [{ referenceId: refId, redirectedFrom: 'qi-aaaaaaaaaaaa-3', target }] };
+  assert.deepEqual(await loadInstitutionRegistryCityLinks(loaded, referenceManifest, referenceIndex, signal,
+    jsonFetch({ [sitePath(cityPath)]: redirected }, [])), redirected);
+  const pairedManifest = { ...loaded, linkedReferenceCount: 2 };
+  for (const links of [
+    [cityLinks.links[0], redirected.links[0]],
+    [redirected.links[0], cityLinks.links[0]],
+  ]) {
+    const paired = { ...cityLinks, links };
+    assert.deepEqual(await loadInstitutionRegistryCityLinks(pairedManifest, referenceManifest, referenceIndex, signal,
+      jsonFetch({ [sitePath(cityPath)]: paired }, [])), paired);
+  }
+  await assert.rejects(loadInstitutionRegistryCityLinks(pairedManifest, referenceManifest, referenceIndex, signal,
+    jsonFetch({ [sitePath(cityPath)]: { ...cityLinks, links: [cityLinks.links[0],
+      { ...redirected.links[0], target: { ...target, id: 'qcc-n-' + 'f'.repeat(20) } }] } }, [])), /冲突/);
+  await assert.rejects(loadInstitutionRegistryLinksManifest({ ...referenceManifest, rowCount: 3 }, signal,
+    jsonFetch(sourceFiles, [])), /计数/);
+});
+
+test('real registry projection validates every surviving link after row cleanup', async () => {
   const prefix = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH ?? '';
   const publicRoot = join(process.cwd(), 'public');
   const fetcher = (async (input: RequestInfo | URL) => {
@@ -125,6 +153,6 @@ test('real registry projection covers every city and reconciles the published to
     }
   }
   assert.equal(regions, linksManifest.regionCount);
-  assert.equal(linked, linksManifest.linkedReferenceCount);
+  assert.ok(linked > 0 && linked <= linksManifest.linkedReferenceCount);
   assert.equal(linksManifest.uniqueCodeHitCount, linksManifest.linkedReferenceCount + linksManifest.crossProvinceHitCount);
 });

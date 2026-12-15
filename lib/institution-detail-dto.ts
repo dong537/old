@@ -1,4 +1,5 @@
 import type { ReferenceDetailRecord } from './institution-reference-types';
+import { referenceRecordAddress } from './institution-reference-search';
 import type { NationalOfficialDetailRecord, NationalOfficialFactKey, NationalOfficialSource } from './national-official-types';
 import { officialAddressLabel } from './national-official-presentation';
 import type { Institution } from './types';
@@ -6,7 +7,7 @@ import type { ProvinceSourceRecord } from './province-types';
 import type { ProvinceOfficialHistoryRecord } from './province-history-types';
 
 export type DetailSource = 'reference' | 'official' | 'guangzhou' | 'province';
-export type DetailAvailability = 'recorded' | 'source_missing';
+export type DetailAvailability = 'recorded' | 'source_missing' | 'source_not_covered';
 
 /** A source missing a field is not evidence that an institution has no such service. */
 export interface DetailFact<T> {
@@ -71,9 +72,9 @@ export interface PublicInstitutionDetailDto {
   reviews: { count: DetailFact<number>; score: DetailFact<number> };
 }
 
-function fact<T>(label: string, value: T | null, source: DetailSource): DetailFact<T> {
+function fact<T>(label: string, value: T | null, source: DetailSource, missing: DetailAvailability = 'source_missing'): DetailFact<T> {
   const normalized = typeof value === 'string' && value.trim() === '' ? null : value;
-  return { label, value: normalized, availability: normalized === null ? 'source_missing' : 'recorded', source };
+  return { label, value: normalized, availability: normalized === null ? missing : 'recorded', source };
 }
 
 function rawCoordinate(value: string | number | null | undefined, max: number): number | null {
@@ -83,56 +84,59 @@ function rawCoordinate(value: string | number | null | undefined, max: number): 
 }
 
 function referenceMapPoint(record: ReferenceDetailRecord): MapPoint | null {
+  if (record.addressStatus === 'fragment' || record.addressStatus === 'misaligned' || record.mapPointSourceRow === null) return null;
   const longitude = rawCoordinate(record.sourceFields['经度'], 180);
   const latitude = rawCoordinate(record.sourceFields['纬度'], 90);
   return longitude === null || latitude === null ? null : { longitude, latitude };
 }
 
 function unavailableFields(source: DetailSource) {
+  const missing = source === 'reference' ? 'source_not_covered' : 'source_missing';
+  const absent = <T,>(label: string, value: T | null, fieldSource: DetailSource) => fact(label, value, fieldSource, missing);
   return {
     profile: {
-      facilityType: fact<string>('设施类型', null, source),
-      starLevel: fact<string>('机构星级', null, source),
-      subsidyStatus: fact<string>('养老消费补贴', null, source),
-      functionPositioning: fact<string>('功能定位', null, source),
-      tags: fact<string[]>('机构标签', null, source),
-      areaSqm: fact<number>('机构面积', null, source),
-      contactName: fact<string>('联系人', null, source),
-      contactPhone: fact<string>('联系电话', null, source),
-      photos: fact<FacilityPhoto[]>('机构图片', null, source),
-      mapPoint: fact<MapPoint>('地图坐标', null, source),
+      facilityType: absent<string>('设施类型', null, source),
+      starLevel: absent<string>('机构星级', null, source),
+      subsidyStatus: absent<string>('养老消费补贴', null, source),
+      functionPositioning: absent<string>('功能定位', null, source),
+      tags: absent<string[]>('机构标签', null, source),
+      areaSqm: absent<number>('机构面积', null, source),
+      contactName: absent<string>('联系人', null, source),
+      contactPhone: absent<string>('联系电话', null, source),
+      photos: absent<FacilityPhoto[]>('机构图片', null, source),
+      mapPoint: absent<MapPoint>('地图坐标', null, source),
     },
-    introduction: fact<string>('机构介绍', null, source),
+    introduction: absent<string>('机构介绍', null, source),
     beds: {
-      dayCare: fact<number>('日托床位数', null, source),
-      fullCare: fact<number>('全托床位数', null, source),
-      nursing: fact<number>('护理型床位数', null, source),
-      residents: fact<number>('入住老年人总数', null, source),
-      staff: fact<number>('从业人员数', null, source),
+      dayCare: absent<number>('日托床位数', null, source),
+      fullCare: absent<number>('全托床位数', null, source),
+      nursing: absent<number>('护理型床位数', null, source),
+      residents: absent<number>('入住老年人总数', null, source),
+      staff: absent<number>('从业人员数', null, source),
     },
     monthlyFees: {
-      total: fact<MonthlyFeeRange>('月总费用', null, source),
-      bed: fact<MonthlyFeeRange>('床位费用', null, source),
-      care: fact<MonthlyFeeRange>('护理费用', null, source),
-      meal: fact<MonthlyFeeRange>('膳食费用', null, source),
+      total: absent<MonthlyFeeRange>('月总费用', null, source),
+      bed: absent<MonthlyFeeRange>('床位费用', null, source),
+      care: absent<MonthlyFeeRange>('护理费用', null, source),
+      meal: absent<MonthlyFeeRange>('膳食费用', null, source),
     },
     monthlyFeeNotes: {
-      total: fact<string>('月总费用说明', null, source),
-      bed: fact<string>('床位费用说明', null, source),
-      care: fact<string>('护理费用说明', null, source),
-      meal: fact<string>('膳食费用说明', null, source),
+      total: absent<string>('月总费用说明', null, source),
+      bed: absent<string>('床位费用说明', null, source),
+      care: absent<string>('护理费用说明', null, source),
+      meal: absent<string>('膳食费用说明', null, source),
     },
     services: {
-      content: fact<string>('服务内容', null, source),
-      team: fact<string>('服务团队', null, source),
-      time: fact<string>('服务时间', null, source),
-      range: fact<string>('服务范围', null, source),
-      notes: fact<string>('服务说明', null, source),
+      content: absent<string>('服务内容', null, source),
+      team: absent<string>('服务团队', null, source),
+      time: absent<string>('服务时间', null, source),
+      range: absent<string>('服务范围', null, source),
+      notes: absent<string>('服务说明', null, source),
     },
-    chargeItems: fact<ChargeItem[]>('收费标准', null, source),
+    chargeItems: absent<ChargeItem[]>('收费标准', null, source),
     reviews: {
-      count: fact<number>('平台评价次数', null, source),
-      score: fact<number>('平台综合评分', null, source),
+      count: absent<number>('平台评价次数', null, source),
+      score: absent<number>('平台综合评分', null, source),
     },
   };
 }
@@ -142,7 +146,7 @@ export function mapReferenceInstitutionDetail(record: ReferenceDetailRecord): Pu
   return {
     kind: 'reference', name: record.name, region: record.region,
     profile: { ...missing.profile, mapPoint: fact('原表坐标（未核实）', referenceMapPoint(record), 'reference') },
-    address: fact('原表地址字段（未核实）', record.address, 'reference'),
+    address: fact('原表地址字段（未核实）', referenceRecordAddress(record), 'reference'),
     introduction: missing.introduction,
     beds: { total: fact('原表床位数', record.beds, 'reference'), ...missing.beds },
     monthlyFees: missing.monthlyFees, monthlyFeeNotes: missing.monthlyFeeNotes, services: missing.services,

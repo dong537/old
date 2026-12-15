@@ -74,20 +74,20 @@ async function readJson(path: string, signal: AbortSignal, fetcher: typeof fetch
 export async function loadInstitutionRegistryLinksManifest(
   referenceManifest: ReferenceManifest, signal: AbortSignal, fetcher: typeof fetch = fetch,
 ): Promise<InstitutionRegistryLinksManifest> {
-  const [raw, national, guangdong] = await Promise.all([
+  const [raw, national] = await Promise.all([
     readJson(root + 'manifest.v1.json', signal, fetcher),
     readJson('/data/qcc-national/manifest.v1.json', signal, fetcher),
-    readJson('/data/qcc/index.v1.json', signal, fetcher),
   ]);
   if (!validManifest(raw)) throw new Error('登记主体代码候选清单格式无效。');
   if (!object(national) || national.schemaVersion !== 1 ||
-    !object(guangdong) || guangdong.schemaVersion !== 1 ||
     raw.referenceSnapshotId !== referenceManifest.snapshotId ||
-    raw.nationalSnapshotId !== national.snapshotId || raw.guangdongSnapshotId !== guangdong.snapshotId) {
+    raw.nationalSnapshotId !== national.snapshotId) {
     throw new Error('登记主体代码候选与来源快照不一致。');
   }
   const regionCount = referenceManifest.provinces.reduce((sum, province) => sum + province.cities.length, 0);
-  if (raw.referenceRowCount !== referenceManifest.rowCount || raw.regionCount !== regionCount) {
+  // Link counts describe the source snapshot before duplicate-row cleanup. City
+  // files still validate every canonical reference against the current index.
+  if (referenceManifest.rowCount > raw.referenceRowCount || raw.regionCount !== regionCount) {
     throw new Error('登记主体代码候选清单计数与线索清单不一致。');
   }
   return raw;
@@ -115,15 +115,36 @@ export async function loadInstitutionRegistryCityLinks(
     throw new Error('登记主体代码候选城市文件快照或地区不一致。');
   }
   const knownIds = new Set(index.records.map(record => record.id));
-  const seen = new Set<string>();
+  const seen = new Map<string, { target: InstitutionRegistryTarget; hasCanonical: boolean }>();
+  const redirectedIds = new Set<string>();
   for (const link of raw.links) {
-    if (!object(link) || !exactKeys(link, ['referenceId', 'target']) ||
+    if (!object(link) || !exactKeys(link, Object.hasOwn(link, 'redirectedFrom')
+      ? ['referenceId', 'target', 'redirectedFrom'] : ['referenceId', 'target']) ||
       typeof link.referenceId !== 'string' || !referenceIdPattern.test(link.referenceId) ||
-      !knownIds.has(link.referenceId) || seen.has(link.referenceId) ||
+      !knownIds.has(link.referenceId) ||
       !validTarget(link.target) || link.target.province !== location.province.name) {
       throw new Error('登记主体代码候选引用或目标无效。');
     }
-    seen.add(link.referenceId);
+    const isRedirect = Object.hasOwn(link, 'redirectedFrom');
+    if (isRedirect) {
+      if (typeof link.redirectedFrom !== 'string' || !referenceIdPattern.test(link.redirectedFrom) ||
+        knownIds.has(link.redirectedFrom) || redirectedIds.has(link.redirectedFrom)) {
+        throw new Error('登记主体代码候选重定向引用无效。');
+      }
+      redirectedIds.add(link.redirectedFrom);
+    }
+    const target = link.target;
+    const previous = seen.get(link.referenceId);
+    if (previous) {
+      const sameTarget = Object.keys(previous.target).every(key =>
+        previous.target[key as keyof InstitutionRegistryTarget] === target[key as keyof InstitutionRegistryTarget]);
+      if (!sameTarget || (!isRedirect && previous.hasCanonical)) {
+        throw new Error('登记主体代码候选重复引用或目标冲突。');
+      }
+      previous.hasCanonical ||= !isRedirect;
+    } else {
+      seen.set(link.referenceId, { target, hasCanonical: !isRedirect });
+    }
   }
   if (raw.links.length > linksManifest.linkedReferenceCount) {
     throw new Error('登记主体代码候选城市文件计数与清单不一致。');

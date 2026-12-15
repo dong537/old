@@ -72,6 +72,24 @@ test('reference search preserves source rows, filters region, and keeps zero bed
   assert.throws(() => searchReferenceRecords(index, { province: 'hunan', city: 'shijiazhuang' }), /地区/);
 });
 
+test('reference detail cleanup metadata retains observations and rejects malformed evidence', async () => {
+  const uri = sitePath('/data/qcc-institutions/hebei/shijiazhuang/chunk-001.v1.json');
+  const metadata = {
+    mergedFrom: [{ id: 'qref-a1-8', sourceRow: 8, reason: 'duplicate', beds: 80, address: '丙路3号' }],
+    officialVerified: { orgId: 'org-1', evidence: '官方资料', verdict: '核验一致', checked: '2026-12-15' },
+    addressBefore: '甲养老院', addressFrom: '官方资料', addressOriginal: '甲养老院', codeFrom: '登记资料',
+  };
+  const load = (extra: Record<string, unknown>) => loadReferenceChunk(manifest, index, 'chunk-001.v1.json', new AbortController().signal,
+    jsonFetch({ [uri]: { ...chunk, records: chunk.records.map((record, at) => at === 0 ? { ...record, ...extra } : record) } }, []));
+  const loaded = await load(metadata);
+  assert.deepEqual(loaded.records[0].mergedFrom, metadata.mergedFrom);
+  assert.deepEqual(loaded.records[0].officialVerified, metadata.officialVerified);
+  for (const invalid of [
+    { unknownCleanupField: 'no' }, { mergedFrom: [{ id: 'qref-a1-8', sourceRow: 8, reason: 'duplicate', beds: -1 }] },
+    { officialVerified: { ...metadata.officialVerified, checked: 123 } }, { addressStatus: 'unknown' },
+  ]) await assert.rejects(load(invalid), /详情|索引|格式/);
+});
+
 test('national reference search keeps the record province and does not infer a region from its name', () => {
   const national = {
     schemaVersion: 1 as const, snapshotId: 'v1-test', records: index.records.map(record => ({
@@ -286,30 +304,28 @@ test('reference directory and detail state the source limits and missing fields'
   const homepageReturnDetail = renderToStaticMarkup(React.createElement(InstitutionReferenceDetailContent, { manifest, record: chunk.records[1], provinceName: '河北省', cityName: '石家庄市', from: '/' }));
   assert.match(homepageReturnDetail, /href="\/">← 返回首页/);
   assert.match(detail, /aria-label="本页目录"/);
-  for (const section of ['overview', 'fields', 'services', 'care', 'reviews', 'sources', 'checklist']) {
+  for (const section of ['overview', 'fields', 'care', 'sources', 'checklist']) {
     assert.ok(detail.includes('id="' + section + '"'), section + ' must have a matching section');
     assert.ok(detail.includes('href="#' + section + '"'), section + ' must be reachable from the archive TOC');
   }
-  const readingOrder = ['overview', 'fields', 'services', 'care', 'reviews', 'sources', 'checklist'];
+  const readingOrder = ['overview', 'fields', 'care', 'sources', 'checklist'];
   for (let at = 1; at < readingOrder.length; at++) {
     assert.ok(detail.indexOf('<section id="' + readingOrder[at - 1] + '"') < detail.indexOf('<section id="' + readingOrder[at] + '"'),
       readingOrder[at] + ' should follow ' + readingOrder[at - 1]);
   }
   assert.ok(detail.indexOf('<section id="overview"') < detail.indexOf('<section aria-label="床位与费用摘要"'));
   assert.ok(detail.indexOf('<section aria-label="床位与费用摘要"') < detail.indexOf('<section id="fields"'));
-  assert.ok(detail.indexOf('<section id="reviews"') < detail.indexOf('核对这条机构线索'));
+  assert.ok(detail.indexOf('<section id="care"') < detail.indexOf('核对这条机构线索'));
   assert.match(detail, /机构线索 · 资料时点未知/);
   assert.doesNotMatch(detail, /id="(?:official|registry)"|href="#(?:official|registry)"/);
   assert.doesNotMatch(detail, /机构已认证|提交资料|阅读本站文章/);
   assert.match(detail, /核对这条机构线索/);
   assert.doesNotMatch(detail, /在线预约暂未开放|预约探访/);
-  assert.doesNotMatch(detail, /工作表第 3 行|来源行号/);
   assert.match(detail, /真实资料来源/);
   assert.match(detail, /原表地址字段（未核实）.*本来源未提供/);
-  assert.match(detail, /月总费用.*本来源未提供/);
-  assert.match(detail, /本来源未提供用户评价数据/);
-  assert.match(detail, /未经核实的地址也不能用于导航/);
-  assert.match(detail, /含联系方式或明显异常的地址不会直接展示/);
+  assert.doesNotMatch(detail, /id="reviews"|href="#reviews"|id="services"|href="#services"/);
+  assert.match(detail, /来源表未涵盖此项/);
+  assert.doesNotMatch(detail, /地图导航/);
   assert.match(detail, /统一社会信用代码.*原表代码未通过校验/);
   assert.match(detail, /保留筛选/);
   assert.doesNotMatch(detail, /52110101MJ0189463E|可立即预约|当前空床 58/);
@@ -339,7 +355,7 @@ test('real source snapshot loads through public manifest, index, and detail cont
   }) as typeof fetch;
   const signal = new AbortController().signal;
   const actual = await loadReferenceManifest(signal, fetcher);
-  assert.equal(actual.rowCount, 41955);
+  assert.equal(actual.rowCount, actual.provinces.reduce((sum, province) => sum + province.count, 0));
   assert.equal(actual.provinces.length, 31);
   const sampled = [actual.provinces[0], actual.provinces[Math.floor(actual.provinces.length / 2)], actual.provinces.at(-1)!];
   for (const province of sampled) {
@@ -351,12 +367,20 @@ test('real source snapshot loads through public manifest, index, and detail cont
     assert.equal(detail.records.find(record => record.id === indexed.id)?.sourceRow, indexed.sourceRow);
   }
   let provinceRows = 0;
+  let detailRows = 0;
   for (const province of actual.provinces) {
     const indexes = await loadReferenceProvinceIndexes(actual, province.slug, signal, fetcher);
     const result = searchReferenceProvinceRecords(actual, indexes, { province: province.slug });
     assert.equal(result.total, province.count, province.name);
     assert.ok(result.items.every(item => province.cities.some(city => city.slug === item.citySlug)), province.name);
     provinceRows += result.total;
+    for (const cityIndex of indexes) {
+      for (const filename of new Set(cityIndex.records.map(record => record.chunk))) {
+        const details = await loadReferenceChunk(actual, cityIndex, filename, signal, fetcher);
+        detailRows += details.records.length;
+      }
+    }
   }
   assert.equal(provinceRows, actual.rowCount);
+  assert.equal(detailRows, actual.rowCount);
 });

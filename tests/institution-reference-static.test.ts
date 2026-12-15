@@ -12,6 +12,7 @@ import {
   referenceProvinceHref, referenceProvinceRecordHref, validateReferenceStaticSnapshot,
 } from '../lib/institution-reference-static';
 import type { ReferenceManifest, ReferenceIndex } from '../lib/institution-reference-types';
+import { referenceRecordsWithDetailIds } from '../lib/institution-reference-search';
 
 const manifest: ReferenceManifest = {
   schemaVersion: 1, snapshotId: 'v1-4ab89d0a078c4e13', receivedAt: '2026-11-17', rowCount: 3,
@@ -43,7 +44,9 @@ test('static snapshot validation rejects missing, duplicate, cross-province, and
   assert.throws(() => validateReferenceStaticSnapshot(manifest, indexes.slice(0, 1)), /城市|完整|覆盖/);
   assert.throws(() => validateReferenceStaticSnapshot(manifest, [indexes[0], { ...indexes[1], snapshotId: 'v1-other' }]), /快照/);
   assert.throws(() => validateReferenceStaticSnapshot(manifest, [indexes[0], { ...indexes[1], provinceSlug: 'p-north' }]), /地区/);
-  assert.throws(() => validateReferenceStaticSnapshot(manifest, [indexes[0], index('p-south', 'c-two', [{ ...indexes[1].records[0], sourceRow: 5, id: 'qi-6bc157e26959-5' }])]), /行数|字段/);
+  // Deduplication preserves source row numbers, so valid rows may have gaps.
+  assert.doesNotThrow(() => validateReferenceStaticSnapshot(manifest, [indexes[0], index('p-south', 'c-two', [{ ...indexes[1].records[0], sourceRow: 5, id: 'qi-6bc157e26959-5' }])]));
+  assert.throws(() => validateReferenceStaticSnapshot(manifest, [indexes[0], index('p-south', 'c-two', [])]), /行数|字段/);
   assert.throws(() => validateReferenceStaticSnapshot(manifest, [
     index('p-north', 'c-one', [indexes[0].records[0], { ...indexes[0].records[1], id: indexes[0].records[0].id, sourceRow: 2 }]),
     indexes[1],
@@ -68,7 +71,10 @@ test('institution detail displays permitted source district, administrative code
   assert.match(html, /资料来源/);
   assert.match(html, /资料时点未知/);
   for (const text of ['原表区县（未核实）', '补充区县', '原表行政区划代码', '110105000000', '原表坐标（未核实）', '121.5', '31.2']) assert.ok(html.includes(text), text);
-  assert.doesNotMatch(html, /原始机构名|原始地区|补充省|补充市|\[已遮蔽\]|020 12345678|地图导航/);
+  const profile = html.slice(0, html.indexOf('<section id="sources"'));
+  assert.doesNotMatch(profile, /原始机构名|原始地区|补充省|补充市/);
+  for (const text of ['原始机构名', '原始地区', '补充省', '补充市']) assert.ok(html.includes(text));
+  assert.doesNotMatch(html, /\[已遮蔽\]|020 12345678|地图导航/);
   assert.doesNotMatch(html, /企查查导出字段|工作表行号|原始字段/);
   assert.match(html, /资料时点未知/);
   assert.match(html, /不代表当前空床/);
@@ -102,7 +108,7 @@ test('static province page renders source fields, city links, and the requested 
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceProvincePage, {
     data: {
       manifest, province: manifest.provinces[0], page: 1, pageCount: 1,
-      records: indexes[0].records.map(record => ({ ...record, citySlug: 'c-one' })),
+      records: referenceRecordsWithDetailIds(indexes[0].records).map(record => ({ ...record, citySlug: 'c-one' })),
     },
   }));
   assert.match(html, /北省养老机构来源线索/);
@@ -135,6 +141,7 @@ test('published source snapshot exposes 31 provinces and pages every row once wi
 
   let total = 0;
   const sourceRows = new Set<number>();
+  const targets = new Map(allIndexes.flatMap(index => referenceRecordsWithDetailIds(index.records).map(record => [record.id, record.detailId] as const)));
   for (const province of actual.provinces) {
     const pageCount = Math.ceil(province.count / 20);
     for (let page = 1; page <= pageCount; page++) {
@@ -146,10 +153,10 @@ test('published source snapshot exposes 31 provinces and pages every row once wi
         sourceRows.add(record.sourceRow);
         const city = province.cities.find(item => item.slug === record.citySlug);
         assert.ok(city, 'record city belongs to ' + province.slug);
-        const href = new URL(referenceProvinceRecordHref(province.slug, record.citySlug, record.id, page), 'https://local.test');
+        const href = new URL(referenceProvinceRecordHref(province.slug, record.citySlug, record.detailId, page), 'https://local.test');
         assert.equal(href.searchParams.get('province'), province.slug);
         assert.equal(href.searchParams.get('city'), record.citySlug);
-        assert.equal(href.searchParams.get('id'), record.id);
+        assert.equal(href.searchParams.get('id'), targets.get(record.id));
         assert.match(href.searchParams.get('from') ?? '', new RegExp('^/quanguo/cankao/sheng/' + province.slug + '/'));
       }
       total += result.records.length;

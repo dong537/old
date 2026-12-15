@@ -3,6 +3,7 @@ import test from 'node:test';
 import * as React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { HomeRegionDirectory } from '../components/HomeRegionDirectory';
+import { referenceRecordsWithDetailIds } from '../lib/institution-reference-search';
 import type { ReferenceIndexRecord, ReferenceManifest } from '../lib/institution-reference-types';
 
 Object.assign(globalThis, { React });
@@ -39,7 +40,7 @@ function renderDirectory() {
     manifest,
     initialProvinceSlug: 'guangdong',
     initialCitySlug: 'guangzhou',
-    initialRecords: records.slice(0, 10),
+    initialRecords: referenceRecordsWithDetailIds(records).slice(0, 10),
   }));
 }
 
@@ -56,7 +57,7 @@ test('homepage region filters are buttons and the default city shows ten local r
   assert.match(html, /养老机构10/);
   assert.doesNotMatch(html, /养老机构11/);
   assert.doesNotMatch(html, /href="\/quanguo\/cankao\/\?province=/);
-  assert.match(html, /href="\/quanguo\/cankao\/detail\?province=guangdong&amp;city=guangzhou&amp;id=qi-source-2&amp;from=%2F%3Fprovince%3Dguangdong%26city%3Dguangzhou%26page%3D1"/);
+  assert.match(html, /href="\/quanguo\/cankao\/detail\/?\?province=guangdong&amp;city=guangzhou&amp;id=qi-source-2&amp;from=%2F%3Fprovince%3Dguangdong%26city%3Dguangzhou%26page%3D1"/);
   assert.doesNotMatch(html, /href="#"/);
   assert.doesNotMatch(html, /href="\/quanguo\/cankao\/sheng\//);
   assert.match(html, /aria-label="机构线索分页"/);

@@ -29,5 +29,5 @@ export interface InstitutionRegistryCityLinks {
   referenceSnapshotId: string;
   provinceSlug: string;
   citySlug: string;
-  links: { referenceId: string; target: InstitutionRegistryTarget }[];
+  links: { referenceId: string; redirectedFrom?: string; target: InstitutionRegistryTarget }[];
 }

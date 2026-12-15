@@ -90,3 +90,42 @@ export function findProvinceOfficialHistoryAssociations(catalog: ProvinceOfficia
     return association ? [{ record, association }] : [];
   });
 }
+
+export interface ProvinceHistoryReferenceSource {
+  referenceId: string;
+  sourceRow: number;
+  creditCode: string | null;
+  beds: number | null;
+  mergedAlias: boolean;
+}
+
+export type ProvinceHistoryGroupMatch = ReturnType<typeof findProvinceOfficialHistoryAssociations>[number] & {
+  referenceId: string;
+  sourceRow: number;
+  sourceBedsValue: number | null;
+  mergedAlias: boolean;
+};
+
+/** Prefer a direct current-row association and use only explicitly retained merge aliases as fallback. */
+export function findProvinceOfficialHistoryGroupAssociations(
+  catalog: ProvinceOfficialHistoryCatalog,
+  sources: readonly ProvinceHistoryReferenceSource[],
+): ProvinceHistoryGroupMatch[] {
+  const matches = new Map<string, ProvinceHistoryGroupMatch>();
+  const orderedSources = [...sources].sort((a, b) => Number(a.mergedAlias) - Number(b.mergedAlias) || a.sourceRow - b.sourceRow);
+  for (const source of orderedSources) {
+    if (!source.creditCode) continue;
+    for (const match of findProvinceOfficialHistoryAssociations(catalog, source.referenceId)) {
+      if (match.record.creditCode !== source.creditCode) continue;
+      if (matches.has(match.record.recordId)) continue;
+      matches.set(match.record.recordId, {
+        ...match,
+        referenceId: source.referenceId,
+        sourceRow: source.sourceRow,
+        sourceBedsValue: source.beds,
+        mergedAlias: source.mergedAlias,
+      });
+    }
+  }
+  return [...matches.values()];
+}

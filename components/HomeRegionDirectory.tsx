@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
-import { loadReferenceIndex } from '@/lib/institution-reference-search';
+import { loadReferenceIndex, referenceRecordAddress, referenceRecordsWithDetailIds } from '@/lib/institution-reference-search';
 import type { ReferenceIndex, ReferenceIndexRecord, ReferenceManifest } from '@/lib/institution-reference-types';
 
 const recordsPerPage = 10;
@@ -16,7 +16,7 @@ export function HomeRegionDirectory({ manifest, initialProvinceSlug, initialCity
   manifest: ReferenceManifest;
   initialProvinceSlug: string;
   initialCitySlug: string;
-  initialRecords: ReferenceIndexRecord[];
+  initialRecords: (ReferenceIndexRecord & { detailId: string })[];
 }) {
   const [selectedProvinceSlug, setSelectedProvinceSlug] = useState(initialProvinceSlug);
   const initialProvince = manifest.provinces.find(item => item.slug === initialProvinceSlug) ?? manifest.provinces[0];
@@ -78,7 +78,7 @@ export function HomeRegionDirectory({ manifest, initialProvinceSlug, initialCity
   const records = isInitialFirstPage
     ? initialRecords.slice(0, recordsPerPage)
     : hasLoadedIndex
-      ? loadedIndex.index.records.slice((page - 1) * recordsPerPage, page * recordsPerPage)
+      ? referenceRecordsWithDetailIds(loadedIndex.index.records).slice((page - 1) * recordsPerPage, page * recordsPerPage)
       : [];
   const currentLoadState = loadState?.key === locationKey ? loadState : null;
   const isLoading = needsIndex && currentLoadState?.status !== 'error';
@@ -114,7 +114,7 @@ export function HomeRegionDirectory({ manifest, initialProvinceSlug, initialCity
     replaceDirectoryUrl(selectedProvince.slug, selectedCity.slug, nextPage);
   }
 
-  function recordHref(record: ReferenceIndexRecord): string {
+  function recordHref(record: ReferenceIndexRecord & { detailId: string }): string {
     const returnPath = '/?' + new URLSearchParams({
       province: selectedProvince.slug,
       city: selectedCity.slug,
@@ -123,7 +123,7 @@ export function HomeRegionDirectory({ manifest, initialProvinceSlug, initialCity
     const query = new URLSearchParams({
       province: selectedProvince.slug,
       city: selectedCity.slug,
-      id: record.id,
+      id: record.detailId,
       from: returnPath,
     });
     return '/quanguo/cankao/detail/?' + query.toString();
@@ -168,7 +168,7 @@ export function HomeRegionDirectory({ manifest, initialProvinceSlug, initialCity
             <h4><Link href={recordHref(record)}>{record.name}</Link></h4>
             <dl>
               <div><dt>地区</dt><dd>{record.region}</dd></div>
-              <div><dt>地址</dt><dd>{record.address ?? '原表未提供'}</dd></div>
+              <div><dt>地址</dt><dd>{referenceRecordAddress(record) ?? '原表未提供'}</dd></div>
               <div><dt>床位</dt><dd>{record.beds.toLocaleString('zh-CN')} 张</dd></div>
             </dl>
           </article>

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import {
   findReferenceCity, loadReferenceIndex, loadReferenceNationalSearchIndex, loadReferenceProvinceIndexes,
-  referenceListHref, searchReferenceNationalRecords, searchReferenceProvinceRecords, searchReferenceRecords,
+  referenceListHref, referenceRecordAddress, searchReferenceNationalRecords, searchReferenceProvinceRecords, searchReferenceRecords,
 } from '@/lib/institution-reference-search';
 import type { ReferenceSearchParams } from '@/lib/institution-reference-search';
 import type { ReferenceIndex, ReferenceManifest } from '@/lib/institution-reference-types';
@@ -72,12 +72,12 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
       <div className="flex flex-wrap items-baseline justify-between gap-2"><p className="m-0 text-[15px]" role="status" aria-live="polite">匹配 <b>{result.total}</b> 条来源线索</p><span className="text-[13px] text-sub">按资料原有顺序展示 · 同名不合并</span></div>
       <p className="source-rule m-0" role="note">{manifest.source.title} · 资料时点未知。线索数量不是已核实机构数，资料中的床位数不等于当前空床。列表地址可能因资料空白、含联系方式或以机构名称占位而不展示；地址和位置数据未经核实，不能用于导航。</p>
       {result.total === 0 ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到线索</h2><p className="mt-2 text-body">缩短关键词或换一个地区重试。</p><a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="btn-outline mt-3">查看当前地区全部线索</a></div> : <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="全国养老机构来源线索列表">{result.items.map(record => {
-        const search = new URLSearchParams({ province: record.provinceSlug, city: record.citySlug, id: record.id, from: returnTo });
+        const search = new URLSearchParams({ province: record.provinceSlug, city: record.citySlug, id: record.detailId, from: returnTo });
         const href = sitePath('/quanguo/cankao/detail/?' + search);
         return <li key={record.id} className="min-w-0"><article className="record-card">
           <div className="flex flex-col gap-3 px-5 py-4 sm:py-5">
             <div className="flex flex-wrap items-start justify-between gap-2"><h3 className="m-0 min-w-0 break-words text-[18px] font-semibold leading-snug"><a href={href} className="text-ink no-underline hover:text-brand">{record.name}</a></h3><span className="tag shrink-0">企查查来源线索</span></div>
-            <div className="grid gap-2 text-[14px] text-body"><p className="m-0 break-words">地区：{record.region}</p><p className="m-0 break-words">原表地址字段（未核实）：{record.address ?? '暂无可公开地址'}</p></div>
+            <div className="grid gap-2 text-[14px] text-body"><p className="m-0 break-words">地区：{record.region}</p><p className="m-0 break-words">原表地址字段（未核实）：{referenceRecordAddress(record) ?? '暂无可公开地址'}</p></div>
             <RecordFacts items={[
               { label: '原表床位数', value: record.beds.toLocaleString('zh-CN') + ' 张' },
               { label: '护理型床位', value: null },

@@ -161,7 +161,7 @@ test('redacted address is not described as absent from the source export', () =>
   assert.doesNotMatch(failedLink, /当前没有可展示的官方来源候选关联/);
 });
 
-test('both detail pages keep source fields in data while hiding raw QCC columns from ordinary users', () => {
+test('both detail pages render nonempty QCC source fields without exposing contact values', () => {
   Object.assign(globalThis, { React });
   const headers = ['企业名称', '登记状态', '法定代表人', '注册资本', '成立日期', '统一社会信用代码',
     '注册地址', '注册地址邮编', '所属省份', '所属城市', '所属区县', '有效手机号', '更多电话', '邮箱',
@@ -177,6 +177,8 @@ test('both detail pages keep source fields in data while hiding raw QCC columns 
   const index = JSON.parse(readFileSync(join(root, 'index.v1.json'), 'utf8')) as QccIndex;
   const location = index.records[0];
   const base = (JSON.parse(readFileSync(join(root, location.chunk), 'utf8')) as { records: QccDetailRecord[] }).records[0];
+  sourceFields['企业名称'] = base.name;
+  sourceFields['登记状态'] = base.registrationStatus ?? '状态原值';
   const record = { ...base, sourceFields };
   const manifest: QccNationalManifest = { schemaVersion: 1, snapshotId: index.snapshotId, exportedAt: index.exportedAt,
     rowCount: 1, sourceFiles: [{ id: 'source-test', filename: '测试.xlsx', sha256: 'a'.repeat(64), rowCount: 1 }], provinces: [] };
@@ -186,7 +188,26 @@ test('both detail pages keep source fields in data while hiding raw QCC columns 
   ];
   for (const page of pages) {
     const html = renderToStaticMarkup(page);
-    assert.doesNotMatch(html, /企查查导出字段|原始字段|工作表行号|\[已遮蔽\]|https:\/\/example\.com\/path/);
+    const text = html.replace(/<[^>]+>/g, '');
+    assert.match(html, /企查查原始导出字段/);
+    assert.doesNotMatch(html, /<details\b|<summary\b/);
+    assert.match(html, /企业名称（原始字段，与整理字段一致）/);
+    assert.ok(text.includes(base.name));
+    assert.ok(text.includes(String(sourceFields['登记状态'])));
+    assert.match(html, /官网网址/);
+    assert.match(html, /https:\/\/example\.com\/path/);
+    assert.match(text, /参保人数0/);
+    assert.match(html, /注册地址邮编/);
+    assert.match(html, /企业简介/);
+    assert.match(html, /\[已遮蔽\]/);
+    for (const [label, value] of Object.entries(sourceFields)) {
+      if (value === null || typeof value === 'string' && value.trim() === '') continue;
+      assert.ok(text.includes(label), label + ' label');
+      const expectedValue = ['有效手机号', '更多电话', '邮箱'].includes(label)
+        ? '[已遮蔽]' : String(value);
+      assert.ok(text.includes(expectedValue), label + ' value');
+    }
+    assert.doesNotMatch(html, /工作表行号|原值11|原值12|原值13/);
     assert.match(html, /资料来源/);
     assert.match(html, /查看本站来源与核验方法/);
   }

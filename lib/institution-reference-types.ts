@@ -36,6 +36,10 @@ export interface ReferenceIndexRecord {
   address: string | null;
   beds: number;
   chunk: string;
+  /** Cleanup finding retained beside the original address observation. */
+  addressStatus?: 'fragment' | 'misaligned';
+  /** Added from a validated detail chunk only when needed to resolve a primary-record tie. */
+  creditCode?: string | null;
 }
 
 export interface ReferenceNationalSearchRecord extends ReferenceIndexRecord {
@@ -61,6 +65,36 @@ export interface ReferenceDetailRecord extends Omit<ReferenceIndexRecord, 'chunk
   creditCode: string | null;
   codeStatus: ReferenceCodeStatus;
   sourceFields: Record<string, string | number | null>;
+  /** Preserved observations from source rows removed by the approved cleanup. */
+  mergedFrom?: ReferenceMergedObservation[];
+  officialVerified?: { orgId: string; evidence: string; verdict: string; checked: string };
+  addressBefore?: string;
+  addressFrom?: string;
+  addressOriginal?: string;
+  codeFrom?: string;
+  /** Set on merged display projections only when both coordinates came from one source row. */
+  mapPointSourceRow?: number | null;
+}
+
+export interface ReferenceMergedObservation {
+  id: string;
+  sourceRow: number;
+  reason: string;
+  address?: string | null;
+  beds?: number | null;
+  creditCode?: string | null;
+  detailSource?: string;
+  officialOrgId?: string;
+}
+
+export interface ReferenceRecordGroup {
+  /** The most complete record, used as the display base. */
+  primary: ReferenceDetailRecord;
+  /** All records with the same normalized name and region, including primary. */
+  records: ReferenceDetailRecord[];
+  sourceRows: number[];
+  bedVariants: { sourceRow: number; value: number }[];
+  addressVariants: { sourceRow: number; value: string }[];
 }
 
 export interface ReferenceChunk {

@@ -48,7 +48,7 @@ test('reference search leads into left-side region filters and right-side result
 
 test('static province page keeps city selection beside source rows and the original return route', () => {
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceProvincePage, {
-    data: { manifest, province: manifest.provinces[0], page: 1, pageCount: 1, records: [{ ...index.records[0], citySlug: 'shijiazhuang' }] },
+    data: { manifest, province: manifest.provinces[0], page: 1, pageCount: 1, records: [{ ...index.records[0], citySlug: 'shijiazhuang', detailId: index.records[0].id }] },
   }));
   assert.match(html, /class="[^"]*directory-workspace/);
   assert.match(html, /<aside[^>]*aria-label="地区分组"/);

@@ -67,7 +67,7 @@ test('profile DTO exposes official-page fields with distinct missing states', ()
     const profile = (dto as unknown as { profile?: Record<string, { value: unknown; availability: string }> }).profile;
     assert.ok(profile, 'profile fields must be part of the DTO');
     for (const key of ['facilityType', 'starLevel', 'subsidyStatus', 'functionPositioning', 'tags', 'areaSqm', 'contactName', 'contactPhone', 'photos']) {
-      assert.deepEqual([profile[key]?.value, profile[key]?.availability], [null, 'source_missing'], key);
+      assert.deepEqual([profile[key]?.value, profile[key]?.availability], [null, dto.kind === 'reference' ? 'source_not_covered' : 'source_missing'], key);
     }
     assert.equal(dto.beds.total.value, 0);
     assert.equal(dto.beds.total.availability, 'recorded');
@@ -276,7 +276,7 @@ test('reference detail page keeps source verification after the read-only profil
   assert.match(html, /aria-label="本页目录"[^>]*class="[^"]*detail-section-nav/);
   assert.ok(html.indexOf('aria-label="床位与费用摘要"') < html.indexOf('aria-label="本页目录"'));
   assert.ok(html.indexOf('aria-label="本页目录"') < html.indexOf('id="fields"'));
-  assert.ok(html.indexOf('id="reviews"') < html.indexOf('核对这条机构线索'));
+  assert.doesNotMatch(html, /id="reviews"|id="services"/);
   assert.ok(html.indexOf('核对这条机构线索') < html.indexOf('id="sources"'));
   assert.doesNotMatch(html, /id="(?:official|registry)"|href="#(?:official|registry)"/);
   assert.doesNotMatch(html, /xl:flex|预约参观|服务申请/);

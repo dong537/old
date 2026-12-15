@@ -130,14 +130,14 @@ export function subjectIdsForSource(links: QccLinks, sourceRecordId: string): st
 
 
 
-async function readQccJson(path: string, signal: AbortSignal): Promise<unknown> {
-  const response = await fetch(sitePath(path), { signal });
+async function readQccJson(path: string, signal: AbortSignal, fetcher: typeof fetch): Promise<unknown> {
+  const response = await fetcher(sitePath(path), { signal });
   if (!response.ok) throw new Error('登记主体数据读取失败（HTTP ' + response.status + '）。');
   return response.json();
 }
 
-export async function loadQccIndex(signal: AbortSignal): Promise<QccIndex> {
-  const raw = await readQccJson('/data/qcc/index.v1.json', signal);
+export async function loadQccIndex(signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<QccIndex> {
+  const raw = await readQccJson('/data/qcc/index.v1.json', signal, fetcher);
   if (!raw || typeof raw !== 'object') throw new Error('登记主体索引格式无效。');
   const data = raw as Partial<QccIndex>;
   if (data.schemaVersion !== 1 || typeof data.snapshotId !== 'string' || typeof data.exportedAt !== 'string' ||
@@ -149,9 +149,9 @@ export async function loadQccIndex(signal: AbortSignal): Promise<QccIndex> {
   return data as QccIndex;
 }
 
-export async function loadQccChunk(filename: string, snapshotId: string, signal: AbortSignal): Promise<QccChunk> {
+export async function loadQccChunk(filename: string, snapshotId: string, signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<QccChunk> {
   if (!/^chunk-\d{3}\.v1\.json$/.test(filename)) throw new Error('登记主体分块路径无效。');
-  const raw = await readQccJson('/data/qcc/' + filename, signal);
+  const raw = await readQccJson('/data/qcc/' + filename, signal, fetcher);
   if (!raw || typeof raw !== 'object') throw new Error('登记主体详情格式无效。');
   const data = raw as Partial<QccChunk>;
   if (data.schemaVersion !== 1 || data.snapshotId !== snapshotId || !Array.isArray(data.records) ||
@@ -162,7 +162,7 @@ export async function loadQccChunk(filename: string, snapshotId: string, signal:
 }
 
 export async function loadQccLinks(signal: AbortSignal): Promise<QccLinks> {
-  const raw = await readQccJson('/data/qcc/links.v1.json', signal);
+  const raw = await readQccJson('/data/qcc/links.v1.json', signal, fetch);
   if (!raw || typeof raw !== 'object') throw new Error('候选关联格式无效。');
   const data = raw as Partial<QccLinks>;
   if (data.schemaVersion !== 1 || typeof data.snapshotId !== 'string' || !Array.isArray(data.links) ||

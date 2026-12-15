@@ -1,12 +1,12 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { sitePath } from './site-path';
+import { referencePrimaryCreditCodeCandidates, referenceRecordsWithDetailIds, validateReferenceChunk } from './institution-reference-search';
 import type { ReferenceIndex, ReferenceIndexRecord, ReferenceManifest, ReferenceProvince } from './institution-reference-types';
 
 const dataRoot = join(process.cwd(), 'public', 'data', 'qcc-institutions');
 const approvedSnapshotId = 'v1-4ab89d0a078c4e13';
 const approvedSourceSha256 = '6bc157e2695965ed8b1c85e82f6f8b7fa7d13102149f9f1512e9863b2489fd81';
-const approvedRowCount = 41955;
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const chunkPattern = /^chunk-\d{3,}\.v1\.json$/;
 
@@ -20,13 +20,13 @@ export interface ReferenceProvincePageData {
   province: ReferenceProvince;
   page: number;
   pageCount: number;
-  records: (ReferenceIndexRecord & { citySlug: string })[];
+  records: (ReferenceIndexRecord & { citySlug: string; detailId: string })[];
 }
 
 interface ReferenceStaticSnapshot {
   manifest: ReferenceManifest;
   indexes: ReferenceIndex[];
-  provinceRecords: Map<string, (ReferenceIndexRecord & { citySlug: string })[]>;
+  provinceRecords: Map<string, (ReferenceIndexRecord & { citySlug: string; detailId: string })[]>;
 }
 
 let manifestCache: ReferenceManifest | null = null;
@@ -88,10 +88,13 @@ function readManifest(): ReferenceManifest {
   return manifestCache;
 }
 
-function validIndexRecord(value: unknown, rowLimit: number): value is ReferenceIndexRecord {
-  return object(value) && exactKeys(value, ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk']) &&
+function validIndexRecord(value: unknown): value is ReferenceIndexRecord {
+  const required = ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk'];
+  return object(value) && required.every(key => Object.hasOwn(value, key)) &&
+    Object.keys(value).every(key => required.includes(key) || key === 'addressStatus') &&
+    (!Object.hasOwn(value, 'addressStatus') || value.addressStatus === 'fragment' || value.addressStatus === 'misaligned') &&
     typeof value.id === 'string' && slugPattern.test(value.id) &&
-    Number.isSafeInteger(value.sourceRow) && (value.sourceRow as number) >= 2 && (value.sourceRow as number) <= rowLimit + 1 &&
+    Number.isSafeInteger(value.sourceRow) && (value.sourceRow as number) >= 2 &&
     typeof value.name === 'string' && Boolean(value.name) && typeof value.region === 'string' && Boolean(value.region) &&
     (value.address === null || (typeof value.address === 'string' && Boolean(value.address))) &&
     Number.isSafeInteger(value.beds) && (value.beds as number) >= 0 &&
@@ -128,7 +131,7 @@ export function validateReferenceStaticSnapshot(manifestValue: unknown, indexVal
     if (!location || indexesByCity.has(key)) throw new Error('全国来源城市索引地区无效或重复。');
     if (value.snapshotId !== manifest.snapshotId) throw new Error('全国来源城市索引与清单快照不一致。');
     if (value.records.length !== location.city.count ||
-      !value.records.every(record => validIndexRecord(record, manifest.rowCount))) throw new Error('全国来源城市索引行数或字段格式无效。');
+      !value.records.every(validIndexRecord)) throw new Error('全国来源城市索引行数或字段格式无效。');
 
     for (const record of value.records as ReferenceIndexRecord[]) {
       if (record.id !== 'qi-' + approvedSourceSha256.slice(0, 12) + '-' + record.sourceRow) {
@@ -148,9 +151,7 @@ export function validateReferenceStaticSnapshot(manifestValue: unknown, indexVal
   if (indexesByCity.size !== expectedCities.size || ids.size !== manifest.rowCount || rows.size !== manifest.rowCount) {
     throw new Error('全国来源快照存在未覆盖的城市、ID 或工作表行。');
   }
-  for (let sourceRow = 2; sourceRow <= manifest.rowCount + 1; sourceRow++) {
-    if (!rows.has(sourceRow)) throw new Error('全国来源工作表行不连续，发现遗漏。');
-  }
+  // Cleaned snapshots preserve original source rows, leaving legitimate gaps.
 }
 
 function readSnapshot(): ReferenceStaticSnapshot {
@@ -163,10 +164,20 @@ function readSnapshot(): ReferenceStaticSnapshot {
     }
   }
   validateReferenceStaticSnapshot(manifest, indexes);
-  const provinceRecords = new Map<string, (ReferenceIndexRecord & { citySlug: string })[]>();
+  const provinceRecords = new Map<string, (ReferenceIndexRecord & { citySlug: string; detailId: string })[]>();
   for (const index of indexes) {
+    const candidates = referencePrimaryCreditCodeCandidates(index.records);
+    const creditCodes = new Map<string, string | null>();
+    for (const filename of new Set(candidates.map(record => record.chunk))) {
+      const raw = JSON.parse(readFileSync(join(dataRoot, index.provinceSlug, index.citySlug, filename), 'utf8')) as unknown;
+      const chunk = validateReferenceChunk(manifest, index, filename, raw);
+      for (const record of chunk.records) creditCodes.set(record.id, record.creditCode);
+    }
+    const candidateIds = new Set(candidates.map(record => record.id));
+    index.records = index.records.map(record => candidateIds.has(record.id)
+      ? { ...record, creditCode: creditCodes.get(record.id)! } : record);
     const records = provinceRecords.get(index.provinceSlug) ?? [];
-    records.push(...index.records.map(record => ({ ...record, citySlug: index.citySlug })));
+    records.push(...referenceRecordsWithDetailIds(index.records).map(record => ({ ...record, citySlug: index.citySlug })));
     provinceRecords.set(index.provinceSlug, records);
   }
   for (const records of provinceRecords.values()) records.sort((left, right) => left.sourceRow - right.sourceRow);
@@ -176,7 +187,7 @@ function readSnapshot(): ReferenceStaticSnapshot {
 
 export function getReferenceProvinceManifest(): ReferenceManifest {
   const manifest = readManifest();
-  if (manifest.snapshotId !== approvedSnapshotId || manifest.rowCount !== approvedRowCount ||
+  if (manifest.snapshotId !== approvedSnapshotId ||
     manifest.source.sha256 !== approvedSourceSha256 || manifest.provinces.length !== 31) {
     throw new Error('全国来源快照不是已审核公开版本。');
   }

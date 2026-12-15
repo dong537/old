@@ -1,7 +1,7 @@
 import { sitePath } from './site-path';
 import type {
   ReferenceChunk, ReferenceCity, ReferenceDetailRecord, ReferenceIndex,
-  ReferenceIndexRecord, ReferenceManifest, ReferenceProvince, ReferenceNationalSearchIndex,
+  ReferenceIndexRecord, ReferenceManifest, ReferenceProvince, ReferenceNationalSearchIndex, ReferenceRecordGroup,
 } from './institution-reference-types';
 import { REFERENCE_SOURCE_FIELD_NAMES } from './institution-reference-types';
 
@@ -12,11 +12,17 @@ const chunkPattern = /^chunk-\d{3,}\.v1\.json$/;
 const creditPattern = /^[0-9A-HJ-NPQRTUWXY]{18}$/;
 const creditChars = '0123456789ABCDEFGHJKLMNPQRTUWXY';
 const creditWeights = [1, 3, 9, 27, 19, 26, 16, 17, 20, 29, 25, 13, 8, 24, 10, 30, 28];
+const identityNumberPattern = /^(?:\d{15}|\d{17}[\dX])$/iu;
+const coordinatePairPattern = /^\(?\s*[+-]?\d{1,3}\.\d+\s*[,，]\s*[+-]?\d{1,2}\.\d+\s*\)?$/u;
+const standaloneHouseNumberPattern = /^\d{1,6}号$/u;
+const standaloneGroupPattern = /^(?:第)?[0-9零〇一二三四五六七八九十百千万两]+组$/u;
+const institutionNamePattern = /(?:医院|养老院|敬老院|福利院|护理院|养护院|颐养院|疗养院|养老中心|养老服务中心|老年养护中心|康养中心|养老公寓|老年公寓|托老所)$/u;
+const addressComponentPattern = /(?:\d+(?:[-—]\d+)?(?:号|栋|幢|室|楼)|[\p{Script=Han}A-Za-z0-9]+(?:路|街|巷|弄|大道|省|自治区|市|区|县|镇|乡|村|社区|街道))/u;
 const defaultFetcher = fetch;
 let nationalSearchIndexCache: { snapshotId: string; index: ReferenceNationalSearchIndex } | null = null;
 
 export interface ReferenceSearchParams { province?: string; city?: string; q?: string; page?: string | number }
-export interface ReferenceSearchItem extends ReferenceIndexRecord { provinceSlug: string; citySlug: string }
+export interface ReferenceSearchItem extends ReferenceIndexRecord { provinceSlug: string; citySlug: string; detailId: string }
 export interface ReferenceSearchResult {
   items: ReferenceSearchItem[];
   total: number;
@@ -70,35 +76,67 @@ function validManifest(value: unknown): value is ReferenceManifest {
     provinces.reduce((sum, province) => sum + province.count, 0) === value.rowCount;
 }
 
-function validIndexRecord(value: unknown, rowLimit: number): value is ReferenceIndexRecord {
-  return object(value) && exactKeys(value, ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk']) &&
+function validIndexRecord(value: unknown): value is ReferenceIndexRecord {
+  const required = ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk'];
+  // Source row numbers remain stable after deduplication, so they may exceed the current rowCount.
+  return object(value) && required.every(key => Object.hasOwn(value, key)) &&
+    Object.keys(value).every(key => required.includes(key) || key === 'addressStatus') &&
+    (!Object.hasOwn(value, 'addressStatus') || value.addressStatus === 'fragment' || value.addressStatus === 'misaligned') &&
     typeof value.id === 'string' && slugPattern.test(value.id) &&
-    Number.isSafeInteger(value.sourceRow) && (value.sourceRow as number) >= 2 && (value.sourceRow as number) <= rowLimit + 1 &&
+    Number.isSafeInteger(value.sourceRow) && (value.sourceRow as number) >= 2 &&
     typeof value.name === 'string' && Boolean(value.name) &&
     typeof value.region === 'string' && Boolean(value.region) &&
     (value.address === null || (typeof value.address === 'string' && Boolean(value.address))) &&
     count(value.beds) && typeof value.chunk === 'string' && chunkPattern.test(value.chunk);
 }
 
-function validNationalSearchRecord(value: unknown, rowLimit: number): value is ReferenceNationalSearchIndex['records'][number] {
-  if (!object(value) || !exactKeys(value, ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'chunk', 'provinceSlug', 'citySlug'])) return false;
+function validNationalSearchRecord(value: unknown): value is ReferenceNationalSearchIndex['records'][number] {
+  if (!object(value)) return false;
   const { provinceSlug, citySlug, ...indexRecord } = value;
-  return validIndexRecord(indexRecord, rowLimit) &&
+  return validIndexRecord(indexRecord) &&
     typeof provinceSlug === 'string' && slugPattern.test(provinceSlug) &&
     typeof citySlug === 'string' && slugPattern.test(citySlug);
 }
 
-function validDetailRecord(value: unknown, rowLimit: number): value is ReferenceDetailRecord {
-  if (!object(value) || !exactKeys(value, ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'creditCode', 'codeStatus', 'sourceFields']) ||
+function validDetailRecord(value: unknown): value is ReferenceDetailRecord {
+  const required = ['id', 'sourceRow', 'name', 'region', 'address', 'beds', 'creditCode', 'codeStatus', 'sourceFields'];
+  const metadata = ['mergedFrom', 'officialVerified', 'addressBefore', 'addressFrom', 'addressOriginal', 'addressStatus', 'codeFrom'];
+  if (!object(value) || !required.every(key => Object.hasOwn(value, key)) ||
+    Object.keys(value).some(key => !required.includes(key) && !metadata.includes(key)) ||
+    !validCleanupMetadata(value) ||
     !validIndexRecord({
       id: value.id, sourceRow: value.sourceRow, name: value.name, region: value.region,
       address: value.address, beds: value.beds, chunk: 'chunk-001.v1.json',
-    }, rowLimit) || !object(value.sourceFields) ||
+    }) || !object(value.sourceFields) ||
     !exactKeys(value.sourceFields, [...REFERENCE_SOURCE_FIELD_NAMES]) ||
     !Object.values(value.sourceFields).every(field => field === null || typeof field === 'string' ||
       typeof field === 'number' && Number.isFinite(field))) return false;
   return value.codeStatus === 'valid' ? validCreditCode(value.creditCode) :
     (value.codeStatus === 'missing' || value.codeStatus === 'placeholder' || value.codeStatus === 'invalid') && value.creditCode === null;
+}
+
+function validCleanupMetadata(value: Record<string, unknown>): boolean {
+  for (const key of ['addressBefore', 'addressFrom', 'addressOriginal', 'codeFrom']) {
+    if (Object.hasOwn(value, key) && typeof value[key] !== 'string') return false;
+  }
+  if (Object.hasOwn(value, 'addressStatus') && value.addressStatus !== 'fragment' && value.addressStatus !== 'misaligned') return false;
+  if (Object.hasOwn(value, 'officialVerified')) {
+    const verified = value.officialVerified;
+    if (!object(verified) || !exactKeys(verified, ['orgId', 'evidence', 'verdict', 'checked']) ||
+      !Object.values(verified).every(field => typeof field === 'string') ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(verified.checked as string)) return false;
+  }
+  if (!Object.hasOwn(value, 'mergedFrom')) return true;
+  if (!Array.isArray(value.mergedFrom)) return false;
+  const allowed = ['id', 'sourceRow', 'reason', 'address', 'beds', 'creditCode', 'detailSource', 'officialOrgId'];
+  return value.mergedFrom.every(item => object(item) &&
+    Object.keys(item).every(key => allowed.includes(key)) &&
+    typeof item.id === 'string' && slugPattern.test(item.id) &&
+    Number.isSafeInteger(item.sourceRow) && (item.sourceRow as number) >= 2 &&
+    typeof item.reason === 'string' &&
+    (!Object.hasOwn(item, 'beds') || item.beds === null || count(item.beds)) &&
+    ['address', 'creditCode'].every(key => !Object.hasOwn(item, key) || item[key] === null || typeof item[key] === 'string') &&
+    ['detailSource', 'officialOrgId'].every(key => !Object.hasOwn(item, key) || typeof item[key] === 'string'));
 }
 
 async function readJson(path: string, signal: AbortSignal, fetcher: typeof fetch, cache?: RequestCache): Promise<unknown> {
@@ -129,10 +167,10 @@ export async function loadReferenceIndex(manifest: ReferenceManifest, provinceSl
   if (raw.snapshotId !== manifest.snapshotId) throw new Error('城市索引与清单快照不一致。');
   if (raw.provinceSlug !== provinceSlug || raw.citySlug !== citySlug) throw new Error('城市索引地区不一致。');
   if (raw.records.length !== location.city.count ||
-    !raw.records.every(record => validIndexRecord(record, manifest.rowCount)) ||
+    !raw.records.every(validIndexRecord) ||
     new Set(raw.records.map(record => record.id)).size !== raw.records.length ||
     new Set(raw.records.map(record => record.sourceRow)).size !== raw.records.length) throw new Error('线索城市索引格式无效。');
-  return raw as unknown as ReferenceIndex;
+  return hydrateReferenceIndexCreditCodes(manifest, raw as unknown as ReferenceIndex, signal, fetcher);
 }
 
 export async function loadReferenceProvinceIndexes(manifest: ReferenceManifest, provinceSlug: string, signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<ReferenceIndex[]> {
@@ -156,13 +194,34 @@ export async function loadReferenceNationalSearchIndex(manifest: ReferenceManife
   const ids = new Set<string>();
   const rows = new Set<number>();
   for (const record of raw.records) {
-    if (!validNationalSearchRecord(record, manifest.rowCount) ||
+    if (!validNationalSearchRecord(record) ||
       !citiesByProvince.get(record.provinceSlug)?.has(record.citySlug) ||
       ids.has(record.id) || rows.has(record.sourceRow)) throw new Error('全国线索搜索索引记录无效。');
     ids.add(record.id);
     rows.add(record.sourceRow);
   }
   const index = raw as unknown as ReferenceNationalSearchIndex;
+  const recordsByCity = new Map<string, typeof index.records>();
+  for (const record of index.records) {
+    const key = JSON.stringify([record.provinceSlug, record.citySlug]);
+    const records = recordsByCity.get(key) ?? [];
+    records.push(record);
+    recordsByCity.set(key, records);
+  }
+  const creditCodes = new Map<string, string | null>();
+  await Promise.all([...recordsByCity.values()].map(async records => {
+    if (!referencePrimaryCreditCodeCandidates(records).length) return;
+    const cityIndex: ReferenceIndex = {
+      schemaVersion: 1, snapshotId: index.snapshotId,
+      provinceSlug: records[0].provinceSlug, citySlug: records[0].citySlug, records,
+    };
+    const hydrated = await hydrateReferenceIndexCreditCodes(manifest, cityIndex, signal, fetcher);
+    for (const record of hydrated.records) {
+      if (record.creditCode !== undefined) creditCodes.set(record.id, record.creditCode);
+    }
+  }));
+  index.records = index.records.map(record => creditCodes.has(record.id)
+    ? { ...record, creditCode: creditCodes.get(record.id)! } : record);
   if (cacheResult) nationalSearchIndexCache = { snapshotId: manifest.snapshotId, index };
   return index;
 }
@@ -172,26 +231,222 @@ export function findReferenceRecord(records: readonly ReferenceIndexRecord[], id
   return records.find(record => record.id === id && chunkPattern.test(record.chunk)) ?? null;
 }
 
-export async function loadReferenceChunk(manifest: ReferenceManifest, index: ReferenceIndex, filename: string, signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<ReferenceChunk> {
+export function referenceRecordGroupKey(record: Pick<ReferenceIndexRecord, 'name' | 'region'>): string {
+  return JSON.stringify([record.name.replace(/\s+/gu, ''), record.region]);
+}
+
+/** Only the projected address is eligible. Raw source fields may contain redacted contact values. */
+export function referenceRecordAddress(record: Pick<ReferenceIndexRecord, 'name' | 'address' | 'addressStatus'>): string | null {
+  if (record.addressStatus === 'fragment' || record.addressStatus === 'misaligned') return null;
+  if (!record.address?.trim()) return null;
+  const address = record.address.normalize('NFKC').trim();
+  const normalized = address.replace(/\s+/gu, '').toLocaleLowerCase();
+  const comparable = (text: string) => text.normalize('NFKC').replace(/\s+/gu, '').toLocaleLowerCase();
+  const phone = /(?<!\d)(?:(?:\+86|0086)[\s-]*)?1[3-9](?:[\s-]*\d){9}(?!\d)|(?<!\d)0\d{2,3}[-\s]?\d{7,8}(?!\d)/u;
+  const email = /[\w.%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/iu;
+  if (normalized === comparable(record.name) || /已遮蔽|已脱敏|\[redacted\]/iu.test(address) ||
+    phone.test(address) || email.test(address) || identityNumberPattern.test(normalized) ||
+    coordinatePairPattern.test(address) || standaloneHouseNumberPattern.test(normalized) ||
+    standaloneGroupPattern.test(normalized) || normalized === '街上组' ||
+    institutionNamePattern.test(normalized) && !addressComponentPattern.test(normalized)) return null;
+  return record.address.trim();
+}
+
+type ReferenceCompletenessRecord = Pick<ReferenceIndexRecord, 'name' | 'address' | 'beds' | 'sourceRow' | 'addressStatus'> & { creditCode?: string | null };
+
+function compareReferenceAddressAndBeds(a: ReferenceCompletenessRecord, b: ReferenceCompletenessRecord): number {
+  return Number(referenceRecordAddress(b) !== null) - Number(referenceRecordAddress(a) !== null) ||
+    Number(b.beds > 0) - Number(a.beds > 0);
+}
+
+function compareReferenceCompleteness(a: ReferenceCompletenessRecord, b: ReferenceCompletenessRecord): number {
+  return compareReferenceAddressAndBeds(a, b) ||
+    Number(Boolean(b.creditCode)) - Number(Boolean(a.creditCode)) ||
+    a.sourceRow - b.sourceRow;
+}
+
+export function selectPrimaryReferenceRecord<T extends ReferenceCompletenessRecord>(records: readonly T[]): T | null {
+  return [...records].sort(compareReferenceCompleteness)[0] ?? null;
+}
+
+/** Only the best address/bed ties can have their primary changed by a credit code. */
+export function referencePrimaryCreditCodeCandidates<T extends ReferenceIndexRecord>(records: readonly T[]): T[] {
+  const candidatesByGroup = new Map<string, T[]>();
+  for (const record of records) {
+    const key = referenceRecordGroupKey(record);
+    const candidates = candidatesByGroup.get(key);
+    const comparison = candidates ? compareReferenceAddressAndBeds(record, candidates[0]) : -1;
+    if (comparison < 0) candidatesByGroup.set(key, [record]);
+    else if (comparison === 0) candidates!.push(record);
+  }
+  return [...candidatesByGroup.values()].flatMap(candidates => candidates.length > 1 ? candidates : []);
+}
+
+async function hydrateReferenceIndexCreditCodes(
+  manifest: ReferenceManifest, index: ReferenceIndex, signal: AbortSignal, fetcher: typeof fetch,
+): Promise<ReferenceIndex> {
+  const candidates = referencePrimaryCreditCodeCandidates(index.records);
+  if (!candidates.length) return index;
+  const chunks = await Promise.all([...new Set(candidates.map(record => record.chunk))].map(filename =>
+    loadReferenceChunk(manifest, index, filename, signal, fetcher)));
+  const details = new Map(chunks.flatMap(chunk => chunk.records.map(record => [record.id, record] as const)));
+  const creditCodes = new Map(candidates.map(record => [record.id, details.get(record.id)!.creditCode]));
+  return { ...index, records: index.records.map(record => creditCodes.has(record.id)
+    ? { ...record, creditCode: creditCodes.get(record.id)! } : record) };
+}
+
+/** Derive link targets from a complete city index while preserving every observation. */
+export function referenceRecordsWithDetailIds<T extends ReferenceIndexRecord>(records: readonly T[]): (T & { detailId: string })[] {
+  const primaryByGroup = new Map<string, T>();
+  // A detail URL loads one city index, so its primary must remain in the same city.
+  const keyFor = (record: T) => JSON.stringify([
+    'provinceSlug' in record ? record.provinceSlug : '',
+    'citySlug' in record ? record.citySlug : '',
+    referenceRecordGroupKey(record),
+  ]);
+  for (const record of records) {
+    const key = keyFor(record);
+    const current = primaryByGroup.get(key);
+    if (!current || compareReferenceCompleteness(record, current) < 0) primaryByGroup.set(key, record);
+  }
+  return records.map(record => ({ ...record, detailId: primaryByGroup.get(keyFor(record))!.id }));
+}
+
+function emptyReferenceValue(value: string | number | null | undefined): boolean {
+  return value === null || value === undefined || typeof value === 'string' && value.trim() === '';
+}
+
+export function aggregateReferenceRecords(records: readonly ReferenceDetailRecord[]): ReferenceRecordGroup {
+  const base = selectPrimaryReferenceRecord(records);
+  if (!base) throw new Error('没有可合并的机构线索记录。');
+  const key = referenceRecordGroupKey(base);
+  if (records.some(record => referenceRecordGroupKey(record) !== key)) throw new Error('合并记录的名称和地区不一致。');
+  const sorted = [...records].sort((a, b) => a.sourceRow - b.sourceRow);
+  const primary: ReferenceDetailRecord = {
+    ...base, address: referenceRecordAddress(base), sourceFields: { ...base.sourceFields },
+  };
+  const trustedCoordinateSourceRow = (record: ReferenceDetailRecord): number | null =>
+    record.addressStatus === undefined && referenceRecordAddress(record) !== null ? record.sourceRow : null;
+  let longitudeSourceRow = emptyReferenceValue(primary.sourceFields['经度']) ? null : trustedCoordinateSourceRow(base);
+  let latitudeSourceRow = emptyReferenceValue(primary.sourceFields['纬度']) ? null : trustedCoordinateSourceRow(base);
+  // Keep original observations in records. The display projection must not restore a masked address.
+  primary.sourceFields['地址'] = primary.address;
+  for (const record of [...records].sort(compareReferenceCompleteness)) {
+    if (primary.address === null) {
+      const address = referenceRecordAddress(record);
+      if (address !== null) {
+        primary.address = address;
+        delete primary.addressStatus;
+        primary.sourceFields['地址'] = address;
+        // Coordinates remain paired with the row that supplied the selected safe address.
+        primary.sourceFields['经度'] = record.sourceFields['经度'] ?? null;
+        primary.sourceFields['纬度'] = record.sourceFields['纬度'] ?? null;
+        longitudeSourceRow = emptyReferenceValue(primary.sourceFields['经度']) ? null : trustedCoordinateSourceRow(record);
+        latitudeSourceRow = emptyReferenceValue(primary.sourceFields['纬度']) ? null : trustedCoordinateSourceRow(record);
+      }
+    }
+    if (!primary.creditCode && record.creditCode) {
+      primary.creditCode = record.creditCode;
+      primary.codeStatus = record.codeStatus;
+    }
+    for (const field of REFERENCE_SOURCE_FIELD_NAMES) {
+      if (field === '地址') continue;
+      const candidate = record.sourceFields[field];
+      if (emptyReferenceValue(primary.sourceFields[field]) && !emptyReferenceValue(candidate)) {
+        primary.sourceFields[field] = candidate;
+        if (field === '经度' && trustedCoordinateSourceRow(record) !== null) longitudeSourceRow = record.sourceRow;
+        if (field === '纬度' && trustedCoordinateSourceRow(record) !== null) latitudeSourceRow = record.sourceRow;
+      }
+    }
+  }
+  for (const record of [...records].sort(compareReferenceCompleteness)) {
+    for (const observation of record.mergedFrom ?? []) {
+      if (primary.address === null && Object.hasOwn(observation, 'address')) {
+        const address = referenceRecordAddress({ name: record.name, address: observation.address ?? null });
+        if (address !== null) {
+          primary.address = address;
+          delete primary.addressStatus;
+          primary.sourceFields['地址'] = address;
+          primary.sourceFields['经度'] = null;
+          primary.sourceFields['纬度'] = null;
+          longitudeSourceRow = null;
+          latitudeSourceRow = null;
+        }
+      }
+      if (!primary.creditCode && observation.creditCode && validCreditCode(observation.creditCode)) {
+        primary.creditCode = observation.creditCode;
+        primary.codeStatus = 'valid';
+        if (emptyReferenceValue(primary.sourceFields['统一社会信用代码'])) {
+          primary.sourceFields['统一社会信用代码'] = observation.creditCode;
+        }
+      }
+    }
+  }
+  primary.mapPointSourceRow = longitudeSourceRow !== null && longitudeSourceRow === latitudeSourceRow
+    ? longitudeSourceRow : null;
+  const bedVariants = new Map<number, { sourceRow: number; value: number }>();
+  const addressVariants = new Map<number, { sourceRow: number; value: string }>();
+  const sourceRows = new Set<number>();
+  for (const record of sorted) {
+    sourceRows.add(record.sourceRow);
+    bedVariants.set(record.sourceRow, { sourceRow: record.sourceRow, value: record.beds });
+    const address = referenceRecordAddress(record);
+    if (address !== null) addressVariants.set(record.sourceRow, { sourceRow: record.sourceRow, value: address });
+    for (const observation of record.mergedFrom ?? []) {
+      sourceRows.add(observation.sourceRow);
+      if (typeof observation.beds === 'number') bedVariants.set(observation.sourceRow, { sourceRow: observation.sourceRow, value: observation.beds });
+      const mergedAddress = referenceRecordAddress({ name: record.name, address: observation.address ?? null });
+      if (mergedAddress !== null) addressVariants.set(observation.sourceRow, { sourceRow: observation.sourceRow, value: mergedAddress });
+    }
+  }
+  return {
+    primary, records: sorted, sourceRows: [...sourceRows].sort((a, b) => a - b),
+    bedVariants: [...bedVariants.values()].sort((a, b) => a.sourceRow - b.sourceRow),
+    addressVariants: [...addressVariants.values()].sort((a, b) => a.sourceRow - b.sourceRow),
+  };
+}
+
+export async function loadReferenceRecordGroup(manifest: ReferenceManifest, index: ReferenceIndex, id: string, signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<ReferenceRecordGroup | null> {
+  const selected = findReferenceRecord(index.records, id);
+  if (!selected) return null;
+  const key = referenceRecordGroupKey(selected);
+  const matching = index.records.filter(record => referenceRecordGroupKey(record) === key);
+  const ids = new Set(matching.map(record => record.id));
+  const chunks = await Promise.all([...new Set(matching.map(record => record.chunk))].map(filename =>
+    loadReferenceChunk(manifest, index, filename, signal, fetcher)));
+  return aggregateReferenceRecords(chunks.flatMap(chunk => chunk.records.filter(record => ids.has(record.id))));
+}
+
+export function validateReferenceChunk(manifest: ReferenceManifest, index: ReferenceIndex, filename: string, raw: unknown): ReferenceChunk {
   const location = findReferenceCity(manifest, index.provinceSlug, index.citySlug);
   if (!location) throw new Error('省市地区参数无效。');
   if (!chunkPattern.test(filename)) throw new Error('详情分块文件名无效。');
   if (index.snapshotId !== manifest.snapshotId) throw new Error('城市索引与清单快照不一致。');
   const expected = index.records.filter(record => record.chunk === filename);
   if (!expected.length) throw new Error('详情分块未在城市索引中列出。');
-  const path = dataRoot + location.city.indexPath.slice(0, -'index.v1.json'.length) + filename;
-  const raw = await readJson(path, signal, fetcher);
   if (!object(raw) || !exactKeys(raw, ['schemaVersion', 'snapshotId', 'provinceSlug', 'citySlug', 'records']) ||
     raw.schemaVersion !== 1 || !Array.isArray(raw.records)) throw new Error('线索详情格式无效。');
   if (raw.snapshotId !== manifest.snapshotId) throw new Error('详情分块与清单快照不一致。');
   if (raw.provinceSlug !== index.provinceSlug || raw.citySlug !== index.citySlug) throw new Error('详情分块地区不一致。');
-  if (raw.records.length !== expected.length || !raw.records.every(record => validDetailRecord(record, manifest.rowCount)) ||
+  if (raw.records.length !== expected.length || !raw.records.every(validDetailRecord) ||
     raw.records.some((record, at) => {
       const item = expected[at];
       return !item || record.id !== item.id || record.sourceRow !== item.sourceRow || record.name !== item.name ||
-        record.region !== item.region || record.address !== item.address || record.beds !== item.beds;
+        record.region !== item.region || record.address !== item.address || record.beds !== item.beds || record.addressStatus !== item.addressStatus ||
+        item.creditCode !== undefined && record.creditCode !== item.creditCode;
     })) throw new Error('线索详情与城市索引不一致。');
   return raw as unknown as ReferenceChunk;
+}
+
+export async function loadReferenceChunk(manifest: ReferenceManifest, index: ReferenceIndex, filename: string, signal: AbortSignal, fetcher: typeof fetch = fetch): Promise<ReferenceChunk> {
+  const location = findReferenceCity(manifest, index.provinceSlug, index.citySlug);
+  if (!location) throw new Error('省市地区参数无效。');
+  if (!chunkPattern.test(filename)) throw new Error('详情分块文件名无效。');
+  if (index.snapshotId !== manifest.snapshotId) throw new Error('城市索引与清单快照不一致。');
+  if (!index.records.some(record => record.chunk === filename)) throw new Error('详情分块未在城市索引中列出。');
+  const path = dataRoot + location.city.indexPath.slice(0, -'index.v1.json'.length) + filename;
+  const raw = await readJson(path, signal, fetcher);
+  return validateReferenceChunk(manifest, index, filename, raw);
 }
 
 function searchReferenceItems(records: readonly ReferenceSearchItem[], params: ReferenceSearchParams, province: string, city: string): ReferenceSearchResult {
@@ -220,7 +475,7 @@ function searchReferenceItems(records: readonly ReferenceSearchItem[], params: R
 
 export function searchReferenceRecords(index: ReferenceIndex, params: ReferenceSearchParams): ReferenceSearchResult {
   if (index.provinceSlug !== params.province || index.citySlug !== params.city) throw new Error('检索地区与城市索引不一致。');
-  return searchReferenceItems(index.records.map(record => ({ ...record, provinceSlug: index.provinceSlug, citySlug: index.citySlug })), params, index.provinceSlug, index.citySlug);
+  return searchReferenceItems(referenceRecordsWithDetailIds(index.records).map(record => ({ ...record, provinceSlug: index.provinceSlug, citySlug: index.citySlug })), params, index.provinceSlug, index.citySlug);
 }
 
 export function searchReferenceProvinceRecords(manifest: ReferenceManifest, indexes: ReferenceIndex[], params: ReferenceSearchParams): ReferenceSearchResult {
@@ -231,7 +486,7 @@ export function searchReferenceProvinceRecords(manifest: ReferenceManifest, inde
     const index = byCity.get(city.slug);
     return !index || index.snapshotId !== manifest.snapshotId || index.provinceSlug !== province.slug || index.records.length !== city.count;
   })) throw new Error('检索省份与城市索引不一致。');
-  const records = province.cities.flatMap(city => byCity.get(city.slug)!.records.map(record => ({ ...record, provinceSlug: province.slug, citySlug: city.slug })));
+  const records = province.cities.flatMap(city => referenceRecordsWithDetailIds(byCity.get(city.slug)!.records).map(record => ({ ...record, provinceSlug: province.slug, citySlug: city.slug })));
   if (records.length !== province.count || new Set(records.map(record => record.sourceRow)).size !== records.length ||
     new Set(records.map(record => record.id)).size !== records.length) throw new Error('省级线索索引存在重复或缺失。');
   records.sort((a, b) => a.sourceRow - b.sourceRow);
@@ -239,7 +494,7 @@ export function searchReferenceProvinceRecords(manifest: ReferenceManifest, inde
 }
 
 export function searchReferenceNationalRecords(index: ReferenceNationalSearchIndex, params: ReferenceSearchParams): ReferenceSearchResult {
-  return searchReferenceItems(index.records, params, '', '');
+  return searchReferenceItems(referenceRecordsWithDetailIds(index.records), params, '', '');
 }
 
 export function referenceListHref(params: ReferenceSearchParams): string {

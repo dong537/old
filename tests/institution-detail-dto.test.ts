@@ -55,16 +55,24 @@ test('reference mapping retains recorded zero while leaving absent MCA-style det
   assert.equal(dto.beds.dayCare.value, null);
   assert.equal(dto.beds.fullCare.value, null);
   assert.equal(dto.beds.nursing.value, null);
-  for (const fee of Object.values(dto.monthlyFees)) assert.equal(fee.availability, 'source_missing');
-  for (const note of Object.values(dto.monthlyFeeNotes)) assert.equal(note.availability, 'source_missing');
+  for (const fee of Object.values(dto.monthlyFees)) assert.equal(fee.availability, 'source_not_covered');
+  for (const note of Object.values(dto.monthlyFeeNotes)) assert.equal(note.availability, 'source_not_covered');
   for (const field of [dto.profile.starLevel, dto.profile.subsidyStatus, dto.profile.functionPositioning]) {
     assert.equal(field.value, null);
-    assert.equal(field.availability, 'source_missing');
+    assert.equal(field.availability, 'source_not_covered');
   }
-  for (const service of Object.values(dto.services)) assert.equal(service.availability, 'source_missing');
+  for (const service of Object.values(dto.services)) assert.equal(service.availability, 'source_not_covered');
   assert.equal(dto.chargeItems.value, null);
   assert.equal(dto.reviews.count.value, null);
   assert.equal(dto.reviews.score.value, null);
+});
+
+test('reference addresses reject institution names and masked values', () => {
+  for (const address of ['甲养老院', ' 甲 养老院 ', '[已遮蔽]', '地址[已遮蔽]']) {
+    const dto = mapReferenceInstitutionDetail({ ...reference, address });
+    assert.equal(dto.address.value, null);
+    assert.equal(dto.address.availability, 'source_missing');
+  }
 });
 
 test('official mapping preserves local-source terms and never infers platform fees or reviews', () => {

@@ -1,5 +1,5 @@
 import { DirectoryPager, PageTitle, RecordFacts } from '@/components/DirectoryUi';
-import { referenceListHref } from '@/lib/institution-reference-search';
+import { referenceListHref, referenceRecordAddress } from '@/lib/institution-reference-search';
 import { referenceProvincePageHref, referenceProvinceRecordHref } from '@/lib/institution-reference-static';
 import type { ReferenceProvincePageData } from '@/lib/institution-reference-static';
 import { sitePath } from '@/lib/site-path';
@@ -39,7 +39,7 @@ export function InstitutionReferenceProvincePage({ data }: { data: ReferenceProv
     </div>
     <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label={province.name + '来源线索列表'}>
       {records.map(record => {
-        const href = referenceProvinceRecordHref(province.slug, record.citySlug, record.id, page);
+        const href = referenceProvinceRecordHref(province.slug, record.citySlug, record.detailId, page);
         return <li key={record.id} className="min-w-0">
           <article className="record-card">
             <div className="flex flex-col gap-3 px-5 py-4 sm:py-5">
@@ -48,7 +48,7 @@ export function InstitutionReferenceProvincePage({ data }: { data: ReferenceProv
                 <span className="tag shrink-0">企查查来源线索</span>
               </div>
               <p className="m-0 break-words text-[14px] text-body">地区：{record.region}</p>
-              <p className="m-0 break-words text-[14px] text-body">原表地址字段（未核实）：{record.address ?? '暂无可公开地址'}</p>
+              <p className="m-0 break-words text-[14px] text-body">原表地址字段（未核实）：{referenceRecordAddress(record) ?? '暂无可公开地址'}</p>
               <RecordFacts items={[
                 { label: '原表床位数', value: record.beds.toLocaleString('zh-CN') + ' 张' },
                 { label: '护理型床位', value: null },
