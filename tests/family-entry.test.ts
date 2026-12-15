@@ -140,15 +140,16 @@ test('home follows the observed portal order while keeping unsupported services 
   assert.doesNotMatch(home, /预约成功|当前空床|立即申领/);
 });
 
-test('header keeps national source links available under the resource menu', () => {
+test('header keeps institution and source verification links in their task menus', () => {
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
   assert.match(header, /<summary[^>]*>[\s\S]*?网站导航[\s\S]*?<\/summary>/);
-  assert.match(header, /全国机构资料/);
+  assert.match(header, /查询/);
+  assert.match(header, /信源核验/);
   assert.match(header, /href="(?:\/eldercare)?\/quanguo\/cankao\/?"[^>]*>机构线索<\/a>/);
-  assert.match(header, /href="(?:\/eldercare)?\/quanguo\/laiyuan\/?"[^>]*>官方来源<\/a>/);
+  assert.match(header, /href="(?:\/eldercare)?\/quanguo\/laiyuan\/?"[^>]*>官方来源目录<\/a>/);
   assert.match(header, /href="(?:\/eldercare)?\/quanguo\/zhuti\/?"[^>]*>登记主体候选<\/a>/);
-  assert.match(header, /href="(?:\/eldercare)?\/quanguo\/pingtai\/?"[^>]*>全国机构资料<\/a>/);
+  assert.match(header, /href="(?:\/eldercare)?\/quanguo\/pingtai\/?"[^>]*>全国机构查询<\/a>/);
   assert.match(header, /href="(?:\/eldercare)?\/guangzhou\/jigou\/?"[^>]*>广州机构名录<\/a>/);
   assert.doesNotMatch(header, /<button[^>]*disabled/);
   assert.doesNotMatch(header, /<form\b/); // 首页检索由主内容提供，避免重复搜索框。
@@ -157,7 +158,7 @@ test('header keeps national source links available under the resource menu', () 
 test('header keeps a compact set of task categories on desktop and mobile', () => {
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
-  assert.match(header, /<nav aria-label="主导航"[\s\S]*?>[\s\S]*首页[\s\S]*机构查询[\s\S]*服务与办事[\s\S]*政策咨询[\s\S]*资料核验/);
+  assert.match(header, /<nav aria-label="主导航"[\s\S]*?>[\s\S]*首页[\s\S]*查询[\s\S]*政策资讯[\s\S]*养老服务[\s\S]*信源核验/);
   assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?(?:\?type=zhengce)?"[^>]*>政策文件<\/a>/);
   for (const href of ['/quanguo/pingtai', '/guangzhou/jigou', '/quanguo/shangmen', '/quanguo/changhuxian',
     '/anquan', '/butie', '/rencai', '/quanguo/jiage', '/quanguo/duibi', '/quanguo/cankao', '/quanguo/laiyuan',
@@ -173,28 +174,32 @@ test('header keeps a compact set of task categories on desktop and mobile', () =
   }
 });
 
-test('header groups institution, service, policy, guide and source pages by user task', () => {
+test('header groups available pages by the current task categories', () => {
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
   const desktop = header.match(/<nav aria-label="主导航"[\s\S]*?<\/nav>/)?.[0] ?? '';
-  const labels = ['首页', '全国机构资料', '广州机构名录', '价格参考', '机构对比', '机构线索', '全国上门服务', '长护险指南', '广州服务记录', '个人办事事项', '养老补贴指南', '养老人才指南', '政策文件', '官方资讯动态', '安全教育', '官方来源', '登记主体候选', '已核对登记资料'];
+  const labels = ['首页', '查询', '机构目录', '全国机构查询', '广州机构名录', '机构参考', '机构线索', '价格参考', '机构对比',
+    '政策资讯', '政策与规范', '政策文件', '法律法规', '标准规范', '公开资讯', '官方资讯动态',
+    '养老服务', '找服务', '全国上门服务', '广州服务记录', '办事与保障', '长护险指南', '个人办事事项', '养老补贴指南',
+    '人才与安全', '养老人才指南', '安全教育', '信源核验', '官方来源', '官方来源目录', '登记资料', '登记主体候选',
+    '已核对登记资料', '维护与方法', '来源与方法', '资料纠错'];
   for (const label of labels) {
     assert.ok(desktop.includes(label), label);
   }
   for (let index = 1; index < labels.length; index++) {
     assert.ok(desktop.indexOf(labels[index - 1]) < desktop.indexOf(labels[index]), labels[index]);
   }
-  assert.ok(desktop.includes('href="/quanguo/pingtai"'));
-  assert.ok(desktop.includes('href="/rules"'));
+  assert.match(desktop, /href="(?:\/eldercare)?\/quanguo\/pingtai\/?"/);
+  assert.match(desktop, /href="(?:\/eldercare)?\/rules\/?"/);
   for (const [route, label] of [['shangmen', '全国上门服务'], ['changhuxian', '长护险指南'], ['jiage', '价格参考'], ['duibi', '机构对比']]) {
-    assert.match(desktop, new RegExp('href="/quanguo/' + route + '"[^>]*>' + label + '</a>'));
+    assert.match(desktop, new RegExp('href="(?:/eldercare)?/quanguo/' + route + '/?"[^>]*>' + label + '</a>'));
   }
   assert.doesNotMatch(desktop, /待开放|aria-disabled/);
   assert.doesNotMatch(desktop, /养老地图|elderlyCareMap/);
   assert.doesNotMatch(desktop, /target="_blank"/);
   assert.doesNotMatch(desktop, /yanglao\.mca\.gov\.cn/);
-  assert.ok(header.includes('href="/quanguo/laiyuan"'));
-  assert.ok(header.includes('href="/quanguo/zhuti"'));
+  assert.match(header, /href="(?:\/eldercare)?\/quanguo\/laiyuan\/?"/);
+  assert.match(header, /href="(?:\/eldercare)?\/quanguo\/zhuti\/?"/);
 });
 
 test('available pages keep their menu entry active alongside the nationwide search', () => {
