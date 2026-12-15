@@ -447,12 +447,30 @@ test('official projection pins four Dazhou county previews and their narrow scop
       files.manifest.provinces[0].cities[0].name = '达州';
       files.index.records[0].sourceId = source.id;
       files.chunk.records[0].sourceId = source.id;
+      const authority = '达州市' + county.county + '民政局';
+      if (county.publicFields.includes('登记机关')) {
+        Object.assign(files.chunk.records[0], { facts: [{ key: 'registrationAuthority', value: authority }] });
+      }
       files.write();
       const lock = { schemaVersion: 1 as const, sources: [{
         id: source.id, filename: 'dazhou-' + county.catalog + '-preview-20261117.json',
         sha256: source.sha256, bytes: 100, rowCount: 1,
       }] };
       assert.equal((await scanPublicOutput(files.root, [], [], false, undefined, true, lock)).filesScanned, 3);
+      if (county.publicFields.includes('登记机关')) {
+        const detail = path.join(files.root, 'quanguo', 'laiyuan', 'jigou', files.chunk.records[0].id);
+        mkdirSync(detail, { recursive: true });
+        const html = authorityHtml(authority) + '<p>资料覆盖范围：' + source.scope + '。</p>';
+        const text = authorityFlight(authority) + '\n资料覆盖范围：' + source.scope;
+        writeFileSync(path.join(detail, 'index.html'), html);
+        writeFileSync(path.join(detail, 'index.txt'), text);
+        assert.equal((await scanPublicOutput(files.root, [], [], false, undefined, true, lock)).filesScanned, 5);
+        source.scope += ' companyCreditCode';
+        files.write();
+        await assert.rejects(scanPublicOutput(files.root, [], [], false, undefined, true, lock), /私有工商标记/);
+        source.scope = '仅达州市' + county.county + '；来源第N条按冻结预览位次，不等于原表序号；不代表全市或该区县当前在营全量；本站仅展示来源已核验的' + county.publicFields + '字段；不展示联系人、电话、法人或主要负责人姓名。';
+        files.write();
+      }
       source.url = 'https://www.dazhoudata.cn/oportal/catalog/OTHER';
       files.write();
       await assert.rejects(scanPublicOutput(files.root, [], [], false, undefined, true, lock), /达州区县官方来源/);

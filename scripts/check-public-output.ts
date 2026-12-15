@@ -151,6 +151,17 @@ function removeReviewedOfficialAuthority(content: string, authority: string, fli
       remaining.slice(0, replacement.start) + replacement.value + remaining.slice(replacement.end), text);
   }, flightText ? 'flight' : 'html');
 }
+
+function removeReviewedOfficialScope(content: string, scope: string): string {
+  const representations = [
+    scope,
+    escapeHtml(scope),
+    JSON.stringify(scope).slice(1, -1),
+    JSON.stringify(escapeHtml(scope)).slice(1, -1),
+  ];
+  return scanRenderedText(content, text => representations.reduce(
+    (remaining, value) => remaining.replaceAll(value, ''), text));
+}
 const allowedMcaPreviewFiles = new Set([
   'quanguo/mca-preview/index.html', 'quanguo/mca-preview/index.txt',
   'quanguo/mca-preview/unavailable/index.html', 'quanguo/mca-preview/unavailable/index.txt',
@@ -548,6 +559,10 @@ function validateOfficialManifest(data: unknown): OfficialManifest {
       !String(source.scope).includes('不代表全市或该区县当前在营全量') ||
       !String(source.scope).includes('本站仅展示来源已核验的' + dazhouCounty.publicFields + '字段；不展示联系人、电话、法人或主要负责人姓名。'))) {
       throw new Error('达州区县官方来源URL或范围未经批准');
+    }
+    const scopeForPrivateScan = dazhouCounty ? String(source.scope).replaceAll('登记机关', '') : String(source.scope);
+    if (privateMarkers.some(marker => scopeForPrivateScan.includes(marker))) {
+      throw new Error('官方来源范围包含未经批准的私有工商标记');
     }
     const approvedPanzhihua = id === 'sc-pzh-20260901' && url.origin === 'https://pzhdata.cn' &&
       url.pathname === '/oportal/catalog/43f1109ec4c04fde854889873395d4cd' && !url.search && !url.hash;
@@ -1078,7 +1093,11 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
     const record = id && officialDetails.get(id);
     const authority = record && record.facts.find(fact => fact.key === 'registrationAuthority')?.value;
     if (typeof authority !== 'string') throw new Error('官方详情缺少同一来源行的已校验登记机关：' + relative);
-    const remaining = removeReviewedOfficialAuthority(content, authority, relative.endsWith('.txt'));
+    const source = record && officialManifest?.sources.find(item => item.id === record.sourceId);
+    let remaining = removeReviewedOfficialAuthority(content, authority, relative.endsWith('.txt'));
+    if (source && (source.id === 'sc-dz-wanyuan-20260722' || source.id === 'sc-dz-dazhu-20260722')) {
+      remaining = removeReviewedOfficialScope(remaining, source.scope);
+    }
     if (privateMarkers.some(marker => remaining.includes(marker)) || privateCredential.test(remaining)) {
       throw new Error('官方详情含已校验事实标签以外的私有工商标记：' + relative);
     }
