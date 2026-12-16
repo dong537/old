@@ -44,8 +44,8 @@ test('unsupported reference fields are grouped and missing address remains expli
   for (const address of [null, '甲 养老院', '[已遮蔽]']) {
     const html = render([{ ...base, address, sourceFields: { ...base.sourceFields, 地址: address } }]);
     const text = html.replace(/<[^>]+>/g, '');
-    assert.match(text, /详细地址：本来源未提供/);
-    assert.match(text, /原表床位数：0 张/);
+    assert.match(html, /<dt>详细地址<\/dt><dd>本来源未提供<\/dd>/);
+    assert.match(html, /<dt>原表床位数<\/dt><dd[^>]*>0 张<\/dd>/);
     assert.match(text, /来源表未涵盖的资料/);
     assert.equal((text.match(/本来源未提供/g) ?? []).length, 2);
     assert.doesNotMatch(html, /已遮蔽|机构照片|aria-label="月费用明细"|id="registry-snapshots"/);
@@ -73,7 +73,7 @@ test('requested Dongguan hospital preserves its address without inventing beds f
   const text = html.replace(/<[^>]+>/g, '');
   assert.match(text, /东莞市企石医院/);
   assert.match(text, /东莞市企石镇宝华路115号/);
-  assert.match(text, /原表床位数：50 张/);
+  assert.match(html, /<dt>原表床位数<\/dt><dd[^>]*>50 张<\/dd>/);
   assert.match(text, /来源行 32157、32175/);
   assert.doesNotMatch(text, /来源记录 0 床|本条线索床位：0 张/);
   assert.doesNotMatch(text, /本来源未提供/);

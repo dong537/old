@@ -16,7 +16,7 @@ export function InstitutionList({ items, returnTo, selectedIds, onToggleCompare,
       if (item.deposit !== null) facts.push({ label: '押金', value: '原表标记：' + (item.deposit ? '是' : '否') });
       if (item.membershipFee !== null) facts.push({ label: '会员费', value: '原表标记：' + (item.membershipFee ? '是' : '否') });
       return <li key={item.id} className="min-w-0">
-        <article className="record-card">
+        <article className="record-card directory-result-card">
           <div className="flex flex-col gap-4 p-5 sm:p-6">
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div className="min-w-0">

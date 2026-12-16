@@ -45,7 +45,7 @@ function ChargeRows({ charges, unit = '' }: { charges: McaPreviewResolved<{ id: 
   if (charges.value === null) return <p className="text-sm text-sub">采集快照未提供分项收费。</p>;
   if (charges.value.length === 0) return <p className="text-sm text-sub">来源记录 0 项分项收费。</p>;
   return <dl className="mb-0 mt-3 divide-y divide-hair border-y border-hair">
-    {charges.value.map((item, index) => <div key={item.id ?? index} className="grid min-w-0 gap-1 py-3 text-sm sm:grid-cols-[9rem_minmax(0,1fr)_minmax(8rem,auto)] sm:gap-4">
+    {charges.value.map((item, index) => <div key={item.id ?? index} className="mca-charge-row">
       <dt className="font-medium">{item.name ?? '未提供项目名称'}</dt>
       <dd className="m-0 min-w-0 whitespace-pre-wrap break-words text-body">{item.description ?? '未提供项目说明'}</dd>
       <dd className="m-0 min-w-0 whitespace-pre-wrap break-words font-semibold tabular-nums">{item.standard ?? '未提供收费标准'}{unit}</dd>
@@ -132,7 +132,7 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
           <section aria-label="月费、服务和来源摘要" className="detail-hero-summary">
             <div data-overview-item="fees" className="detail-summary-primary">
               <h2 className="m-0 text-sm font-semibold">月总费用 · 历史快照</h2>
-              <strong className={'mt-1 block break-words font-semibold tabular-nums ' + (hasMonthlyPrice ? 'text-[clamp(1.5rem,3vw,2rem)] text-[#b47713]' : 'text-sm text-body')}>{monthlyPriceText}</strong>
+              <strong className={'mt-1 block break-words font-semibold tabular-nums ' + (hasMonthlyPrice ? 'detail-price' : 'text-sm text-body')}>{monthlyPriceText}</strong>
               {feeRange?.includes(0) && <p className="m-0 mt-1 text-xs text-caution">含来源原值 0，不代表免费。</p>}
               <a href="#mca-public-fees" className="underlink inline-flex min-h-11 items-center text-sm">查看收费标准</a>
             </div>

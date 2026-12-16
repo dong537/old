@@ -29,8 +29,8 @@ test('subject search keeps large empty, keyword and pagination queries within an
     const result = searchQccRecords(records, params);
     const elapsed = bestQueryTime(() => searchQccRecords(records, params));
     assert.equal(result.total, records.length);
-    assert.equal(result.pageCount, 1_500);
-    assert.deepEqual(result.items, records.slice(20, 40));
+    assert.equal(result.pageCount, 3_000);
+    assert.deepEqual(result.items, records.slice(10, 20));
     assert.deepEqual(result.issues, []);
     assert.ok(elapsed < 150, '30,000 subject rows took ' + elapsed.toFixed(1) + 'ms; expected less than 150ms');
   }

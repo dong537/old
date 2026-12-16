@@ -50,9 +50,9 @@ export function QccNationalDirectoryContent({ manifest, index, guangdongIndex = 
   const types = activeRecords ? distinct(activeRecords.map(item => item.subjectType)) : [];
   const statuses = activeRecords ? distinct(activeRecords.map(item => qccStatusCategory(item.registrationStatus))) : [];
 
-  return <DirectoryNavigation><div className="directory-workspace qcc-national-directory-workspace">
-    <aside className="directory-sidebar" aria-label="查找条件">
-      <details ref={filterRef} open className="filter-panel">
+  return <DirectoryNavigation><div className="directory-flow">
+    <section className="directory-filter-band" aria-label="查找条件">
+      <details ref={filterRef} open className="filter-panel directory-filter-panel">
         <summary className="cursor-pointer text-[16px] font-semibold text-ink">查找条件</summary>
         <div className="mt-4 flex flex-col gap-4 border-t border-hair pt-4">
     <form action={sitePath('/quanguo/zhuti/')} method="get" aria-label="选择省份和城市" className="flex flex-col gap-3">
@@ -70,8 +70,8 @@ export function QccNationalDirectoryContent({ manifest, index, guangdongIndex = 
       </form>}
         </div>
       </details>
-    </aside>
-    <div className="directory-results">
+    </section>
+    <div data-directory-results className="directory-results">
     <div className="notice"><p className="m-0">全国登记主体候选来自两批企查查宽口径导出快照。登记主体不等于备案养老机构，登记状态不证明目前提供养老服务。查询前请核对最新登记与服务状态。<a href={sitePath('/quanguo/laiyuan/')} className="underlink ml-1">查看已收录的官方来源记录</a>。</p></div>
     {invalidLocation && <div className="notice" role="alert">省市参数无效，请重新选择列表中的省份和城市。<a href={sitePath('/quanguo/zhuti/')} className="underlink ml-2">清除地区条件</a></div>}
     {!result && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份和城市</h2><p className="mt-2 text-body">跨省快照选定城市后读取该城市索引；广东可先选省，再筛城市。跨省原始导出共 {manifest.rowCount.toLocaleString('zh-CN')} 行，广东由另一份快照按需读取；这些不是养老机构数量。</p></div>}
@@ -84,9 +84,9 @@ export function QccNationalDirectoryContent({ manifest, index, guangdongIndex = 
         const detailHref = sitePath((isGuangdong ? '/guangdong/zhuti/detail/?' : '/quanguo/zhuti/detail/?') + detailQuery);
         const caution = isQccStatusCaution(record.registrationStatus);
         const exportedAt = isGuangdong && guangdongIndex ? guangdongIndex.exportedAt : manifest.exportedAt;
-        return <li key={record.id} className="min-w-0"><article className="record-card"><div className="flex flex-col gap-3 px-5 py-4 sm:py-5"><div className="flex flex-wrap items-start justify-between gap-2"><h3 className="m-0 min-w-0 break-words text-[18px] font-semibold leading-snug"><a href={detailHref} className="text-ink no-underline hover:text-brand">{record.name}</a></h3><span className={'tag shrink-0 ' + (caution ? 'text-caution' : '')}>{record.registrationStatus || '登记状态未提供'}</span></div><p className="m-0 text-[14px] text-body">地区：{selectedProvince?.name} · {record.city}{record.district ? ' · ' + record.district : ''}</p><p className="m-0 text-[14px] text-body">主体类型：{record.subjectType || '类型未提供'}</p></div><footer aria-label="来源与核对" className="record-evidence"><span className="min-w-0 break-words">企查查登记资料 · 资料日期 <time dateTime={exportedAt}>{exportedAt}</time></span><a href={detailHref} className="inline-flex min-h-11 items-center font-semibold">查看登记详情 →</a></footer></article></li>;
+        return <li key={record.id} className="min-w-0"><article className="record-card directory-result-card"><div className="flex flex-col gap-3 px-5 py-4 sm:py-5"><div className="flex flex-wrap items-start justify-between gap-2"><h3 className="m-0 min-w-0 break-words text-[18px] font-semibold leading-snug"><a href={detailHref} className="text-ink no-underline hover:text-brand">{record.name}</a></h3><span className={'tag shrink-0 ' + (caution ? 'text-caution' : '')}>{record.registrationStatus || '登记状态未提供'}</span></div><p className="m-0 text-[14px] text-body">地区：{selectedProvince?.name} · {record.city}{record.district ? ' · ' + record.district : ''}</p><p className="m-0 text-[14px] text-body">主体类型：{record.subjectType || '类型未提供'}</p></div><footer aria-label="来源与核对" className="record-evidence"><span className="min-w-0 break-words">企查查登记资料 · 资料日期 <time dateTime={exportedAt}>{exportedAt}</time></span><a href={detailHref} className="inline-flex min-h-11 items-center font-semibold">查看登记详情 →</a></footer></article></li>;
       })}</ul>}
-      {result.total > 0 && <DirectoryPager label="候选记录分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(unifiedQccListHref({ ...result, page: next }))} />}
+      {result.total > 0 && <DirectoryPager label="候选记录分页" page={result.page} pageCount={result.pageCount} hint="每页 10 条" hrefFor={next => sitePath(unifiedQccListHref({ ...result, page: next }))} />}
     </>}
     <div className="card p-4"><h2 className="m-0 text-base font-semibold">按省市查登记主体</h2><p className="mb-0 mt-1 text-[14px] text-body">可选大陆 {manifest.provinces.length + 1} 个省级地区。广东与其他省份来自不同来源快照；这些记录不当作去重机构数。</p></div>
     <div className="technical-trace"><p>{isGuangdong && guangdongIndex ? <>来源：广东企查查导出快照，资料日期 <time dateTime={guangdongIndex.exportedAt}>{guangdongIndex.exportedAt}</time>。</> : <>来源：跨省企查查导出快照，资料日期 <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time>。</>} 这不是全国养老机构名录，也不是实时登记数据；不据此计算去重机构总数。<a href={sitePath('/rules/#sources')} className="underlink ml-1">查看来源与方法 →</a></p></div>

@@ -27,7 +27,7 @@ function RecordCard({ record, source, returnTo }: { record: ServiceRecord; sourc
     ? '此表未区分服务类别'
     : record.serviceCategory ?? '原表未提供';
   return <li className="min-w-0">
-    <article className="card flex flex-col gap-3 p-5">
+    <article className="card directory-result-card flex flex-col gap-3 p-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex min-w-0 flex-col gap-1">
           <h2 className="m-0 break-words text-[17px] font-semibold leading-snug"><a href={sitePath(profileHref)} className="text-ink no-underline hover:text-brand">{record.name}</a></h2>
@@ -59,8 +59,8 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
   const items = result.items;
   const areas = [...new Set(catalog.records.map(record => record.district).filter((value): value is string => value !== null))];
 
-  return <DirectoryNavigation><div className="flex flex-col gap-6">
-    <section className="card flex flex-col gap-2.5 p-4" aria-label="筛选养老服务公开记录">
+  return <DirectoryNavigation><div className="directory-flow">
+    <section className="directory-filter-band directory-filter-panel flex flex-col gap-2.5 p-4" aria-label="筛选养老服务公开记录">
       <form key={result.filters.q} method="get" action={sitePath('/guangzhou/shangmen/')} role="search" aria-label="搜索养老服务公开记录" className="flex flex-wrap gap-2 border-b border-hair pb-3">
         <label className="sr-only" htmlFor="service-q">搜索机构、地址或服务项目</label>
         <input id="service-q" name="q" type="search" maxLength={80} defaultValue={result.filters.q} placeholder="搜机构、地址、类型或服务项目" className="input min-w-[180px] flex-1" />
@@ -75,7 +75,8 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
       {(result.filters.q || result.filters.district || result.filters.recordType || result.filters.grade) && <div className="border-t border-hair pt-2"><a href={sitePath("/guangzhou/shangmen/")} className="text-[13px] text-sub">清空筛选</a></div>}
     </section>
     {result.issues.length > 0 && <div className="notice" role="status"><ul className="m-0 list-disc space-y-1 pl-5">{result.issues.map(issue => <li key={issue}>{issue}</li>)}</ul><a href={sitePath("/guangzhou/shangmen/")} className="underlink">清空筛选并查看全部记录</a></div>}
-    <div data-directory-results className="flex flex-wrap items-baseline justify-between gap-3">
+    <div data-directory-results className="directory-results">
+    <div className="flex flex-wrap items-baseline justify-between gap-3">
       <span className="text-[15px]" role="status" aria-live="polite">共 <b>{result.total}</b> 条记录</span>
       <span className="text-[13px] text-sub">按资料原有顺序展示 · 不合并同名记录</span>
     </div>
@@ -84,7 +85,7 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
       <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="养老服务公开记录检索结果">
         {items.map(record => <RecordCard key={record.id} record={record} source={sourceById.get(record.sourceId)!} returnTo={href(result.page)} />)}
       </ul>
-      <nav aria-label="检索结果分页" className="flex flex-wrap items-center justify-center gap-2">
+      <nav aria-label="检索结果分页" className="directory-pager flex flex-wrap items-center justify-center gap-2">
         {result.page > 1 && <a href={sitePath(href(result.page - 1))} rel="prev" className="btn-outline px-3 text-sm">上一页</a>}
         {Array.from({ length: result.pageCount }, (_, index) => index + 1).filter(page => page === 1 || page === result.pageCount || Math.abs(page - result.page) <= 1).map((page, index, visible) => <span key={page} className="inline-flex items-center gap-2">
           {index > 0 && page - visible[index - 1] > 1 && <span aria-hidden="true">…</span>}
@@ -92,8 +93,9 @@ export function ServiceDirectoryView({ catalog }: { catalog: ServiceCatalog }) {
         </span>)}
         {result.page < result.pageCount && <a href={sitePath(href(result.page + 1))} rel="next" className="btn-outline px-3 text-sm">下一页</a>}
       </nav>
-      <p className="m-0 text-center text-[13px] text-sub">第 {result.page} / {result.pageCount} 页 · 每页 20 条</p>
+      <p className="m-0 text-center text-[13px] text-sub">第 {result.page} / {result.pageCount} 页 · 每页 10 条</p>
     </>}
+    </div>
     <details className="card p-4 text-[14px] text-body">
       <summary className="min-h-11 cursor-pointer font-semibold text-ink">资料来源与使用范围（{catalog.sources.length} 项）</summary>
       <ul className="m-0 mt-3 flex flex-col gap-2 pl-5">{catalog.sources.map(source => <li key={source.id}><a href={sitePath(source.url)} target="_blank" rel="noopener noreferrer">{source.title}</a> · {source.publisher} · 发布于 <time dateTime={source.publishedAt}>{source.publishedAt}</time> · {source.period}<p className="m-0 text-[13px] text-sub">{source.limitations}</p></li>)}</ul>

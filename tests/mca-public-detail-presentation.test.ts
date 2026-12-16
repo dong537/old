@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -103,10 +104,12 @@ test('详情暂不展示图片计数或图片文件名', () => {
   assert.doesNotMatch(html, /hae5List|images_json|private-photo-file-id/);
 });
 
-test('首屏完整月费沿用原版强调色', () => {
+test('首屏完整月费使用共享品牌强调色', () => {
   const html = render();
   const header = html.match(/<header id="mca-public-overview"[\s\S]*?<\/header>/)?.[0] ?? '';
-  assert.match(header, /text-\[#b47713\][^>]*>8,000[–-]15,000 元\/月/);
+  assert.match(header, /class="[^"]*detail-price[^>]*>8,000[–-]15,000 元\/月/);
+  const css = readFileSync(new URL('../app/institution-detail.css', import.meta.url), 'utf8');
+  assert.match(css, /\.detail-price\s*\{\s*color:\s*var\(--site-color-brand\)/);
   assert.doesNotMatch(header, /#855405|#edf7e9/);
 });
 

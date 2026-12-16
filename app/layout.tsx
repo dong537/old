@@ -8,6 +8,9 @@ import { privatePreview } from '@company-data';
 import { catalog } from '@/lib/catalog';
 import { SITE_NAME } from '@/lib/site-brand';
 import './globals.css';
+import './public-pages.css';
+import './content-pages.css';
+import './institution-detail.css';
 
 export const metadata: Metadata = {
   title: { default: `${SITE_NAME} · 全国机构线索与官方来源`, template: `%s · ${SITE_NAME}` },

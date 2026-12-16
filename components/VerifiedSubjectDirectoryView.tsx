@@ -71,9 +71,9 @@ export function VerifiedSubjectDirectoryView() {
   const result = index && location ? searchVerifiedSubjects(index.records, query) : null;
   const returnTo = location ? verifiedSubjectListHref(location.province.slug, { ...query, city: location.city.slug }) : listPath;
 
-  return <DirectoryNavigation><div className="directory-workspace">
-    <aside className="directory-sidebar" aria-label="查找条件">
-      <details open className="filter-panel">
+  return <DirectoryNavigation><div className="directory-flow">
+    <section className="directory-filter-band" aria-label="查找条件">
+      <details open className="filter-panel directory-filter-panel">
         <summary className="cursor-pointer text-[16px] font-semibold text-ink">查找条件</summary>
         <div className="mt-4 flex flex-col gap-4 border-t border-hair pt-4">
           <form action={sitePath(listPath)} method="get" aria-label="选择省份和城市" className="flex flex-col gap-3">
@@ -112,8 +112,8 @@ export function VerifiedSubjectDirectoryView() {
           </form>}
         </div>
       </details>
-    </aside>
-    <div className="directory-results">
+    </section>
+    <div data-directory-results className="directory-results">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-3">
         <span className="text-sm text-sub">可信工商主体与机构映射</span>
         <a href={sitePath('/quanguo/zhuti/')} className="inline-flex min-h-11 items-center text-sm font-semibold text-brand">登记主体候选目录 →</a>
@@ -135,7 +135,7 @@ export function VerifiedSubjectDirectoryView() {
           ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到记录</h2><p className="mt-2 text-body">缩短关键词或放宽可信层级后重试。</p><a href={sitePath(verifiedSubjectListHref(location.province.slug, { city: location.city.slug }))} className="btn-outline mt-3">查看当前城市全部记录</a></div>
           : <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label="可信工商主体列表">{result.items.map(item => {
             const href = detailHref(location.province.slug, location.city.slug, item.id, returnTo);
-            return <li key={item.id} className="min-w-0"><article className="record-card">
+            return <li key={item.id} className="min-w-0"><article className="record-card directory-result-card">
               <div className="flex flex-col gap-3 px-5 py-4 sm:py-5">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <h3 className="m-0 min-w-0 break-words text-[18px] font-semibold leading-snug"><a href={href} className="text-ink no-underline hover:text-brand">{item.name}</a></h3>
@@ -145,12 +145,12 @@ export function VerifiedSubjectDirectoryView() {
                 <p className="m-0 break-all text-[14px] text-body">统一社会信用代码：{item.creditCode}</p>
               </div>
               <footer aria-label="来源与核对" className="record-evidence">
-                <span className="min-w-0 break-words">{verifiedSubjectTrustLabel(item.trust)} · 主表第 {item.rowNumber} 行 · 快照 <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></span>
+                <span className="min-w-0 break-words">{verifiedSubjectTrustLabel(item.trust)} · 快照 <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></span>
                 <a href={href} className="inline-flex min-h-11 items-center font-semibold">查看工商档案 →</a>
               </footer>
             </article></li>;
           })}</ul>}
-        {result.total > 0 && <DirectoryPager label="可信工商主体分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(verifiedSubjectListHref(location.province.slug, { ...query, city: location.city.slug, page: next }))} />}
+        {result.total > 0 && <DirectoryPager label="可信工商主体分页" page={result.page} pageCount={result.pageCount} hint="每页 10 条" hrefFor={next => sitePath(verifiedSubjectListHref(location.province.slug, { ...query, city: location.city.slug, page: next }))} />}
         <div className="card p-4">
           <h2 className="m-0 text-base font-semibold">两档可信层级</h2>
           <p className="mb-0 mt-1 text-[14px] text-body">“含工商档案”表示代码与工商登记字段同时可用；“仅代码已核”表示两个来源给出了同一代码，但工商池未返回该主体的档案字段，页面不会补造法定代表人、注册资本等信息。</p>

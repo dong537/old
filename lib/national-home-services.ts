@@ -61,10 +61,10 @@ export function filterHomeServices(records: readonly HomeServiceRecord[], params
     (!selected.item || record.projects.includes(selected.item)) &&
     words.every(word => [record.name, record.area, record.address ?? '', ...record.categories, ...record.projects].join(' ').toLocaleLowerCase('zh-CN').includes(word)),
   );
-  const pageCount = Math.max(1, Math.ceil(matches.length / 12));
+  const pageCount = Math.max(1, Math.ceil(matches.length / 10));
   const rawPage = params.get('page') ?? '1';
   const page = Math.min(pageCount, /^[1-9]\d{0,4}$/.test(rawPage) ? Number(rawPage) : 1);
-  return { selected, provinces, cities, projects, total: matches.length, page, pageCount, items: matches.slice((page - 1) * 12, page * 12) };
+  return { selected, provinces, cities, projects, total: matches.length, page, pageCount, items: matches.slice((page - 1) * 10, page * 10) };
 }
 
 export function homeServiceListHref(selected: HomeServiceSelection, page = 1): string {

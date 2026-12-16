@@ -38,11 +38,11 @@ export function searchProvinceRecords(records: readonly ProvinceSourceRecord[], 
     terms.every(term => [record.name, record.city].some(text => text.replace(/\s+/gu, '').includes(term))),
   );
   const total = matches.length;
-  const pageCount = Math.max(1, Math.ceil(total / 20));
+  const pageCount = Math.max(1, Math.ceil(total / 10));
   if (page > pageCount) {
     page = pageCount;
     issues.push(`页码超出结果范围，已显示第${pageCount}页。`);
   }
 
-  return { items: matches.slice((page - 1) * 20, page * 20), total, page, pageCount, q, city, issues };
+  return { items: matches.slice((page - 1) * 10, page * 10), total, page, pageCount, q, city, issues };
 }

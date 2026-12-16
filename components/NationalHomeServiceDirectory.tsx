@@ -23,7 +23,7 @@ export function NationalHomeServiceContent({ catalog, query }: { catalog: Nation
   const active = ([['q', result.selected.q], ['province', result.selected.province], ['city', result.selected.city], ['item', result.selected.item]] as const).filter(([, value]) => value);
   const choice = (selected: boolean) => 'directory-filter-choice' + (selected ? ' is-active' : '');
 
-  return <DirectoryNavigation><div className="home-service-directory flex min-w-0 flex-col gap-7">
+  return <DirectoryNavigation><div className="directory-flow home-service-directory flex min-w-0 flex-col gap-7">
     <div className="directory-filter-panel" id="home-service-filter">
       <form action={sitePath('/quanguo/shangmen/')} method="get" role="search" aria-label="筛选上门养老服务" className="directory-filter-form">
         <input type="hidden" name="province" value={province} /><input type="hidden" name="city" value={city} />
@@ -37,13 +37,13 @@ export function NationalHomeServiceContent({ catalog, query }: { catalog: Nation
     </div>
 
     {unknownFilters.length > 0 && <p className="notice m-0 text-sm" role="status">已保留链接中的筛选条件：{unknownFilters.join('、')}。当前资料无对应记录，可调整筛选或重置条件。</p>}
-    <section id="home-service-results" className="min-w-0" aria-labelledby="home-service-results-title">
+    <section data-directory-results id="home-service-results" className="directory-results" aria-labelledby="home-service-results-title">
       <div className="home-service-result-heading"><div><h2 id="home-service-results-title">上门养老服务线索</h2><p>来源为全国养老服务信息平台公开快照，不代表当前可预约。</p></div><p role="status">匹配 <strong>{result.total.toLocaleString('zh-CN')}</strong> 家 · 第 {result.page}/{result.pageCount} 页</p></div>
       {result.total === 0 ? <div className="home-service-empty"><h3>没有符合条件的记录</h3><p>试着缩短关键词或调整地区。未收录不代表当地没有上门服务。</p><a className="btn-outline" href={sitePath('/quanguo/shangmen/')}>重置条件</a></div> : <ul aria-label="上门养老服务线索" className="home-service-list">
         {result.items.map(record => {
           const detailHref = sitePath(mcaPublicDetailHref(record.id) + '?from=' + encodeURIComponent(returnHref) + '#mca-public-service');
           const suspicious = isSuspiciousSourceAddress(record.address);
-          return <li key={record.id}><article className="home-service-record"><div className="home-service-record-main"><div className="home-service-record-place"><span>{record.province}</span><strong>{record.city || '地区未细分'}</strong></div><div className="home-service-record-copy"><h3><a href={detailHref}>{record.name}</a></h3><p className="home-service-area">{record.area}</p><p className="home-service-address"><span>来源地址</span>{record.address ?? '来源未提供'}{suspicious && <em>来源地址疑似异常</em>}</p><dl><dt>公开服务项目</dt><dd>{record.projects.length ? record.projects.join('、') : '来源未列出具体项目，请向机构核对'}</dd><dt>收录依据</dt><dd>{record.categories.length ? record.categories.join('、') : '上门服务项目栏有记录'}</dd></dl><HomeServiceLazyFacts id={record.id} /></div></div><footer><span>{record.collectorStatus === 'stale' ? '采集状态待刷新 · ' : ''}采集器本地时间 {record.updatedAtLocal}（时区未注明）</span><span><a href={detailHref}>查看服务与联系信息 →</a><a href={mcaOfficialDetailHref(record.id)} target="_blank" rel="noopener noreferrer">官网原页 ↗</a></span></footer></article></li>;
+          return <li key={record.id}><article className="home-service-record"><div className="home-service-record-main"><div className="home-service-record-copy"><h3><a href={detailHref}>{record.name}</a></h3><p className="home-service-area">{record.province} · {record.city || '地区未细分'} · {record.area}</p><p className="home-service-address"><span>来源地址</span>{record.address ?? '来源未提供'}{suspicious && <em>来源地址疑似异常</em>}</p><dl><dt>公开服务项目</dt><dd>{record.projects.length ? record.projects.join('、') : '来源未列出具体项目，请向机构核对'}</dd><dt>收录依据</dt><dd>{record.categories.length ? record.categories.join('、') : '上门服务项目栏有记录'}</dd></dl><HomeServiceLazyFacts id={record.id} /></div></div><footer><span>{record.collectorStatus === 'stale' ? '采集状态待刷新 · ' : ''}采集器本地时间 {record.updatedAtLocal}（时区未注明）</span><span><a href={detailHref}>查看服务与联系信息 →</a><a href={mcaOfficialDetailHref(record.id)} target="_blank" rel="noopener noreferrer">官网原页 ↗</a></span></footer></article></li>;
         })}
       </ul>}
     </section>

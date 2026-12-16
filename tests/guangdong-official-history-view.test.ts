@@ -28,7 +28,7 @@ test('official historical facts render separately and disclose an uncheckable le
 
   assert.match(html, /官方历史资料/);
   assert.match(html, /资料时点：2024 年 7 月/);
-  assert.match(html, /官方记录床位：<\/dt><dd[^>]*>50 张/);
+  assert.match(html, /<dt>官方记录床位<\/dt><dd[^>]*>50 张/);
   assert.match(html, /本条线索床位：0 张/);
   assert.match(html, /本条线索地址未提供，无法完成地址比对/);
   assert.match(html, /统一社会信用代码与官方历史资料一致/);
@@ -66,7 +66,7 @@ test('reference detail renders linked historical evidence without replacing lead
     manifest, record, provinceName: '广东省', cityName: '东莞市', from: null, historyMatches: [{ record: historical, association }],
   }));
   assert.match(html, /资料时点：2024 年 7 月/);
-  assert.match(html, /官方记录床位：<\/dt><dd[^>]*>50 张/);
+  assert.match(html, /<dt>官方记录床位<\/dt><dd[^>]*>50 张/);
   assert.match(html, /本条线索床位：0 张/);
   assert.match(html, /本条线索地址未提供，无法完成地址比对/);
   assert.match(html, /href="[^"]*#official-history"/);
@@ -102,6 +102,6 @@ test('published building area retains zero and decimal measurements', () => {
     const html = renderToStaticMarkup(React.createElement(GuangdongOfficialHistoryFacts, {
       record: { ...record, buildingAreaSquareMeters },
     }));
-    assert.match(html, new RegExp('建筑面积：</dt><dd[^>]*>' + String(buildingAreaSquareMeters).replace('.', '\\.') + ' ㎡'));
+    assert.match(html, new RegExp('<dt>建筑面积<\\/dt><dd[^>]*>' + String(buildingAreaSquareMeters).replace('.', '\\.') + ' ㎡'));
   }
 });

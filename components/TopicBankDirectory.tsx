@@ -97,8 +97,8 @@ export function TopicBankDirectory({
     q: result.q,
   };
 
-  return <div className="grid min-w-0 gap-4">
-    <nav aria-label="选题分类" className="flex min-w-0 gap-2 overflow-x-auto border-b border-line" tabIndex={0}>
+  return <div className="topic-bank-directory grid min-w-0 gap-4">
+    <nav aria-label="选题分类" className="topic-category-nav flex min-w-0 gap-2 overflow-x-auto border-b border-line" tabIndex={0}>
       {manifest.categories.map(item => <Link key={item.key}
         href={directoryHref(item.key, {})}
         aria-current={item.key === category.key ? 'page' : undefined}
@@ -107,7 +107,7 @@ export function TopicBankDirectory({
       </Link>)}
     </nav>
 
-    <section className="grid gap-2 border-b border-line pb-4" aria-labelledby="topic-bank-search-title">
+    <section className="topic-search-band grid gap-2 border-b border-line pb-4" aria-labelledby="topic-bank-search-title">
       <div><h2 id="topic-bank-search-title" className="m-0 text-base">在当前分类中查找</h2><p className="m-0 mt-1 text-sm text-sub">可按标题、问题、专题和地区搜索</p></div>
       <form action={sitePath('/xuanti/')} method="get" role="search" className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto]">
         {category.key !== 'general-knowledge' && <input type="hidden" name="category" value={category.key} />}
@@ -133,7 +133,7 @@ export function TopicBankDirectory({
         <h3 className="m-0 text-base">没有找到匹配选题</h3><p className="mb-3 mt-2 text-sm text-sub">缩短关键词或清除筛选条件后再查找。</p>
         <Link className="underlink" href={directoryHref(category.key, {})}>清除筛选条件</Link>
       </div>}
-      {records.length > 0 && result.total > 0 && <ol className="mt-2 list-none p-0" start={(result.page - 1) * 20 + 1}>
+      {records.length > 0 && result.total > 0 && <ol className="topic-result-list mt-2 list-none p-0" start={(result.page - 1) * 20 + 1}>
         {result.items.map((record, index) => <TopicRecord key={`${result.page}-${index}`} record={record} categoryLabel={category.label} />)}
       </ol>}
       <DirectoryPager page={result.page} pageCount={result.pageCount}

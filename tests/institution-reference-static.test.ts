@@ -137,7 +137,7 @@ test('published source snapshot exposes 31 provinces and pages every row once wi
     assert.ok(entryMarkup.includes('href="' + referenceProvinceHref(province.slug) + '"'), province.name + ' has a direct entry link');
   }
   const routes = getReferenceProvinceRouteParams(actual);
-  assert.equal(routes.length, actual.provinces.reduce((sum, province) => sum + Math.ceil(province.count / 20), 0));
+  assert.equal(routes.length, actual.provinces.reduce((sum, province) => sum + Math.ceil(province.count / 10), 0));
 
   let total = 0;
   const sourceRows = new Set<number>();
@@ -148,11 +148,11 @@ test('published source snapshot exposes 31 provinces and pages every row once wi
     for (const record of referenceRecordsWithDetailIds(hydratedIndex.records)) targets.set(record.id, record.detailId);
   }
   for (const province of actual.provinces) {
-    const pageCount = Math.ceil(province.count / 20);
+    const pageCount = Math.ceil(province.count / 10);
     for (let page = 1; page <= pageCount; page++) {
       const result = await getReferenceProvincePage(province.slug, page);
       assert.ok(result, province.slug + ' page ' + page);
-      assert.ok(result.records.length > 0 && result.records.length <= 20);
+      assert.ok(result.records.length > 0 && result.records.length <= 10);
       for (const record of result.records) {
         assert.equal(sourceRows.has(record.sourceRow), false, 'source row is exported once');
         sourceRows.add(record.sourceRow);

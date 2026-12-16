@@ -25,14 +25,14 @@ test('reference directory places visible conditions before results and keeps evi
     manifest, index, query: { province: 'hebei', city: 'shijiazhuang' },
   }));
   assert.match(html, /class="[^"]*reference-directory-flow/);
-  assert.match(html, /<aside[^>]*aria-label="查找条件"/);
+  assert.match(html, /<details[^>]*aria-label="查找条件"/);
   assert.ok(html.indexOf('aria-label="查找条件"') < html.indexOf('aria-label="全国养老机构来源线索列表"'));
   assert.match(html, /<summary[^>]*>[^]*查找条件/);
   assert.match(html, /<footer[^>]*aria-label="来源与核对"/);
   assert.match(html, /资料时点未知/);
   assert.match(html, /原表床位数[\s\S]{0,80}?0 张/);
   // 缺失字段合并成一行说明，但仍逐项列出字段名（见 DirectoryUi.RecordFacts）
-  assert.match(html, /本来源未提供：护理型床位、月费用、机构星级/);
+  assert.match(html, /<dt>本来源未提供<\/dt><dd>护理型床位、月费用、机构星级<\/dd>/);
 });
 
 test('reference search leads into region filters above full-width results', () => {
@@ -40,25 +40,26 @@ test('reference search leads into region filters above full-width results', () =
     manifest, index, query: { province: 'hebei', city: 'shijiazhuang' },
   }));
   assert.match(html, /<section class="reference-directory-filter-band" aria-label="地区筛选"/);
-  assert.match(html, /<aside class="directory-sidebar reference-directory-sidebar" aria-label="查找条件"/);
+  assert.match(html, /<details[^>]*class="filter-panel directory-filter-panel reference-directory-filter-panel" aria-label="查找条件"/);
   assert.match(html, /class="directory-results reference-directory-results"/);
-  assert.match(html, /aria-label="选择线索省份和可选城市" class="flex flex-col gap-3"/);
+  assert.match(html, /class="reference-directory-controls"/);
+  assert.match(html, /aria-label="选择线索省份和可选城市" class="reference-directory-location-form"/);
   assert.ok(html.indexOf('aria-label="检索养老机构来源线索"') < html.indexOf('aria-label="查找条件"'));
   assert.ok(html.indexOf('aria-label="查找条件"') < html.indexOf('aria-label="全国养老机构来源线索列表"'));
 });
 
-test('static province page keeps city selection beside source rows and the original return route', () => {
+test('static province page keeps city selection above source rows and the original return route', () => {
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceProvincePage, {
     data: { manifest, province: manifest.provinces[0], page: 1, pageCount: 1, records: [{ ...index.records[0], citySlug: 'shijiazhuang', detailId: index.records[0].id }] },
   }));
-  assert.match(html, /class="[^"]*directory-workspace/);
-  assert.match(html, /<aside[^>]*aria-label="地区分组"/);
+  assert.match(html, /class="[^"]*directory-flow/);
+  assert.match(html, /<section class="directory-filter-band" aria-label="地区分组"/);
   assert.ok(html.indexOf('aria-label="地区分组"') < html.indexOf('aria-label="河北省来源线索列表"'));
   assert.match(html, /<footer[^>]*aria-label="来源与核对"/);
   assert.match(html, /from=%2Fquanguo%2Fcankao%2Fsheng%2Fhebei%2F/);
   assert.match(html, /aria-label="检索本省养老机构来源线索"/);
   assert.ok(html.indexOf('aria-label="检索本省养老机构来源线索"') < html.indexOf('aria-label="地区分组"'));
-  assert.match(html, /本来源未提供：护理型床位、月费用、机构星级/);
+  assert.match(html, /<dt>本来源未提供<\/dt><dd>护理型床位、月费用、机构星级<\/dd>/);
 });
 
 test('QCC source detail offers an explicitly unverified MCA name search', () => {

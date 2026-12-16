@@ -51,7 +51,7 @@ test('comparison table covers nature, fee units, services, facilities and proven
 test('comparison view exposes removal, clear and sticky mobile comparison affordances', async () => {
   const fs = await import('node:fs');
   const text = fs.readFileSync(new URL('../components/McaCompareView.tsx', import.meta.url), 'utf8');
-  const css = fs.readFileSync(new URL('../app/globals.css', import.meta.url), 'utf8');
+  const css = fs.readFileSync(new URL('../app/content-pages.css', import.meta.url), 'utf8');
   assert.match(text, /清空对比/);
   assert.match(text, /sticky left-0/);
   assert.match(text, /overflow-x-auto/);

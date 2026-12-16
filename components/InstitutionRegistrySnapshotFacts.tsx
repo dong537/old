@@ -68,19 +68,19 @@ function registryFacts(record: QccDetailRecord) {
 
 export function InstitutionRegistrySnapshotFacts({ items }: { items: readonly ReferenceRegistrySnapshot[] }) {
   if (items.length === 0) return null;
-  return <section id="registry-snapshots" aria-labelledby="registry-snapshots-title" className="border-t border-line py-7">
+  return <section id="registry-snapshots" aria-labelledby="registry-snapshots-title" className="detail-section">
     <h2 id="registry-snapshots-title" className="m-0 border-l-[3px] border-brand pl-3 text-[19px] font-semibold text-ink lg:text-[22px]">关联工商登记信息</h2>
     {items.map(item => <div key={item.target.kind + ':' + item.target.id} className="mt-5 min-w-0">
       <h3 className="m-0 text-[16px] font-semibold">{item.record.name}</h3>
       <p className="mb-0 mt-2 break-words text-[13px] leading-6 text-body">来源：工商登记快照，与上方线索为同一统一社会信用代码关联，非官方备案证明。</p>
       <p className="mb-0 mt-1 text-[13px] leading-6 text-sub">对应来源行 {item.sourceRows.join('、')}。登记快照导出日期 {item.exportedAt}。</p>
-      <dl className="mb-0 mt-3">
-        <div className="grid min-w-0 gap-2 border-b border-hair py-3 sm:grid-cols-[180px_minmax(0,1fr)] sm:gap-6">
+      <dl className="detail-facts-grid">
+        <div>
           <dt className="text-[14px] font-medium text-body">省级地区</dt>
           <dd className="m-0 min-w-0 break-words text-[14px] leading-7 text-ink">{item.target.province}</dd>
         </div>
         {registryFacts(item.record).map(({ key, label, value }) =>
-          <div key={key} className="grid min-w-0 gap-2 border-b border-hair py-3 last:border-0 sm:grid-cols-[180px_minmax(0,1fr)] sm:gap-6">
+          <div key={key}>
             <dt className="text-[14px] font-medium text-body">{label}</dt>
             <dd className="m-0 min-w-0 whitespace-pre-wrap break-words text-[14px] leading-7 text-ink">{value}</dd>
           </div>)}

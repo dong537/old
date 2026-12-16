@@ -32,12 +32,13 @@ test('combined name, city, type and registration status filters keep export orde
   assert.equal(searchQccRecords(records, { city: '广州', status: '注销' }).total, 0);
 });
 
-test('directory paginates twenty subjects and preserves filter URL state', () => {
+test('directory paginates ten subjects and preserves filter URL state', () => {
   const first = searchQccRecords(records, {});
   assert.equal(first.total, 25);
-  assert.equal(first.pageCount, 2);
-  assert.deepEqual(first.items.map(item => item.id), records.slice(0, 20).map(item => item.id));
-  assert.deepEqual(searchQccRecords(records, { page: '2' }).items.map(item => item.id), records.slice(20).map(item => item.id));
+  assert.equal(first.pageCount, 3);
+  assert.deepEqual(first.items.map(item => item.id), records.slice(0, 10).map(item => item.id));
+  assert.deepEqual(searchQccRecords(records, { page: '2' }).items.map(item => item.id), records.slice(10, 20).map(item => item.id));
+  assert.deepEqual(searchQccRecords(records, { page: '3' }).items.map(item => item.id), records.slice(20).map(item => item.id));
   assert.equal(qccListHref({ q: '福康', city: '茂名', type: '企业', status: '存续', page: 2 }), '/guangdong/zhuti/?q=%E7%A6%8F%E5%BA%B7&city=%E8%8C%82%E5%90%8D&type=%E4%BC%81%E4%B8%9A&status=%E5%AD%98%E7%BB%AD&page=2');
 });
 
@@ -52,7 +53,7 @@ test('invalid filters and pages are corrected visibly', () => {
   for (const page of ['0', '01', '1.5', '1e2', 'Infinity', '9007199254740993']) {
     assert.equal(searchQccRecords(records, { page }).page, 1);
   }
-  assert.equal(searchQccRecords(records, { page: '99' }).page, 2);
+  assert.equal(searchQccRecords(records, { page: '99' }).page, 3);
 });
 
 test('empty results return a recoverable first page', () => {

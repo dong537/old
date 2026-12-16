@@ -9,11 +9,11 @@ export const metadata = {
   description: '查找广州市医保发布的长护险年度考核记录与新增定点公示，逐条核对资料日期和官方来源。历史记录不等于当前全量有效名单。',
 };
 
-const fallbackRecords = serviceCatalog.records.slice(0, 20);
+const fallbackRecords = serviceCatalog.records.slice(0, 10);
 
 function LoadingDirectory() {
   return <div className="flex flex-col gap-5">
-    <div className="notice"><p>筛选尚未应用；以下显示原始来源前20条记录。</p><p className="mt-2">可<a href={sitePath(serviceCatalog.sources[0].url)} className="underlink">查看官方发布页面</a>，或查看本站<a href={sitePath('/rules/#sources')} className="underlink">来源与方法</a>。</p></div>
+    <div className="notice"><p>筛选尚未应用；以下显示原始来源前10条记录。</p><p className="mt-2">可<a href={sitePath(serviceCatalog.sources[0].url)} className="underlink">查看官方发布页面</a>，或查看本站<a href={sitePath('/rules/#sources')} className="underlink">来源与方法</a>。</p></div>
     <p>共 <b>{serviceCatalog.records.length}</b> 条公开记录</p>
     <ul aria-label="养老服务公开记录检索结果" className="m-0 flex list-none flex-col gap-3 p-0">{fallbackRecords.map(record => <li key={record.id} className="card p-5"><a href={sitePath(`/guangzhou/shangmen/${record.id}/`)} className="font-semibold">{record.name}</a><p className="mb-0">{record.address ?? '原表未提供地址'}</p></li>)}</ul>
   </div>;

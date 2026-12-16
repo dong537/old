@@ -43,6 +43,13 @@ test('home service filtering retains URL state, combines criteria, and clamps pa
   assert.match(homeServiceListHref(result.selected, 2), /^\/quanguo\/shangmen\/\?/);
   assert.equal(new URL(homeServiceListHref(result.selected, 2), 'https://example.test').searchParams.get('item'), '生活照料服务');
   assert.equal(filterHomeServices(fixture, new URLSearchParams('q=不存在')).total, 0);
+  const multipage = Array.from({ length: 21 }, (_, index) => ({ ...fixture[0], id: `fixture-${index}` }));
+  const firstPage = filterHomeServices(multipage, new URLSearchParams());
+  const lastPage = filterHomeServices(multipage, new URLSearchParams('page=999'));
+  assert.equal(firstPage.items.length, 10);
+  assert.equal(firstPage.pageCount, 3);
+  assert.equal(lastPage.page, 3);
+  assert.deepEqual(lastPage.items.map(record => record.id), ['fixture-20']);
 });
 
 test('source address anomalies are labelled without rewriting the source value', () => {
@@ -121,7 +128,8 @@ test('home service page exposes the current service routes', async () => {
   const html = renderToStaticMarkup(React.createElement(Page));
   assert.match(html, /当前位置：/);
   assert.match(html, /上门养老服务/);
-  assert.match(html, /directory-hero/);
+  assert.match(html, /directory-page-heading/);
+  assert.doesNotMatch(html, /directory-hero/);
   for (const route of ['/quanguo/pingtai/', '/quanguo/shangmen/', '/quanguo/changhuxian/', '/guangzhou/shangmen/']) {
     assert.ok(html.includes(`href="${route}"`) || html.includes(`href="${route.slice(0, -1)}"`) ||
       html.includes(`href="${sitePath(route)}"`) || html.includes(`href="${sitePath(route).replace(/\/$/, '')}"`), route);

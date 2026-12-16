@@ -6,14 +6,14 @@ import { searchInstitutions } from '../lib/search';
 
 const rows = parseOfficialCsv(readFileSync('data/raw/family_fields_official.csv', 'utf8'), JSON.parse(readFileSync('data/raw/id-map.json', 'utf8')));
 
-test('default search is source-ordered and paginates at 20', () => {
+test('default search is source-ordered and paginates at 10', () => {
   const result = searchInstitutions(rows, {});
   assert.equal(result.total, 235);
-  assert.equal(result.items.length, 20);
-  assert.equal(result.pageCount, 12);
+  assert.equal(result.items.length, 10);
+  assert.equal(result.pageCount, 24);
   assert.equal(result.page, 1);
-  assert.deepEqual(result.items.map((item) => item.sourceRow), Array.from({ length: 20 }, (_, index) => index + 1));
-  assert.equal(searchInstitutions(rows, { page: '12' }).items.length, 15);
+  assert.deepEqual(result.items.map((item) => item.sourceRow), Array.from({ length: 10 }, (_, index) => index + 1));
+  assert.equal(searchInstitutions(rows, { page: '24' }).items.length, 5);
 });
 
 test('search removes whitespace and matches institution name, district and address', () => {
@@ -41,7 +41,7 @@ test('invalid district, query and page parameters report corrections explicitly'
     assert.ok(searchInstitutions(rows, { page }).issues.length);
   }
   const last = searchInstitutions(rows, { page: '999' });
-  assert.equal(last.page, 12);
+  assert.equal(last.page, 24);
   assert.ok(last.issues.length);
 });
 

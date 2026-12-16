@@ -256,7 +256,7 @@ test('official source pages expose scope, dated provenance and unknown values', 
     assert.match(landing, /选择省份和地区范围/);
     const selected = renderToStaticMarkup(React.createElement(NationalOfficialDirectoryContent, { manifest, index, query: { province: 'chongqing', city: 'chongqing', q: '乙' } }));
     assert.match(selected, /乙敬老院/);
-    assert.match(selected, /本来源未提供：床位数/);
+    assert.match(selected, /<dt>本来源未提供<\/dt><dd>床位数、护理型床位、月费用、机构星级<\/dd>/);
     assert.ok(selected.includes('href="/eldercare/quanguo/laiyuan/jigou/' + index.records[1].id + '/?from=' +
       encodeURIComponent(officialListHref({ province: 'chongqing', city: 'chongqing', q: '乙' })) + '"'));
     const detail = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest, record: chunk.records[1], from: officialListHref({ province: 'chongqing', city: 'chongqing', q: '乙' }) }));
@@ -286,7 +286,7 @@ test('official source pages expose scope, dated provenance and unknown values', 
     assert.match(detail, /提供服务内容.*照护/);
     assert.match(detail, /服务团队.*本来源未提供/);
     assert.match(detail, /不代表当前空床/);
-    assert.match(detail, /联系电话：<\/dt><dd[^>]*>本来源未提供/);
+    assert.match(detail, /<dt>联系电话<\/dt><dd[^>]*>本来源未提供/);
     assert.doesNotMatch(detail, /href="tel:|可立即预约/);
   } finally {
     if (previous === undefined) delete process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH; else process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH = previous;

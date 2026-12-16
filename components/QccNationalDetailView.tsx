@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { SectionTitle } from '@/components/DirectoryUi';
 import { InstitutionCitationPanel } from '@/components/InstitutionCitationPanel';
-import { ProfileToc, type ProfileTocItem } from '@/components/ProfileToc';
+import { PublicInstitutionBottomNav } from '@/components/PublicInstitutionDetailSections';
 import { QccSourceFields, qccAddressValue } from '@/components/QccSourceFields';
 import { findNationalCity, findNationalRecord, loadNationalChunk, loadNationalCityIndex, loadNationalManifest, safeNationalReturnPath } from '@/lib/qcc-national-search';
 import { isQccStatusCaution } from '@/lib/qcc-search';
@@ -32,7 +32,7 @@ function codeValidityLabel(value: string | null): string {
 }
 
 function DetailFields({ fields }: { fields: { label: string; value: string | number | null; wide?: boolean; missingLabel?: string }[] }) {
-  return <dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2">{fields.map(field => <div key={field.label} className={field.wide ? 'sm:col-span-2' : ''}><dt className="text-sub">{field.label}</dt><dd className="m-0 whitespace-pre-wrap break-words">{field.value === null && field.missingLabel ? field.missingLabel : shown(field.value)}</dd></div>)}</dl>;
+  return <dl className="detail-facts-grid">{fields.map(field => <div key={field.label} className={field.wide ? 'detail-fact detail-fact-wide' : 'detail-fact'}><dt>{field.label}</dt><dd>{field.value === null && field.missingLabel ? field.missingLabel : shown(field.value)}</dd></div>)}</dl>;
 }
 
 export function QccNationalDetailContent({ manifest, record, from, detailPath = sitePath('/quanguo/zhuti/') }: { manifest: QccNationalManifest; record: QccNationalDetailRecord; from: string | null; detailPath?: string }) {
@@ -40,43 +40,40 @@ export function QccNationalDetailContent({ manifest, record, from, detailPath = 
   const listHref = safeNationalReturnPath(from);
   if (!source) return <div className="notice" role="alert">详情来源文件与快照清单不一致。<a href={sitePath(listHref)} className="underlink ml-2">返回候选目录</a></div>;
   const caution = isQccStatusCaution(record.registrationStatus);
-  const toc: ProfileTocItem[] = [
+  const toc = [
     { id: 'overview', label: '概况' }, { id: 'fields', label: '登记信息' },
     { id: 'industry', label: '行业与经营' }, { id: 'identifiers', label: '登记标识' },
     { id: 'official', label: '官方来源核对' }, { id: 'sources', label: '来源' },
     { id: 'checklist', label: '核对建议' },
   ];
-  const verification = <div className="rounded-lg border border-brand-line bg-brand-tint p-5 text-[14px]">
-    <h2 className="m-0 text-base font-semibold">核对这条登记主体候选</h2>
-    <p className="mb-0 mt-3 text-body">工商登记快照不能证明该主体正在经营养老机构。请核对最新登记状态、官方机构记录及实际服务场所。</p>
-    <div className="mt-4 flex flex-col gap-2 border-t border-brand-line pt-3 font-semibold">
+  const verification = <div className="detail-verification-content">
+    <h2>核对这条登记主体候选</h2>
+    <p>工商登记快照不能证明该主体正在经营养老机构。请核对最新登记状态、官方机构记录及实际服务场所。</p>
+    <div>
       <a href={sitePath('#official')}>查看官方来源核对 →</a>
       <a href={sitePath('#sources')}>核对原始来源 →</a>
     </div>
   </div>;
-  return <>
-    <nav id="top" tabIndex={-1} aria-label="面包屑" className="flex flex-wrap items-center gap-x-2 text-[13px] text-sub"><a href={sitePath(listHref)}>全国登记主体候选</a><span aria-hidden="true">/</span><span>{record.province} · {record.city}</span><span aria-hidden="true">/</span><span>登记详情</span></nav>
-    <ProfileToc items={toc} variant="bar" />
-    <div className="flex items-start gap-6">
-      <ProfileToc items={toc} variant="side" />
-      <div className="flex min-w-0 flex-1 flex-col gap-5">
-        <section id="overview" tabIndex={-1} className="overflow-hidden rounded-lg border border-line bg-white">
-          <div className="border-b border-hair px-5 py-6 sm:px-8 sm:py-7">
-            <div className="mb-3 flex flex-wrap items-center gap-2 text-[13px] font-semibold"><span className="tag">登记主体候选</span><span className="break-words text-sub">企查查登记资料 · <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></span></div>
-            <h1 className="m-0 break-words text-[27px] font-bold leading-tight sm:text-[33px]">{record.name}</h1>
-            <p className="mb-0 mt-3 max-w-[680px] text-[14px] leading-6 text-body">登记主体不等于备案养老机构，也不证明当前提供养老服务或与官方来源存在运营关系。</p>
+  return <div className="institution-detail-page"><div className="detail-shell detail-page-body">
+    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-breadcrumb"><a href={sitePath(listHref)}>全国登记主体候选</a><span aria-hidden="true">›</span><span>{record.province} · {record.city}</span><span aria-hidden="true">›</span><span>登记详情</span></nav>
+        <section id="overview" tabIndex={-1} className="detail-overview qcc-overview-card">
+          <div className="detail-overview-inner">
+            <p className="detail-kicker">登记主体候选 · 企查查登记资料 · <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></p>
+            <h1 className="detail-title">{record.name}</h1>
+            <p className="detail-summary-copy">登记主体不等于备案养老机构，也不证明当前提供养老服务或与官方来源存在运营关系。</p>
           </div>
-          <dl className="m-0 grid gap-px bg-hair sm:grid-cols-2">
-            <div className="bg-white px-5 py-4 sm:px-8"><dt className="text-xs text-sub">登记状态</dt><dd className={'m-0 mt-1 break-words font-semibold ' + (caution ? 'text-caution' : '')}>{shown(record.registrationStatus)}</dd></div>
-            <div className="bg-white px-5 py-4 sm:px-8"><dt className="text-xs text-sub">主体类型</dt><dd className="m-0 mt-1 break-words font-semibold">{shown(record.subjectType)}</dd></div>
-            <div className="bg-white px-5 py-4 sm:px-8"><dt className="text-xs text-sub">统一社会信用代码</dt><dd className="m-0 mt-1 break-all font-mono font-semibold">{shown(record.creditCode)}</dd></div>
-            <div className="bg-white px-5 py-4 sm:px-8"><dt className="text-xs text-sub">所在地区</dt><dd className="m-0 mt-1 break-words font-semibold">{record.province} · {record.city}</dd></div>
+          <dl className="detail-key-facts">
+            <div><dt>登记状态</dt><dd className={caution ? 'text-caution' : ''}>{shown(record.registrationStatus)}</dd></div>
+            <div><dt>主体类型</dt><dd>{shown(record.subjectType)}</dd></div>
+            <div><dt>统一社会信用代码</dt><dd className="break-all font-mono">{shown(record.creditCode)}</dd></div>
+            <div><dt>所在地区</dt><dd>{record.province} · {record.city}</dd></div>
           </dl>
-          {caution && <div className="border-t border-caution-line bg-caution-bg px-5 py-3 text-[13px] text-caution sm:px-8" role="status">导出记录的登记状态为“{record.registrationStatus}”。请核对最新登记信息，勿据此判断当前服务。</div>}
-          <div className="flex flex-wrap items-center justify-end gap-2 border-t border-hair bg-page px-5 py-3 text-[13px] text-sub sm:px-8"><a href={sitePath(listHref)} className="underlink font-semibold">← 返回候选目录{listHref !== '/quanguo/zhuti/' ? '（保留筛选）' : ''}</a></div>
+          {caution && <div className="detail-status-notice" role="status">导出记录的登记状态为“{record.registrationStatus}”。请核对最新登记信息，勿据此判断当前服务。</div>}
+          <div className="detail-overview-actions"><a href={sitePath(listHref)} className="underlink">← 返回候选目录{listHref !== '/quanguo/zhuti/' ? '（保留筛选）' : ''}</a></div>
         </section>
-        <div className="lg:hidden">{verification}</div>
-    <section id="fields" tabIndex={-1} className="section"><SectionTitle title="登记信息" extra="空值可能来自原件缺失或公开遮蔽" /><DetailFields fields={[
+        <div className="detail-verification">{verification}</div>
+        <PublicInstitutionBottomNav name={record.name} items={toc} />
+    <section id="fields" tabIndex={-1} className="detail-section qcc-detail-section"><SectionTitle title="登记信息" extra="空值可能来自原件缺失或公开遮蔽" /><DetailFields fields={[
       { label: '统一社会信用代码', value: record.creditCode },
       { label: '代码校验状态', value: codeValidityLabel(record.codeValidity) },
       { label: '主体类型', value: record.subjectType },
@@ -91,27 +88,25 @@ export function QccNationalDetailContent({ manifest, record, from, detailPath = 
       { label: '登记地址', value: qccAddressValue(record, record.address), wide: true, missingLabel: '公开版未提供' },
       { label: '通信地址', value: qccAddressValue(record, record.mailingAddress), wide: true, missingLabel: '公开版未提供' },
     ]} /></section>
-    <section id="industry" tabIndex={-1} className="section"><SectionTitle title="行业与经营" /><DetailFields fields={[
+    <section id="industry" tabIndex={-1} className="detail-section qcc-detail-section"><SectionTitle title="行业与经营" /><DetailFields fields={[
       { label: '国标行业', value: record.nationalIndustry },
       { label: '企业规模（导出原值，不代表护理人员数）', value: record.companySize },
       { label: '参保人数', value: record.insuredPersons },
       { label: '参保年份', value: record.insuredYear },
       { label: '经营范围', value: record.businessScope, wide: true, missingLabel: '公开版未提供' },
     ]} /></section>
-    <section id="identifiers" tabIndex={-1} className="section"><SectionTitle title="其他登记标识" /><DetailFields fields={[
+    <section id="identifiers" tabIndex={-1} className="detail-section qcc-detail-section"><SectionTitle title="其他登记标识" /><DetailFields fields={[
       { label: '组织机构代码', value: record.organizationCode },
       { label: '注册号', value: record.registrationNo },
       { label: '纳税人识别号', value: record.taxId },
       { label: '曾用名', value: record.formerName },
       { label: '英文名', value: record.englishName },
     ]} /><QccSourceFields record={record} /></section>
-    <section id="official" tabIndex={-1} className="section"><SectionTitle title="官方机构来源核对" /><p className="m-0 text-[14px] text-body">本站收录广东及部分其他省市的官方养老服务资料；当前这条登记主体与官方来源尚未自动关联。未出现关联不代表该主体未备案或不是养老机构，请向当地民政部门核对。</p><p className="mb-0 mt-3 text-[14px]"><a href={sitePath('/quanguo/laiyuan/')} className="mr-5">查看全国官方来源记录 →</a><a href="https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html" target="_blank" rel="noopener noreferrer">前往民政部全国养老机构信息查询 ↗</a></p><p className="mb-0 mt-2 text-[13px] text-sub">请按地区、名称自行核对；查询结果不自动关联本条登记主体。</p></section>
-    <section id="sources" tabIndex={-1} className="section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: '企查查高级搜索导出快照', sourceDate: manifest.exportedAt, detailPath }} /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2"><div><dt className="text-sub">真实资料来源</dt><dd className="m-0">企查查高级搜索导出快照</dd></div><div><dt className="text-sub">资料日期</dt><dd className="m-0"><time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></dd></div></dl><p className="mb-0 mt-3 text-sm text-sub">原始资料没有提供可公开访问的逐条链接。登记地址空值可能为原件缺失或公开投影脱敏；快照不代表当前登记或养老服务状态。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><a href={sitePath('/rules/#sources')} className="mt-3 inline-flex min-h-11 items-center text-sm">查看本站来源与核验方法 →</a></section>
-    <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>先核对该主体当前登记状态及其与具体养老服务场所的关系。</li><li>再向当地民政部门或场所确认机构备案、在营、服务、收费和床位情况。</li></ul></section>
-      </div>
-      <aside className="sticky top-4 hidden w-[320px] shrink-0 flex-col gap-4 lg:flex">{verification}</aside>
+    <section id="official" tabIndex={-1} className="detail-section qcc-detail-section"><SectionTitle title="官方机构来源核对" /><p className="m-0 text-[14px] text-body">本站收录广东及部分其他省市的官方养老服务资料；当前这条登记主体与官方来源尚未自动关联。未出现关联不代表该主体未备案或不是养老机构，请向当地民政部门核对。</p><p className="mb-0 mt-3 text-[14px]"><a href={sitePath('/quanguo/laiyuan/')} className="mr-5">查看全国官方来源记录 →</a><a href="https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html" target="_blank" rel="noopener noreferrer">前往民政部全国养老机构信息查询 ↗</a></p><p className="mb-0 mt-2 text-[13px] text-sub">请按地区、名称自行核对；查询结果不自动关联本条登记主体。</p></section>
+    <section id="sources" tabIndex={-1} className="detail-section qcc-detail-section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: '企查查高级搜索导出快照', sourceDate: manifest.exportedAt, detailPath }} /><dl className="detail-facts-grid"><div><dt>真实资料来源</dt><dd>企查查高级搜索导出快照</dd></div><div><dt>资料日期</dt><dd><time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></dd></div></dl><p className="mb-0 mt-3 text-sm text-sub">原始资料没有提供可公开访问的逐条链接。登记地址空值可能为原件缺失或公开投影脱敏；快照不代表当前登记或养老服务状态。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><a href={sitePath('/rules/#sources')} className="mt-3 inline-flex min-h-11 items-center text-sm">查看本站来源与核验方法 →</a></section>
+    <section id="checklist" tabIndex={-1} className="detail-section qcc-detail-section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>先核对该主体当前登记状态及其与具体养老服务场所的关系。</li><li>再向当地民政部门或场所确认机构备案、在营、服务、收费和床位情况。</li></ul></section>
     </div>
-  </>;
+  </div>;
 }
 
 export function QccNationalDetailView() {

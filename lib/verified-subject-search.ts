@@ -12,7 +12,7 @@ const chunkPattern = /^chunk-\d{3,}\.v1\.json$/;
 const idPattern = /^vs-[0-9a-f]{12}$/;
 const codePattern = /^[0-9A-Z]{18}$/;
 const listPath = '/quanguo/gongshang/';
-const PAGE_SIZE = 20;
+const PAGE_SIZE = 10;
 
 export interface VerifiedSubjectSearchParams {
   q?: string;

@@ -38,11 +38,11 @@ export function GuangdongOfficialHistoryFacts({ record, association, sourceBedsV
     { label: '定点医保', value: record.designatedMedicalInsurance },
     { label: '原文状态', value: record.statusAsPublished },
   ];
-  return <section id={sectionId} tabIndex={-1} className="border-y border-line bg-white px-5 py-7 sm:px-8 lg:px-20 lg:py-8">
+  return <section id={sectionId} tabIndex={-1} className="detail-section">
     <h2 className="m-0 text-[19px] font-normal text-ink lg:text-[22px]">官方历史资料</h2>
     <p className="mb-0 mt-3 text-[14px] text-body">资料时点：{record.sourceAsOf ?? '原文未说明'}{record.sourcePublishedAt && <> · 发布日期：<time dateTime={record.sourcePublishedAt.slice(0, 10)}>{record.sourcePublishedAt}</time></>}</p>
     {association && <p className="mb-0 mt-3 text-[14px] leading-7 text-body">{associationText(association, associationSourceRow, mergedAlias)}</p>}
-    <dl className="mb-0 mt-4 border-t border-hair text-[14px]">{facts.filter(item => item.value !== null).map(item => <div key={item.label} className="grid min-w-0 gap-2 border-b border-hair py-3 last:border-0 sm:grid-cols-[180px_minmax(0,1fr)] sm:gap-7"><dt className="font-medium text-body">{item.label}：</dt><dd className="m-0 min-w-0 break-words text-ink">{item.value}{item.unit}</dd></div>)}</dl>
+    <dl className="detail-facts-grid">{facts.filter(item => item.value !== null).map(item => <div key={item.label}><dt>{item.label}</dt><dd>{item.value}{item.unit}</dd></div>)}</dl>
     {sourceBedsValue !== undefined && sourceBedsValue !== null && <p className="mb-0 mt-3 text-[14px] text-body">本条线索床位：{sourceBedsValue} 张</p>}
     <p className="mb-0 mt-3 text-[13px] leading-6 text-sub">以上为对应资料时点的官方记录，床位、入住和状态请向机构核对当前情况。</p>
     <p className="mb-0 mt-3 text-[14px]">来源：<a href={record.sourceUrl} target="_blank" rel="noopener noreferrer">{record.sourceTitle} ↗</a></p>

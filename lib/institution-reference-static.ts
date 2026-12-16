@@ -203,7 +203,7 @@ export function getReferenceCityIndex(provinceSlug: string, citySlug: string): R
 export function getReferenceProvinceRouteParams(manifest = getReferenceProvinceManifest()): ReferenceProvinceRouteParams[] {
   const routes: ReferenceProvinceRouteParams[] = [];
   for (const province of manifest.provinces) {
-    const pageCount = Math.ceil(province.count / 20);
+    const pageCount = Math.ceil(province.count / 10);
     routes.push({ province: province.slug, pagination: [] });
     for (let page = 2; page <= pageCount; page++) routes.push({ province: province.slug, pagination: ['page', String(page)] });
   }
@@ -234,12 +234,12 @@ export function getReferenceProvincePage(provinceSlug: string, page: number): Re
   const manifest = getReferenceProvinceManifest();
   const province = manifest.provinces.find(item => item.slug === provinceSlug);
   if (!province) return null;
-  const pageCount = Math.ceil(province.count / 20);
+  const pageCount = Math.ceil(province.count / 10);
   if (page > pageCount) return null;
 
   const snapshot = readSnapshot();
   const records = snapshot.provinceRecords.get(provinceSlug) ?? [];
   if (records.length !== province.count) throw new Error('省级来源线索记录数与清单不一致。');
-  const start = (page - 1) * 20;
-  return { manifest, province, page, pageCount, records: records.slice(start, start + 20) };
+  const start = (page - 1) * 10;
+  return { manifest, province, page, pageCount, records: records.slice(start, start + 10) };
 }

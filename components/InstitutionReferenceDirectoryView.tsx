@@ -40,7 +40,8 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
   const returnTo = result ? referenceListHref({ ...result, page: result.page }) : '/quanguo/cankao/';
   const pendingKeyword = [...(query.q ?? '').trim()].slice(0, 80).join('');
 
-  return <DirectoryNavigation><div className="reference-directory-flow flex min-w-0 flex-col gap-5">
+  return <DirectoryNavigation><div className="directory-flow reference-directory-flow flex min-w-0 flex-col gap-5">
+    <div className="reference-directory-controls">
     <form key={returnTo + '|' + pendingKeyword} action={sitePath('/quanguo/cankao/')} method="get" role="search" aria-label="检索养老机构来源线索" className="reference-directory-search border border-line bg-white px-5 py-4 sm:px-6">
       {selectedProvince && <input type="hidden" name="province" value={selectedProvince.slug} />}
       {selectedCity && <input type="hidden" name="city" value={selectedCity.slug} />}
@@ -48,11 +49,10 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
       <div className="flex min-w-0 flex-col gap-2 sm:flex-row"><input id="reference-q" name="q" type="search" defaultValue={result?.q ?? pendingKeyword} maxLength={80} placeholder="输入机构名称或地址" className="input flex-1" /><button type="submit" className="btn-primary shrink-0">检索线索</button></div>
     </form>
     <section className="reference-directory-filter-band" aria-label="地区筛选">
-    <aside className="directory-sidebar reference-directory-sidebar" aria-label="查找条件">
-      <details ref={filterRef} open className="filter-panel reference-directory-filter-panel">
+      <details ref={filterRef} open className="filter-panel directory-filter-panel reference-directory-filter-panel" aria-label="查找条件">
         <summary className="cursor-pointer text-[16px] font-semibold text-ink">查找条件</summary>
         <div className="mt-4 flex flex-col gap-4 border-t border-hair pt-4">
-    <form action={sitePath('/quanguo/cankao/')} method="get" aria-label="选择线索省份和可选城市" className="flex flex-col gap-3">
+    <form action={sitePath('/quanguo/cankao/')} method="get" aria-label="选择线索省份和可选城市" className="reference-directory-location-form">
       {pendingKeyword && <input type="hidden" name="q" value={pendingKeyword} />}
       <div className="flex min-w-0 flex-col gap-1"><label htmlFor="reference-province" className="text-[13px] font-semibold">省级地区</label><select id="reference-province" name="province" value={draftProvince} onChange={event => setDraftProvince(event.target.value)} required className="input"><option value="">选择省份</option>{manifest.provinces.map(province => <option key={province.slug} value={province.slug}>{province.name}（{province.count.toLocaleString('zh-CN')} 条）</option>)}</select></div>
       <div className="flex min-w-0 flex-col gap-1"><label htmlFor="reference-city" className="text-[13px] font-semibold">城市或原表地区分组（可选）</label><select key={draftProvince} id="reference-city" name="city" defaultValue={draftProvince === selectedProvince?.slug ? selectedCity?.slug ?? '' : ''} disabled={!draftProvince} className="input disabled:bg-page disabled:text-sub"><option value="">全部地区</option>{draftCities.map(city => <option key={city.slug} value={city.slug}>{city.name}（{city.count.toLocaleString('zh-CN')} 条）</option>)}</select></div>
@@ -60,9 +60,9 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
     </form>
         </div>
       </details>
-    </aside>
     </section>
-    <div className="directory-results reference-directory-results">
+    </div>
+    <div data-directory-results className="directory-results reference-directory-results">
     {!result && <p className="m-0 border-l-2 border-brand bg-brand-tint px-4 py-3 text-[14px] text-body" role="note">这是企查查来源线索，不是官方备案名单；资料时点未知，当前在营与床位情况需另行核实。</p>}
     {invalidLocation && <div className="notice" role="alert">地区参数无效，请重新选择省市。<a href={sitePath('/quanguo/cankao/')} className="underlink ml-2">清除条件</a></div>}
     {!result && !selectedProvince && !invalidLocation && <div className="card p-6"><h2 className="m-0 text-lg font-semibold">选择省份</h2><p className="mt-2 text-body">选定省份后查看该省的机构线索；也可直接输入机构名称或地址检索全国线索。</p></div>}
@@ -75,7 +75,7 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
       {result.total === 0 ? <div className="card p-8 text-center"><h2 className="m-0 text-lg font-semibold">没有找到线索</h2><p className="mt-2 text-body">缩短关键词或换一个地区重试。</p><a href={sitePath(referenceListHref({ province: result.province, city: result.city }))} className="btn-outline mt-3">查看当前地区全部线索</a></div> : <ul className="reference-directory-list m-0 flex list-none flex-col gap-3 p-0" aria-label="全国养老机构来源线索列表">{result.items.map(record => {
         const search = new URLSearchParams({ province: record.provinceSlug, city: record.citySlug, id: record.detailId, from: returnTo });
         const href = sitePath('/quanguo/cankao/detail/?' + search);
-        return <li key={record.id} className="min-w-0"><article className="record-card reference-directory-row">
+        return <li key={record.id} className="min-w-0"><article className="record-card directory-result-card reference-directory-row">
           <div className="reference-directory-row-content flex flex-col gap-3 px-5 py-4 sm:py-5">
             <div className="reference-directory-row-heading flex flex-wrap items-start justify-between gap-2"><h3 className="m-0 min-w-0 break-words text-[18px] font-semibold leading-snug"><a href={href} className="text-ink no-underline hover:text-brand">{record.name}</a></h3><span className="tag shrink-0">企查查来源线索</span></div>
             <div className="reference-directory-row-location grid gap-2 text-[14px] text-body"><p className="m-0 break-words">地区：{record.region}</p><p className="m-0 break-words">原表地址字段（未核实）：{referenceRecordAddress(record) ?? '暂无可公开地址'}</p></div>
@@ -92,7 +92,7 @@ export function InstitutionReferenceDirectoryContent({ manifest, index, province
           </footer>
         </article></li>;
       })}</ul>}
-      {result.total > 0 && <DirectoryPager label="来源线索分页" page={result.page} pageCount={result.pageCount} hint="每页 20 条" hrefFor={next => sitePath(referenceListHref({ ...result, page: next }))} />}
+      {result.total > 0 && <DirectoryPager label="来源线索分页" page={result.page} pageCount={result.pageCount} hint="每页 10 条" hrefFor={next => sitePath(referenceListHref({ ...result, page: next }))} />}
     </>}
     <details className="card p-4 text-[14px] text-body"><summary className="cursor-pointer font-semibold text-ink">查看来源范围与核对说明</summary><p className="mb-0 mt-3">资料覆盖 {manifest.provinces.length} 个省级分组。重复名称及同一登记代码对应多处场所均保留，不计作独立在营机构数；联系方式不公开。检索和地区分组使用整理后的公开字段。</p><p className="mb-0 mt-2">本站于 <time dateTime={manifest.receivedAt}>{manifest.receivedAt}</time> 接收此文件；接收日不是资料截至日。<a href={sitePath('/rules/#sources')} className="underlink ml-2">查看来源与方法</a></p><a href={sitePath('/quanguo/laiyuan/')} className="mt-3 inline-block font-semibold">查看官方来源记录 →</a></details>
     </div>

@@ -124,30 +124,30 @@ export function InstitutionReferenceDetailContent({ manifest, record: inputRecor
     { id: 'sources', label: '来源' },
     { id: 'checklist', label: '核对建议' },
   ];
-  const verification = <div className="rounded-lg border border-brand-line bg-brand-tint p-5 text-[14px]">
-    <h2 className="m-0 text-base font-semibold">核对这条机构线索</h2>
-    <p className="mb-0 mt-3 text-body">联系或探访前，请向服务场所核对当前运营、照护服务和签约主体。</p>
-    <div className="mt-4 flex flex-col gap-2 border-t border-brand-line pt-3 font-semibold">
+  const verification = <div className="detail-verification-content">
+    <h2>核对这条机构线索</h2>
+    <p>联系或探访前，请向服务场所核对当前运营、照护服务和签约主体。</p>
+    <div>
       <a href={sitePath(mcaPublicNameSearchHref(record.name))}>在民政部平台部分采集快照按名称查找（候选，未核同一机构） →</a>
       <a href="#sources">核对原始来源 →</a>
     </div>
   </div>;
-  return <div className="institution-detail-page">
-    <nav id="top" tabIndex={-1} aria-label="面包屑" className="flex flex-wrap items-center gap-x-2 bg-brand px-5 py-3 text-[13px] text-white sm:px-8 lg:px-20"><a href={sitePath(listHref)} className="text-white underline-offset-4 hover:text-white hover:underline">{returnsHome ? '首页' : '全国养老机构来源线索'}</a><span aria-hidden="true">›</span><span>{provinceName} · {cityName}</span><span aria-hidden="true">›</span><span>机构线索详情</span></nav>
-    <div className="flex min-w-0 flex-col gap-5">
+  return <div className="institution-detail-page detail-page-body">
+    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-shell detail-breadcrumb"><a href={sitePath(listHref)}>{returnsHome ? '首页' : '全国养老机构来源线索'}</a><span aria-hidden="true">›</span><span>{provinceName} · {cityName}</span><span aria-hidden="true">›</span><span>机构线索详情</span></nav>
+    <div className="detail-content-stack">
     <PublicInstitutionHero dto={dto} addressNode={addressNode} sourceLabel="机构线索 · 资料时点未知" sourceTitle={manifest.source.title} sourceDate={null} returnHref={listHref} returnLabel={returnsHome ? '返回首页' : '返回线索目录' + (listHref !== '/quanguo/cankao/' ? '（保留筛选）' : '')}>
       {group.sourceRows.length > 1 && <p className="mb-0 mt-4 break-words text-[14px] font-semibold">该主体在来源表中有 {group.sourceRows.length} 条记录，本页合并展示。来源行 {group.sourceRows.join('、')}。按名称与地区归组，冲突值保留各行记录。</p>}
       <p className="mb-0 mt-3 max-w-[850px] text-[13px] leading-6 text-body">来源表线索供核对参考，机构当前运营与备案情况请向主管部门及机构确认。</p>
     </PublicInstitutionHero>
     <PublicInstitutionSummary dto={dto} bedsNode={bedsNode} />
     <PublicInstitutionBottomNav name={record.name} items={toc} />
-    <PublicInstitutionDetailSections dto={dto} addressNode={addressNode} bedsNode={bedsNode} extraBasic={<dl className="m-0 border-t border-hair pt-3 text-[14px]">
-      <div className="grid gap-1 py-2 sm:grid-cols-[145px_minmax(0,1fr)] sm:gap-5"><dt className="text-sub">统一社会信用代码</dt><dd className="m-0 break-all font-mono">{codeNode}</dd></div>
-      {district && <div className="grid gap-1 py-2 sm:grid-cols-[145px_minmax(0,1fr)] sm:gap-5"><dt className="text-sub">原表区县（未核实）</dt><dd className="m-0 break-words">{district}</dd></div>}
-      {adminCode && <div className="grid gap-1 py-2 sm:grid-cols-[145px_minmax(0,1fr)] sm:gap-5"><dt className="text-sub">原表行政区划代码</dt><dd className="m-0 break-all font-mono">{adminCode}</dd></div>}
-      {coordinates && <div className="grid gap-1 py-2 sm:grid-cols-[145px_minmax(0,1fr)] sm:gap-5"><dt className="text-sub">原表坐标（未核实）</dt><dd className="m-0 break-words tabular-nums">经度 {coordinates.longitude}，纬度 {coordinates.latitude}</dd></div>}
+    <PublicInstitutionDetailSections dto={dto} addressNode={addressNode} bedsNode={bedsNode} extraBasic={<dl className="detail-facts-grid">
+      <div><dt>统一社会信用代码</dt><dd className="font-mono">{codeNode}</dd></div>
+      {district && <div><dt>原表区县（未核实）</dt><dd>{district}</dd></div>}
+      {adminCode && <div><dt>原表行政区划代码</dt><dd className="font-mono">{adminCode}</dd></div>}
+      {coordinates && <div><dt>原表坐标（未核实）</dt><dd className="tabular-nums">经度 {coordinates.longitude}，纬度 {coordinates.latitude}</dd></div>}
     </dl>} />
-    {hasRegistry && <div className="px-5 sm:px-8 lg:px-20">
+    {hasRegistry && <div className="detail-extra-block">
       {registryLoading && <p id="registry-snapshots" className="notice text-[14px]" role="status">正在读取关联工商登记信息…</p>}
       {registryError && <div id={registrySnapshots.length === 0 ? 'registry-snapshots' : undefined} className="notice text-[14px]" role="alert"><p className="m-0">工商登记信息读取出现问题。{registryError}</p>{onRegistryRetry && <button type="button" className="btn-outline mt-3" onClick={onRegistryRetry}>重试工商登记信息</button>}</div>}
       <InstitutionRegistrySnapshotFacts items={registrySnapshots} />
@@ -159,9 +159,9 @@ export function InstitutionReferenceDetailContent({ manifest, record: inputRecor
         sourceBedsValue={match.mergedAlias ? match.sourceBedsValue : match.sourceBedsValue ?? record.beds}
         associationSourceRow={match.sourceRow} mergedAlias={match.mergedAlias} />)}
     </div>}
-    <div>{verification}</div>
-    <section id="sources" tabIndex={-1} className="section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: manifest.source.title, sourceDate: manifest.source.asOf ?? '原文未说明', detailPath }} /><dl className="m-0 grid gap-4 text-[14px] sm:grid-cols-2"><div><dt className="text-sub">真实资料来源</dt><dd className="m-0">{manifest.source.title}</dd></div><div><dt className="text-sub">资料日期</dt><dd className="m-0">{manifest.source.asOf ?? '原文未说明'}</dd></div></dl><ReferenceSourceFields records={group.records} /><p className="mb-0 mt-4 text-sm text-sub">原始资料未说明逐条公开链接及资料日期。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/rules/#sources')}>查看本站来源与核验方法 →</a></p></section>
-    <section id="checklist" tabIndex={-1} className="section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul></section>
+    <div className="detail-verification">{verification}</div>
+    <section id="sources" tabIndex={-1} className="detail-section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: manifest.source.title, sourceDate: manifest.source.asOf ?? '原文未说明', detailPath }} /><dl className="detail-facts-grid"><div><dt>真实资料来源</dt><dd>{manifest.source.title}</dd></div><div><dt>资料日期</dt><dd>{manifest.source.asOf ?? '原文未说明'}</dd></div></dl><ReferenceSourceFields records={group.records} /><p className="mb-0 mt-4 text-sm text-sub">原始资料未说明逐条公开链接及资料日期。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/rules/#sources')}>查看本站来源与核验方法 →</a></p></section>
+    <section id="checklist" tabIndex={-1} className="detail-section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul></section>
     </div>
   </div>;
 }

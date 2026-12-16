@@ -63,7 +63,7 @@ test('national city search combines name, type and status and keeps source order
   assert.equal(result.total, 1);
   assert.equal(searchNationalQccRecords(index, { province: 'beijing', city: 'beijing-city', q: '没有结果', page: '9' }).page, 1);
   assert.equal(searchNationalQccRecords(index, { province: 'beijing', city: 'beijing-city', q: '没有结果' }).pageCount, 1);
-  assert.deepEqual(searchNationalQccRecords(index, { province: 'beijing', city: 'beijing-city', page: '2' }).items.map(item => item.id), records.slice(20).map(item => item.id));
+  assert.deepEqual(searchNationalQccRecords(index, { province: 'beijing', city: 'beijing-city', page: '2' }).items.map(item => item.id), records.slice(10, 20).map(item => item.id));
   assert.throws(() => searchNationalQccRecords(index, { province: 'other', city: 'beijing-city' }), /地区.*不一致/);
 });
 
@@ -128,7 +128,8 @@ test('directory and detail show provenance, candidate limits and base-path links
     const query = { province: 'beijing', city: 'beijing-city', q: '福康', type: '个体工商户', status: '注销' };
     const list = renderToStaticMarkup(React.createElement(QccNationalDirectoryContent, { manifest, index, query }));
     assert.match(list, /全国登记主体候选/);
-    assert.match(list, /class="directory-workspace qcc-national-directory-workspace"/);
+    assert.match(list, /class="directory-flow"/);
+    assert.doesNotMatch(list, /qcc-national-directory-workspace/);
     assert.ok(list.includes('href="/eldercare/quanguo/zhuti/detail/?province=beijing&amp;city=beijing-city&amp;id=national-6'));
     assert.ok(list.includes('<option value="guangdong">广东省（独立快照）</option>'));
     assert.ok(!list.includes('href="/eldercare/guangdong/zhuti/"'));

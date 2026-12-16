@@ -49,9 +49,9 @@ export function searchServices(records: readonly ServiceRecord[], params: Servic
       record.serviceItems,
     ].some(value => value?.replace(/\s+/gu, '').toLocaleLowerCase('zh-CN').includes(term))),
   );
-  const pageCount = Math.max(1, Math.ceil(matches.length / 20));
+  const pageCount = Math.max(1, Math.ceil(matches.length / 10));
   if (page > pageCount) { page = pageCount; issues.push(`页码超出结果范围，已显示第${pageCount}页。`); }
-  return { filters, items: matches.slice((page - 1) * 20, page * 20), total: matches.length, page, pageCount, issues };
+  return { filters, items: matches.slice((page - 1) * 10, page * 10), total: matches.length, page, pageCount, issues };
 }
 
 export function serviceListHref(params: ServiceParams = {}): string {

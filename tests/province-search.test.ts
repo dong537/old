@@ -28,12 +28,13 @@ const records = Array.from({ length: 25 }, (_, index) => makeRecord(index + 1));
 records[5] = makeRecord(6, '深圳市', '南山颐养中心');
 records[20] = makeRecord(21, '深圳市', '福田长者服务中心');
 
-test('省级来源记录保留原始顺序，每页展示20条', () => {
+test('省级来源记录保留原始顺序，每页展示10条', () => {
   const first = searchProvinceRecords(records, {});
   assert.equal(first.total, 25);
-  assert.deepEqual(first.items.map(item => item.id), records.slice(0, 20).map(item => item.id));
-  assert.equal(first.pageCount, 2);
-  assert.equal(searchProvinceRecords(records, { page: '2' }).items.length, 5);
+  assert.deepEqual(first.items.map(item => item.id), records.slice(0, 10).map(item => item.id));
+  assert.equal(first.pageCount, 3);
+  assert.equal(searchProvinceRecords(records, { page: '2' }).items.length, 10);
+  assert.equal(searchProvinceRecords(records, { page: '3' }).items.length, 5);
 });
 
 test('城市与多关键词同时约束结果，词可命中名称和城市', () => {
@@ -51,7 +52,7 @@ test('非法城市、页码和过长检索词有可见纠正提示', () => {
   for (const page of ['0', '1.5', '01', '1e2', 'Infinity', '9007199254740993']) {
     assert.equal(searchProvinceRecords(records, { page }).page, 1);
   }
-  assert.equal(searchProvinceRecords(records, { page: '999' }).page, 2);
+  assert.equal(searchProvinceRecords(records, { page: '999' }).page, 3);
 });
 
 test('无匹配结果仍返回可恢复的第一页', () => {

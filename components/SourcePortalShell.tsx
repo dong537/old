@@ -3,9 +3,9 @@ import Link from 'next/link';
 
 export function SourcePortalShell({ title, lead, category, children }: { title: string; lead: string; category: '官方公开信息'|'第三方登记资料'|'平台整理内容'; children: ReactNode }) {
   return <div className={`source-portal source-portal-${category === '官方公开信息' ? 'official' : category === '第三方登记资料' ? 'subject' : 'article'}`}>
-    <nav className="portal-breadcrumb" aria-label="面包屑"><Link href="/">首页</Link><span aria-hidden="true">/</span><span>信源资料</span><span aria-hidden="true">/</span><span>{title}</span></nav>
+    <nav className="portal-breadcrumb" aria-label="面包屑"><Link href="/">首页</Link><span aria-hidden="true">/</span><span aria-current="page">{title}</span></nav>
     <header className="source-portal-head"><p>{category}</p><h1>{title}</h1><div>{lead}</div></header>
-    <div className="source-portal-legend" role="note"><b>资料性质</b><span>{category}</span><span>请结合来源日期、覆盖范围和原始证据判断，不将收录视作推荐或当前状态确认。</span></div>
+    <p className="source-portal-legend" role="note">请核对来源日期、覆盖范围和原始证据。本站收录不代表推荐或当前状态确认。</p>
     <div className="source-portal-body">{children}</div>
   </div>;
 }

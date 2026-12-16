@@ -25,7 +25,7 @@ test('Guangdong historical building area appears in both header and basic inform
       sourceDate: history.sourceAsOf, returnHref: '/guangdong/jigou/',
     }));
     const sections = renderToStaticMarkup(React.createElement(PublicInstitutionDetailSections, { dto }));
-    assert.ok(hero.replace(/<[^>]+>/g, '').includes('原文建筑面积：' + area + ' ㎡'));
+    assert.ok(hero.replace(/<[^>]+>/g, '').includes('原文建筑面积' + area + ' ㎡'));
     assert.ok(sections.replace(/<[^>]+>/g, '').includes('原文建筑面积' + area + ' ㎡'));
   }
 });
@@ -117,15 +117,15 @@ test('read-only profile header shows source facts and safe unavailable states', 
   assert.match(html, /id="overview"/);
   assert.match(html, /甲养老院/);
   assert.match(visibleText, /评价未提供/);
-  assert.match(visibleText, /评分：本来源未提供/);
+  assert.match(html, /<dt>评分<\/dt><dd>本来源未提供<\/dd>/);
   assert.match(visibleText, /设施类型：本来源未提供/);
   assert.match(visibleText, /机构星级：本来源未提供/);
   assert.match(visibleText, /养老消费补贴：本来源未提供/);
   assert.match(visibleText, /功能定位：本来源未提供/);
   assert.match(visibleText, /机构标签：本来源未提供/);
-  assert.match(visibleText, /机构面积：本来源未提供/);
-  assert.match(visibleText, /联系人：本来源未提供/);
-  assert.match(visibleText, /联系电话：本来源未提供/);
+  assert.match(html, /<dt>机构面积<\/dt><dd>本来源未提供<\/dd>/);
+  assert.match(html, /<dt>联系人<\/dt><dd>本来源未提供<\/dd>/);
+  assert.match(html, /<dt>联系电话<\/dt><dd>本来源未提供<\/dd>/);
   assert.match(visibleText, /机构照片：本来源未提供/);
   assert.match(html, /打开来源原文/);
   assert.match(html, /aria-label="本页目录"/);
@@ -147,11 +147,13 @@ test('recorded fee notes and permitted photos render their values, not only coun
   assert.ok(html.includes('¥1,500–1,500 元/月'));
   assert.match(html, /aria-label="机构照片"/);
   assert.match(html, /alt="机构公共区域"/);
-  assert.match(html, /aria-label="机构照片"[^>]*sm:grid-cols-3/);
-  assert.match(html, /aspect-\[16\/9\]/);
+  assert.match(html, /<ul aria-label="机构照片" class="detail-photos">/);
+  const css = readFileSync(new URL('../app/institution-detail.css', import.meta.url), 'utf8');
+  assert.match(css, /\.detail-photos\s*\{[^}]*grid-template-columns:\s*repeat\(3,\s*minmax\(0,\s*1fr\)\)/);
+  assert.match(css, /\.detail-photos img\s*\{[^}]*object-fit:\s*cover/);
 });
 
-test('public profile mirrors the reference gallery footprint and section heading hierarchy', () => {
+test('public profile uses the shared compact overview and preserves section heading hierarchy', () => {
   const dto = mapOfficialInstitutionDetail(official, source);
   const hero = renderToStaticMarkup(React.createElement(PublicInstitutionHero, { dto, sourceLabel: '官方公开来源',
     sourceTitle: source.title, sourceDate: source.asOf, returnHref: '/quanguo/laiyuan/' }));
@@ -161,11 +163,12 @@ test('public profile mirrors the reference gallery footprint and section heading
   ));
   assert.match(hero, /机构照片：本来源未提供/);
   assert.ok(hero.indexOf('<h1') < hero.indexOf('官方公开来源'));
-  assert.match(hero, /max-w-\[860px\]/);
-  assert.match(hero, /min-h-36/);
+  assert.match(hero, /id="overview"[^>]*class="detail-overview"/);
+  assert.match(hero, /class="detail-key-facts"/);
+  assert.match(hero, /aria-label="机构照片" class="detail-photo-empty"/);
   assert.match(content, /机构养老<\/h2>/);
   assert.match(content, /基本信息<\/h2>/);
-  assert.match(content, /sm:grid-cols-\[220px_minmax\(0,1fr\)\]/);
+  assert.match(content, /<dl class="detail-facts-grid">/);
   const basic = content.match(/<h2[^>]*>基本信息<\/h2>/)?.[0] ?? '';
   assert.doesNotMatch(basic, /border-l/);
 });
@@ -181,7 +184,9 @@ test('basic information leads with the introduction and charge rows use the refe
   const basic = html.slice(html.indexOf('id="fields"'), html.indexOf('id="services"'));
   assert.ok(basic.indexOf('真实机构介绍') < basic.indexOf('机构面积'));
   assert.ok(basic.indexOf('真实机构介绍') < basic.indexOf('原表地址'));
-  assert.match(html, /<tr[^>]*even:bg-\[#F2F2F2\]/);
+  assert.match(html, /<table[^>]*class="detail-charge-table/);
+  const css = readFileSync(new URL('../app/institution-detail.css', import.meta.url), 'utf8');
+  assert.match(css, /\.detail-charge-table tbody tr:nth-child\(even\)\s*\{[^}]*background:\s*var\(--site-color-canvas\)/);
 });
 
 test('service facts keep the reference icon and label rhythm without adding extra copy', () => {
@@ -242,7 +247,7 @@ test('official detail page uses a full-width profile and sticky section navigati
   };
   const html = renderToStaticMarkup(React.createElement(NationalOfficialDetailContent, { manifest, record: official, from: null }));
   assert.match(html, /institution-detail-page/);
-  assert.ok(html.includes('id="overview"') && html.includes('bg-brand-tint'));
+  assert.match(html, /id="overview"[^>]*class="detail-overview"/);
   assert.match(html, /aria-label="本页目录"[^>]*class="[^"]*detail-section-nav/);
   assert.ok(html.indexOf('id="overview"') < html.indexOf('aria-label="床位与费用摘要"'));
   assert.ok(html.indexOf('aria-label="床位与费用摘要"') < html.indexOf('aria-label="本页目录"'));
@@ -250,17 +255,18 @@ test('official detail page uses a full-width profile and sticky section navigati
   assert.doesNotMatch(html, /xl:flex/);
 });
 
-test('detail section anchors clear the fixed header and the 60px sticky directory', () => {
+test('detail section anchors clear the fixed header and the sticky chapter navigation', () => {
   const html = renderToStaticMarkup(React.createElement(PublicInstitutionBottomNav, {
     name: '甲养老院', items: [{ id: 'fields', label: '基本信息' }],
   }));
-  const css = readFileSync(new URL('../app/globals.css', import.meta.url), 'utf8');
+  const css = readFileSync(new URL('../app/institution-detail.css', import.meta.url), 'utf8');
 
-  assert.match(html, /class="[^"]*detail-section-nav[^"]*py-0/);
-  assert.doesNotMatch(html, /aria-label="本页目录"[^>]*py-3/);
-  assert.match(css, /--detail-section-nav-h:\s*60px/);
+  assert.match(html, /class="detail-section-nav"/);
+  assert.match(html, /href="#fields"/);
+  assert.match(css, /--detail-section-nav-h:\s*56px/);
+  assert.match(css, /\.detail-section-nav\s*\{[^}]*position:\s*sticky;[^}]*top:\s*var\(--site-header-h\)/);
   assert.match(css, /\.detail-section-nav\s*\{[^}]*height:\s*var\(--detail-section-nav-h\)/);
-  assert.match(css, /\.detail-section\s*\{\s*scroll-margin-top:\s*calc\(var\(--site-header-h\) \+ var\(--detail-section-nav-h\) \+ 8px\)/);
+  assert.match(css, /\.institution-detail-page :where\(\[id\]\)\s*\{\s*scroll-margin-top:\s*calc\(var\(--site-header-h\) \+ var\(--detail-section-nav-h\) \+ var\(--site-space-3\)\)/);
 });
 
 test('reference detail page keeps source verification after the read-only profile without candidate sections', () => {
@@ -272,7 +278,7 @@ test('reference detail page keeps source verification after the read-only profil
     manifest, record: reference, provinceName: '河北省', cityName: '石家庄市', from: null,
   }));
   assert.match(html, /institution-detail-page/);
-  assert.ok(html.includes('id="overview"') && html.includes('bg-brand-tint'));
+  assert.match(html, /id="overview"[^>]*class="detail-overview"/);
   assert.match(html, /aria-label="本页目录"[^>]*class="[^"]*detail-section-nav/);
   assert.ok(html.indexOf('aria-label="床位与费用摘要"') < html.indexOf('aria-label="本页目录"'));
   assert.ok(html.indexOf('aria-label="本页目录"') < html.indexOf('id="fields"'));

@@ -19,7 +19,7 @@ export function Stat({ label, value, hint }: { label: string; value: ReactNode; 
 }
 
 export function PageTitle({ title, lead, extra }: { title: ReactNode; lead?: ReactNode; extra?: ReactNode }) {
-  return <div className="flex flex-col gap-2 border-b border-line pb-5"><div className="flex flex-wrap items-center justify-between gap-3"><h1 className="m-0 border-l-4 border-brand pl-4 text-[25px] font-bold leading-tight sm:text-[29px]">{title}</h1>{extra}</div>{lead && <p className="m-0 max-w-[860px] pl-5 text-[14px] leading-6 text-body sm:text-[15px]">{lead}</p>}</div>;
+  return <div className="directory-page-heading"><div className="flex flex-wrap items-center justify-between gap-3"><h1>{title}</h1>{extra}</div>{lead && <p>{lead}</p>}</div>;
 }
 
 export function Empty({ children }: { children: ReactNode }) {
@@ -39,13 +39,10 @@ export function RecordFacts({ items, className = '' }: { items: readonly RecordF
   const known = items.filter(item => item.value !== null && item.value !== undefined && item.value !== '');
   const missing = items.filter(item => !known.includes(item));
   if (items.length === 0) return null;
-  return <div className={'flex flex-wrap items-baseline gap-x-3 gap-y-1.5 border-t border-hair pt-3 ' + className}>
-    {known.map(item => <span key={item.label} className="inline-flex items-baseline gap-1.5 rounded-md bg-brand-tint/70 px-2 py-0.5">
-      <span className="text-[12.5px] text-sub">{item.label}</span>
-      <span className="text-[13.5px] font-semibold text-brand-ink">{item.value}</span>
-    </span>)}
-    {missing.length > 0 && <span className="text-[12.5px] leading-5 text-sub">本来源未提供：{missing.map(item => item.label).join('、')}</span>}
-  </div>;
+  return <dl className={'record-facts ' + className}>
+    {known.map(item => <div key={item.label}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
+    {missing.length > 0 && <div className="record-facts-missing"><dt>本来源未提供</dt><dd>{missing.map(item => item.label).join('、')}</dd></div>}
+  </dl>;
 }
 
 /** 读取名单时的骨架屏：比一行「正在加载」更能说明「马上就有内容」 */
@@ -74,7 +71,7 @@ export function DirectoryPager({ page, pageCount, hrefFor, label, hint, linkProp
   const visible = new Set<number>([1, pageCount, page]);
   for (const delta of [-1, 0, 1]) if (page + delta >= 1 && page + delta <= pageCount) visible.add(page + delta);
   const pages = [...visible].sort((a, b) => a - b);
-  return <nav aria-label={label} className="flex flex-col items-center gap-2">
+  return <nav aria-label={label} className="directory-pager">
     <div className="flex flex-wrap items-center justify-center gap-2">
       {page > 1 && <a href={hrefFor(1)} rel="first" {...linkProps} className="btn-outline btn-sm px-3">首页</a>}
       {page > 1 && <a href={hrefFor(page - 1)} rel="prev" {...linkProps} className="btn-outline btn-sm px-3">上一页</a>}

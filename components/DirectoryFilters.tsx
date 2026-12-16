@@ -47,7 +47,7 @@ export function DirectoryFilters({ q, district, districts, counts, feeFilters, f
       </a>;
     })}
   </>;
-  return <section className="filter-panel" aria-label="筛选养老机构">
+  return <section className="filter-panel directory-filter-panel" aria-label="筛选养老机构">
     <h2 className="mb-4 mt-0 border-b border-line pb-3 text-base font-semibold">查询与筛选</h2>
     <form action={sitePath('/guangzhou/jigou/')} method="get" role="search" aria-label="检索广州养老机构" className="grid gap-3">
       {district && <input type="hidden" name="district" value={district} />}

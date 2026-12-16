@@ -21,8 +21,9 @@ test('national subject directory shows conditions before results and source evid
   const html = renderToStaticMarkup(React.createElement(QccNationalDirectoryContent, {
     manifest, index, query: { province: 'beijing', city: 'beijing-city' },
   }));
-  assert.match(html, /class="[^"]*directory-workspace/);
-  assert.match(html, /<aside[^>]*aria-label="查找条件"/);
+  assert.match(html, /class="[^"]*directory-flow/);
+  assert.doesNotMatch(html, /qcc-national-directory-workspace/);
+  assert.match(html, /<section class="directory-filter-band" aria-label="查找条件"/);
   assert.ok(html.indexOf('aria-label="查找条件"') < html.indexOf('aria-label="全国登记主体候选列表"'));
   assert.match(html, /<footer[^>]*aria-label="来源与核对"/);
   assert.match(html, /企查查登记资料/);

@@ -68,11 +68,11 @@ export function DirectoryView({ institutions, districts }: { institutions: Insti
     event.currentTarget.href = sitePath(compareUrl(currentSelection().ids, currentUrl));
   };
   const navigationEvents = { onClick: syncSelection, onAuxClick: syncSelection, onContextMenu: syncSelection };
-  return <DirectoryNavigation><div className="grid items-start gap-6 lg:grid-cols-[270px_minmax(0,1fr)]">
-    <aside className="min-w-0 lg:sticky lg:top-4" aria-label="机构查询条件">
+  return <DirectoryNavigation><div className="directory-flow">
+    <div className="directory-filter-band">
       <DirectoryFilters key={result.q} q={result.q} district={result.district} districts={districts} counts={counts} feeFilters={result.feeFilters} feeCounts={feeCounts} compare={compare} onNavigate={syncSelection} />
-    </aside>
-    <div data-directory-results className="flex min-w-0 flex-col gap-5">
+    </div>
+    <div data-directory-results className="directory-results">
     {result.issues.length > 0 && <div className="notice" role="status"><ul className="list-disc space-y-1 pl-5">{result.issues.map(issue => <li key={issue}>{issue}</li>)}</ul><p className="mt-2">可以调整条件或<a href={sitePath(resetUrl)} {...navigationEvents} className="underlink">清空筛选，查看全部机构</a>。</p></div>}
     {(selection.issues.length > 0 || compareIssue) && <div className="notice" role="status">{[...selection.issues, compareIssue].filter(Boolean).join(' ')}</div>}
     <div className="flex flex-wrap items-baseline justify-between gap-3">
@@ -94,7 +94,7 @@ export function DirectoryView({ institutions, districts }: { institutions: Insti
       <a href={sitePath(resetUrl)} {...navigationEvents} className="btn-outline">查看全部机构</a>
     </Empty> : <>
       <InstitutionList items={result.items} returnTo={currentUrl} selectedIds={selection.ids} onToggleCompare={toggle} onOpenProfile={syncProfileReturn} />
-      <nav aria-label="检索结果分页" className="flex flex-wrap items-center justify-center gap-2">
+      <nav aria-label="检索结果分页" className="directory-pager flex flex-wrap items-center justify-center gap-2">
         {result.page > 1 && <a href={sitePath(pageUrl(result.page - 1))} {...navigationEvents} className="btn-outline px-3 text-sm" rel="prev">上一页</a>}
         {Array.from({ length: result.pageCount }, (_, i) => i + 1).filter(p => p === 1 || p === result.pageCount || Math.abs(p - result.page) <= 1).map((p, index, visible) => <span key={p} className="inline-flex items-center gap-2">
           {index > 0 && p - visible[index - 1] > 1 && <span className="text-sub" aria-hidden="true">…</span>}
@@ -102,7 +102,7 @@ export function DirectoryView({ institutions, districts }: { institutions: Insti
         </span>)}
         {result.page < result.pageCount && <a href={sitePath(pageUrl(result.page + 1))} {...navigationEvents} className="btn-outline px-3 text-sm" rel="next">下一页</a>}
       </nav>
-      <p className="m-0 text-center text-[13px] text-sub">第 {result.page} / {result.pageCount} 页 · 每页 20 家</p>
+      <p className="m-0 text-center text-[13px] text-sub">第 {result.page} / {result.pageCount} 页 · 每页 10 家</p>
     </>}
     <p className="m-0 text-[13px] text-sub">官方名单没有月费金额数据；押金和会员费仅为原表的是否收取标记，不含金额或存管状态。</p>
     </div>

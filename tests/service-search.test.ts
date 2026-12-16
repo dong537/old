@@ -47,10 +47,11 @@ test('pagination preserves input source order and clamps out-of-range pages', ()
   const records = Array.from({ length: 43 }, (_, i) => record(`record-${i}`, { sourceRow: i + 1 }));
   const result = searchServices(records, { page: '2' });
   assert.equal(result.total, 43);
-  assert.equal(result.pageCount, 3);
-  assert.equal(result.items.length, 20);
-  assert.equal(result.items[0].id, 'record-20');
+  assert.equal(result.pageCount, 5);
+  assert.equal(result.items.length, 10);
+  assert.equal(result.items[0].id, 'record-10');
   assert.equal(searchServices(records, { page: '99' }).items.length, 3);
+  assert.equal(searchServices(records, { page: '99' }).page, 5);
   assert.equal(searchServices([], {}).pageCount, 1);
 });
 

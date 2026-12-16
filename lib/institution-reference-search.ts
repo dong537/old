@@ -465,12 +465,12 @@ function searchReferenceItems(records: readonly ReferenceSearchItem[], params: R
   const words = q.split(' ').filter(Boolean);
   const matches = records.filter(record => words.every(word => [record.name, record.address, record.region].some(value => value?.replace(/\s+/gu, '').includes(word))));
   const total = matches.length;
-  const pageCount = Math.max(1, Math.ceil(total / 20));
+  const pageCount = Math.max(1, Math.ceil(total / 10));
   if (page > pageCount) {
     page = pageCount;
     issues.push('页码超出结果范围，已显示第' + pageCount + '页。');
   }
-  return { items: matches.slice((page - 1) * 20, page * 20), total, page, pageCount, province, city, q, issues };
+  return { items: matches.slice((page - 1) * 10, page * 10), total, page, pageCount, province, city, q, issues };
 }
 
 export function searchReferenceRecords(index: ReferenceIndex, params: ReferenceSearchParams): ReferenceSearchResult {
