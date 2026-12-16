@@ -1,0 +1,458 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖南省",
+  "city": "株洲市",
+  "recordCount": 25,
+  "records": [
+    {
+      "id": "03e62d873495979aaaf8250113e2fd50",
+      "name": "株洲市小橙长护养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "天元区栗雨街道湘芸路月塘安置小区续建一期12栋101、102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b2fc15fb6bd42c18564943a32479477",
+      "name": "金山街道流芳社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "无线电十厂",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e5738080c59dfb50ba948f85a144560",
+      "name": "炎陵元亨园老年产业有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "炎陵县",
+      "address": "霞阳镇县府路张家垅老中医院二栋101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1227af198dfdf81c5022afd16bfcda22",
+      "name": "醴陵慈爱养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "醴陵市",
+      "address": "仙岳山街道塔前路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "198548ecf7e142489069dcd8afcd5c9f",
+      "name": "丫江桥镇双江社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "攸县",
+      "address": "丫江桥镇双江社区庙下组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "198cf14b60c20d82682a77eccfef82ce",
+      "name": "炎陵县轻喜姐妹家庭服务管理有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "炎陵县",
+      "address": "霞阳镇霞阳大道和一公馆12栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d92d18e11b632aae55cc6ea63761482",
+      "name": "株洲市潇湘恒泽智慧养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "天元区泰山路街道铁西社区铁路小区内原老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25830f8e30ba4c8792d537a98e6ced94",
+      "name": "月塘街道石子头社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "电业局小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b22463b090744d7add960d9312f33f4",
+      "name": "金山街道石宋路社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "金钩花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "300df4b702b6688f70eca6e49b111470",
+      "name": "株洲明伴时光健康管理有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "渌口区",
+      "address": "湖南株洲渌口区朱亭镇朱亭村水口组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b3346842f02387704bdd6120ad0d7ea",
+      "name": "株洲潇湘恒泽智慧养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "石峰区",
+      "address": "天元区泰山路街道铁西社区铁路小区内原老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "549b6f3bb367493a8611223a0d77834f",
+      "name": "桂花街道西子社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "西子花园10栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84f980c0e66f327bcd2aee331a383428",
+      "name": "株洲潇湘恒泽智慧养老服务有限公司芦淞分公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "芦淞区",
+      "address": "纺织路14号洗煤小区（原洗煤厂幼儿园内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96e5a3d82f324c1d83d2b7043820bc23",
+      "name": "月塘街道袁家湾社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "袁家湾社区活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b07ee8087b54faa9de288e0f3478293",
+      "name": "株洲潇湘恒泽智慧养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "天元区",
+      "address": "泰山路街道铁西社区铁路小区内原老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a051fdae98cfa4de289c065bbf3d9c2e",
+      "name": "株洲里手贝贝生活服务有限公司果园供销社助购经营部",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "石峰区",
+      "address": "清水塘街道果园路果园小区25栋对面（原果园小区煤气站）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9a792bb499e4ba3871760012a66581e",
+      "name": "株洲市小橙长护养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "天元区",
+      "address": "湘芸路月塘安置小区续建一期12栋101、102号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab67f968954388cb6d23db18abd55e36",
+      "name": "株洲潇湘恒泽智慧养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "渌口区",
+      "address": "天元区泰山路街道铁西社区原养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae25dc6f0a8c49cfa374b7714a73703a",
+      "name": "宋家桥街道月桂社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "荷塘区",
+      "address": "月桂小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aff7b36c413a40e5bbbe38d3630e5488",
+      "name": "醴陵市仙岳山街道碧山社区日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "醴陵市",
+      "address": "仙岳山街道碧山社区塔前路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da395b5b9be04f32872ddab2efcdfabb",
+      "name": "春联街道盘龙村日间照料中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "攸县",
+      "address": "春联街道盘龙村朱下组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc793dc8e42240849e22e63c56675ac8",
+      "name": "株洲祥宁养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "天元区",
+      "address": "泰山路街道泰山路41号粮科所传达室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f58b94828edf2f1c8c0d5a36627b65a9",
+      "name": "长沙长护福橙养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "芦淞区",
+      "address": "长沙市开福区湖南省体育场全民健身大楼2栋7层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f708c0cc46a147268aedf0a00f587efe",
+      "name": "株洲市润昕健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "天元区",
+      "address": "泰山路街道云里小区云里社区养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fadac43706222230225b9852fd4ff8eb",
+      "name": "株洲市渌口区博爱社会工作服务中心",
+      "province": "湖南省",
+      "city": "株洲市",
+      "district": "渌口区",
+      "address": "津口东路4号市场服务中心201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

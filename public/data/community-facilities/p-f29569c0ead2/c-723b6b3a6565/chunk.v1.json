@@ -1,0 +1,1502 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "洛阳市",
+  "recordCount": 83,
+  "records": [
+    {
+      "id": "00e2cdc2af944707a6bd2c5b115788ee",
+      "name": "洛阳明辉颐泽养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "周村社区周村大街2号1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03e987251b579abd46f5a3e5aee231df",
+      "name": "洛阳旭康养老服务有限公司西工分公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "体育场路5号1幢港乾大厦402、403号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "069f77c5a23626af45da7851a4de32d8",
+      "name": "洛阳康普优健康发展有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "孙白路健康智谷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06c47e495aa04843acfed574a550e97f",
+      "name": "洛阳市西工区洛北街道综合养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "瀍涧大道和昌花与墅小区门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06efcc38e75e32f6288d8dcb663475be",
+      "name": "洛阳康豫养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "瀍河回族区 中州东路东段1号建业贰号城邦9幢1-3202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "084c9df136f64372ab98ead5818b4c34",
+      "name": "涧西区重庆路重三社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "中州西路零号街坊重辉游园北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08929124a6acacd6418c169ceaab05c7",
+      "name": "洛阳嘉乐家政服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "厚载门街306号1幢111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b08fb0c679fed640dbaa15407005bd7",
+      "name": "仟冠健康产业有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "瀍河回族区",
+      "address": "涧西区延安璐中段富地国际B座1708-1709室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b1937250ab04e4bb338122f7fd842ee",
+      "name": "嵩县乐养居安康社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "福利中心院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b6cb63c18540bd670c0735136a5f3e1",
+      "name": "洛阳悦老家养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "瀍河区杨文街道洛北铁路小区南侧物流园内203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dafb05dd8c731acba2725abb4e0c2ef",
+      "name": "汝阳县小店镇李村集中互助养老服务站",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "汝阳县",
+      "address": "小店镇李村村民委员会向北50米9134号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e268936bf584110b1e53db33c826c0f",
+      "name": "洛阳市第一人民医院医养结合服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "瀍河回族区",
+      "address": "玄武门大街和新街交叉口西南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1845b6cb9f2fda00ec8d9d7ccd0d3f70",
+      "name": "洛阳旭康养老服务有限公司瀍河分公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "瀍河回族区",
+      "address": "启明南路69号洛阳颐高数字科创中心3楼303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "195a0428528858b6d3132fe1586a8965",
+      "name": "洛阳康程健康管理有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "关林路699号龙和A区10号楼一单元402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2008ee69f6b6e8f2cb564f2f7e500ff7",
+      "name": "洛阳善尊通养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": null,
+      "address": "庞村镇西庞村15组7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "224374ab1fac44f39b3b3eb4baf0827e",
+      "name": "宜阳县中昊社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "宜阳县",
+      "address": "锦屏镇锦山家园小区东院中昊社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2526b194fedff560d5d17f65282b3dc0",
+      "name": "洛阳石榴物业服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "西工区纱厂东路24号金犁苑1号楼二层第四间房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2608d006b87f204d7e25b9a4131ef870",
+      "name": "洛阳伊家乐家政服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "诚信东街伊川县智慧政务服务中心对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f85a7417811b5b30c3353377268b61f",
+      "name": "洛阳家安科技有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "厚载门街306号绿都塞纳春天门面房8-1-114二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37feb6b3c5310dcb5656114f8a236ac1",
+      "name": "洛阳登鲲健康养老有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": null,
+      "address": "光武街道光武大道6号1幢1单元21层2116、2117、2118室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3afb46c6bb5a155c602cc8c75d17eb33",
+      "name": "洛阳颐达健康养老产业发展有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "关林路419号院10幢101号长兴街与关林路交叉口富阳花园314号商铺4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c8140ac66464c7dab964577eddd20ac",
+      "name": "红山街道综合养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "红山街道凤凰名苑蒋沟社区党群服务中心301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "401ae71899f8104b9632bb5c947787e6",
+      "name": "洛阳佑禾安家政服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "宜阳县",
+      "address": "莲庄镇莲庄村永福路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45e8925218322449b1dfbc7107d27670",
+      "name": "洛阳悦老家养老服务有限公司宜阳分公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "宜阳县",
+      "address": "瀍河区杨文街道洛北铁路小区南侧物流园内203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "461baa570d3d598de49ddb0bce132ed3",
+      "name": "河南省银春养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "开封市顺河回族汴京大道化建道南生活区院内011号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4624bbe03c61c38dd400b43c718a653f",
+      "name": "洛阳首慈之家智慧科技有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "西工街道014社区东门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b48ef38febd4bf6a9a6f4608d07f7b1",
+      "name": "君澜湾社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "瀍河回族区",
+      "address": "桂园路与滨河北路交叉口东北角滨河珑府小区9号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "529eb448613e4a3c87d44b90db4d5bde",
+      "name": "嵩县城关镇乐养居安康社区党校养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "嵩州路党校二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "568d2740c456d25aaeb9b6d867ac5c78",
+      "name": "河南福享苑养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "中国(河南)自由贸易试验区洛阳片区(高新)滨河北路与芙蓉路交叉口向东50米停车场西侧203室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59f27866020aa4c3cbab5709888505e5",
+      "name": "洛阳悦老家养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": null,
+      "address": "瀍河区杨文街道洛北铁路小区南侧物流园内203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61c74a65053234a2fb6e21d53bddec13",
+      "name": "河南爱尚家政服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "学子街东方今典天汇中心1幢1605室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62d05dce5a88e0a0becc37c7f84000a8",
+      "name": "洛阳悦老家养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "瀍河区杨文街道洛北铁路小区南侧物流园内203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6359884133f1ded5eec93be71cff9ef5",
+      "name": "洛阳福爱康养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "纸房镇纸房社区十五区18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63ef326b736b142da8fbe6682cc2c1c8",
+      "name": "河南桑榆暖养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛宁县",
+      "address": "永宁县城关镇建设路盛德国际三号楼101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "650297c2482f261d8bfcc6ae8fa21bb3",
+      "name": "嵩县第五人民医院",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "纸房镇高村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "682694c82eec998a4850f226a8877aa3",
+      "name": "洛阳爱帮家政服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "西工区凯旋东路66号凯旋门大厦6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f69b6b6cc2b47b2a6170d59c89f7d98",
+      "name": "洛阳爱沐馨养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "洛玻社区邻里中心爱沐馨居家养老洛玻社区服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74dacb61f15f4c49ce7127ef13c35bed",
+      "name": "嵩县康健中西医门诊有限责任公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "纸房乡振兴路与七峰街交叉口二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76a0b065303fb7af36ab1d7f3aa94b15",
+      "name": "洛阳悦老家养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "瀍河回族区",
+      "address": "瀍河区杨文街道洛北铁路小区南侧物流园内203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "796ba0ed32aa202c9b88c100abb28d0b",
+      "name": "洛阳恩济医院有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "金谷园路105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b39afd06555a46080b1eacc05abc67e",
+      "name": "洛阳颐达健康养老产业发展有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "瀍河回族区",
+      "address": "洛龙区关林路419号院10幢101号长兴街与关林路交叉口富阳花园314号商铺4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7eb350971d92bc194a6c21798866c842",
+      "name": "伊川县仁德居家养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "政和西路1号景泰公寓2楼200-202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8256f130808a306d33c3a487b0b3850a",
+      "name": "嵩县何村镇卫生院",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "何村镇瑶北坡社区015号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "837914fb19ce4f5b2ade4793e3c8bd05",
+      "name": "伊川县居家养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "八一路北段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "841cb923a5eea6f02bb86f7354ae2fb5",
+      "name": "洛阳爱帮家政服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "凯旋东路66号凯旋门大厦5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "879029fd22fa7aba5c29d21f54480ac1",
+      "name": "洛阳橙康养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "学子街新中康复医院附楼205、206号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b66b1bab2a040cd9b94f451f3a05d56",
+      "name": "洛龙区夏庄社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "李楼镇夏庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8eadbc09a4e31a04a2749c12845e114e",
+      "name": "嵩县康健社区卫生服务中心有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "城关镇文化路湖滨公寓1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f0c7bc7e96b88395b458ba4da0e6c82",
+      "name": "洛阳家恒养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "纸房镇恒基雅苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "905a56c4aaf22211106629801de8172c",
+      "name": "洛阳旭康养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "长安路8号5-53幢107",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93b6cf5a9d70f62da34fc4c062e0e328",
+      "name": "洛阳悦老家养老服务有限公司嵩县分公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "瀍河区杨文街道洛北铁路小区南侧物流园内203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98023dd878264b5fb913793825736aa2",
+      "name": "邙山街道综合养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "老城区",
+      "address": "西工区阳光新城浅水湾2栋10-13层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a238214c5584ca55e607c13716798be2",
+      "name": "洛阳御龄康养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "开元大道258号1幢2216",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3175787bec14526b67bbe3e9a9728f8",
+      "name": "伊川县艾康养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "北街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4809261b4e184b7f01cf2111c7f4930",
+      "name": "洛阳普众康健康管理服务有限责任公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "郑州路街道美景新城1号楼1门103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a63e0d8abe6045b2308b5376ce69b5ad",
+      "name": "河南省银春养老服务有限责任公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "开封市顺河回族汴京大道化建道南生活区院内011号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a99564983ac3e8de484cbc0e1a5c09f8",
+      "name": "洛阳启润家健康管理有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "涧西区武汉南路55号9幢1-1309",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac423167306584e3f5610a69f19f307f",
+      "name": "洛阳悦老家养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "瀍河区杨文街道洛北铁路小区南侧物流园内203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b565138e585462f1c8cf44fc809651ea",
+      "name": "栾川县居家养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "栾川县",
+      "address": "栾川乡养子口东50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5a366fb3d500305852ab18993939c2f",
+      "name": "洛阳佰龄康护健康管理有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "学子街与洛宜路口新中和康复医院4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5e7a74851c1432da18930434820addd",
+      "name": "西工街道综合养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "体育场路与航空路交叉口向西100米路北综合养老服务中心1楼102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b74a8e20625ed91ab3598b58b74cb6f3",
+      "name": "洛宁县创新百业劳务合作有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛宁县",
+      "address": "兴宁路（武装部家属院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba5ac24dd258b9feee3f32038256b3f7",
+      "name": "洛阳市易家养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "中州路与芳林路交叉口中州中路459号数码大厦A座01幢01单元522、523号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be6fa6ab0b9149949aa486f2e2605416",
+      "name": "汝阳县乐养居井沟社区养老服务站",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "汝阳县",
+      "address": "/ 洛阳市 / 汝阳县 / 城关镇 / 井沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1910877bfbc3395ef3e62183cdb9c0d",
+      "name": "嵩县大章镇中心卫生院",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "大章镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c277b7bbdb781c27b995b54929042b57",
+      "name": "十二月家政服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛宁县",
+      "address": "永宁大道老县医院南门东50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7f8a809f0a8beb96cf7b4fdc696a869",
+      "name": "洛阳首慈之家洛韵智慧科技有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "沁泉苑社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c86c8366e8b872e9559d29f30c3e9c16",
+      "name": "洛阳市康怡老年公寓",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "孟津区孟津县送庄镇开发区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd5d554d00b042f4b4151dcff7a06ca5",
+      "name": "乐养居东方今典社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "洛宜路东方今典境界26、27号楼一单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cea56d47d52d17fb351a373bc9a772bb",
+      "name": "河南万嘉康安养老服务有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "开元大道1号开元壹号浩德时one公寓商务楼1610室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6156acba3adf63162b0671a1c5df61c",
+      "name": "洛阳市西工区好月嫂家政服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "中州中路185-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7a1fe7616f4bfb0ae1d53fba7672d7b",
+      "name": "兰台嘉苑社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": null,
+      "address": "兰台嘉苑西组团养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da8733ee287fa23e058384d6340d98f9",
+      "name": "洛阳万杉健康养老服务有限公司2",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "丽春路南峰园小区01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de656469d275a6a5897c78d417e2ddb7",
+      "name": "洛阳市瀍河回族区东关华林第二社区卫生服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "瀍河回族区",
+      "address": "瀍河区夹马营路555号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e18e6b98adf542548f69c84f5c0c3d6e",
+      "name": "龙门石窟街道办事处镇南社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "龙门大道与海校路交叉口向西400米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2def47de64b418602671c9c13352ca1",
+      "name": "嵩县康健医院有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "城关镇行政路幸福小区楼下向北70米2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e30aa4fcc83c9479b3fb017f193e24ab",
+      "name": "河南开翼健康管理有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "安乐镇街道乐和坊乐养居",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3944af9aa9bbfc2d4f2b01b77adf677",
+      "name": "洛阳首慈之家安荣养老有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "金源国际1幢125号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5b24ec8e52953a7ad3fe0d657f4311a",
+      "name": "河南鲸享城市服务科技有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "伊川县",
+      "address": "开元大道睿博大厦224号00幢2-612室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f420e92f6b12e285bfebf3351f4e41b5",
+      "name": "仟冠健康产业有限公司",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "延安路中段富地国际B座1708-1709号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7b1a91a56db4241a4352734fa26cac4",
+      "name": "嵩县纸房镇乐养居明理社区碧桂园养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "嵩县",
+      "address": "碧桂园12号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f82aa1585b7e4627839f74152eb0bc8d",
+      "name": "洛阳市西工区市府院社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "西工区",
+      "address": "凯旋东路80号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8c33a29a4bf45e5ac4bf83baa599aa7",
+      "name": "老城区金谷北路社区养老服务中心",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "老城区",
+      "address": "琴书路富阳佳苑A区南门5-9号门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

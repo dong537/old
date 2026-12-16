@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "省直辖县级行政区划",
+  "recordCount": 6,
+  "records": [
+    {
+      "id": "07e71315ae7e4ee097c9da8eecfd0f29",
+      "name": "济源市玉泉街道综合养老服务中心",
+      "province": "河南省",
+      "city": "省直辖县级行政区划",
+      "district": "济源市",
+      "address": "玉泉街道王庄花苑党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c86829241b343b8b29e071313d89c32",
+      "name": "沁园街道世纪苑社区日间照料中心",
+      "province": "河南省",
+      "city": "省直辖县级行政区划",
+      "district": "济源市",
+      "address": "沁园街道黄河大道与文化路交叉口西北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ef68c4d443145c6811f4c91deda2816",
+      "name": "沁园街道园丁苑社区日间照料中心",
+      "province": "河南省",
+      "city": "省直辖县级行政区划",
+      "district": "济源市",
+      "address": "黄河路法院对面金秋花园楼下一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84ef1cd96a2b4bbabcc5c050792af7cb",
+      "name": "济源市北海街道综合养老服务中心",
+      "province": "河南省",
+      "city": "省直辖县级行政区划",
+      "district": "济源市",
+      "address": "北海办事处济渎大街与天坛北路交叉口西北角1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1567ad5000e4522a1382bfb80840355",
+      "name": "济源市济水街道综合养老服务中心",
+      "province": "河南省",
+      "city": "省直辖县级行政区划",
+      "district": "济源市",
+      "address": "宣化东街105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2cd772db3d048468daff0ce79ce36bb",
+      "name": "济源市沁园街道综合养老服务中心",
+      "province": "河南省",
+      "city": "省直辖县级行政区划",
+      "district": "济源市",
+      "address": "黄河路与愚公路交叉口南200米路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

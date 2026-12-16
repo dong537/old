@@ -27,6 +27,16 @@ test('search-param directories use real records as their static suspense fallbac
   assert.match(safetyFallback, /item\.title/);
   assert.match(policyFallback, /item\.title/);
   assert.match(institutionFallback, /card\.displayName/);
+  assert.match(institutionFallback, /<form action=\{sitePath\('\/quanguo\/pingtai\/'\)\} method="get" role="search"/);
+});
+
+test('topic bank does not show an empty result while a category shard is not loaded', () => {
+  const topicBank = source('components/TopicBankDirectory.tsx');
+
+  assert.match(topicBank, /const categoryRecords = loaded\[category\.key\];/);
+  assert.match(topicBank, /const categoryError = error\?\.categoryKey === category\.key \? error\.message : null;/);
+  assert.match(topicBank, /const isLoading = \(categoryRecords === undefined && categoryError === null\) \|\| loadingKey === category\.key;/);
+  assert.match(topicBank, /\{!categoryError && !isLoading && result\.total === 0 &&/);
 });
 
 test('the root layout owns the only page main landmark', () => {

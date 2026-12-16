@@ -1,0 +1,836 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "三门峡市",
+  "recordCount": 46,
+  "records": [
+    {
+      "id": "0044dce57a0086a274c076940a2c5bf0",
+      "name": "仟泰健康产业有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "湖滨区崤山中路22号401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "107f998a96bf469dbf82cae2dd236153",
+      "name": "千秋路街道综合养老服务中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "珠江路东段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14fe8de9adbf955f17566a55a58fd7f5",
+      "name": "三门峡经济开发区颐瑞园健康养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": null,
+      "address": "三门峡向川路东二街坊1号院4#4单元7楼0708",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "169b0f0def8209393d66f8bb5f0fbbfe",
+      "name": "仟泰健康产业有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "湖滨区",
+      "address": "崤山中路22号401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19a446f923b925ff32e903fe0bdd9b77",
+      "name": "河南亿家乐悦享家政服务有限责任公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "湖滨区",
+      "address": "涧河街道虢国路中原世纪苑15号楼一单元401",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f9eb88be5c9318607a835480ff273b1",
+      "name": "义马爱子缘家政服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "千符路南50米第四排第一户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ff5835009430473340d10c8b4c57683",
+      "name": "义马市泰山家政服务部",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "千秋路杏林苑1号楼2单元301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2146e861fa89a51b30121873aedf7d6a",
+      "name": "三门峡康贝儿家政服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "湖滨区",
+      "address": "万达广场美宜家楼上（北停车场出入口）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "253f52cf7fb98d90ce0a6c2b84737323",
+      "name": "义马市顺帮家政中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "新区街道嵩山路礼召社区13号楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25af7e9ba2d74b689e82b84a3858384f",
+      "name": "陕州区原店镇东二区老年人日间照料中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "陕州区",
+      "address": "神泉路中段卫校实验楼对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27495fef6ec26d2905dcfcadd25ee357",
+      "name": "河南颐晟养老产业发展有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": null,
+      "address": "灵宝市彦帛苑西起第6第7间房及10号商铺（一层二层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "275ff5dec86a0e464f99787e7dbd997c",
+      "name": "三门峡市天虹保洁服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "湖滨区",
+      "address": "街道六峰路与五原路交叉口东南角自西向东的第三间门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29bc3492f5e2288522f65ddaeffa20ef",
+      "name": "湖北省颐合养老服务有限公司灵宝分公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "车站路涧东停车场自西向东22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c0bdc574e2ec4a407f1b84ce54a8583",
+      "name": "仟泰健康产业有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": null,
+      "address": "湖滨区崤山中路22号401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d6e6ca105de466d97fdaeb64e8ac160",
+      "name": "陕州区原店镇北区日间照料中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "陕州区",
+      "address": "原店镇北区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f687e2d7e7ac621a8bae16be58ce8c0",
+      "name": "河南安福养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": null,
+      "address": "经济开发区迎宾大道与中心大道交叉口东南角科创大厦9楼906(现代服务开发区)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3112d088b9e93e74245efc368db006e4",
+      "name": "渑池县旭宁颐福健康养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "渑池县",
+      "address": "仰韶乡韶泉社区19号楼从西往东第一间门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3548ee83449848c6b8d889d08f57ded9",
+      "name": "开发区向阳街道办西苑社区日间照料中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": null,
+      "address": "西苑小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b1d847fd57d587d87a1085c12966e90",
+      "name": "河南安福养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "湖滨区",
+      "address": "经济开发区迎宾大道与中心大道交叉口东南角科创大厦9楼906（现代服务开发区）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53590f3aab5377cfef8b1235aa4ad85b",
+      "name": "河南颐瑞园健康养老服务有限公司义马分公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "新区街道人民路八一路交叉口西千顺小区70号楼东隔壁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a13bb38c769fd5c3914173258ac6607",
+      "name": "渑池县佰仟佳家政服务中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "渑池县",
+      "address": "金堂中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71f4bf373a3c437e86e1371b9225a813",
+      "name": "陕州区观音堂镇观音堂街居委会日间照料中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "陕州区",
+      "address": "观音堂街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "803c2879943c18f24acde94a7ffe5b1f",
+      "name": "卢氏县诚帮家政服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "卢氏县",
+      "address": "城关镇解放路四解放77号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "813c46204f0427dbef1c3f98840b12f6",
+      "name": "河南颐瑞园健康养老服务有限公司灵宝分公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "尹庄镇天宝路北段综合楼01室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81fd21c7736ac6b57606e83f8f5fcbe3",
+      "name": "渑池蓝洁家政有限责任公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "渑池县",
+      "address": "会盟路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0de87d7df8f24f16daeada67104748d",
+      "name": "义马市颐瑞园健康养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "人民路与八一路交叉口西200米千顺小区东隔壁一号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0e03516daa60ed76888b81711a20320",
+      "name": "三门峡艺徳家政有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "湖滨区",
+      "address": "上阳路宏达上院1号楼2楼1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a13f83f5edcb47fdb7d78238c5a47693",
+      "name": "义马市东区街道综合养老服务中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a29ca5d36f1daff1217fdcece73ad4ba",
+      "name": "河南旭宁颐福健康养老服务有限公司义马分公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "泰山路街道滨河路宏胜卤坊南大院一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3a14289809829fa320a59c680c8bd77",
+      "name": "河南颐晟养老产业发展有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "彦帛苑西第 6 第 7 间房及 10 号商铺（一层二层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a521f012c98e462da85eaa2a28ec263e",
+      "name": "陕州区观音堂镇石壕煤矿日间照料中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "陕州区",
+      "address": "观音堂镇石壕煤矿",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a84508228edf48ce9ace70c1f602e055",
+      "name": "义马市常村路街道综合养老服务中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "常村路街道综合养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac29eb5eb63a454d8e42278514401949",
+      "name": "陕州区原店镇东一区老年人日间照料中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "陕州区",
+      "address": "三门峡西火车站广场南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfdc865c2a1a0d6cbac931ba4017cfff",
+      "name": "河南颐瑞园健康养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "湖滨区",
+      "address": "商务中心区金谷西路紫金国际1号楼5层501B",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c03462f734f6c41b6498fb2cc3151d44",
+      "name": "灵宝市颐瑞园健康养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "尹溪路南段32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c279ba691650b222e6703dd8cc077705",
+      "name": "义马系鸿贝贝乐家政服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "千秋路龙山街北20米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d168baef432767c1fb874900415bdadc",
+      "name": "河南颐瑞园健康养老服务有限公司陕州分公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "陕州区",
+      "address": "大营镇温塘村金色阳光小区9号楼1单元6-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2af9c767cb5fb578125e7974f441df2",
+      "name": "河南东江康养有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "三门峡灵宝市五龙路118号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd5487bdb9d7801b5854edac717b083e",
+      "name": "河南安福养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "经济开发区迎宾大道与中心大道交叉口东南角科创大厦9楼906(现代服务开发区)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e43325ecd3d514eeec8b66c064cd7af7",
+      "name": "渑池颐瑞园健康养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "渑池县",
+      "address": "新文东区16号楼3单元1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edc6194c546b4a0795cdb9bb8156d429",
+      "name": "陕州区原店镇西区日间照料中心",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "陕州区",
+      "address": "原店镇西区机务段家属区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2d93ee04f1d8c7aa644dfdb8fdb5669",
+      "name": "义马市盛合家政服务部",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "义马市",
+      "address": "千秋路杏林苑1号楼2单元3楼东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f63d7403d46bbc110dd81b84ff3648ab",
+      "name": "三门峡市贝森康养有限公司渑池分公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "渑池县",
+      "address": "城关镇洋河桥西200米1号（渑池中西医结合医院3楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f643191ed26ba536391e4f9a67b5631a",
+      "name": "灵宝市焦村镇卫生院",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "灵宝市",
+      "address": "焦村镇东街、长安路东段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7e6944e6d7727f44ef8e685838fe026",
+      "name": "河南省巾帼创业家庭服务有限责任公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "卢氏县",
+      "address": "永济路与翰林路交汇处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fafaccc041e3102dd54571f4e8938283",
+      "name": "河南承颐恒养老服务有限公司",
+      "province": "河南省",
+      "city": "三门峡市",
+      "district": "渑池县",
+      "address": "韶阳街道澧泉东区22号楼中单元1楼门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "province": "青海省",
+  "city": "果洛藏族自治州",
+  "recordCount": 2,
+  "records": [
+    {
+      "id": "2c100854a914088773049e777e97455b",
+      "name": "达日县达沃社区嵌入式养老服务中心",
+      "province": "青海省",
+      "city": "果洛藏族自治州",
+      "district": "达日县",
+      "address": "果洛州达日县吉迈镇达沃社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d4def69c18f9cc6c7b7b0935d5b7059",
+      "name": "玛沁惠康居家养老服务中心",
+      "province": "青海省",
+      "city": "果洛藏族自治州",
+      "district": "玛沁县",
+      "address": "未成年人保护中心院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

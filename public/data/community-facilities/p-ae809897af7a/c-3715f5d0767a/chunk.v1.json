@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "防城港市",
+  "recordCount": 7,
+  "records": [
+    {
+      "id": "094fa89a70edf8f686b124a31c366db0",
+      "name": "防城港市佳园社会工作服务中心",
+      "province": "广西壮族自治区",
+      "city": "防城港市",
+      "district": "港口区",
+      "address": "广西防城港市迎宾路中冶金海都2栋2803室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19158d893935cb120cee3f7f1c8636bc",
+      "name": "防城港市智睿家政服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "防城港市",
+      "district": "港口区",
+      "address": "行政中心区北半部豪丫市场综合配套区二层252房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5cc7a26d53df06fd012f1b596b77a622",
+      "name": "防城港市桂通居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "防城港市",
+      "district": "港口区",
+      "address": "江山大道299号恒大悦珑湾16号楼102号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6177709716e67361b1eb47d04d981863",
+      "name": "广西防城港正念健康管理有限公司",
+      "province": "广西壮族自治区",
+      "city": "防城港市",
+      "district": "港口区",
+      "address": "云南路11号和德国际公寓11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65abe9b7a30eb0bee18b63c10c1a4347",
+      "name": "防城港市桂通居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "防城港市",
+      "district": "防城区",
+      "address": "港区江山大道299号恒大悦珑湾16号楼1-2层102商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85c008db5320ce21993ea4fbfc117921",
+      "name": "防城港市港口区海福康养中心",
+      "province": "广西壮族自治区",
+      "city": "防城港市",
+      "district": "港口区",
+      "address": "豪丫市场综合配套6组2栋1号楼一、二、三、四层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f44480227b6f734cb57b02a69d5a5f0a",
+      "name": "防城港市木棉花社会工作服务中心",
+      "province": "广西壮族自治区",
+      "city": "防城港市",
+      "district": "港口区",
+      "address": "中华路7号503室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

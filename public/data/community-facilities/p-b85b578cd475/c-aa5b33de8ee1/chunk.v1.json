@@ -1,0 +1,2672 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "聊城市",
+  "recordCount": 148,
+  "records": [
+    {
+      "id": "020b07243bfb40a4e625440d0f169f98",
+      "name": "临清市九九福康养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "新华办事处三和路与先锋路交叉口向北50米路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "022857e03f9811ec8dc76ba316ec7f58",
+      "name": "张鲁综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "张鲁回族镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "02f1088b0c427adcc35b20cc598bc3e9",
+      "name": "聊城市东昌府区人民医院",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "松桂大街128号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "034d29420af45aa79274b98b84f893f2",
+      "name": "临清市好阿姨家政服务部",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "星悦城B区62号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "090447a03ede11ec8d1dcbf7aeac160d",
+      "name": "琉寺镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "高唐县",
+      "address": "姜店镇卫生院西东白村后",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bfdebb03ef611ecb313afd65cac70cd",
+      "name": "冠县兰沃乡综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "兰沃乡大曲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c0757003ef511ecb313afd65cac70cd",
+      "name": "冠县定远寨镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "定远寨镇黑周",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "108057bdb4e79fc6f31f5a677e352620",
+      "name": "聊城市茌平区鸿访家政中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "振兴街道顺河南街中国农业银行南150米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1339198c637e5ea1f012995e6c54f0bb",
+      "name": "魏湾镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "魏湾镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "173dd72e79f7e9458136d6eb8866c45d",
+      "name": "临清市意合家政保洁服务部",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "青年路精华中学十字路口西80米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "188f63603ed111eca0bd757c35e8b810",
+      "name": "临清市潘庄镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "潘庄镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18e91f1fe571e8c87583c489928b9374",
+      "name": "聊城市东昌府区合元护理有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "东昌西路38号临街楼怡莱酒店西邻01号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1906077121919733a898028cb95ff632",
+      "name": "怡福健康有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "大辛庄街道天正君悦府小区S2商户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bdd0ae03f9911ec8dc76ba316ec7f58",
+      "name": "朝城综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "朝城镇驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f64d315e5a8e2e0021d9e33633a4526",
+      "name": "聊城市茌平区好冉来家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "振兴办事处前曹",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "213f5548609ed2914fbc59337c55fb4d",
+      "name": "东阿县阳光大姐家政服务部",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "铜城商业街中段路南东关府区2号楼自东向西第4间门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "235450fc20270f03ea0585a941cb60b0",
+      "name": "长庚医项目管理有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "青年渠西路商住连体楼东2户临街楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23cdab703d1d11ec9d5dad992c876e0e",
+      "name": "临清市金郝庄镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "金郝庄镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24312fe03bb711eca7cbc54b4454dc37",
+      "name": "聊城市东昌府区梁水镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "梁水镇政府南500米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25fc5f603f9b11ec8dc76ba316ec7f58",
+      "name": "经济开发区综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "大张家镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fd72745c020fe4536c47dd765f83452",
+      "name": "聊城市东昌府区誉佳家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "新区街道办事处卫育路畜产家属院商业楼03-04号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30494493c20875bb2ab809c141ca9cf5",
+      "name": "聊城市东昌府区家静家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "梁水镇镇老任庄村1-03号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3127cd2d52f8dd3dc4b7fbefcb1fbc9b",
+      "name": "佳汇颐养雅苑日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道柳园南路清平街以北聊城市人民医院东昌府院区以西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a4ec2103edc11ec8d1dcbf7aeac160d",
+      "name": "杨屯镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "高唐县",
+      "address": "杨屯镇张大屯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e11c5a2d98d1ecae7abd9f304a22ae5",
+      "name": "聊城市金鑫美家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "花园北石油家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4005fb52225761cae41ea20ace6e3159",
+      "name": "山东安护通健康管理服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "闫寺街道办事处站前街华泰小区3号楼01号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44f765603d1e11ec9d5dad992c876e0e",
+      "name": "临清市戴湾镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "戴湾镇水城屯西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b1f73d725897cfcd1d099f541b5b31f",
+      "name": "聊城市宏福养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "天宸一品商业12",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e4aa9e03bb811ec95573f823cf8a9e1",
+      "name": "东阿县姜楼镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "姜楼镇芦集村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e62c7b03ed711ec9f63fbf0e304d357",
+      "name": "东昌府区社会救助综合服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "韩集镇大杨庄",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f7eabbe6cd5319e7318e5fe6956aa4b",
+      "name": "聊城谷佳信息技术有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "在平区振兴街道翡翠郡小区5号楼商铺11铺二楼201-202",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51da5b21805b9cc06d1a9fd7cc63e36d",
+      "name": "东阿县廷管家环保科技有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "新城办事处北关美食街东段路南临街门市东数第五家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "525b6d3e08f0901372b8dd2220fcc593",
+      "name": "临清市晨星养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "康庄镇端丁村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55411bd946c13fb48d98b1ddbbcdff0a",
+      "name": "聊城市佳诚家政有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "卫育南路鼎顺花园卫育三期C1号楼12号商铺102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56a83f7257f86ceb4e62c79460c5f763",
+      "name": "聊城裕丰家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼办事处东关街北区医院东邻回民安置小区南区1号临街商业楼1-3层111室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56e667603ef611ecb313afd65cac70cd",
+      "name": "冠县万善镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "万善镇后田平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "596f933bce07413e3a47463e7b1d3d53",
+      "name": "景阳社区谷城华都养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "阳谷县",
+      "address": "景阳社区谷城华都",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d505847fb23c0ccd2af0ba6debf4144",
+      "name": "山东益养苑智慧养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "新华街道办事处华润社区东关街翰林院北区小区内物业",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f4d48451df3ee1af137cb21db541da9",
+      "name": "聊城市东昌府区孟姐家政店",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道前许街路北经纬3号商住楼1层110室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60253c9985ed01d59b2b4d2122acb73d",
+      "name": "怡福健康有限公司临清第一分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "青年路街道运河名郡小区19-6到19-13二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "618f4c103f9911ec8dc76ba316ec7f58",
+      "name": "朝城综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "朝城镇驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61c68ca6141ab73a8a3aa3f4786fee19",
+      "name": "东阿县顺欣源家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "铜城镇文化街东首自西向东3-4间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6284c6620c8870152c6800904e4d019e",
+      "name": "聊城市祐维家政有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼街道古楼办事处向阳路西振兴路南金柱月亮湾B2号SB2-3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63978d403f9b11ec8dc76ba316ec7f58",
+      "name": "经济开发区综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "大张家镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "678bcd88897e65e4c1fd66fe5be46314",
+      "name": "聊城市东昌府区春雨老年公寓所",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "广平镇颜庄村28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "690a2254a3eff1c40c7d17eb5600287a",
+      "name": "山东锦阳健康产业集团有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "隅东金街南区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69487563aef9514dfc8d50a9d5cc2910",
+      "name": "东阿县成意家政店",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "新城街道阳光路路南东阿汽车站旅客出站口东自西向东第一间门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "699822cfd68cf92895a27e7758507889",
+      "name": "聊城市东昌府区水城阿姨家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "向阳路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6aab44e03f9c11ec8dc76ba316ec7f58",
+      "name": "马西综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "大王寨镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ac5dd48014404841eb93497a4380e69",
+      "name": "东阿县诺兰蕙家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "北环路鲁商广场对面李庄新村南门西侧门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ac8d2eed51151f8a9dfc2ccdcad4d2b",
+      "name": "聊城盛世鸿泰颐养健康服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "振兴街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b3f329bf140483140deb58691b3b42a",
+      "name": "临清市天合家政有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "红星路中段一中北门东侧路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cc7b4003bb111eca7cbc54b4454dc37",
+      "name": "聊城市东昌府区社会救助综合服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "侯营镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cfa91903bb611ec95573f823cf8a9e1",
+      "name": "东阿县牛角店镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "牛角店镇政府以北原牛高路东首",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f405ea03ef211ecb313afd65cac70cd",
+      "name": "冠县柳林镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "柳林镇大梨园头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fa6a1f03bba11ec95573f823cf8a9e1",
+      "name": "东阿县陈集镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "陈集镇镇政府东300米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "752c97e03d1f11ec9d5dad992c876e0e",
+      "name": "临清市康庄镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "康庄镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7832076f868def270c7f9eb8b7c12823",
+      "name": "家门口康养日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "聊城东昌府区古楼街道向阳路路东汇金社区111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c0ecc931e28a9025e41f1b8f7586766",
+      "name": "临清市悦和家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "新华街道办事处翰林苑A1-6商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c88a6b61f249f7a6a88511fcb78b8f5",
+      "name": "聊城市张军家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "山东聊城市东昌府区新区街道兴华西路67号国泰小区4幢1层102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cc45f3d7921e5090a24d00158d2f843",
+      "name": "聊城童颐相伴智慧科技有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道文慧社区陈庄路1号陈庄百合苑东门社区办公楼101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cc489003ef411ecb313afd65cac70cd",
+      "name": "冠县北馆陶镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "北馆陶镇东街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e4395603f9811ec8dc76ba316ec7f58",
+      "name": "张鲁综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "张鲁回族镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f1fc55589f9737849c2fc9dda4251c9",
+      "name": "山东颐养健康集团聊城投资发展有限公司水城分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "裕尧城府王卷帽棚户区项目改造A-1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8056798d8f8ad5a4063658569b1c9d56",
+      "name": "聊城市茌平区顺情孝福家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "振兴街道枣乡街34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "812585948eb220149dc0908d84b62ec8",
+      "name": "东昌府区堂邑镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "堂邑镇府前街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84c8a4ba9d17e9e739543dac511c484c",
+      "name": "临清市仁爱养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "新华办事处古楼东街49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8898e7084fd380ec3d7c736332bd9712",
+      "name": "聊城市金风家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "新区街道青年渠路水城中街9号楼临街1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "892cc9903f9a11ec8dc76ba316ec7f58",
+      "name": "经济开发区综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "大张家镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c0f00103bb711ec95573f823cf8a9e1",
+      "name": "东阿县刘集镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "刘集镇南王村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f43eaf2e0264c85a284c714e600da06",
+      "name": "冠县斜店乡综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "斜店乡辛庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8fc834284c0306d56304f2efcc90da13",
+      "name": "临清市福韵养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "先锋路街道大众路与解放路交叉口向南280米路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ffc14803ef311ecb313afd65cac70cd",
+      "name": "冠县清水镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "清水镇小郭寨杜行",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91ab6447c7a1d88334fa5ce9e1ba1fd1",
+      "name": "聊城市财金健康产业发展有限公司水城中街分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "新区街道青年渠路水城中街8号商业楼01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93bb25f56de4596284945d6975046f5a",
+      "name": "聊城市阳光大姐家政服务有限公司临清分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "曙光路中央帝景C区阳光大姐",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "968cdecccbed91f90e8455766bfb6723",
+      "name": "山东亲悦家养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼街道站前街10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a6a00303edf11ec9f63fbf0e304d357",
+      "name": "东昌府区张炉集镇综合养老中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "郑家镇张皓村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7A59CDE7E0503C0A10077544",
+      "name": "聊城市东昌府区向阳日间照料服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "向阳社区颐馨园小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7CB8CDE7E0503C0A10077544",
+      "name": "东阿县凌山社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "铜城街道王海新村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7E3CCDE7E0503C0A10077544",
+      "name": "西关社区日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "一中片区棚户区改造项目",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7F31CDE7E0503C0A10077544",
+      "name": "和平社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "利民东路夕佳园老年公寓1号楼1单元（1-2层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E82C0CDE7E0503C0A10077544",
+      "name": "阳谷东昌慢性病医院日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "阳谷县",
+      "address": "紫汇湖西广场北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E843ACDE7E0503C0A10077544",
+      "name": "迎宾社区日间照料中心2",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "振兴街道办事处迎宾大道与建设路交汇口装饰建材城2273号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8A5ACDE7E0503C0A10077544",
+      "name": "北城街道综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": null,
+      "address": "开发区物流园区冯庄小区公建楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8ACECDE7E0503C0A10077544",
+      "name": "山东盛世千岛山庄养老服务有限公司高新区先锋社区分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": null,
+      "address": "九州街道深圳路2号先锋翡翠湾5号楼综合养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8E2BCDE7E0503C0A10077544",
+      "name": "阳谷九九福老年服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "阳谷县",
+      "address": "紫石社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E90ECCDE7E0503C0A10077544",
+      "name": "山东慧德养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道办事处育新街17号中通育新街小区公寓楼一层02号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9608CDE7E0503C0A10077544",
+      "name": "仁恒养老服务站",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "高唐县",
+      "address": "仁恒三期物业楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8D07333E0503C0A11073F3D",
+      "name": "先锋路街道综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "大众路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8F07333E0503C0A11073F3D",
+      "name": "聊城知护康养养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "高唐县",
+      "address": "时风路西段北、高干路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9657333E0503C0A11073F3D",
+      "name": "鱼邱湖街道综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "高唐县",
+      "address": "鱼邱湖街道金城东华苑9号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA4C7333E0503C0A11073F3D",
+      "name": "东城街道综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": null,
+      "address": "开发区滨河大道与财干路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA697333E0503C0A11073F3D",
+      "name": "大辛庄街道综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "大辛庄街道黄官屯村西西600米路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB517333E0503C0A11073F3D",
+      "name": "李海务街道综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": null,
+      "address": "李海务街道办事处东100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0fab03e3e080d7bcc2f1a6379f05415",
+      "name": "东阿县众康养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "经济开发区香江路058号（弘康产业园（东阿）有限公司院5楼510室）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1b3a3bb6c0319856f393366a9771714",
+      "name": "临清市烟店镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "烟店镇魏厂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a28caad0d7cd11efb34aa1e6eb223a86",
+      "name": "公园社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道利民东路豆营颐景园D区02号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a486fe303ef611ecb313afd65cac70cd",
+      "name": "冠县范寨镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "范寨镇戴里庄村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a605894a515b96809ae9462853912523",
+      "name": "聊城市东昌府区爱心园家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园办事处山水文园15—4商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a67fda90a25f4658145f68b0ae545f7a",
+      "name": "聊城市馨爱月家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "新区街道兴华路63号第101幢04号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a75399303f9a11ec8ab2317a1f836787",
+      "name": "东阿县高集镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "高集镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9f33fc7daa596ab673e62781db4ecf1",
+      "name": "聊城市小鹿优家家政保洁有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼街道北关街路西小鹿优家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa165fa3d8f78b82fc0a84fe49e6e371",
+      "name": "临清市金佑养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "金郝庄镇李洼村养老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aab93983739929adc0af317b88ec1d89",
+      "name": "聊城市东昌府区茹谊家政服务部",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "新区街道卫育南路15号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abaebe62b8e01f7cc215f02a51935912",
+      "name": "聊城市东昌府区厚德家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园办事处花园路水利局家属院2-11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b05f3bdc8eb499649f91e4048f827d8d",
+      "name": "聊城晟睿养老服务有限责任公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "江北国际a区5号楼a27门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b360d22d9c98586113aea0276e59e7ad",
+      "name": "聊城市东昌府区心心缘家政中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "山东聊城市东昌府区新区街道振兴路华泰小区临街11号商铺1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3a36681693dd5649e70292d66c20cf4",
+      "name": "聊城市幸福家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "振兴路小学东邻80米路北（幸福家政）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf2120cc5494f818d601169588862208",
+      "name": "聊城市东昌府区红云家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道利民东路南凤翔组团1幢3层东区328号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf2149a1c62b646978bb8b7674bc2a05",
+      "name": "临清市暖心拾光养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "青年路街道济津社区河洼新城雅居小区西至东43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c09df6103ef511ecb313afd65cac70cd",
+      "name": "冠县甘官屯镇综合养老服服中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "甘官屯镇前王二庄",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c366c7e4b40c29062e15e8657d51a8ae",
+      "name": "聊城市诚意家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "东郡路孟达国际新城B2区16号楼311室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5255d1a65fd48f925ef93fbf33934e5",
+      "name": "运河社区日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼街道建设西路79号商贸物流中心综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c646d8ab7c1ac68ac4a232afc2536c00",
+      "name": "东阿县暖心家政服务门市部",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "锦绣东阿五号楼五单元五楼东户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7e6e85fb52cc264ebb94f7eeb15a1e8",
+      "name": "茌平依与养家政有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "振兴街道西关村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8e942c4c73f5365b80d491622e0faa8",
+      "name": "东阿县铜城爱心家政服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "曙光街西首",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c900fbf03ef411ecb313afd65cac70cd",
+      "name": "冠县店子镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "冠县",
+      "address": "店子镇曲张固东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9f00859659601e8a26dc539050bbdf2",
+      "name": "聊城市东昌府区爱恩家政中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "新区街道建设西路双庙绿地组团东区4号楼1-2层商105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbe4f1d34063f4a9101697da227c2bf0",
+      "name": "山东新征程家庭服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "新城街道105国道东曙光街路北农业局1号楼7号门市二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d35f29c03f9c11ec8dc76ba316ec7f58",
+      "name": "马西综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "大王寨镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3d23ec7da1e7e92d9c100533f116ad2",
+      "name": "聊城市东昌府区心安馨家政保洁服务店",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道办事处利民东路以北滨河大道西星光珺园4号楼1层0024室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6c4ad589e19c54ac949781687c2a160",
+      "name": "聊城市爱丽人家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼街道办事处闸北小区11区商铺19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8e1c4b03eda11ec8d1dcbf7aeac160d",
+      "name": "尹集镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "高唐县",
+      "address": "尹集镇东街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d96075203edb11ec8d1dcbf7aeac160d",
+      "name": "清平镇综合养老服务机构",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "高唐县",
+      "address": "清平镇卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da1d4027abe8e8fcc0ac15454c4ebfa0",
+      "name": "山东中睿益家康养发展有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "振兴路1号楼康之源康复医院中睿益家工作站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db17fb003f9d11ec8dc76ba316ec7f58",
+      "name": "经济开发区综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "大张家镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbf723cf25af28cefbcf9b5af0920ba2",
+      "name": "聊城爱月家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园路街道文化路柳园小区13号楼1层3单元106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df4de3e03f9a11ec8dc76ba316ec7f58",
+      "name": "经济开发区综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "大张家镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2b8e62e64f39d86480e87bb848bd5fe",
+      "name": "东阿安怡智能居家养老中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "前进街路西泰悦博学苑A座三层19号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e369b8141812db73160c7ce6b3a16c0c",
+      "name": "聊城地丁花家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "茌平区",
+      "address": "振兴街道朱王商贸城西北角外圈7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3850f59483ad3ce161591636c5d4ba6",
+      "name": "山东颐盛智慧健康产业发展有限公司东昌府区分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼街道魏大庙街魏大庙商业楼A-1#活动室01",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e94fc632227c8190ecc47a497673bcdb",
+      "name": "聊城市东昌府区妇幼保健院日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "缤纷日月城一期棚户区商业9号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec7f5fe03bb611ec95573f823cf8a9e1",
+      "name": "东阿县大桥镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "大桥镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed8a23d3218ccee2c4f93b77a9e0f597",
+      "name": "家门口康养日间照料中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道柳园办事处湖南路北柳园路东汽车南站站房1-1室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee5a33003bb911ec95573f823cf8a9e1",
+      "name": "东阿县姚寨镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "姚寨镇杨北村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eedfba5a294b13f02f249d7e3733f15d",
+      "name": "聊城交通汽运集团有限责任公司医养健康分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园街道东昌西路34-9号交通医院1幢1楼收费处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efd58e4315a7d62db883bd54e1bea7d3",
+      "name": "聊城荟民智慧养老服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "东昌西路111号聊城交运集团办公楼院内1层101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f16b579307ed5edade5e8f792344c43f",
+      "name": "聊城市东昌府区新馨园家政服务部",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "柳园新时代城市广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1c00320aad259129f7712467d3dfe92",
+      "name": "聊城市阳光大姐家政服务有限公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "古楼办事处东昌西路142号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3698dd03f9911ec8ab2317a1f836787",
+      "name": "东阿县鱼山镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "姜楼镇芦集村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f468ac0b94bd54c5bd7dce0b3522b627",
+      "name": "东阿县新城王丽好帮手家政服务店",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东阿县",
+      "address": "新城阿胶街中段邮政储蓄银行东自西向东第九间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f848e7f415ffd455423eb90fd1643df2",
+      "name": "临清市善韵餐厅",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "新华路街道新园社区北门里街427号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8b7edd03ee111ec9e3951bc5723c1e4",
+      "name": "聊城孝和养老服务有限公司高新区复兴社区分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": null,
+      "address": "顾官屯镇高新小镇复兴社区办公楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f94e3e358158ff3eaa8cf180486f2c67",
+      "name": "聊城市东昌府区斗虎屯镇中心卫生院",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "斗虎屯镇中心卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd7da9a03f9911ec8dc76ba316ec7f58",
+      "name": "朝城综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "莘县",
+      "address": "朝城镇驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe3ddff03bb511eca7cbc54b4454dc37",
+      "name": "东昌府区郑家镇综合养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "东昌府区",
+      "address": "郑家镇东张郜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff586550ad27cf0b757b80829169eea1",
+      "name": "北顺社区星润和园养老服务中心",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "阳谷县",
+      "address": "北顺社区星润和园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ffe8bb81876a7d5d0bcd594b183a65d7",
+      "name": "临清市天合家政有限公司第三分公司",
+      "province": "山东省",
+      "city": "聊城市",
+      "district": "临清市",
+      "address": "曙光路南桥商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

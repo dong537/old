@@ -1,0 +1,674 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "阳泉市",
+  "recordCount": 37,
+  "records": [
+    {
+      "id": "03e95839d0a24539b769ff183ba5d13a",
+      "name": "阳泉市老年颐养中心南煤社区养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "南庄路231号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04fecbb064cc4c83bda4ff558c801bb7",
+      "name": "盂县红楼社区幸福汇老年餐厅",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "盂县",
+      "address": "城高城山路（红楼社区）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "093d84a74fa6478aae58f83d660dda0e",
+      "name": "盂县大盂幸福汇服务有限公司锦隆社区养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "盂县",
+      "address": "城金龙东街锦隆社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a05367fa660f45f95665f46ad8535ae",
+      "name": "阳泉市矿区江小助养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "平潭街街道西河村河东区9号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b8216d88fd490618a658bf92781843f",
+      "name": "阳泉市润养到家养老服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "李家庄乡冯家庄村李荫路冯家庄小区1号楼2号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0eb412127c0d6dce132d5aefd1fec322",
+      "name": "河北春晖养老服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "盂县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1abf5badf74dc75e51efe06293ea83f3",
+      "name": "平定县承和康乐养老服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "平定县",
+      "address": "冠山镇新派小区2期物业楼3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d0f198719d0b41b812a63f15c0391c1",
+      "name": "平定县西城南关社区奉贤养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "平定县",
+      "address": "冠山镇南关街熙龙湾小区对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ff3b87b5f9c9d23a5d1c963298ff7ba",
+      "name": "阳泉市福源居家养老服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "阳泉高新区大通御景独栋二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21bde18b6bf84e778e94c28899d504b8",
+      "name": "阳泉市郊区荫营镇下荫营社区德福养老中心",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "荫营镇东大街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30d515808c79d2fa63e15c6347c72384",
+      "name": "阳泉欣荣家政有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "阳泉高新技术产业开发区五渡园区虹桥路1号嘉瑞大厦1010号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34f955c86239db63f7a820aafd15f718",
+      "name": "阳泉市泉爱养老服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "南山路街道安全生产监督执法支队（南深沟北巷）201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "390032119a332d4808945e468f18198c",
+      "name": "山西茶寿健康管理有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "盂县",
+      "address": "藏山北路171号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3fac9382a8894faa88f7081f7807e33e",
+      "name": "盂县富春园社区幸福汇老年餐厅",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "盂县",
+      "address": "富康苑底商富春园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42d3e98c511a5cd50f3c8f92ceb02b41",
+      "name": "山西泉福健康管理科技有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "矿区平潭街街道馨康家园小区49#、50#底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f7430e540d769011a9d9a88194b3197",
+      "name": "阳泉市爱倍佳家政服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "阳泉经济技术开发区大连西路卧龙院1号楼8号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51879b5cdc84d40a7b49a03b7fd9e7f8",
+      "name": "山西泉福健康管理科技有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "矿区平潭街街道馨康家园小区49#、50#底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "647f5478a73743f4bae14fabc38f50e0",
+      "name": "阳泉市郊区平坦镇辛兴社区颐寿养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "平坦镇辛兴社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b5cecd1d65409474809e27da168538d",
+      "name": "平定县天佑子贤康养中心",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "平定县",
+      "address": "冠山镇杨家沟村紫荆沟一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79112e4ee555f2140aa2f1ef83dc6d18",
+      "name": "阳泉市爱倍佳家政服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "阳泉经济技术开发区大连西路卧龙院1号楼8号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c66ddd8c068bf9b57d26f367ae8ec79",
+      "name": "阳泉市矿区奉贤养老服务中心",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "赛鱼街道大脑沟社区原老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93256554af8ee74bfb6d9e5935ea5dcb",
+      "name": "阳泉市老年颐养中心蔡西社区养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "蔡洼街道蔡西社区蔡西北路7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93e8b000606cc3321d6e5cb30b69cb4c",
+      "name": "山西泉福健康管理科技有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "平潭街街道馨康家园小区 49#、50#底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c52b86ee473e99bd85815589f55a494",
+      "name": "山西金地颐康医养产业发展有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "平定县",
+      "address": "冠山镇南大街金地丽景华府E号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ecd0ba97bd2eeefad158b71cf91e156",
+      "name": "阳泉市矿区恬康为老服务中心",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "黄石板社区山顶12号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a73d59c7a30aa1af00132fb619cae785",
+      "name": "盂县供销社日用杂品有限公司大食堂",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "盂县",
+      "address": "秀水镇秀水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af5e425d7dc3fd1b9ae0f1ca9c33f0b6",
+      "name": "阳泉市老年颐养中心阳坡垴社区养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "南山南路1号佳禾城市绿洲小区内社区综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b39e71914adc3b5d702bc8ea67a27aab",
+      "name": "阳泉市泉爱养老服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "南山路街道安全生产监督执法支队（南深沟巷北）201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4ca731c92bf6029ae48d4fdcfc26046",
+      "name": "山西华铭德业康养服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "北大街81号报社小区一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0d9638535d400649061e99175a375c5",
+      "name": "山西一禾大健康有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "平潭街街道西河路北巷102号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1a0fcf7559044f89738e7582802f1de",
+      "name": "盂县裕新苑社区幸福汇老年餐厅",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "盂县",
+      "address": "裕新苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca10ddb0507ff026f78533105562ff9f",
+      "name": "阳泉欣荣家政有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "郊区",
+      "address": "阳泉高新技术产业开发区五渡园区虹桥路1号嘉瑞大厦1010号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1774a725170552759db44a7c22a5a51",
+      "name": "阳泉市城区北大街街道青年路社区养老服务站",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "北大街报社小区81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9d7d522438b2d197d74524dfa715c31",
+      "name": "山西恒安康健康管理有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "城区",
+      "address": "矿区平潭街街道北大西街5号（阳煤总医院东侧武保部旁）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da95729f8f4f0dfc9a37690c8646cd61",
+      "name": "阳泉市泉爱养老服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "金地商务大厦902",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8c20a4ab4535ed6af0a522180abf7d8",
+      "name": "阳泉市爱倍佳家政服务有限公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "阳泉经济技术开发区大连西路卧龙园8号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbd5710a1679cb389992bb0b463d44ba",
+      "name": "山西亲情缘养老有限责任公司",
+      "province": "山西省",
+      "city": "阳泉市",
+      "district": "矿区",
+      "address": "粮油供应小区小南后街22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

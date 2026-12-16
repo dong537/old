@@ -1,0 +1,980 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江苏省",
+  "city": "徐州市",
+  "recordCount": 54,
+  "records": [
+    {
+      "id": "1a9c7c1072956bf67c32c99335e0e043",
+      "name": "徐州家安年养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "经济开发区金龙湖街道美的城A11-1-101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2027f6811683dc53572a2ac6c6d6364f",
+      "name": "徐州好而康健康科技服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "云龙区大龙湖街道绿地商务城(B7-2地块)LOFTC号楼1-420、1-421、1-422",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21f9c54e7bc577dd6f871535ce143f27",
+      "name": "丰县巧手家政服务中心",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "丰县",
+      "address": "赵庄镇汉庭水韵B-07号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26cdbec7a945ec66905e863fa8f22a81",
+      "name": "徐州天与养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "云龙区复兴北路金凯隆商务大厦1-2501、1-2502",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2966ae38cc11a08a270db03c6d62e7a5",
+      "name": "康力元医疗科技有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "南京市玄武区华利国际大厦4612",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bc3bd5d509c83faf75d5ac13aff38fe",
+      "name": "徐州山茵社区服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "徐州经开区金龙湖街道上山花园27号楼后面二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c392e97cef7a597c5a83a73668c930d",
+      "name": "徐州市九如城居家养老服务中心",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "云龙区",
+      "address": "翟山街道铜文社区澳东印象城13号楼102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3504f6ba49bfd35f1b2b5fd6f4a99c70",
+      "name": "徐州市泉山区柳新镇卫生院",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "泉山区",
+      "address": "柳新镇政府驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "385c126fe7aa711ee03e901e35f99b25",
+      "name": "徐州松悦康养服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "中央公园小区幸福路90-8/90-9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a42077f54a1ef7adba62a9ea3354d29",
+      "name": "江苏睦家养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "泉山区",
+      "address": "铜山区湘江路汉泉山庄北区C24",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40810771f92aee0bedc1645cb1276d51",
+      "name": "徐州市丰县九如城居家养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "丰县",
+      "address": "凤城街道安居十期七里铺社区居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "469d9d4d552dd3420bda3e509f05c8d7",
+      "name": "徐州市养之厚养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "鼓楼区牌楼街道君盛广场1717,1718室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52ae8c1323f7d88edf6a159e4eb65768",
+      "name": "徐州吾夕养老服务有限公司经开区分公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "徐州经济技术开发区东环街道前蟠桃社区居民委员会居委会南自东至西第8间门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "551518df8222271fb0383fc3cdbfdaf7",
+      "name": "新沂康惠护理站有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "唐店街道宿新路226号圣唐汽车广场1号楼108，109，129，130号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55c0f96db12d26dc3c9de2d7bb0a37ab",
+      "name": "徐州金康健康管理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "云龙区庆丰路东侧升辉庆丰商务园A1-505、507、509、511",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b9b33498f8406850eea8e2b1e58786c",
+      "name": "徐州九如居家护理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "云龙区",
+      "address": "泉山区翟山街道欣欣路以北，奎河以西九如城(泉山)养老综合体P2#101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "646ff0904744ea93446d0fe4ccda960d",
+      "name": "徐州市养之厚养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "鼓楼区",
+      "address": "牌楼街道君盛广场1717、1718室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6510e78d4e441ff40cabfe0ca8976b5a",
+      "name": "徐州市养之厚养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "泉山区",
+      "address": "鼓楼区牌楼街道君盛广场1号楼1717,1718",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65c0df77cce6505bb9278ed214525f13",
+      "name": "笑一笑养老服务运营管理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "贾汪区",
+      "address": "大泉街道大泉社区府厚名门小区9号楼居家养老",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67567a7a18abf649a9993141798e2150",
+      "name": "徐州纳福健康管理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "新安镇大桥路17号国际商贸城二期4号楼20号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e3cc3b8d859eecfd54877eecefe7887",
+      "name": "徐州柏延益家养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "新安街道苏北建材物流中心一期03号楼130室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7355546df0eab49f00e5b876ea713afc",
+      "name": "新沂好而康健康科技发展有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "明发软件谷1号楼2单元101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76047d60ba5a7cefd1ef3627c2a35925",
+      "name": "徐州福久健康养老管理服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "钟吾南路远通网约车二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76efd53e7304bf9d55e89ccfe6454dc0",
+      "name": "江苏厚德健康产业集团有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "鼓楼区",
+      "address": "黄河南路68号#花鸟市场一段1-101-206",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "792bda5cdb4dfb7494a137d580a3e755",
+      "name": "睢宁县魏集镇中心卫生院",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "睢宁县",
+      "address": "魏集镇中兴路88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7df18f69cdf6038a61e342f5e851b6ae",
+      "name": "睢宁县桃园镇卫生院",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "睢宁县",
+      "address": "桃园镇朱集街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f054d9955015c74e4f6b03bec896c3a",
+      "name": "苏州洁福慧养养老服务有限公司徐州第一分公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "丰县",
+      "address": "经济开发区中阳大道东延伸段北侧，东环路西侧金都装饰城6#1-111-2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87071fc1c7b1bb390b7678b648bf4528",
+      "name": "徐州家乐居养老服务有限公司丰县分公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "丰县",
+      "address": "经济开发区安居六期6-7",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87b99ad5e62419bfe3414cb9c2b9b3d3",
+      "name": "徐州市养之厚养老服务有限公司新沂分公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "新安街道沂铁花苑二期风景锦苑6号楼170-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8fc2b605bf19f66dac32acec865b8289",
+      "name": "睢宁县官山镇卫生院",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "睢宁县",
+      "address": "府前街93号官山镇卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91a534f825165662f307b4e3e1a383ba",
+      "name": "丰县夕阳乐老年人日间照料中心",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "丰县",
+      "address": "孙楼街道办事处韩桥村内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "957404cee0bc9615207615908514e329",
+      "name": "康力元医疗科技有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "鼓楼区",
+      "address": "南京市玄武区华利国际大厦4612",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d8fe2b7977d7515f8afc4322aceaba7",
+      "name": "万顺健康养老有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "大桥路27-6",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd723f882c3f91ec3db9e678be196bc1",
+      "name": "徐州中佳社区服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "贾汪区技来职",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3cb94a8011fec38f4bf913f9609d6b3",
+      "name": "徐州九如居家护理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "泉山区",
+      "address": "翟山街道欣欣路以北，奎河以西九如城(泉山)养老综合体P2#101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c61ae488f45d87a7331e5b7fdbb55ca4",
+      "name": "徐州颐护家养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "云龙区响山路品山名邸商办楼B1 1-826、827、828、829",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6d14c8880f182dc4f72deadaf9df185",
+      "name": "徐州市云龙区康馨颐养家园",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "云龙区",
+      "address": "郭庄路康馨园B26A107-108",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c969834f608c2b6b518ea714334934f3",
+      "name": "新沂市万顺居家养老服务中心",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "新安镇徐海路168号沂铁花苑9号楼102-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdc4af8bbbe1e8561f46329c7d44a266",
+      "name": "徐州吾爱健康管理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "徐海路190号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ceac768c57c6045fc084d4dcde610b83",
+      "name": "徐州国康养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "徐海路150号顺景雅居17号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf7525cbc86158cf26e38bc76759c540",
+      "name": "睢宁县梁集镇卫生院护理院",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "睢宁县",
+      "address": "梁集镇西盛街51号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0da4ddbbe262f5b16a6ebb99634364c",
+      "name": "睢宁县姚集镇卫生院",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "睢宁县",
+      "address": "张圩街东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3e551d8dd4fb743d5411ba8f20c5f22",
+      "name": "徐州金康健康管理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "鼓楼区",
+      "address": "云龙区庆丰路东侧升辉庆丰商务园A1-505、507、509、511",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3eaab434586cabe385db357934a56e3",
+      "name": "苏康通健康管理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "云龙区云铁大厦1303",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d909df3693614aa62e96578351d03e94",
+      "name": "苏州洁福慧养养老服务有限公司徐州分公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "鼓楼区九里山西路6号玉潭花溪27-103与27-102二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de90e9d724e662e3ab6e79a7af11bc26",
+      "name": "徐州新健康老年病医院有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "鼓楼区",
+      "address": "奔腾大道108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e622a9f91502f61948ae1def5b5bd256",
+      "name": "苏州洁福慧养养老服务有限公司徐州分公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "泉山区",
+      "address": "鼓楼区环城街道鼓楼区二环北路以北润和园12号楼1-106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebe00c9161c05760a385790b4a55fb36",
+      "name": "徐州金围裙家政服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "丰县",
+      "address": "中阳里街道招商场南三楼大学生创业基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0faf4179e52b013b6fd279a6844e69d",
+      "name": "徐州九如居家护理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "新安街道大桥社区沭滨小区老年服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f428eff38067579be51d2b6d162a36be",
+      "name": "徐州九如居家护理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "鼓楼区",
+      "address": "泉山区翟山街道欣欣路以北，奎河以西九如城(泉山)养老综合体P2#101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4d2819b892d774ff46eabac07810fe1",
+      "name": "徐州九如居家护理有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": null,
+      "address": "泉山区翟山街道欣欣路以北，奎河以西九如城(泉山)养老综合体P2#101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5130553cecc86ff13198986f49d9844",
+      "name": "江苏睦家养老服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "鼓楼区",
+      "address": "铜山区汉泉山庄C24",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5bda28e4b4d218dcbe2295437a3b08a",
+      "name": "睢宁县岚山镇卫生院",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "睢宁县",
+      "address": "岚山镇高集街44号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faf1462f3671161f119e075be4c46cba",
+      "name": "徐州赢康养老护理服务有限公司",
+      "province": "江苏省",
+      "city": "徐州市",
+      "district": "新沂市",
+      "address": "新安街道公园路东方华庭商住楼17",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "河池市",
+  "recordCount": 21,
+  "records": [
+    {
+      "id": "026d1dfbbcc847fe50bbf9704828c9d8",
+      "name": "河池市宜州区爱巢居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "宜州区",
+      "address": "庆远镇黄莺路东正国际城小区单层商铺7号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1408a518cf02c28b3febbcc47b14d195",
+      "name": "河池市宜州区城东片区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "宜州区",
+      "address": "庆远镇塘中路原庆远镇财政所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1755a39bf90c8de37ac6313c2ce03d06",
+      "name": "广西美家医养健康服务有限公司南丹分公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "南丹县",
+      "address": "虎形路3号南丹县 有色金属人力资源服务产业园203室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18565871cac0516ccf764c0c5f50342f",
+      "name": "都安瑶族自治县都安仁爱养老有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "都安瑶族自治县",
+      "address": "澄江镇都港大道澄江段（距桑里村委东面约60米）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26a80215b3d78284494456765b194afe",
+      "name": "百色市星火社会工作服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "罗城仫佬族自治县",
+      "address": "百色市右江区进站路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e968a32d3fefef7757da6652ceb75c6",
+      "name": "广西美家医养健康服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "东兰县",
+      "address": "南宁市那洪大道17号航港智慧园1号楼三层301号厂房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571d562a3fd5e9594e491869b448fc89",
+      "name": "六寨镇雅陇村老年人活动中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "南丹县",
+      "address": "六寨镇雅陇村委会旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "597ea653a53953123f38018ae71c9f3b",
+      "name": "罗城仫佬族自治县懿德社会工作服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "罗城仫佬族自治县",
+      "address": "东门镇西门桥市场东三楼東",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b50ce76cda13440cef044d7e20a34e7",
+      "name": "广西环江七彩夕阳养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "环江毛南族自治县",
+      "address": "思恩镇城西纬五路西北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60df1591df2e3a2ac0536c991bc3fbe3",
+      "name": "河池市宜州区同福移民社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "宜州区",
+      "address": "广西河池市宜州区庆远镇同福安置区底商11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ae9d86016604e32567c61ceae348245",
+      "name": "广西恒泰养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "金城江区",
+      "address": "上任南路1号12,13,16,17,18号铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ce106f86b3d8d30445003287d94d198",
+      "name": "河池市宜州区合寨村居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "宜州区",
+      "address": "屏南乡合寨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7beb0ce2bda9faf9c0b94ec75a362fd6",
+      "name": "南丹县福康居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "南丹县",
+      "address": "城关镇教育路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7def987ce1f0826ae8f118dd5cff372d",
+      "name": "广西辰德养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "都安瑶族自治县",
+      "address": "安阳镇七星建材小区5排",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87045c6605ef4bbebc4430f12b7c94a9",
+      "name": "广西见证老年托管服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "罗城仫佬族自治县",
+      "address": "东门镇西江路凤凰寨南面安置区4排26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d4d0759329d16eceef1189af1de93e9",
+      "name": "河池市宜州区城南居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "宜州区",
+      "address": "庆远镇城南九龙路安置区F栋5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd8ae19dbbe19c2fe39a56b8e9bef7ea",
+      "name": "广西美家医养健康服务有限公司.",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "巴马瑶族自治县",
+      "address": "南宁市那洪大道17号航港智慧园1号楼三层301号厂房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc1810ec81ff16c24ae66249a8068c6a",
+      "name": "都安瑶族自治县都安安馨居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "都安瑶族自治县",
+      "address": "安阳镇巴谭社区巴谭扶贫实验场（第二初级中学西面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f094e7ab419ea322220b77f53c2e5af8",
+      "name": "广西美家医养健康服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "大化瑶族自治县",
+      "address": "南宁市那洪大道17号航港智慧园1号楼三层301号厂房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f34f8be5829ae55b55e4f8bb55f097ca",
+      "name": "广西美家医养健康服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "环江毛南族自治县",
+      "address": "南宁市那洪大道17号航港智慧园1号楼三层301号厂房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fdf0a28c1f1546921acc97465926a0f7",
+      "name": "河池市宜州区娘子军家政服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "河池市",
+      "district": "宜州区",
+      "address": "庆远镇南蛇山山脚居民点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

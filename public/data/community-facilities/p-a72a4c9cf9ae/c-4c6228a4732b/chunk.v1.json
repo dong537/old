@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "太原市",
+  "recordCount": 99,
+  "records": [
+    {
+      "id": "053e341d4a14a0119f6e456cfe7ba131",
+      "name": "山西金萌泰健康管理有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "老军营街道桃园南路31号鸿富商务501室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "113d530474cbc6e144fb43173905d0c2",
+      "name": "山西云颐荣鼎健康管理有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "万柏林区虎胜街便民综合市场四层405号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1242c592e6ee0be9e85c557c31dd067c",
+      "name": "山西寸草春晖养老服务有限公司丰颂苑分公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "汇丰街道三给街富力天禧城A区往南100米丰颂苑社区楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13d210cd3f5543a9bf202a96bf066b3b",
+      "name": "并东二社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "桥东街道并州东街86号并东二社区党群服务中心二层、三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18b0f9b3cab02dc8d5eb441b5d185066",
+      "name": "阳曲县锦绣大街社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "阳曲县",
+      "address": "万科金域蓝湾3号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a213fa7f0204585a85d7fbc11d23b2e",
+      "name": "阳曲县大运路社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "阳曲县",
+      "address": "黄寨镇大运路社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a7f9f884b874d83ab919450d40b0998",
+      "name": "清徐县城东社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "陈庄道9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ae03b7ebf1976ff5dcca31d99127430",
+      "name": "坤泽社区幸福养老工程",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "正阳街36号2幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1dd2dfa965c205a69db84fd3a4a4c908",
+      "name": "清徐县金沙滩社区养老幸福工程",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "紫林路西关段88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1eef59dbc50246b8a5692f3b4a150860",
+      "name": "玉园南社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "南寒街道玉门花园A区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f54966640ba39a1d287afcb9a6f1153",
+      "name": "阳曲县新阳东街社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "阳曲县",
+      "address": "城新阳东街20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25c7e1e3f5954fdc94d1ae15f395e501",
+      "name": "清徐县清源路社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "美锦北大街220号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a8cdd17534b0e62b24a4b737c4516b2",
+      "name": "娄烦家家乐养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "娄烦县",
+      "address": "娄烦镇君宇大街利民北八巷北口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30a0525c9b734cbcb98ea38177cf9cc0",
+      "name": "康乐苑社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "西铭路建北宿舍公交站旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "350fb34b70c0442ab6d12028de5869d2",
+      "name": "亲贤社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "平阳路街道亲贤社区亲凤苑南区孝亲楼2-5层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a7fdad6b0a34c15a867f642d1b4fde0",
+      "name": "清徐县永定街社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "南关街15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b4c7dae6798fffbc3f80e1834f7472b",
+      "name": "太原市暖颐居养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "清源镇星光路鑫桐巷215号第7栋1单元7008号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ceb3aef55c44ae790c1fdf6fbe23df6",
+      "name": "比家美社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "北营南路43号煤机社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d7fb53b908a3869e227821766175409",
+      "name": "古交市福乐居武家庄社区康养中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "古交市",
+      "address": "古岔线武家庄社区居民委员会西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42d273a4a560e38931b05052ca5941a3",
+      "name": "太原市善百慧健康养老有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "小店区平阳路14号赛格商务楼26幢20层2004号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44ed640eec3340fa18cd8da86e254490",
+      "name": "山西晋心康护医疗管理服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "山西转型综合改革示范区学府产业园创新街3号1幢综合医疗楼1层102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45d14331c31e84c5f19ea206872d07cf",
+      "name": "山西多嘉养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "长风西街道62号1幢B座8层0808号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "464e2fecd34dc9b0e3e3d10e46fde9e1",
+      "name": "乐惠居健康产业有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "杏花岭区新建路169号华宇国际A座16A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "465483f9aeb46fc4e33454b9b486e1d5",
+      "name": "山西慈寿福园养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "晋祠路兰亭御湖城7幢3单元102、103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "468fe2e8c072b55aa93d57a9e3c924d4",
+      "name": "太原汇福养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "坞城街道学府街16号山西大学社区党群服务中心1层102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48c06092516967d70b81c81381c0988c",
+      "name": "山西西岸家政服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "万柏林区千峰南路梅园千峰小区北面门面D4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ee93017153447318c4bbd3a881c19d1",
+      "name": "清徐县清营社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "清源镇梗阳西街1626号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51c4a436a04e80fafc2e00227a9186e9",
+      "name": "万柏林区窊流社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "和平街道荣御小区东窊流中环小区社区楼3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52e82bcb6c4c857ddfc2af0965cf3e5f",
+      "name": "绿地城社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "晋源区",
+      "address": "义井街道办事处绿地城小区8号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55da1f16032a5fd22351b330de1de260",
+      "name": "太原市晋源区义井街道一巷社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "晋源区",
+      "address": "和平南路315号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57c3b7045b8a422996e56fe8d059d90c",
+      "name": "清徐县春苑社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "文源路昌盛巷2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58fdaf51e80ed19099c3e7e1ee160183",
+      "name": "三桥街道社区居家养老联合服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "杏花岭区",
+      "address": "金刚堰路130号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ebd306f98b16bff2af270ddc2ad2dba",
+      "name": "晋颐堂智慧健康服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "平阳南路128号保利香槟国际9幢2单元1层0103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60e8744edf7c4ffd89153e809055970f",
+      "name": "玉园北社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "玉门花园G区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "622b104dedfb6a640337488abbf07d14",
+      "name": "乐惠居健康产业有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "杏花岭区新建路169号华宇国际A座16A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "657e07b41283023ca4fbe59ddfe2df4f",
+      "name": "小橙长护养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "小店区平阳路街道长治路111号山西世贸中心1幢C座11层 1102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6612acbfd29c447e96e4544af982f0ed",
+      "name": "南官坊社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "迎泽大街108号太原市三晋大厦有限公司（三晋国际饭店）三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "664eb36140db447985d757831e8399be",
+      "name": "清徐县南门社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "望景一单元二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6671be20970843ba83a2e3ab19f2b180",
+      "name": "清徐县东于社区养老幸福工程",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "东于镇镇大东街22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "669efb2366744fa58f5e342172547616",
+      "name": "纺织苑西社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "下元街道众纺路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "684578b647814ebe890b16b67d92ddb5",
+      "name": "新城社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "晋源区",
+      "address": "晋源街道万寿路新城社区29号三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "694c9d572291672791cc0ff2905f0c8b",
+      "name": "太原市智慧社区发展中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "迎泽区建设南路632号盛饰大厦5层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70f8790dec5e70caaf124880c849e6a2",
+      "name": "山西慈寿福园养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "晋源区晋祠路兰亭御湖城7-3-102、103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77e0d3d00da143eeb34a02c322f56099",
+      "name": "千峰北路社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "杏花岭区三桥街道金刚堰路130号三桥养老服务中心一层102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c4c5037834d437383af90bb401dc724",
+      "name": "绿地社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "晋源区",
+      "address": "绿地世纪城四期商铺三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d6fd06d21076ad6afc532e5d6ea3c74",
+      "name": "纺织苑西社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "纺织南一条9号主楼二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82eaab4727b347e4be8d0d45b8edbde6",
+      "name": "太原市杏花岭区坝陵桥街道社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "杏花岭区",
+      "address": "小东门街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8434c37f6ab4500a04a9a7cb69ef065e",
+      "name": "太原馨怡养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "小店区龙城街道龙城南街301号1幢A座1409室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8628e90891c2479f56c258d37eaa85b5",
+      "name": "山西众信康健康科技有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "小店区平阳路亲贤街口新时代广场27层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88d2496f2c3746c8b3d2ccca82c2ed24",
+      "name": "山西大尊家庭服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "平阳路东二巷142号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "890cbc5e344eb0d51261e31c99733bc3",
+      "name": "山西太行家政服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "航苑北街远东大厦B座602",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ed57fea39fd4d7b8252d5d70ad3de7e",
+      "name": "国兴社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "长风西街与和平南路交叉路口西南角（国兴社区党群服务中心三层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91ab43b1be06e27e110f339dcea48f88",
+      "name": "山西启康智慧养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "小店区真武路69号48幢3单元401号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "934a1836fbcb4caebead38c8b450ceb4",
+      "name": "师范街社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "坞城中路唐久便利负一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "948f0ff4429fb05bd8bdeeb0d787e30a",
+      "name": "大树智慧健康养老管理有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "桥东街道双塔寺街16-1号时代特区B座7幢1-2层商业服务网点1011号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96f48901bd1c4c12993b6ac0456ef17b",
+      "name": "新建社区养老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "彭西二巷24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98722bbfcc1fbf1c849a77c086f7ed81",
+      "name": "山西太行家政服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "小店区平阳路426号大和昌业1902",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99bff75e13e429ce5026f8910bf6ef04",
+      "name": "山西长护养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "山西转型综合改革示范区学府产业园南中环街455号A座14层B1408室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a284ad06495e7047e8ce3bbf0b33903",
+      "name": "泰心康护健康管理有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "迎泽区鼎元时代A座1501",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a3db86e97570530e304eeb60ade9724",
+      "name": "晋源社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "晋源区",
+      "address": "和平南路315号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cc3ca63bc55bdbd24e0ac34bde535a6",
+      "name": "太原市晋源区义井街道办事处一巷社区居民委员会",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "晋源区",
+      "address": "义井西街南一条2号太药D小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a230f438b5cf802443a564ab36599707",
+      "name": "太原福寿康医养服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "解放路175号20幢B座11层1112号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a62992245c9b43dfb3d2dd0e918961dd",
+      "name": "西峪社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "神堂沟街办西峪社区西峪花园内治安一小区东南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8a6a7df3f074aadb6d96c84aaaa7c5e",
+      "name": "太原市晋源区金胜一社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "晋源区",
+      "address": "金胜镇金胜一社区居民委员会129号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8b33d60b1bbf5cc2ebca01e70e139ad",
+      "name": "山西朝阳养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "山西转型综合改革示范区学府产业园晋阳街纳达大厦西-904",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aafc22faee02c78fc19150e2daa29dbf",
+      "name": "文庙社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "上官巷6—2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2131660bcb5fc2706aa1722cde8b22f",
+      "name": "太原乐榕医养服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "杏花岭区敦化坊街道晋安东街2号7幢创新大厦二层210室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b58797ec7a0e4dd4aa3f7b1a9481e105",
+      "name": "龙城新苑社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "郝庄镇王家峰北街龙城新苑H区北门东户西座1、2、3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6564feb70ac2b5de731e5244a03c6fc",
+      "name": "洛阳旭康养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "尖草坪街道尖草坪街29号钢虹苑5栋2号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bad2da2420ba14ec906ba80c83220b08",
+      "name": "红马甲集团股份有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "桥东街桥东小区M区1幢地下室1层2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1245f75bdd106f1cc03d1b3fa8e7600",
+      "name": "河涝湾社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "杜儿坪街39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1b34cef5a5892d39aeb87887385513c",
+      "name": "耐火西巷社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "杏花岭区",
+      "address": "耐火西巷小区15号楼南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3856dd1bd5748f29564244993c24906",
+      "name": "清徐县育青北社区日间照料中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "美锦南大街69号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7634c568f3a7c14a9015090715f8ce3",
+      "name": "山西长护养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "山西转型综合改革示范区学府产业园南中环街455号A座14层B1408室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c94ad7646b7f356245c48eba5317e802",
+      "name": "太原市迎泽区解南社区卫生服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "解放南路107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb1acaf2003f520110d7ccbd8bd739a7",
+      "name": "三晋照护有限责任公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "万柏林区长兴路1号3幢34层3426号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce44ac9115f96a4c5e11d2468d8c96e3",
+      "name": "同乐苑社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "杏花岭区",
+      "address": "尖草坪街53号晋安北苑B1号楼南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfbd7ef3e681608237d469ec604733e8",
+      "name": "清徐县西门坡社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "菜市南街17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d56628a3d05876ceb6e9097d9f190bd2",
+      "name": "山西抚理养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "鼎晨时代商务大厦B座8层0808室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5eefff6186dab565f267ba31b500f34",
+      "name": "太原易通养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "龙城北街171号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da71785d42be73e500428d57a2778786",
+      "name": "祎管家科技有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "山西综改示范区太原学府园区龙兴街190号B座0912号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dcf97cba41e911dd2230daf3fe553455",
+      "name": "鼎诺家庭服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "和平北路66号72-1幢601",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd508a114f9644468cc2d2f68a9395da",
+      "name": "清徐县清泉湖社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "清华苑二期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de357472ed662cdd97731acc0c5d44ab",
+      "name": "太行家政服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "山西转型综合改革示范区学府产业园平阳路426号大和昌业1902室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de993f374f0a085e8a38685348eb13f1",
+      "name": "太原汇福养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "小店区坞城街道学府街16号山西大学党群服务中心1层102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0d0983507db42e6a8e809ba779487b1",
+      "name": "东风社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "和平北路203号东风小区院内党群服务中心4-5层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7085709a10448c6b869c21743d585ff",
+      "name": "水西关街四社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "水西关街四社区党群服务中心三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e85e00761a724e598dbcf03173f58105",
+      "name": "太原市万柏林区众纺路社区老年幸福院",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "众纺路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9d864b29086a0dea7be5af5d0d15e89",
+      "name": "古交市郝家庄社区老年幸福中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "古交市",
+      "address": "桃园街道郝家庄社区585号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecb7a9739fd14ad9aaa38976d43ad674",
+      "name": "双一社区社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "东岗路南沙河北沿岸葡萄园8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed19f6fd3d4fb8ae35a02007480216ef",
+      "name": "太原铭典诊所有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "小店区营盘街道寇庄西路69－5－1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee6f44fe40c58db4ac4e76cbb90d71a9",
+      "name": "山西新致远养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "小店区",
+      "address": "晋龙捷泰办公楼6层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eee38e0dabd3d8a4a9f2373956f1b581",
+      "name": "王家峰社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "王家峰南二巷13号8栋底商1-3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f36fc79d9ebc7e7c585a75ded38ce3f3",
+      "name": "太原市善百慧宁健康养老有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "迎泽区",
+      "address": "杏花岭区三桥街道新建路187号1幢西塔楼13层2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5ebf0e2315a4f1e9db07ef67b617bc0",
+      "name": "阳曲县新安东街社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "阳曲县",
+      "address": "新阳西大街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6b7493b838a8d51555cf85143b76d8d",
+      "name": "祎管家科技有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "尖草坪区",
+      "address": "山西综改示范区太原学府园区龙兴街190号B座0912号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa8743638186491ebcf54ab9cfdc1ad9",
+      "name": "清徐县东湖社区养老服务中心",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "清徐县",
+      "address": "美锦北大街181号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fad81cfe3344db8b47814de3d4a1c7ef",
+      "name": "山西长护养老服务有限公司",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "万柏林区",
+      "address": "山西转型综合改革示范区学府产业园南中环街455号A座14层B1408室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd71500817eef7d0b42a902fa64e0474",
+      "name": "程家村东社区养老服务中心(山西智慧通达健康养生管理有限公司)",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "杏花岭区",
+      "address": "程家村东巷10号十八街102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

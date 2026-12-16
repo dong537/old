@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0",
+  "province": "西藏自治区",
+  "city": "那曲市",
+  "recordCount": 12,
+  "records": [
+    {
+      "id": "03c8518353c25da8479ace8bbcd0bfa6",
+      "name": "聂荣县老年日间照料中心",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "聂荣县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03fd7da7180bf52fcdc06a8e1fe80e4d",
+      "name": "比如县娜秀之膳餐馆",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "比如县",
+      "address": "西藏那曲比如县棚户三区同心圆党群活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2608fe9a3aaf80c3fb458378bbc1f77e",
+      "name": "西藏慈恩养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "色尼区",
+      "address": "山南市乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32086192d7faa9e8eee31c451e549836",
+      "name": "西藏福海青养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "班戈县",
+      "address": "山南市乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3245bbf944022223c7880a893176eb0e",
+      "name": "西藏三沐居家养老照护有限公司",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": null,
+      "address": "拉萨经济技术开发区金珠西路158号世通阳光新城10栋7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32b6f8a6aaedb418b35b7a773c1d914d",
+      "name": "西藏慈恩养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "嘉黎县",
+      "address": "山南市乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65952fec530bb349472fa4c39ecc7c65",
+      "name": "比如县良曲乡热如村农村幸福院",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "比如县",
+      "address": "西藏比如县良曲乡热如村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a65c74094015bfc0b5ffeab68bc32e1",
+      "name": "西藏康颐健康服务有限公司",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "比如县",
+      "address": "色尼区那曲镇浙江东路邮车站北侧101号（全季酒店后面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "926dbafb15ec0d3268cfe1d85b034e4f",
+      "name": "西藏安多县民政和退役军人事务局",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "安多县",
+      "address": "西藏那曲市安多县沈阳北路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bce5173a1ba78e5407b49d6c7b10917",
+      "name": "西藏福海青养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "双湖县",
+      "address": "山南市乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7fb40e1f175761440e686fd1e1f3460",
+      "name": "西藏慈恩养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "安多县",
+      "address": "山南市乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dce83913fe058082539892648d6d4bf0",
+      "name": "西藏自治区那曲市比如县藏医院",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "district": "比如县",
+      "address": "西藏那曲市比如县南岸新区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

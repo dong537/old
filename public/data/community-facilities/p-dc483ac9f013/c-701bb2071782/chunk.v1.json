@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "池州市",
+  "recordCount": 60,
+  "records": [
+    {
+      "id": "06b77ce247cd4df2959eaae78b445eee",
+      "name": "秋浦街道居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "翠微苑综合楼18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ce6e21f93d147b0bb614f61761db273",
+      "name": "庙前镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "华阳村章村组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "118eaa8d110346c695bfc53749b77fd7",
+      "name": "梅龙街道新龙村养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14665dcf6a66bfe66c38b4c96bcab420",
+      "name": "梅村镇高坦社区养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "梅村镇高坦社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2031628462764a04aefc5c31e6f3a2c1",
+      "name": "东至县民幸养老服务有限公司",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "洋湖镇迭山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20dc9e83951a40b9a482100d1414c57f",
+      "name": "石台县丁香镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "丁香镇新中村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "216a7726b9534557ad51dbc2263d7201",
+      "name": "里山街道养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "里山街道敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24dab544b529a1c91b8006d1aa0cde61",
+      "name": "安徽省社家老年服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "蓉城镇长龙山路002-003号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "259ae9a689114f6baf5280b6ab293bc5",
+      "name": "新河镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "杨梅桥村安山组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c2ac5b00b6641a280282f79da79d6cb",
+      "name": "胜利镇居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "胜利镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c4b2bb688cc4841bd07f53a1458c843",
+      "name": "牛头山镇宝赛村养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "宝赛村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c9132591801339c71e1b1f203c4f812",
+      "name": "池州市九如城养老服务有限公司",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "300de788b839e64d68ac7497eec4f5b5",
+      "name": "尧渡俏夕阳居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "尧渡镇查桥村朱村组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30b362e0cc554f088ee2e7da7e07a04a",
+      "name": "石台县仙寓镇镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "仙寓镇山溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "327a6e42cef74604819b13f45c4fb0d0",
+      "name": "石台县仁里镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "仁里镇秋浦西路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3491f9562743eec67885534f1600bd58",
+      "name": "池州杨姐家政有限公司",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "蓉城镇九华西路411号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "482012258824ca27c2c4500c15d1fe5a",
+      "name": "葛公镇居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "葛公镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48a1f4e08f6d43bba796eca2a5816b80",
+      "name": "江口街道养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "江口街道江口社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b32a91215f4431aa306873d25bfe9cd",
+      "name": "殷汇镇旧溪养老服务站点",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "旧溪村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "505dc153144737c3bf15f1f6dd56ca00",
+      "name": "殷汇镇河东村养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "书香名邸熙苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54011ea9615e3ac2380583752ad46df4",
+      "name": "梅龙街道钱溪社区养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56880fa326ae4f56bc218620bea51cda",
+      "name": "石台县横渡镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "横渡镇河西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b3cc31caf0f46ae819923bc85d1b17e",
+      "name": "石台县仁里镇马村社区养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "仁里镇马村社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6675819d6791af84eacdd01a59f52d1f",
+      "name": "泥溪夕阳红居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "泥溪镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69ef4f60ed43442fb0f2c8035b499955",
+      "name": "平天湖社区居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": null,
+      "address": "贵池区池阳街道长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d1f280f053e42a3ac8cedf24590d019",
+      "name": "殷汇镇灌口村养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "灌口村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e77c38b197963a349c466fc7c7a9325",
+      "name": "香隅镇居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "香隅镇花山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86accff5745444e5ba0f0393ab76f967",
+      "name": "杨田镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "杨田村杨中组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88275753e04b4a4493367dc33801140d",
+      "name": "池州市贵池区唐田镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "唐田镇养老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8884617ebd654cd29d848dccbaf98db6",
+      "name": "池阳街道居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a2f103b11ed19347feef1c23cf57e05",
+      "name": "东流镇金山村幸福院",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "东流镇金山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cf9576fd72f53d86051a298157bce61",
+      "name": "秋江街道阮桥社区养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95187c7bd4374ea49eeaea0eeef3179f",
+      "name": "乔木乡养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "乔木乡凌塘村周冲组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e060de121524224b37509c0a3262e53",
+      "name": "洋湖天伦居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "洋湖镇南山村小学原址",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a485ce0852b14b23a88efdc1a0dbb58c",
+      "name": "青阳县杜村乡养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "河东村新丰组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5daf0fc21354225a4f90fa75a47f755",
+      "name": "石台县仁里镇城东社区养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "仁里镇城东社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac4bd585511c4955951a029dba7e92d4",
+      "name": "丁桥镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "牛山村如意组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae067ba499274c8bac9fd7f570526284",
+      "name": "九华镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": null,
+      "address": "九华镇祇民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3429202058751b3393d8cb6da052927",
+      "name": "池州福康通养老服务有限公司",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "尚书房S3栋4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3ff6703d4574898abc1aa06c68a00a9",
+      "name": "石台县大演乡养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "大演乡永福村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4124edfece5493281b26ab652ab1b3d",
+      "name": "贵池区综合养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8950e6532564b4bafe1abf020dd2943",
+      "name": "石台县七都镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "七都镇七都村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb08eb68b58f44bfa0b2290f97020fcc",
+      "name": "九华乡养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": null,
+      "address": "九华乡代村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c17904ab62a84cb1a32c76e1c960d6f8",
+      "name": "朱备镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "东桥村南山组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c77857802453117d39a9f9ea379b7afa",
+      "name": "木塔乡居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "东至县",
+      "address": "木塔乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cafce00e272f4399bb3a4d28470182d8",
+      "name": "青阳县木镇镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "河北村六甲组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8a43030cae341b6bb8f899c7aa84825",
+      "name": "清风街道城北社区养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "青阳路白牙菜市场旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ded947001083fd99255c6219e20161d6",
+      "name": "安徽福安康养老服务有限公司",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "西湖家园6栋108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e03a7c0ea4ce8306028f79c933be382e",
+      "name": "牛头山镇杨店村养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5f3982724b6403491b0f0ab11cb3e3b",
+      "name": "杏花村街道养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "福康路151号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6f85a55179951cf87cee8f347083b1c",
+      "name": "清风街道东湖路社区养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "新城明珠20号楼二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec4cb522c815453d8048dacb1217418f",
+      "name": "南馨园社区居家养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "秀山南路维多利亚花园2号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec7d05edcc244cee9bf4ad0c5d9bbcd5",
+      "name": "青阳县酉华镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "田屋村龙岗组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eed6cfffc6ec43769758bee9143bb22f",
+      "name": "青阳县蓉城镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "五星村第五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f51948f6423c7279aa72abbfc62a2f75",
+      "name": "牛头山镇观山村养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江中路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7bb9405eb964a6a9bfe6812a183c2dc",
+      "name": "陵阳镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "青阳县",
+      "address": "沙梗村第三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7d1cce612254cae93755b709e29ae45",
+      "name": "石台县仁里镇和平社区养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "仁里镇和平社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7ef0ded4406ba908670b4350f0a301a",
+      "name": "涓桥镇涓桥村养老服务站",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "贵池区",
+      "address": "长江路402号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbf95344c919488ebbb0bc7ee7394a32",
+      "name": "安徽省社家老年服务中心石台县矶滩乡站点",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "矶滩乡沟汀村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff310cbfd88b4838be426cfa92b1f371",
+      "name": "石台县小河镇养老服务中心",
+      "province": "安徽省",
+      "city": "池州市",
+      "district": "石台县",
+      "address": "小河镇樟村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

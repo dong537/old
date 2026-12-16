@@ -1,0 +1,566 @@
+{
+  "schemaVersion": "1.0",
+  "province": "新疆维吾尔自治区",
+  "city": "昌吉回族自治州",
+  "recordCount": 31,
+  "records": [
+    {
+      "id": "014b78e893f647e3a2ee551fb3a08393",
+      "name": "建国路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "昌吉市",
+      "address": "建国路街道水岸林居小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13292806465642ed9014b532559ae829",
+      "name": "木垒镇迎宾社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15a02dade13d32c42ac973a1ed40cc89",
+      "name": "阜康市颐和养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "阜康市",
+      "address": "民主路5号（博峰街道为民服务中心二楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17502bd17aec40e6808790ab58a94c16",
+      "name": "吉木萨尔县吉来社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "吉木萨尔县",
+      "address": "第四幼儿园对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "191768d11ebf3eadc1cece50091dd1ff",
+      "name": "呼图壁县雀尔沟镇景华养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "呼图壁县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1abefae2106e9defc79591810b2861a2",
+      "name": "新疆康年居家生活有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": "新疆昌吉回族自治州木垒哈萨克自治县园艺东路北侧天山丽景小区1号楼1单元602室3号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1af653a977cb469fa4fefcd49eb906ed",
+      "name": "奇台县福奇菀健康养生中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "奇台县",
+      "address": "奇台镇石榴籽居民服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2641eda6c6af414d82454c2d51ca0455",
+      "name": "呼图壁县熙景社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "呼图壁县",
+      "address": "呼芳路2493号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28d25a870c194ed0bbfa982380ebd8e7",
+      "name": "延安北路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "昌吉市",
+      "address": "老市政府家属院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b66c6037e3a48a48960515d48606ca3",
+      "name": "新城社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bbb61ea8a8f0e9fea9b550ab00a02da",
+      "name": "西域春社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "呼图壁县",
+      "address": "种牛场和谐西路60号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b1434fdfd8140649d01e35cfaec9213",
+      "name": "木垒镇阿吾勒社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50c18b4a764b4cd5869b09d5064bdcdc",
+      "name": "木垒明珠社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59f01f6c2e3cc01abc57b7183a1f3d0e",
+      "name": "吉木萨尔县祥和社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": "吉木萨尔县北地社区门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6968c7253fe6a2ece0817185cf58bcc0",
+      "name": "东泉社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "呼图壁县",
+      "address": "种牛场和谐西路60号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ce25a47bdd709442ace3c263edcc169",
+      "name": "吉木萨尔县社区养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "吉木萨尔县",
+      "address": "新疆吉木萨尔县吉木萨尔镇吉木萨尔县文化路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cb699f1e2004360b3b99bc03ffcc93c",
+      "name": "绿洲路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "昌吉市",
+      "address": "乌伊东路62号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "864cd79cfa21da323b832b596ec7fb74",
+      "name": "吉木萨尔县莘程日间照料托管中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "吉木萨尔县",
+      "address": "天地园日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8700475f2c0947c4bbb8b13c21e6df75",
+      "name": "宁边路街道聚合社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "昌吉市",
+      "address": "净化北路367号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ae5c309f99c3689a07374ddf97c9bd0",
+      "name": "吉木萨尔县悦邻生活服务有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "吉木萨尔县",
+      "address": "文化西路32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9532830b624f4c7db137d5cf25754df9",
+      "name": "幸福社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "呼图壁县",
+      "address": "呼图壁镇幸福路2401号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96ed0e3c040f4096ac50b00f7e11540b",
+      "name": "老城社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": "老城社区日间照料中心1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3150966f6e92e6b01068a49c2a5bf37",
+      "name": "吉木萨尔县祥和社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "吉木萨尔县",
+      "address": "北地社区门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9e3c8c590944b96a255a4c09fb39cc8",
+      "name": "木垒镇园林社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b30466e5f36a14b1312e439f0507b47c",
+      "name": "阜康市凯智养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "阜康市",
+      "address": "昌吉州阜康市阜华景源小区商业S1段二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf7caf55095f0669164b6cb38d84ffe7",
+      "name": "呼图壁县贝朗洁家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "呼图壁县",
+      "address": "呼图壁镇北门社区2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c06d4803b886faf019be2968adb23bb6",
+      "name": "木垒国艳养老服务有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": "月亮湾小区21号楼2单元102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d25a43c72c6645dc889ac499662ace3e",
+      "name": "宁边路街道宁合社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "昌吉市",
+      "address": "北京北路263号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2c6470394838b6e3edfd9c53c71dc0b",
+      "name": "新疆爱巢养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "阜康市",
+      "address": "新疆昌吉回族自治州阜康市阜新街道阜兴苑社区原阜兴苑社区食堂",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f466d4f980f1f3ce86e7f0139c82dc0a",
+      "name": "中山路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "昌吉市",
+      "address": "庭州北路丁香园北区商业楼2号楼四楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc9dd3836dbde86a4d9af0a587df3a91",
+      "name": "木垒姊妹乐邦家政服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "木垒哈萨克自治县",
+      "address": "新城中路与园艺路交汇处1号楼二层2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "schemaVersion": "1.0",
+  "province": "贵州省",
+  "city": "黔南布依族苗族自治州",
+  "recordCount": 37,
+  "records": [
+    {
+      "id": "07f12ce5c8ded48c07d51189c21a397b",
+      "name": "贵州月福宫家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "福泉市",
+      "address": "金山北路平越壹号T3商业1层33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "082cd99dedb540a5bff7e92777e940c8",
+      "name": "文峰街道文峰社区居家养老服务站",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "都匀市",
+      "address": "文峰社区花园小区7栋一层门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b2ddffe753ae4f1626676869f1780e7",
+      "name": "新民社区居委会养老服务站",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "明田街道新民社区养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "173b7a6ea068486a81a967c7022692f0",
+      "name": "王佑镇新华村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "回龙组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "204826756b7c49188da72f721e05dc79",
+      "name": "王佑镇和平村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "王佑镇和平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22f37c126fbc667944e0d12e04b7315a",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "贵阳市云岩区毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2aaf787e8d574b3800ae964ab89f09af",
+      "name": "福泉黔灵女文慧家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "福泉市",
+      "address": "黔南州福泉市双桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31d8f62cabdb5b27c943b86e550bb04f",
+      "name": "福泉市陈庆欢养老服务站",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "福泉市",
+      "address": "金山办事处双桥社区畔山华庭小区A4栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35d87ea39d17c778c1e89bd174a49637",
+      "name": "龙山镇中坝村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "龙里县",
+      "address": "中坝村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38f66bc30da340bab8058927c1555cb8",
+      "name": "贵州久见娘子家政有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "龙里县",
+      "address": "谷脚镇云龙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54a2e65d3c22023176cfb1b647d67a99",
+      "name": "好花红镇新门村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "好花红镇新门村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54a4ab90457a1cc65e04e898b7c84fe4",
+      "name": "贵州鑫琪发家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "龙里县",
+      "address": "黔南州龙里县龙泉花园2栋一单元701",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e2af5e54b9a99ca0e1458485d97159c",
+      "name": "雅水镇摆王村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "雅水镇摆王村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e411781a2e4467586070b8b3e1d526a",
+      "name": "芦山镇小石村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "芦山镇小石村十一、十二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6207eb7a6d5cdb32b47a84f3398af5b9",
+      "name": "贵州长顺嘉安芳燃月嫂服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "长顺县",
+      "address": "长寨街道城南社区麦拱组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62cd3ed671b24927863d34758867a27e",
+      "name": "王佑镇王佑村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "王佑镇王佑村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cf12e63f3e046568af69022f1df3dac",
+      "name": "惠水县暖心餐厅",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "涟江街道人民南路景致新城A36栋1层1号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ed975d4cbfa4c968e4c39c47415ab12",
+      "name": "断杉镇定里村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "断杉镇定里村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ef516010b07be660396ccc2524e2daf",
+      "name": "独山县暖心家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "独山县",
+      "address": "井城街道中华社区营上路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "722f19ebc72510ec02d1eef16de194c3",
+      "name": "惠水县惠大嫂物业清洁服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dba9f55b34942d2b3203fa5f54b6adb",
+      "name": "王佑镇建华村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "王佑镇建华村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "813f8e66dd2542e89fec78076c34533c",
+      "name": "岗度镇岗度村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "岗度镇岗度村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86ac331141484ebc9a2c60f0a81e7605",
+      "name": "岗度镇新摆村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "岗度镇新摆村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8aecbfb40f00481eaed0d1ab67673bad",
+      "name": "芦山镇羊马村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "芦山镇羊马村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b699697261e471db9ac6e578172ad69",
+      "name": "王佑镇伙塘村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "王佑镇伙塘村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c6c599aca574430ab99ebb1b0af5bc8",
+      "name": "涟江街道清溪社区惠大嫂老年食堂",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "涟江街道凤山社区道背后1号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a2ab887e1fd417bb1b716ab57d2589b",
+      "name": "王佑镇昌明村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "王佑镇昌明村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4d93fdb12189d1e2aae3ca578148d96",
+      "name": "龙里县福达养老服务有限责任公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "龙里县",
+      "address": "冠山街道冠山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbc47e5477d4cd383779cca3f291a745",
+      "name": "福泉银龄康养服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "福泉市",
+      "address": "黔南布衣族自治州福泉市金山街道洒金大道麒龙国际城一号地块11号楼专业市场3层11号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf9c51b844ae966ec0ba6f851d0d7d5f",
+      "name": "福泉市嘉安家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "福泉市",
+      "address": "金山街道泉山社区平越古城半山墅3-2-5.3-2-6",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4208e135fb446908b0889822a38fff1",
+      "name": "王佑镇团坡村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "王佑镇团坡村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c85090c9a6294e139b96ec8c167cbb62",
+      "name": "雅水镇洛平村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "雅水镇洛平村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cae60164075c4225996987266b0635e3",
+      "name": "王佑镇西南村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "王佑镇西南村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd29e75919c2424ca17e50ac8ea363c2",
+      "name": "惠水涟江普润老年护养中心",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "涟江街道涟江社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e33f7c83096b4e2990a95f9ae93c6318",
+      "name": "濛江街道同心社区老年人食堂",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "黔南州布依族苗族自治州惠水县濛江街道和谐家园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb281bf43cf740d7a583dfd1fa88e678",
+      "name": "岗度镇石烧村幸福院",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "岗度镇石烧村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec288c7eb9b5e3b9a7233a3f84b06e9c",
+      "name": "惠水县杨梅社区老年食堂",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "district": "惠水县",
+      "address": "涟江街道杨梅社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

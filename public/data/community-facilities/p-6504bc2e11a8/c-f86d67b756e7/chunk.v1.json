@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0",
+  "province": "吉林省",
+  "city": "松原市",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "2549f2c6a6242a9f20d5d4343b17e19d",
+      "name": "乾安县乾通居家养老服务有限公司",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "乾安县",
+      "address": "乾安镇德建街32委（西湖小镇西侧环道北走第9趟平房）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35c9c1ca45b6741faa2f1734a9d7aa1f",
+      "name": "松原市椿萱养老康复服务有限公司",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "长岭县",
+      "address": "岭城路南长岭街西文化馆综合楼北数7门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e5c9059e8c3d5b00566162613c46f5a",
+      "name": "松原市缘圆老年人养护服务有限公司",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "前郭尔罗斯蒙古族自治县",
+      "address": "前郭县平凤乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "624cd7c5b7fe4dff9b671b1907951479",
+      "name": "大洼镇南大洼村老年托养照顾所",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "宁江区",
+      "address": "位于大洼镇商业街文涛超市后院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b01890368b40da520edc169d2263297a",
+      "name": "扶余市七彩托养服务有限公司",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "扶余市",
+      "address": "宇泰小区壹号11栋1单元1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b17b1e63b43e6167048d4cd2adcb28ad",
+      "name": "松原市圆缘养老服务有限公司",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "宁江区",
+      "address": "民安路41号临江花园小区48幢1层116号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7f3239ca6c245759c07ef4f42dd4996",
+      "name": "前郭尔罗斯蒙古族自治县前郭尔罗斯镇满都拉社区居民委员会",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "前郭尔罗斯蒙古族自治县",
+      "address": "前郭县查干淖尔北街与源江东路交汇处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be0fbd25b160d4a0b213e748a6604133",
+      "name": "乾安县颐乐养老服务有限公司",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "乾安县",
+      "address": "乾安镇昆池街阳光花园小区9号楼东厢房南数4门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c95c21f8dbaa9e7dfff720a0929b8a3d",
+      "name": "欧亚社区居家养老服务中心",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": null,
+      "address": "东镇西路1700",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0fab467bcd40f790432a7aaa73868f8",
+      "name": "长岭县桉康养老服务有限公司岭上明珠分公司",
+      "province": "吉林省",
+      "city": "松原市",
+      "district": "长岭县",
+      "address": "长岭镇岭上明珠小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

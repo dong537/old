@@ -1,0 +1,2222 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "滁州市",
+  "recordCount": 123,
+  "records": [
+    {
+      "id": "01542a6326c41272a2d30e3310f62ceb",
+      "name": "城东社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "02fbb87ed5cf8bd92161888d90dd14e1",
+      "name": "水口镇枣林村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "水口镇枣林村委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "038cf6f0d0346973a5b8f6ed4cee8c1b",
+      "name": "明光嘉禾社会工作服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "明光市",
+      "address": "女山路养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04a4fe68588da2b64e323dde54d10628",
+      "name": "全椒县六镇镇小集村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "六镇镇小集村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0862a912cc3006d0207163da919273a5",
+      "name": "定远县众帮养老服务有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇西大街伟华幸福城满园5-6幢商铺北03室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "095ea1971aad4d3189afe817a2f69600",
+      "name": "临淮关镇临西社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "临淮关镇凤临路老城北小学院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09d3dd0314724b50ae378fef455c8f72",
+      "name": "定城镇东顾社区碧桂园养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇东顾社区碧桂园小区12幢1单元一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09e7eace6d6f4aeb8f34380036e59aac",
+      "name": "玄武街道方邱湖社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "玄武街道方邱湖社区梅山花园B区14栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dfc704855df3717fe8f7d05e1c1cb9e",
+      "name": "来安县半塔镇塔山养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "半塔镇半塔镇滁天西路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e948cf9944ab7689f2353beb5a3d07d",
+      "name": "安徽国民养老产业发展有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "明光市",
+      "address": "中辰一品小区南门东150米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "100ed4a4fe48437f92026be24a1f14c2",
+      "name": "大庙镇亮岗社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "大庙镇亮岗社区农贸市场内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1156be19071d44adae8019bea54d43d8",
+      "name": "三里亭社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "三里亭路三里亭人家一号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1210379138d54974951a4436e6e6df12",
+      "name": "东后街社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "南谯北路281号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "122fef58692b43d983b6ee97d2816af0",
+      "name": "南谯区银东社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "银花新村内门面35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1715c10d12514187a0b797225db27765",
+      "name": "南谯区湖心路社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "盛世华庭熙园19栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "181cebfbb1035228931d78e16e3e9ae6",
+      "name": "笔峰社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1dc73ad5eaead1b87999da87e4ea17e2",
+      "name": "中都街道留守司社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "除州市凤阳县留守司路25号留守司社区老年大食堂",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21425b26492e4eb7b7cc4cb8e79bcca2",
+      "name": "玄武街道新城社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "玄武街道新城社区老居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29a80ac1f815ba1a3da0f9f8b14008ae",
+      "name": "张铺社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "天长市",
+      "address": "张铺镇市场监督管理所西北50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29bcebc3ef2d0acc8e8627a267d7bb39",
+      "name": "襄河镇千佛庵村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇千佛庵村余郭新村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b40c94a6abc4a09ac0122f71cdffd72",
+      "name": "太平社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b9c66e573dcd62e9a9bcba1489ca13c",
+      "name": "明光市涧康康养有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "明光市",
+      "address": "祝岗村林场组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2be87f96f54d78d6a4d44ac7f1406170",
+      "name": "明光市康百智养老服务有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "明光市",
+      "address": "明光街道明星路中晨名都汇S5幢商业97号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bffe1b24cdf4863bd468e3877f32240",
+      "name": "定城镇定东社区古城龙湾养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇定东社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e6fbaa37f7b42b48450b3b357865eff",
+      "name": "新安镇新城社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "水安永和居4栋201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f1d5461aa7e0b675bce7d1e3c704387",
+      "name": "定远县福康服务有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "总医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f6e08984e0b408b8ea7894b801d8549",
+      "name": "定城镇西大街社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇西大街社区花园湖小学墙东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f8cf62a62264ac1a15d7800e52cf9ab",
+      "name": "中都街道庙山村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "府城镇庙山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34b15c7c104a1383f0ca0fe7de3c4d28",
+      "name": "江苏钧衡养老产业集团有限公司滁州分公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "第一人民医院（南区）三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36793fe6a4b96471c87d2e6ac4e26c24",
+      "name": "儒林社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "376d5fd81004259ab6a14dd893fe8022",
+      "name": "安乐社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "天长市",
+      "address": "铜城镇安乐社区原安乐医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37fa8ee2292e4e45bcc39280e2502ccd",
+      "name": "定城镇人民路社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "苏果对面北城河小区庆峰物业门口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38bd03408db5ff4f3dd0a8838f4471f3",
+      "name": "明光嘉福健康产业发展有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "明光市",
+      "address": "明光是龙山东路30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3fe4b11bb3ba49a2a4ee9b9ea36e16d6",
+      "name": "板桥镇二铺社区幸福院",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "板桥镇二铺社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "430f345a20defc6333a07c1d0b8d1309",
+      "name": "定远惠多家政服务有限责任公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇定远县合蚌路伟华新天地S4商铺2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "450cf3977a9e43799be487b9ffeb48b8",
+      "name": "创业北路社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "创业北路164号22栋18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "460736bb68d949bcb07320ac980bbf4f",
+      "name": "金山路社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "雷桥路16号雷桥别院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46d17e6e9ccd4b76a30135a4efc104cd",
+      "name": "新安镇七里社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "七里安置小区一期1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47e2ddfd61c5432eb66790e6df411dc7",
+      "name": "南谯区紫南社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "阳光御景",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4909148068d83a6cb06afe3f5658d591",
+      "name": "西涧渡幸福里",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "西涧街道西涧渡村委会向北约150米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a3f114c3863412ba73130cba2a1fe9d",
+      "name": "凤阳县大庙镇东陵村互助式养老示范点",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "大庙镇东陵村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4afbc2e39893616babef908de7d8e6f6",
+      "name": "全椒县二郎口镇二郎村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "二郎口镇二郎街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4da8def58bce4a0c92c5130a16226cc9",
+      "name": "定城镇长青社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇长青社区新市场路枫林家园小区7栋1单元1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51b3db9b8b5ca6c1d29f585390951ad2",
+      "name": "小溪河镇小岗村幸福院",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "小溪河镇小岗村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c9bfdba1c9aaf0f9c1d00b9a93ac94d",
+      "name": "江海社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63822b96a444468dd81fc876b9b0daf4",
+      "name": "安徽君临物业管理服务有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇靠山路与迎宾路交叉口瑞阳华府14幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63dabc58773b4cf59b70b561cc4431f6",
+      "name": "南谯区银花街道养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "麓山苑小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64c778934eafc75690eb1d46c6a93295",
+      "name": "全椒县襄河镇美林苑养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65ec4da0d242407f868847763d42ab05",
+      "name": "高巷社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "丰山街道丰乐大道与明光西路交叉口东北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6879411cb0ff23f4905e87cb7ea91679",
+      "name": "定远县和悦家政服务部",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇经一路东侧黎明路北侧仁和农贸市场一层外铺14室商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e5234e1bb76e58924793cc4d7c6f48d",
+      "name": "传塘社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6eda3872c722417299957b03cb87ae2e",
+      "name": "临淮关镇淮宁社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "临淮关镇临河路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71f7a91a06c84af2aa6b0bdcec4ee2bd",
+      "name": "红心镇梅市社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "红心镇梅市社区大礼堂",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7296667e6584b960e3683be891ca8ea3",
+      "name": "宝林社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73db75d970bfe1a4c2bbc972167a0dd2",
+      "name": "南谯区同乐社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "凯迪铂悦府北门（同乐社区三楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7402bbd952d61b0cafab5724ca39dba4",
+      "name": "玄武街道柳圩村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "玄武街道柳圩村村委会院内北楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74206dff35894a469b8336b30afad0c2",
+      "name": "丰山街道养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "丰山街道滨湖小区丰乐社区旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dd1084ac7852a0b53c907eb67d58cc3",
+      "name": "城南社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "807e44fb6cf54c01a32039b564bfe9a8",
+      "name": "新安镇东门社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "新安镇东门社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81bd208807f54808b4e899c4e0092b75",
+      "name": "中都街道卫前村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "中都街道卫前村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83b979c30e144ab08b0d18245add9735",
+      "name": "南谯区万桥社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "万桥新苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86ed0a7cddfa05d318a2f67ef372fbfb",
+      "name": "大溪河镇指王村幸福院",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "大溪河镇指王村老村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87357a5643c66fe558affd3319076f3f",
+      "name": "定远县问道养老有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "西卅店镇陈庄村红庙张组70号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b8d45effe9a48859251c4981f2adcc6",
+      "name": "府城镇府西社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "府城镇禁垣南路65号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8eae2cf1a1f942838a58eb66a4ff5636",
+      "name": "临淮关镇长春社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "临淮关镇长春社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9036be7217794c318e74604e0b8fc927",
+      "name": "琅琊街道养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "凤凰西路61号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "958d1ba54e364357946eed01825a3380",
+      "name": "西涧社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "西涧花园小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96001b03c88649fa9e6110a63ccada58",
+      "name": "凤凰街道花都路社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "紫薇天悦小区31栋1001号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96b7026ee8801c1ce287c5ea58e38508",
+      "name": "山林村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "西涧街道山林村村委会向西约200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984ec3dd943740a5ba6b57b388fb75ae",
+      "name": "黄湾乡蒋集村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "黄湾乡蒋集村派出所东50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98e0149dae6058d9b323ddadfcce0704",
+      "name": "凤阳县玄武街道社区养老综合服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "玄武街道门台村西一路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a27fddfabc02b6699a982c8a7222c03",
+      "name": "釜山社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "天长市",
+      "address": "汊涧镇釜山社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9adf050723636af170393a132038ac1c",
+      "name": "红心镇荷塘村幸福院",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "荷塘村老村委会内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bac56018c094032b373ec3d2a2a5b29",
+      "name": "天长市广陵街道二凤社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "天长市",
+      "address": "广陵街道二凤社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0158fe0c68762dc1a982763692ae45f",
+      "name": "板桥镇晏公新村幸福院",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "板桥镇原板桥中心卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6696cb4d4cd48ecb5340a559cd27071",
+      "name": "中都街道西华社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "中都街道右弼路36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6d62217ddb1e5898be4600073e3877e",
+      "name": "襄河社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6fb8ac31fe3e3353d917d409184ebfd",
+      "name": "六镇镇白酒村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "六镇镇白酒村上王新村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a895b129450c439cb8202fdc38efccbc",
+      "name": "鼓楼社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "鼓楼花园7-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a99f57f35fc843e68320f348c39e7d3a",
+      "name": "新安镇新河社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "新河路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b12b899d71d9909423677290343384a6",
+      "name": "定远县福园家政服务有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇定炉路南侧168号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b79722f21c634155837e214a5f0625cf",
+      "name": "定城镇靠城路社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇靠城路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7fe357cb49ccc6672b625c0bae28e68",
+      "name": "南屏社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba974770b710f5d5bc7999e7ab0664f2",
+      "name": "新安镇十里村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "新安镇十里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bae1b1ba33f613e9affa7ad7b5f84f77",
+      "name": "雷官镇埝塘村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "雷官镇埝塘村李庄组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0ecd55c66270c2b05a7816157c4db55",
+      "name": "定远县康百智养老服务有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇鲁肃大道与能仁路交叉口东北角3幢24-27室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2a037de250f22ded7883a002f5062f0",
+      "name": "屏山社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c443535e6b5544afb50c7efd7725125a",
+      "name": "南桥社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "丰山街道育新路258号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c592319a3f2747a1b2dd8d5dbf11cf8f",
+      "name": "风阳县临淮关镇太平社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "临淮关镇菜市街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5d724f0ed29459a8c49644e77f97399",
+      "name": "凤凰社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "农科巷9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c791c9a3d24248c48684cd5249961fad",
+      "name": "遵阳街道养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "紫薇北路99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8478df82ccb4a838dfc911900359d44",
+      "name": "中都街道云霁社区养老综合服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "泰和路紫荆花园南门旁边紫荆花园养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc76a75d0cf74e71a0914de68689b603",
+      "name": "新安镇高郢社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "滨河小区16栋102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce405f76acf84b5b8c90cef727fdc41d",
+      "name": "定城镇东顾社区祥生府养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "祥生府小区南大门旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ced6c43b41ff450fbf864317edd194ed",
+      "name": "官塘镇凤龙社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "官塘镇凤龙社区龙坝学校向东50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfeb8fd4e158c6ef5b3026324f12aef5",
+      "name": "明光市蓝天社会工作服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "明光市",
+      "address": "池河大道与车站路交汇处白云商厦5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d17734410a6b4d348da29126fe2f3838",
+      "name": "清流街道养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "紫薇西村8幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d30a3dba9edc4433bdd132d9da3b8e6b",
+      "name": "胜利社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "西大街121号（老二院后门口）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5953559184c53e004f44334fbaf1b86",
+      "name": "定远帮帮忙家政服务有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "定远县",
+      "address": "定城镇万汇龙国际装饰城7幢1单元7109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7a760b44a79d139dea9c88886134260",
+      "name": "南屏社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9750e0d33c942ad8d277ca4fd460410",
+      "name": "新安镇建阳社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "新安镇建阳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9f20982c03707c68e2e7f2025966adf",
+      "name": "中都街道如意社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "中都街道子顺路绿洲香岛",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da6a708020f64222856a9a35a2006294",
+      "name": "花园街社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "紫薇北路1076号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd790b272f15d8de5b907f5442caa490",
+      "name": "漂牌村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "天长市",
+      "address": "汊涧镇漂牌 村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de8eeb3d73854969beafbe542af7f664",
+      "name": "新安镇西门社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "工商巷28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1e9cf5322af42c887f0566999eb5862",
+      "name": "发能国际城社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "发能国际城小区1号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e29b84707c7b4e97920f76ae367cb5a2",
+      "name": "新安镇北门社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "新安镇北门社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e39bf3849d6f659185391f50793587ec",
+      "name": "雷官镇桥湾村养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "雷官镇桥湾村刘郢组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e56cfdf3eef382257614b26200a9f52d",
+      "name": "中都街道月华社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "中都街道月华社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e64c806fe0444e688ec5076f9b2abf06",
+      "name": "黄湾乡黄湾社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "黄湾乡政府西200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e77a3fc1321b32765d15637e7ffddb09",
+      "name": "大溪河镇马山村幸福院",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "大溪河镇马山村老村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eaf4e16d244b152669a6ac88b4273209",
+      "name": "施官镇街镇村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "施官镇街镇村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eaf9503812df49dbbda0a95b788a5856",
+      "name": "全椒县襄河镇秦岗社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇文昌苑小区5幢一单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecbba0b23ae5fa7bb98b624ef5942241",
+      "name": "刘府镇官沟社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "官沟社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee081301607d7f1661997c5d9534fc2e",
+      "name": "滁州禾康智慧养老产业有限公司",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "明光市",
+      "address": "品尚文苑小区8栋1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee366ccc48f509193286641ecfd29e63",
+      "name": "老观陈村养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "全椒县",
+      "address": "襄河镇庄曹路庄曹小区南门C5栋40号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eef14897a83367b64cb3fc9dc512ddac",
+      "name": "中都街道钟楼社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "中都街道钟楼社区顺城路222号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f14fa9ee15a94932a6c016cb28cca46f",
+      "name": "新安镇青龙社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "青龙街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3d42009975448cf9ebfd625d920f319",
+      "name": "新安镇永阳社区养老服务中心",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "来安县",
+      "address": "塔山东路105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5f31112fe074915a417f88dfe169539",
+      "name": "枣巷镇枣巷社区幸福院",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "凤阳县",
+      "address": "枣巷镇秀林路枣巷镇小学对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f922aecd115846b29f6fa2aed6064560",
+      "name": "南谯区同乐街道花园社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "同乐西苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f97a8d64053d023575dbece0bbdd7da0",
+      "name": "南谯区龙蟠街道天逸华府社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "南谯区",
+      "address": "天逸华府桂圆小区26号楼二单元一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbe034536f4d41b6a4dd816df6904a04",
+      "name": "古道社区养老服务站",
+      "province": "安徽省",
+      "city": "滁州市",
+      "district": "琅琊区",
+      "address": "矿山路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

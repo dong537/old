@@ -1,0 +1,2366 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "青岛市",
+  "recordCount": 131,
+  "records": [
+    {
+      "id": "005ab9a03aff11ec84f4e747a2d4d2c3",
+      "name": "西海岸新区大村镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "大村镇藏马山路与天台山路交叉路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "00711fe0980b11eea9bcb10368e35e8a",
+      "name": "金门路街道惠康延年居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "银川西路5号10-3户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08272c303afb11ec92a15394ce8771ba",
+      "name": "平度市旧店镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "旧店王家洼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d2407303afb11ec8604dd496b23ab11",
+      "name": "胶州市铺集镇综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "铺集镇彭家庄村中部工业园（原中心敬老院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "103861303afd11ec84f4e747a2d4d2c3",
+      "name": "西海岸新区藏马镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "中康爱邻里智慧医养服务有限公司",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "152432dc727180eb8cee7bce59d8b479",
+      "name": "莱西市店埠镇丽馨居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "莱西市",
+      "address": "店埠镇东庄头",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "157276d03afe11ecb75ef358849068f7",
+      "name": "平度市古岘镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "古岘镇五里庄村（原五里庄小学）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "159f6f30a8b211efb62d4127d88b0082",
+      "name": "即墨区蓝村街道颐康盛开诚居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "蓝村街道挪城村西辛城网格398号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31cf66703aff11ecb75ef358849068f7",
+      "name": "平度市崔家集镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "崔家集镇陶家屯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34428bd0999411eea58f85c7d035209c",
+      "name": "即墨区灵山街道综合养老服务中心(青岛维普养老产业有限公司灵山分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "灵山街道孟沙河社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36a78d503afd11ecb75ef358849068f7",
+      "name": "平度市云山镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "云山镇铁岭庄503号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b29a84d2b3116678fb2438422b3c901",
+      "name": "青岛阳光大姐生活服务有限公司",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "泰州五路一号西座三层301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50d111c0a89f11efb62d4127d88b0082",
+      "name": "即墨区通济新区祥泰居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "天山二路120号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b7a59703afb11ec92a15394ce8771ba",
+      "name": "平度市店子镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "店子镇昌里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c546fe3e022a2685a67e140f15fbfee",
+      "name": "莱西市沽河街道康昕居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "莱西市",
+      "address": "沽河街道209道东，长广路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63fff510997b11ee9c06ed71b355a688",
+      "name": "即墨区田横岛省级旅游度假区综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "田横岛旅游度假区周戈庄祭海广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "684238b03afd11ec84f4e747a2d4d2c3",
+      "name": "西海岸新区宝山镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "宝山镇七宝山六路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f192ea0638b11ef85ce5d36716ea607",
+      "name": "崂山区金家岭街道综合养老服务中心(青岛万林到家健康管理服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "崂山区",
+      "address": "仙霞岭路51号佳源小区7号楼一层网点和二楼7-1-201、7-2-201、7-2-202、7-3-201四套房屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f97b4403afe11ecb75ef358849068f7",
+      "name": "平度市南村镇万林居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "南村镇原兰底镇经管站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dc53d70980911eea9bcb10368e35e8a",
+      "name": "青岛市南八大湖街道一家亲居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "八大湖街道高邮湖路26号1号楼网点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8163b010a8ac11efb62d4127d88b0082",
+      "name": "即墨区鳌山卫街道九如城居家社区养老服务中心(青岛鳌山卫九如城居家养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "鳌山卫街道鳌角石村623号南侧西第一间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "863b41903afd11ecb75ef358849068f7",
+      "name": "平度市大泽山镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "大泽山镇大疃小学原地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c57c4c03afa11ec92a15394ce8771ba",
+      "name": "平度市新河镇福寿源居家养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "新河镇顺河社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91338dc03afb11ec8604dd496b23ab11",
+      "name": "胶州市洋河镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "洋河镇冷家村（原中心敬老院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "972e89c03af911ec92a15394ce8771ba",
+      "name": "平度市明村镇阳光居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "明村镇大黄埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9938ae8c60703f079797b97cc7c879a9",
+      "name": "青岛市崂山区颐欣居家养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "崂山区",
+      "address": "雄安路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f693fc03afb11ec92a15394ce8771ba",
+      "name": "平度市田庄镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "田庄镇兴业街26号原张舍镇派出所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "C569ACE5289E6ED1E0503C0A100710C2",
+      "name": "胶州市李哥庄镇康正源居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "李哥庄镇驻地南张家庄村（原中心敬老院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "C569ACE528A66ED1E0503C0A100710C2",
+      "name": "胶州市里岔镇智坤居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "里岔镇政府驻地河北村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7971CDE7E0503C0A10077544",
+      "name": "延川路社区养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "灵川路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7BFFCDE7E0503C0A10077544",
+      "name": "胶州市中云街道天元居家社区养老服务中心B",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "郑州西路217号4号楼商业",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7DDBCDE7E0503C0A10077544",
+      "name": "青岛市市南区惠康老年公寓",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "南京路27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8064CDE7E0503C0A10077544",
+      "name": "合肥路街道河马石养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "合肥路501号甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E809CCDE7E0503C0A10077544",
+      "name": "市南区八大峡街道西镇社区养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "南阳路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E80B4CDE7E0503C0A10077544",
+      "name": "胶州市胶北街道颐嘉祥居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "胶北街道后屯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8141CDE7E0503C0A10077544",
+      "name": "市南区八大峡街道挪庄社区养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "费县路105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8529CDE7E0503C0A10077544",
+      "name": "市北区水清沟街道南丰路社区养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "南丰路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8765CDE7E0503C0A10077544",
+      "name": "市南区八大关街道八大关社区居家养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "八大关街道荣成路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8F9CCDE7E0503C0A10077544",
+      "name": "市北区兴隆路街道兴隆一路社区养老服务站(瑞福天下养老产业有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "兴隆路80号兴隆花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8FB6CDE7E0503C0A10077544",
+      "name": "市南区云南路街道广州路社区养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "广州路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F83B7333E0503C0A11073F3D",
+      "name": "市北区敦化路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "金坛一路16号网点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F83C7333E0503C0A11073F3D",
+      "name": "市北区开平路街道综合养老服务中心(青岛城运颐养健康产业发展有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "四流南路209号甲1层101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F83D7333E0503C0A11073F3D",
+      "name": "市北区洛阳路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "周口路81号16号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F83E7333E0503C0A11073F3D",
+      "name": "市北区四方街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "宣化路80号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F83F7333E0503C0A11073F3D",
+      "name": "青岛市南江苏路街道一家亲居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "莱芜二路2号甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8697333E0503C0A11073F3D",
+      "name": "青岛汇海医养管理有限公司汇海养老养生服务李沧分公司",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "永宁路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F86B7333E0503C0A11073F3D",
+      "name": "李沧区兴城路街道综合养老服务中心(青岛九州福临家养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "永平路76号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8747333E0503C0A11073F3D",
+      "name": "青岛市崂山区沙子口街道福彩四方居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "崂山区",
+      "address": "沙子口街道九水东路641号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8797333E0503C0A11073F3D",
+      "name": "西海岸新区珠海街道综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "金桥大街215号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F87A7333E0503C0A11073F3D",
+      "name": "西海岸新区灵珠山街道综合养老服务中心(青岛西海岸康宁颐养中心有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "柳花泊路59号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F89A7333E0503C0A11073F3D",
+      "name": "市北区台东街道综合养老服务中心(青岛和润佳居家养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "台东五路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8B27333E0503C0A11073F3D",
+      "name": "西海岸新区辛安街道综合养老服务中心(青岛首康壹家辛安护理院有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "五龙河路64号奋进北路社区办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8B37333E0503C0A11073F3D",
+      "name": "崂山区金家岭街道综合养老服务中心(青岛唯老汇养老服务有限公司崂山分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "崂山区",
+      "address": "海口路33号麦岛家园7号楼/14号楼一楼网点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8B77333E0503C0A11073F3D",
+      "name": "西海岸新区泊里镇综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "泊里镇志翔路261号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8BD7333E0503C0A11073F3D",
+      "name": "市北区宁夏路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "上清路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8BE7333E0503C0A11073F3D",
+      "name": "市南区八大峡街道综合养老服务中心(青岛安康通海诺健康管理有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "龙羊峡路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8C07333E0503C0A11073F3D",
+      "name": "金湖路街道综合养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "金坛支路29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8C67333E0503C0A11073F3D",
+      "name": "即墨区通济街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "通济街180号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8C97333E0503C0A11073F3D",
+      "name": "市北区延安路街道综合养老服务中心(青岛九州福临家养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "延安一路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8D67333E0503C0A11073F3D",
+      "name": "城阳区河套街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "城阳区",
+      "address": "河套街道将军花园东区网点三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8E17333E0503C0A11073F3D",
+      "name": "李沧区浮山路街道综合养老服务中心(青岛市李沧区浮山路街道佳家康居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "青山路718号20号楼2楼3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8EB7333E0503C0A11073F3D",
+      "name": "李沧区李村街道综合养老服务中心(青岛佳家康医疗管理有限公司李沧区老年养护院)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "君峰路38甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8EC7333E0503C0A11073F3D",
+      "name": "胶州市胶西街道爱康居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "胶西街道办事处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8EF7333E0503C0A11073F3D",
+      "name": "市北区阜新路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "鞍山二路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9087333E0503C0A11073F3D",
+      "name": "市南区香港中路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "徐州路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F90A7333E0503C0A11073F3D",
+      "name": "青岛城阳永康养老中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "城阳区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9127333E0503C0A11073F3D",
+      "name": "市北区双山街道综合养老服务中心(青岛城运颐养健康产业发展有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "南昌路135号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9197333E0503C0A11073F3D",
+      "name": "西海岸新区薛家岛街道综合养老服务中心(青岛首康壹家薛家岛护理院有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "山里安置小区商业街22号网点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9267333E0503C0A11073F3D",
+      "name": "李沧区湘潭路街道综合养老服务中心(青岛市李沧区湘潭路街道盛欣居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "文昌路459号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9347333E0503C0A11073F3D",
+      "name": "市南区八大关街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "红岛路31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9697333E0503C0A11073F3D",
+      "name": "西海岸新区胶南街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "胶州湾西路852号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9727333E0503C0A11073F3D",
+      "name": "市北区镇江路街道综合养老服务中心(青岛和润佰佳居家养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "镇江北路50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F97E7333E0503C0A11073F3D",
+      "name": "市北区辽宁路街道综合养老服务中心(青岛城运颐养健康产业发展有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "辽宁路街道铁山路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9A07333E0503C0A11073F3D",
+      "name": "市北区水清沟街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "宜阳路37号甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9C07333E0503C0A11073F3D",
+      "name": "青岛城阳璞真养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "城阳区",
+      "address": "流亭街道杨埠寨社区D区原日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9D37333E0503C0A11073F3D",
+      "name": "胶州市三里河街道综合养老服务中心(胶州三里河办事处福圣缘居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "三里河办事处扬州西路丁家庄村委南200米福圣家老年公寓",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9E27333E0503C0A11073F3D",
+      "name": "西海岸新区滨海街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "西海岸新区滨海街道海崖社区村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9E57333E0503C0A11073F3D",
+      "name": "李沧区九水街道综合养老服务中心(青岛佳家康医疗管理有限公司李沧区老年养护院)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "东川路106号5号楼04-09网点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9E77333E0503C0A11073F3D",
+      "name": "市北区大港街道综合养老服务中心(青岛市普济众生医疗管理有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "华阳路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9FF7333E0503C0A11073F3D",
+      "name": "即墨区北安街道综合养老服务中心(青岛维普养老产业有限公司北安分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "北安街道墨城路西上疃安置区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA017333E0503C0A11073F3D",
+      "name": "胶州市阜安街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "阜安街道龙州路聚福老年人托养中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA057333E0503C0A11073F3D",
+      "name": "青岛市城阳区夏庄街道新万增居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "城阳区",
+      "address": "黑龙江中路773号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA0A7333E0503C0A11073F3D",
+      "name": "即墨区潮海街道综合养老服务中心(青岛维普养老产业有限公司潮海分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "潮海街道古城社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA127333E0503C0A11073F3D",
+      "name": "西海岸新区红石崖街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "福莱社区大街与丹河路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA167333E0503C0A11073F3D",
+      "name": "西海岸新区灵山卫街道综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "九龙社区8号楼、11号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA187333E0503C0A11073F3D",
+      "name": "市北区辽源路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "永吉路47号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA357333E0503C0A11073F3D",
+      "name": "胶州市胶东街道综合养老服务中心(胶州市胶东街道云大姐居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "小西庄村北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA3E7333E0503C0A11073F3D",
+      "name": "西海岸新区长江路街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "五台山路1208号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA467333E0503C0A11073F3D",
+      "name": "市北区湖岛街道综合养老服务中心(青岛城运颐养健康产业发展有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "瑞海北路7号乙",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA487333E0503C0A11073F3D",
+      "name": "西海岸新区黄岛街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "斋堂岛街83号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA657333E0503C0A11073F3D",
+      "name": "胶州市九龙街道综合养老服务中心(胶州市九龙办事处华福润居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "九龙街道办事处九龙社区以西2公里（原九龙办事处中心敬老院院内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA967333E0503C0A11073F3D",
+      "name": "西海岸新区隐珠街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "喜鹊山路与灵山湾路交叉口西100米路口往北50米，李家石桥卫生服务站院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAA77333E0503C0A11073F3D",
+      "name": "胶州市胶莱街道综合养老服务中心(胶州市胶莱街道办事处爱康居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "胶州市",
+      "address": "胶莱街道爱康居家社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAD07333E0503C0A11073F3D",
+      "name": "西海岸新区王台街道综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "王台街道环台北路82号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FADA7333E0503C0A11073F3D",
+      "name": "西海岸新区大场镇综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "大场镇吉利河路凤凰电子商务1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FADC7333E0503C0A11073F3D",
+      "name": "即墨区龙泉街道综合养老服务中心(青岛维普养老产业有限公司龙泉分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "龙泉街道西河北村原西河北小学旧址",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAE97333E0503C0A11073F3D",
+      "name": "即墨区环秀街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "淮涉河一路117号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAED7333E0503C0A11073F3D",
+      "name": "即墨区温泉街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "温泉街道西扭河头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAEE7333E0503C0A11073F3D",
+      "name": "李沧区楼山街道综合养老服务中心(青岛九州福临家养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "重庆中路943号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAF87333E0503C0A11073F3D",
+      "name": "西海岸新区琅琊镇综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "琅琊镇将军台社区综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB097333E0503C0A11073F3D",
+      "name": "青岛九州福临家养老服务有限公司",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "四流中路2-51号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB1E7333E0503C0A11073F3D",
+      "name": "市南区珠海路街道综合养老服务中心(青岛市南珠海路街道一家亲居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "珠海二路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB227333E0503C0A11073F3D",
+      "name": "平度市东阁街道万林居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "东阁街道南京路105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB277333E0503C0A11073F3D",
+      "name": "崂山区北宅街道综合养老服务中心(青岛万林到家健康管理服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "崂山区",
+      "address": "北宅街道五龙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB297333E0503C0A11073F3D",
+      "name": "西海岸新区珠海街道综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "唐岛湾路1158号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB357333E0503C0A11073F3D",
+      "name": "平度市凤台街道综合养老服务中心(平度市凤台街道佑颐康居家社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "杭州南路199-1/199-2/199-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB3A7333E0503C0A11073F3D",
+      "name": "市北区合肥路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "伊春路221号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB3B7333E0503C0A11073F3D",
+      "name": "兴华路街道综合养老服务中心(青岛城运颐养健康产业发展有限公司李沧分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "四流北路40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB407333E0503C0A11073F3D",
+      "name": "市北区兴隆路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "兴隆路49号丁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB427333E0503C0A11073F3D",
+      "name": "市北区海伦路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "瑞昌路51/63号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB457333E0503C0A11073F3D",
+      "name": "李沧区虎山路街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "李沧区",
+      "address": "文昌路155号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB4B7333E0503C0A11073F3D",
+      "name": "崂山区王哥庄街道综合养老服务中心(青岛万林到家健康管理服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "崂山区",
+      "address": "王哥庄街道浦里社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB537333E0503C0A11073F3D",
+      "name": "平度市同和街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "东湾头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB587333E0503C0A11073F3D",
+      "name": "西海岸新区铁山街道综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "别家村原村委旧址",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB5A7333E0503C0A11073F3D",
+      "name": "市北区浮山新区街道综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "劲松一路66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB637333E0503C0A11073F3D",
+      "name": "西海岸新区张家楼街道综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "松云路119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3aa32e03afd11ecad15e1d9d9a05090",
+      "name": "西海岸新区泊里镇综合养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "泊里镇西封家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af7505b41bffd530743ad62bff6d6162",
+      "name": "西海岸新区海青镇综合养老服务中心(青岛西海岸供销集团青鸟颐养养老服务有限公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "碧雪春路35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be3a6200a89711ef8b4317cc27551cca",
+      "name": "即墨区龙山街道祥泰居家社区养老服务中心(青岛祥泰社区服务有限公司龙山分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "龙山街道大留村1503号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfaa79003afd11ec84f4e747a2d4d2c3",
+      "name": "西海岸新区六汪镇综合养老服务中心(青岛中康爱邻里智慧医养服务有限公司",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "address": "六汪镇后立柱村村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0920420d89b11ef8a299fa9ee2a92b2",
+      "name": "市北区河西街道综合养老服务中心(青岛市市北区昱安社区养老服务中心)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "台柳路543号-28一层、二层201室、202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c169139a99420115e6b7a1d008730733",
+      "name": "青岛福寿康医养服务有限公司",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "宁夏路天泰新村一期-二期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c38b17e5ee5a20d498393c30fe4e596d",
+      "name": "市北区阜新街道抚顺支路社区养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "鞍山二路97号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c41ebfe03af911ecad15e1d9d9a05090",
+      "name": "青岛润祥健康产业管理有限公司移风店润祥居家养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "移风店镇七级驻地安定街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d148e2d0980411eea9bcb10368e35e8a",
+      "name": "青岛市齐东路餐饮服务有限公司",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "伏龙山20号甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7e93c903af811ecad15e1d9d9a05090",
+      "name": "青岛润祥健康产业管理有限公司金口润祥居家养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "金口镇南阡街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2cd6f103af711ecad15e1d9d9a05090",
+      "name": "即墨区田横镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "田横镇北坦村中心街600号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e462da90980b11eea9bcb10368e35e8a",
+      "name": "市南区珠海路街道海口路社区养老服务站",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市南区",
+      "address": "海口路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f02c93003afe11ecb75ef358849068f7",
+      "name": "平度市蓼兰镇居家社区养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "平度市",
+      "address": "蓼兰镇原蓼兰镇葛前小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa0431203af511ecad15e1d9d9a05090",
+      "name": "青岛润祥健康产业管理有限公司段泊岚润祥居家养老服务中心",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "address": "段泊岚镇刘家庄村社区中兴路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff8be185638e7363e578ade637e979e5",
+      "name": "市北区洛阳路街道综合养老服务中心(通用技术集团健康养老产业有限公司青岛第六分公司)",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "洛阳路8号22、23号楼二、三层裙房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

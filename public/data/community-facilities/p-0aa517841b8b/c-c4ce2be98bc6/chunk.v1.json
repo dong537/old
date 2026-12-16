@@ -1,0 +1,530 @@
+{
+  "schemaVersion": "1.0",
+  "province": "黑龙江省",
+  "city": "鸡西市",
+  "recordCount": 29,
+  "records": [
+    {
+      "id": "0403eebb40184b1d9d1d683525e95dec",
+      "name": "丰安村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "丰安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "060407422ff94866bf56b2e429828c12",
+      "name": "中心社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "中心社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "062cedd2399646099ae88d427fc81fca",
+      "name": "金三角社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "金三角社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17e814ea353b41e781f8481af49e2e37",
+      "name": "城子河村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "城子河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1efc468a42274d5696d83b13df8f0c46",
+      "name": "东海社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "东海社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "218d9fd37c4e46be95a60c06b0db9a45",
+      "name": "城西社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "城西社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21ea730faf98d6f24be69fdb60afb793",
+      "name": "密山市宇川职业技能培训学校有限公司",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "密山市",
+      "address": "北大营山水华庭7号楼门市（永固路1号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "305fd5197b62498fa9d97cea0e3d3314",
+      "name": "新兴村养老服务中心",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "新兴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "412850bd33434c66a09752621b161235",
+      "name": "大通沟街道大通沟社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "滴道区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47b5cede386e4b669ae99583ad91aaf6",
+      "name": "永红村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "永红村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52d895b918734f22a4dc6375a9fb91d8",
+      "name": "正阳社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "正阳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58d4d19c939342389ae9377022fb9e2d",
+      "name": "新城村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "新城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f916f1df4a24a94a8e9b5a679e9d675",
+      "name": "永平村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "永平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "718220c1a6a24a01aa6cdc3bcdc39744",
+      "name": "新阳村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "新阳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7225b4832dc8421494a58031c484417a",
+      "name": "杏花社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "杏花社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7aa9d8b46f75417d94db180c72907329",
+      "name": "向阳村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "向阳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c2d3efbd403154f779ce898854afb95",
+      "name": "黑龙江信鑫家政服务有限公司",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "密山市",
+      "address": "长安一号商服26号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85b23441dac746a28ec91c95d6d926cf",
+      "name": "新华村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "新华村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0918ee7914e4fcc9e27f7566a9462fb",
+      "name": "洗煤街道电厂社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "滴道区",
+      "address": "翰沃广场南门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3a90c7311284c528261cd1a47b7ad81",
+      "name": "大恒山街道优胜社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "恒山区",
+      "address": "大恒山原红旗中心校",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1af0c650931490faec7af348b2aa480",
+      "name": "正阳村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "正阳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b625db4b78d8445d80ea0c3f7ca53dc6",
+      "name": "大恒山街道桦木林社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "恒山区",
+      "address": "桦木林场中心路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb90b4ba8734444c939d448fff72edbf",
+      "name": "东诚镇永丰村",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "虎林市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbce6c18164348a3b56b458a10aaa74c",
+      "name": "长青社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "长青社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0251173ac8244edbafddba897f94c4a",
+      "name": "和平村日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "长青乡和平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cec873f07f4d420489cb6bdb571efe5f",
+      "name": "红卫村养老服务中心",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "红卫村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd07261ab2f6e64669c83c09087449b4",
+      "name": "鸡西市可鑫养老服务有限公司",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "密山市",
+      "address": "鸡冠区向阳办四街园林1-首-6",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8dd1f8e03e942d0b31fd69fe13767a9",
+      "name": "晨兴社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "晨兴社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fdd5acfc8f5d46c1a06319259200b701",
+      "name": "花园社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鸡西市",
+      "district": "城子河区",
+      "address": "花园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

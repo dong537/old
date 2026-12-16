@@ -1,0 +1,512 @@
+{
+  "schemaVersion": "1.0",
+  "province": "吉林省",
+  "city": "白城市",
+  "recordCount": 28,
+  "records": [
+    {
+      "id": "0761c25788ea47698d2e2ab415438d54",
+      "name": "洮南市东升乡三胜村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "东升乡三胜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1336b9004da1d33eed1e9fbd09d03ff7",
+      "name": "洮南市草根爱心志愿者协会",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "永康街道办事处永军社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24b857cbd6a942c38d702a6ee5936718",
+      "name": "洮南市黑水镇友好村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "黑水镇友好村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28895355b3f0467e80f57d67a48c0a3c",
+      "name": "白城市洮北区乐聆养老服务中心",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮北区",
+      "address": "瀚海明珠二期一号商服1-3户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "291d8df9fb0141d9861a1da66ab4a5df",
+      "name": "洮南市福顺镇庆平村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "福顺镇庆平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d0b0635a30d9c6f2db2648140997236",
+      "name": "白城市洮北区乐聆养老服务中心",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "镇赉县",
+      "address": "洮北区瀚海明珠小区二期1号商服1-2户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e20ae4e8ecdb99ae43e8a6a75b72db2",
+      "name": "大安市临江街道乐聆养老服务中心",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "大安市",
+      "address": "原临江一小幼儿园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e4ff2399797ca30b11cb2d01d4b4b3d",
+      "name": "洮南市智慧乐聆居家养老服务有限公司",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "七委五十九组隆泽范11号楼北门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50d6618ac0054fdeb0f0ecb031f8af8b",
+      "name": "洮南市野马乡平原村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "野马乡平原村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "567022b1cabead00e254da98d26a6b9d",
+      "name": "大安市诚馨养老服务有限公司",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "大安市",
+      "address": "锦华街金鼎秀苑厢房门市就业局楼上",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6bedb8a920ea9ceb1c3c932bb6b103c3",
+      "name": "通榆乐聆居家养老服务有限公司",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "通榆县",
+      "address": "兴东二期八区城管对面开通社区综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77aa6bcf673cf30e6f6e717464af1277",
+      "name": "大安市长虹街道祥悦养老服务中心",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "大安市",
+      "address": "江城路17号（原三院办公楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a0e2edede9906082e53a1afb16e0f49",
+      "name": "大安市小宝贝家政服务有限公司",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "大安市",
+      "address": "鼎新食品大厅北侧西数1-2门市及西数北侧1-2门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87ec32cf55849b2e3437635d8cd8c048",
+      "name": "大安市君乐居家养老服务有限公司",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "大安市",
+      "address": "临江街荣达美域1号楼门市东7门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8daaf177d757f6d932fea03ef2e16e87",
+      "name": "通榆县树满街道社区居民养老服务中心",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "通榆县",
+      "address": "开通镇鹤城佳苑C区5号楼东至第1-5门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96e48196cba2444ea8fb2c031a130368",
+      "name": "洮南市万宝镇光华村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "万宝镇光华村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9980e86c5bf5d9542f7cafeb6c9f8d7a",
+      "name": "大安市慧阳街道康乐居家养老服务中心",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "大安市",
+      "address": "安居一期院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f19c7358f6042aa96ac25c20e18599f",
+      "name": "洮南市聚宝乡黑顶村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "聚宝乡黑顶村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a287b0417d4e1043b148d8bc017180dd",
+      "name": "通榆县云程养老服务有限公司",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "通榆县",
+      "address": "民政局综合楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4b7fbc4adbf49fe886b1af3120de51f",
+      "name": "洮南市万宝镇三发村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "万宝镇三发村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7005fc6107e4750abe7c17eb8dd2c17",
+      "name": "洮南市永茂乡新胜村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "永茂乡新胜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0e7c59840cf4e78d5c54ab837262313",
+      "name": "大安市温馨养老服务公司",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "大安市",
+      "address": "安北街道北部明珠F区东侧南数4门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5b19669c1be412eb7ffa550b6e72791",
+      "name": "洮南市蛟流河乡志强村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "蛟流河乡志强村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d72c5bf5f84f4ff1804217bed5e6916f",
+      "name": "洮南市福顺镇幸福村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "幸福村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e68368c74aa34c22b2fca87cc5b0de0d",
+      "name": "洮南市东升乡福民村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "东升乡福民村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9aea9f4075d4901b6f8d0d5de0a173b",
+      "name": "洮南市那金镇好田村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "那金镇好田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f69e8c5566b83db4b477e9ff575eef6b",
+      "name": "洮南市爱心家政店",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "兴隆街道兴隆西路（五金公司住宅楼1单元103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8261d974fc946a987f0d99633ddb2cc",
+      "name": "洮南市东升乡永德村养老服务大院",
+      "province": "吉林省",
+      "city": "白城市",
+      "district": "洮南市",
+      "address": "东升乡永德村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

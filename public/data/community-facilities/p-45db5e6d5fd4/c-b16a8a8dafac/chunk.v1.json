@@ -1,0 +1,602 @@
+{
+  "schemaVersion": "1.0",
+  "province": "陕西省",
+  "city": "商洛市",
+  "recordCount": 33,
+  "records": [
+    {
+      "id": "0ed34dad44854cd9a31b529065f0383e",
+      "name": "山阳县鸿福缘居家服务部",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "城关镇原山阳面粉厂院内一楼东套",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0edce996d9f243a8b1fed9081b436e27",
+      "name": "丹凤县武关镇枣园村幸福院",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "丹凤县",
+      "address": "f",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1157a6c0af4c4d9681e9827d3f8863c5",
+      "name": "柞水县乾佑街办车家河村农村幸福院",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "柞水县",
+      "address": "乾佑街办车家河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12aeb8ea7826c8eb84167a925458da76",
+      "name": "镇安健源医养服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "镇安县",
+      "address": "永乐街道办事处新城社区兴隆路公路段县河道班6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13a6f76bc2c71d512e6f3cf285220835",
+      "name": "西安市向阳花社会工作服务中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "洛南县",
+      "address": "西安市莲湖区二府街32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d04e5e9b9d05bd3afc91d6381479ac0",
+      "name": "陕西贰贰度健康产业有限公司洛南分公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "洛南县",
+      "address": "四皓街道阳光庭园社区阳光庭园小区33号楼一楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36aaf0fbdbca5ef9b31f17e078d763c5",
+      "name": "镇安县暖心养老服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "镇安县",
+      "address": "永乐街道办青槐社区二组高铁大道21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c1e90599da6ea60c97f5b884aaf68aa",
+      "name": "商洛祥安善佑养老服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "商南县",
+      "address": "城关街道办富家沟村东兴小区1栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "431a84e267af7f2894cc6b2df1189f9e",
+      "name": "商洛怡帆欣荣养老服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "十里铺十里铺社区二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4572580d004b73ab292ae71fd5a65ea5",
+      "name": "商南县金福湾综合服务中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "商南县",
+      "address": "幸福路金福湾社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a8baf7fbe5244dcabcc4af14f49a647",
+      "name": "达仁镇狮子口社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "镇安县",
+      "address": "达仁镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a1913f0926a4835952d2bd3d0587896",
+      "name": "镇安县镇城社区乐欢格日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "镇安县",
+      "address": "岭南路秀山家居院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f17641c6af442d89998575780e08a23",
+      "name": "丹凤县龙驹寨街道办凤冠社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "丹凤县",
+      "address": "龙驹寨街道凤冠社区16#二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f1b928ba2974086983ac5681f249634",
+      "name": "山阳县金瑞颐乐康养有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "城关街办南大街东段旭辉商厦1单元504号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64e50c07e86d46bc8c8e54373a750c08",
+      "name": "山阳县耄耋保健服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "漫川关镇莲花池移民小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6bce528183f941c6a58391acbb514868",
+      "name": "丹凤县龙驹寨街道办河涧社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "丹凤县",
+      "address": "河涧社区上炼组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "817c17a72bf24e1ca300ddc1ba3e7754",
+      "name": "柞水县下梁镇沙坪社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "柞水县",
+      "address": "下梁镇沙坪社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8543a648eced428a9aab6ba58ffc6e94",
+      "name": "陕西秦韵慈安健康养老服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "城关街办三里店村朱垣组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5e18d5f6e944967a0d26fb9323cdd5b",
+      "name": "西口回族镇上河社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "镇安县",
+      "address": "上河村一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1933b5142bc1efbbfb646263a5c223e",
+      "name": "四皓社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "商州区",
+      "address": "郭村社区仙娥湖东路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b747ee828d779632efdb36b605977280",
+      "name": "柞水县红岩寺镇红岩社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "柞水县",
+      "address": "红岩寺镇红岩社区二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf6891eebe374a04ba58622a6bc683d6",
+      "name": "庙沟镇区域养老服务中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "镇安县",
+      "address": "庙沟镇蒿坪村办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c146cb2206397b6edaf2edf86d422450",
+      "name": "照川镇任和绿园小区老年助餐点",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "西照川镇仁和绿园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c397c59d94d611c569a210839bdeaa52",
+      "name": "柞水县溪水生态农庄有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "柞水县",
+      "address": "下梁镇槐湾六组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c40a3b12813b4f92b5ac542acc666873",
+      "name": "两岔口村居家托老服务中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "法官镇两岔口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4fa56d703244e46a2bd16a2eaf7c163",
+      "name": "柞水县小岭镇常湾村互助幸福院",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "柞水县",
+      "address": "小岭镇常湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6823447ea234861b92f48dec9883151",
+      "name": "洛南县永丰镇永丰街社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "洛南县",
+      "address": "永丰街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c701bae5ae7cad14bf7ab52700174915",
+      "name": "商南县智汇享老科技服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "商南县",
+      "address": "城关街道办东岗社区中组278A号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd60c83f90fb3a6826a4d6c967ae58d6",
+      "name": "陕西贰贰度健康产业有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "商州区",
+      "address": "东新街713队10号楼一单元102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ceaa21032a59dba3eb8a01e1b7899553",
+      "name": "陕西来安格管理服务有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "镇安县",
+      "address": "永乐街道办事处镇城社区岭南路大学生创业孵化园二楼213室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e471771bd2b80a7ee1e37914de51b6a7",
+      "name": "陕西颐康智慧养老有限公司",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "山阳县",
+      "address": "城关街办花园路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edbd5a55b38f4273be5b8f69432caf7e",
+      "name": "丹凤县龙驹寨街道办西关社区日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "丹凤县",
+      "address": "西关社区西小路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f50a67cb07ca51ff437fc6e2b8573388",
+      "name": "东关社区老年人日间照料中心",
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "商州区",
+      "address": "东段东城首府二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

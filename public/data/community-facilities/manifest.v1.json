@@ -1,0 +1,2620 @@
+{
+  "schemaVersion": "1.0",
+  "datasetId": "community-facilities",
+  "snapshotId": "community-facilities-2026-12-15-v3.35",
+  "recordCount": 46173,
+  "source": {
+    "id": "mca-community-20261215",
+    "publisher": "民政部全国养老服务信息平台",
+    "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+    "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+    "asOf": "2026-12-15",
+    "license": "公开可引用"
+  },
+  "provinces": [
+    {
+      "slug": "p-2e9414cac2ca",
+      "name": "上海市",
+      "count": 479,
+      "cities": [
+        {
+          "slug": "c-84677137169f",
+          "name": "上海市",
+          "label": "上海市",
+          "count": 479,
+          "url": "/data/community-facilities/p-2e9414cac2ca/c-84677137169f/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-5b4e2414fa0a",
+      "name": "云南省",
+      "count": 514,
+      "cities": [
+        {
+          "slug": "c-631d1d42019d",
+          "name": "临沧市",
+          "label": "临沧市",
+          "count": 33,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-631d1d42019d/chunk.v1.json"
+        },
+        {
+          "slug": "c-8de13f983d7d",
+          "name": "丽江市",
+          "label": "丽江市",
+          "count": 4,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-8de13f983d7d/chunk.v1.json"
+        },
+        {
+          "slug": "c-e103d6abf3f4",
+          "name": "保山市",
+          "label": "保山市",
+          "count": 5,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-e103d6abf3f4/chunk.v1.json"
+        },
+        {
+          "slug": "c-2e2ded42730a",
+          "name": "大理白族自治州",
+          "label": "大理白族自治州",
+          "count": 18,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-2e2ded42730a/chunk.v1.json"
+        },
+        {
+          "slug": "c-70ea27ad1835",
+          "name": "德宏傣族景颇族自治州",
+          "label": "德宏傣族景颇族自治州",
+          "count": 2,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-70ea27ad1835/chunk.v1.json"
+        },
+        {
+          "slug": "c-f2ebeca71e54",
+          "name": "怒江傈僳族自治州",
+          "label": "怒江傈僳族自治州",
+          "count": 1,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-f2ebeca71e54/chunk.v1.json"
+        },
+        {
+          "slug": "c-52d77cec216b",
+          "name": "文山壮族苗族自治州",
+          "label": "文山壮族苗族自治州",
+          "count": 6,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-52d77cec216b/chunk.v1.json"
+        },
+        {
+          "slug": "c-7503d9b7f358",
+          "name": "昆明市",
+          "label": "昆明市",
+          "count": 214,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-7503d9b7f358/chunk.v1.json"
+        },
+        {
+          "slug": "c-19bb6dbda570",
+          "name": "昭通市",
+          "label": "昭通市",
+          "count": 17,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-19bb6dbda570/chunk.v1.json"
+        },
+        {
+          "slug": "c-a4e36219991e",
+          "name": "普洱市",
+          "label": "普洱市",
+          "count": 27,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-a4e36219991e/chunk.v1.json"
+        },
+        {
+          "slug": "c-f5aa49e53f33",
+          "name": "曲靖市",
+          "label": "曲靖市",
+          "count": 15,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-f5aa49e53f33/chunk.v1.json"
+        },
+        {
+          "slug": "c-b31ca74a104b",
+          "name": "楚雄彝族自治州",
+          "label": "楚雄彝族自治州",
+          "count": 74,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-b31ca74a104b/chunk.v1.json"
+        },
+        {
+          "slug": "c-b0fdadb8d63f",
+          "name": "玉溪市",
+          "label": "玉溪市",
+          "count": 28,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-b0fdadb8d63f/chunk.v1.json"
+        },
+        {
+          "slug": "c-54e3f2b661df",
+          "name": "红河哈尼族彝族自治州",
+          "label": "红河哈尼族彝族自治州",
+          "count": 51,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-54e3f2b661df/chunk.v1.json"
+        },
+        {
+          "slug": "c-4e35376c617f",
+          "name": "西双版纳傣族自治州",
+          "label": "西双版纳傣族自治州",
+          "count": 12,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-4e35376c617f/chunk.v1.json"
+        },
+        {
+          "slug": "c-b4d6652bfd15",
+          "name": "迪庆藏族自治州",
+          "label": "迪庆藏族自治州",
+          "count": 7,
+          "url": "/data/community-facilities/p-5b4e2414fa0a/c-b4d6652bfd15/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-4fa8c90e9504",
+      "name": "内蒙古自治区",
+      "count": 1519,
+      "cities": [
+        {
+          "slug": "c-5ba27ec5aa37",
+          "name": "乌兰察布市",
+          "label": "乌兰察布市",
+          "count": 8,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-5ba27ec5aa37/chunk.v1.json"
+        },
+        {
+          "slug": "c-374a172040b1",
+          "name": "乌海市",
+          "label": "乌海市",
+          "count": 27,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-374a172040b1/chunk.v1.json"
+        },
+        {
+          "slug": "c-b5619b839779",
+          "name": "兴安盟",
+          "label": "兴安盟",
+          "count": 37,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-b5619b839779/chunk.v1.json"
+        },
+        {
+          "slug": "c-4aad835282a3",
+          "name": "包头市",
+          "label": "包头市",
+          "count": 63,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-4aad835282a3/chunk.v1.json"
+        },
+        {
+          "slug": "c-db50fd2b985a",
+          "name": "呼伦贝尔市",
+          "label": "呼伦贝尔市",
+          "count": 52,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-db50fd2b985a/chunk.v1.json"
+        },
+        {
+          "slug": "c-49230c0e9ad5",
+          "name": "呼和浩特市",
+          "label": "呼和浩特市",
+          "count": 130,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-49230c0e9ad5/chunk.v1.json"
+        },
+        {
+          "slug": "c-cfad2abde014",
+          "name": "巴彦淖尔市",
+          "label": "巴彦淖尔市",
+          "count": 21,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-cfad2abde014/chunk.v1.json"
+        },
+        {
+          "slug": "c-0ddb4d1581e5",
+          "name": "赤峰市",
+          "label": "赤峰市",
+          "count": 1014,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-0ddb4d1581e5/chunk.v1.json"
+        },
+        {
+          "slug": "c-637649f1c7a4",
+          "name": "通辽市",
+          "label": "通辽市",
+          "count": 66,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-637649f1c7a4/chunk.v1.json"
+        },
+        {
+          "slug": "c-59881ed16df7",
+          "name": "鄂尔多斯市",
+          "label": "鄂尔多斯市",
+          "count": 54,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-59881ed16df7/chunk.v1.json"
+        },
+        {
+          "slug": "c-6c24ee9ca729",
+          "name": "锡林郭勒盟",
+          "label": "锡林郭勒盟",
+          "count": 42,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-6c24ee9ca729/chunk.v1.json"
+        },
+        {
+          "slug": "c-209a62bffb72",
+          "name": "阿拉善盟",
+          "label": "阿拉善盟",
+          "count": 5,
+          "url": "/data/community-facilities/p-4fa8c90e9504/c-209a62bffb72/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-18910c0427ac",
+      "name": "北京市",
+      "count": 1484,
+      "cities": [
+        {
+          "slug": "c-61d892511adc",
+          "name": "北京市",
+          "label": "北京市",
+          "count": 1484,
+          "url": "/data/community-facilities/p-18910c0427ac/c-61d892511adc/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-6504bc2e11a8",
+      "name": "吉林省",
+      "count": 234,
+      "cities": [
+        {
+          "slug": "c-d3ff6db6d969",
+          "name": "吉林市",
+          "label": "吉林市",
+          "count": 69,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-d3ff6db6d969/chunk.v1.json"
+        },
+        {
+          "slug": "c-6f5959b8cbf0",
+          "name": "四平市",
+          "label": "四平市",
+          "count": 13,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-6f5959b8cbf0/chunk.v1.json"
+        },
+        {
+          "slug": "c-95c1834ea3a6",
+          "name": "延边朝鲜族自治州",
+          "label": "延边朝鲜族自治州",
+          "count": 16,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-95c1834ea3a6/chunk.v1.json"
+        },
+        {
+          "slug": "c-f86d67b756e7",
+          "name": "松原市",
+          "label": "松原市",
+          "count": 10,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-f86d67b756e7/chunk.v1.json"
+        },
+        {
+          "slug": "c-f382cac82225",
+          "name": "白城市",
+          "label": "白城市",
+          "count": 28,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-f382cac82225/chunk.v1.json"
+        },
+        {
+          "slug": "c-394dd17081ae",
+          "name": "白山市",
+          "label": "白山市",
+          "count": 10,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-394dd17081ae/chunk.v1.json"
+        },
+        {
+          "slug": "c-8c2903a74d24",
+          "name": "辽源市",
+          "label": "辽源市",
+          "count": 26,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-8c2903a74d24/chunk.v1.json"
+        },
+        {
+          "slug": "c-ff641f77451c",
+          "name": "通化市",
+          "label": "通化市",
+          "count": 15,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-ff641f77451c/chunk.v1.json"
+        },
+        {
+          "slug": "c-3a955b3cc096",
+          "name": "长春市",
+          "label": "长春市",
+          "count": 47,
+          "url": "/data/community-facilities/p-6504bc2e11a8/c-3a955b3cc096/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-516a7ed467fc",
+      "name": "四川省",
+      "count": 1959,
+      "cities": [
+        {
+          "slug": "c-212fdb70889a",
+          "name": "乐山市",
+          "label": "乐山市",
+          "count": 28,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-212fdb70889a/chunk.v1.json"
+        },
+        {
+          "slug": "c-79422063f96a",
+          "name": "内江市",
+          "label": "内江市",
+          "count": 117,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-79422063f96a/chunk.v1.json"
+        },
+        {
+          "slug": "c-c017d9ff00f6",
+          "name": "凉山彝族自治州",
+          "label": "凉山彝族自治州",
+          "count": 197,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-c017d9ff00f6/chunk.v1.json"
+        },
+        {
+          "slug": "c-5a8dc6dc5b37",
+          "name": "南充市",
+          "label": "南充市",
+          "count": 184,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-5a8dc6dc5b37/chunk.v1.json"
+        },
+        {
+          "slug": "c-fdcf7489dac5",
+          "name": "宜宾市",
+          "label": "宜宾市",
+          "count": 112,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-fdcf7489dac5/chunk.v1.json"
+        },
+        {
+          "slug": "c-bd201f993a03",
+          "name": "巴中市",
+          "label": "巴中市",
+          "count": 70,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-bd201f993a03/chunk.v1.json"
+        },
+        {
+          "slug": "c-abc61269370c",
+          "name": "广元市",
+          "label": "广元市",
+          "count": 52,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-abc61269370c/chunk.v1.json"
+        },
+        {
+          "slug": "c-38769d5ccf6f",
+          "name": "广安市",
+          "label": "广安市",
+          "count": 49,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-38769d5ccf6f/chunk.v1.json"
+        },
+        {
+          "slug": "c-dd299aeb4278",
+          "name": "德阳市",
+          "label": "德阳市",
+          "count": 50,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-dd299aeb4278/chunk.v1.json"
+        },
+        {
+          "slug": "c-caf4ee946011",
+          "name": "成都市",
+          "label": "成都市",
+          "count": 566,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-caf4ee946011/chunk.v1.json"
+        },
+        {
+          "slug": "c-d16f33de173b",
+          "name": "攀枝花市",
+          "label": "攀枝花市",
+          "count": 8,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-d16f33de173b/chunk.v1.json"
+        },
+        {
+          "slug": "c-d0439645b603",
+          "name": "泸州市",
+          "label": "泸州市",
+          "count": 73,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-d0439645b603/chunk.v1.json"
+        },
+        {
+          "slug": "c-d5887a4184b9",
+          "name": "甘孜藏族自治州",
+          "label": "甘孜藏族自治州",
+          "count": 35,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-d5887a4184b9/chunk.v1.json"
+        },
+        {
+          "slug": "c-05f70eba843e",
+          "name": "眉山市",
+          "label": "眉山市",
+          "count": 10,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-05f70eba843e/chunk.v1.json"
+        },
+        {
+          "slug": "c-e5eebfd78ff1",
+          "name": "绵阳市",
+          "label": "绵阳市",
+          "count": 150,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-e5eebfd78ff1/chunk.v1.json"
+        },
+        {
+          "slug": "c-71eae41ed599",
+          "name": "自贡市",
+          "label": "自贡市",
+          "count": 63,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-71eae41ed599/chunk.v1.json"
+        },
+        {
+          "slug": "c-114c0f572b23",
+          "name": "资阳市",
+          "label": "资阳市",
+          "count": 19,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-114c0f572b23/chunk.v1.json"
+        },
+        {
+          "slug": "c-34f27088293f",
+          "name": "达州市",
+          "label": "达州市",
+          "count": 35,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-34f27088293f/chunk.v1.json"
+        },
+        {
+          "slug": "c-00bac9ef15de",
+          "name": "遂宁市",
+          "label": "遂宁市",
+          "count": 73,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-00bac9ef15de/chunk.v1.json"
+        },
+        {
+          "slug": "c-dce6dacc40ca",
+          "name": "阿坝藏族羌族自治州",
+          "label": "阿坝藏族羌族自治州",
+          "count": 14,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-dce6dacc40ca/chunk.v1.json"
+        },
+        {
+          "slug": "c-d158fa238bc9",
+          "name": "雅安市",
+          "label": "雅安市",
+          "count": 54,
+          "url": "/data/community-facilities/p-516a7ed467fc/c-d158fa238bc9/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-fa5d66a40610",
+      "name": "天津市",
+      "count": 487,
+      "cities": [
+        {
+          "slug": "c-52b6cb1fb64e",
+          "name": "天津市",
+          "label": "天津市",
+          "count": 487,
+          "url": "/data/community-facilities/p-fa5d66a40610/c-52b6cb1fb64e/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-44837e6aca8e",
+      "name": "宁夏回族自治区",
+      "count": 221,
+      "cities": [
+        {
+          "slug": "c-d6ba94493dcd",
+          "name": "中卫市",
+          "label": "中卫市",
+          "count": 23,
+          "url": "/data/community-facilities/p-44837e6aca8e/c-d6ba94493dcd/chunk.v1.json"
+        },
+        {
+          "slug": "c-28b1f08fd94d",
+          "name": "吴忠市",
+          "label": "吴忠市",
+          "count": 28,
+          "url": "/data/community-facilities/p-44837e6aca8e/c-28b1f08fd94d/chunk.v1.json"
+        },
+        {
+          "slug": "c-ba031aeaceb5",
+          "name": "固原市",
+          "label": "固原市",
+          "count": 37,
+          "url": "/data/community-facilities/p-44837e6aca8e/c-ba031aeaceb5/chunk.v1.json"
+        },
+        {
+          "slug": "c-0a174f8441fb",
+          "name": "石嘴山市",
+          "label": "石嘴山市",
+          "count": 63,
+          "url": "/data/community-facilities/p-44837e6aca8e/c-0a174f8441fb/chunk.v1.json"
+        },
+        {
+          "slug": "c-e36531667a47",
+          "name": "银川市",
+          "label": "银川市",
+          "count": 70,
+          "url": "/data/community-facilities/p-44837e6aca8e/c-e36531667a47/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-dc483ac9f013",
+      "name": "安徽省",
+      "count": 922,
+      "cities": [
+        {
+          "slug": "c-d0a742d63666",
+          "name": "亳州市",
+          "label": "亳州市",
+          "count": 7,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-d0a742d63666/chunk.v1.json"
+        },
+        {
+          "slug": "c-502cc8042663",
+          "name": "六安市",
+          "label": "六安市",
+          "count": 256,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-502cc8042663/chunk.v1.json"
+        },
+        {
+          "slug": "c-f97b763c28c9",
+          "name": "合肥市",
+          "label": "合肥市",
+          "count": 63,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-f97b763c28c9/chunk.v1.json"
+        },
+        {
+          "slug": "c-d965edecc8ef",
+          "name": "安庆市",
+          "label": "安庆市",
+          "count": 74,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-d965edecc8ef/chunk.v1.json"
+        },
+        {
+          "slug": "c-b3089aa4c525",
+          "name": "宣城市",
+          "label": "宣城市",
+          "count": 13,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-b3089aa4c525/chunk.v1.json"
+        },
+        {
+          "slug": "c-a6b19f397724",
+          "name": "宿州市",
+          "label": "宿州市",
+          "count": 20,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-a6b19f397724/chunk.v1.json"
+        },
+        {
+          "slug": "c-701bb2071782",
+          "name": "池州市",
+          "label": "池州市",
+          "count": 60,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-701bb2071782/chunk.v1.json"
+        },
+        {
+          "slug": "c-99ba3e99b43f",
+          "name": "淮北市",
+          "label": "淮北市",
+          "count": 65,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-99ba3e99b43f/chunk.v1.json"
+        },
+        {
+          "slug": "c-b8146226c415",
+          "name": "淮南市",
+          "label": "淮南市",
+          "count": 4,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-b8146226c415/chunk.v1.json"
+        },
+        {
+          "slug": "c-a60ccba5eba6",
+          "name": "滁州市",
+          "label": "滁州市",
+          "count": 123,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-a60ccba5eba6/chunk.v1.json"
+        },
+        {
+          "slug": "c-cdbcdc5caed0",
+          "name": "芜湖市",
+          "label": "芜湖市",
+          "count": 77,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-cdbcdc5caed0/chunk.v1.json"
+        },
+        {
+          "slug": "c-d735dcd4c432",
+          "name": "蚌埠市",
+          "label": "蚌埠市",
+          "count": 86,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-d735dcd4c432/chunk.v1.json"
+        },
+        {
+          "slug": "c-03a62ade44c5",
+          "name": "铜陵市",
+          "label": "铜陵市",
+          "count": 8,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-03a62ade44c5/chunk.v1.json"
+        },
+        {
+          "slug": "c-52bbffa772cb",
+          "name": "阜阳市",
+          "label": "阜阳市",
+          "count": 11,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-52bbffa772cb/chunk.v1.json"
+        },
+        {
+          "slug": "c-493b4011e12f",
+          "name": "马鞍山市",
+          "label": "马鞍山市",
+          "count": 29,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-493b4011e12f/chunk.v1.json"
+        },
+        {
+          "slug": "c-e1f6191c1b15",
+          "name": "黄山市",
+          "label": "黄山市",
+          "count": 26,
+          "url": "/data/community-facilities/p-dc483ac9f013/c-e1f6191c1b15/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-b85b578cd475",
+      "name": "山东省",
+      "count": 2227,
+      "cities": [
+        {
+          "slug": "c-7f2690795dab",
+          "name": "东营市",
+          "label": "东营市",
+          "count": 7,
+          "url": "/data/community-facilities/p-b85b578cd475/c-7f2690795dab/chunk.v1.json"
+        },
+        {
+          "slug": "c-5f4e733e0fa4",
+          "name": "临沂市",
+          "label": "临沂市",
+          "count": 85,
+          "url": "/data/community-facilities/p-b85b578cd475/c-5f4e733e0fa4/chunk.v1.json"
+        },
+        {
+          "slug": "c-e6e7ce542e54",
+          "name": "威海市",
+          "label": "威海市",
+          "count": 712,
+          "url": "/data/community-facilities/p-b85b578cd475/c-e6e7ce542e54/chunk.v1.json"
+        },
+        {
+          "slug": "c-2dff5c4527b1",
+          "name": "德州市",
+          "label": "德州市",
+          "count": 122,
+          "url": "/data/community-facilities/p-b85b578cd475/c-2dff5c4527b1/chunk.v1.json"
+        },
+        {
+          "slug": "c-affca7fc297e",
+          "name": "日照市",
+          "label": "日照市",
+          "count": 51,
+          "url": "/data/community-facilities/p-b85b578cd475/c-affca7fc297e/chunk.v1.json"
+        },
+        {
+          "slug": "c-abfd4f38bcf4",
+          "name": "枣庄市",
+          "label": "枣庄市",
+          "count": 38,
+          "url": "/data/community-facilities/p-b85b578cd475/c-abfd4f38bcf4/chunk.v1.json"
+        },
+        {
+          "slug": "c-0d71ca1c498d",
+          "name": "泰安市",
+          "label": "泰安市",
+          "count": 247,
+          "url": "/data/community-facilities/p-b85b578cd475/c-0d71ca1c498d/chunk.v1.json"
+        },
+        {
+          "slug": "c-3d8a21240057",
+          "name": "济南市",
+          "label": "济南市",
+          "count": 221,
+          "url": "/data/community-facilities/p-b85b578cd475/c-3d8a21240057/chunk.v1.json"
+        },
+        {
+          "slug": "c-1c7c69977b51",
+          "name": "济宁市",
+          "label": "济宁市",
+          "count": 57,
+          "url": "/data/community-facilities/p-b85b578cd475/c-1c7c69977b51/chunk.v1.json"
+        },
+        {
+          "slug": "c-e16dfd5d519e",
+          "name": "淄博市",
+          "label": "淄博市",
+          "count": 130,
+          "url": "/data/community-facilities/p-b85b578cd475/c-e16dfd5d519e/chunk.v1.json"
+        },
+        {
+          "slug": "c-e0cd46fe4cfe",
+          "name": "滨州市",
+          "label": "滨州市",
+          "count": 33,
+          "url": "/data/community-facilities/p-b85b578cd475/c-e0cd46fe4cfe/chunk.v1.json"
+        },
+        {
+          "slug": "c-08c1b27db6b8",
+          "name": "潍坊市",
+          "label": "潍坊市",
+          "count": 64,
+          "url": "/data/community-facilities/p-b85b578cd475/c-08c1b27db6b8/chunk.v1.json"
+        },
+        {
+          "slug": "c-884e3c7ea18a",
+          "name": "烟台市",
+          "label": "烟台市",
+          "count": 123,
+          "url": "/data/community-facilities/p-b85b578cd475/c-884e3c7ea18a/chunk.v1.json"
+        },
+        {
+          "slug": "c-aa5b33de8ee1",
+          "name": "聊城市",
+          "label": "聊城市",
+          "count": 148,
+          "url": "/data/community-facilities/p-b85b578cd475/c-aa5b33de8ee1/chunk.v1.json"
+        },
+        {
+          "slug": "c-dd03ad9a8a32",
+          "name": "菏泽市",
+          "label": "菏泽市",
+          "count": 58,
+          "url": "/data/community-facilities/p-b85b578cd475/c-dd03ad9a8a32/chunk.v1.json"
+        },
+        {
+          "slug": "c-a8fb92cbcb0f",
+          "name": "青岛市",
+          "label": "青岛市",
+          "count": 131,
+          "url": "/data/community-facilities/p-b85b578cd475/c-a8fb92cbcb0f/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-a72a4c9cf9ae",
+      "name": "山西省",
+      "count": 758,
+      "cities": [
+        {
+          "slug": "c-3b3cda50cf6a",
+          "name": "临汾市",
+          "label": "临汾市",
+          "count": 132,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-3b3cda50cf6a/chunk.v1.json"
+        },
+        {
+          "slug": "c-7ec752855942",
+          "name": "吕梁市",
+          "label": "吕梁市",
+          "count": 142,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-7ec752855942/chunk.v1.json"
+        },
+        {
+          "slug": "c-67da2697e524",
+          "name": "大同市",
+          "label": "大同市",
+          "count": 39,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-67da2697e524/chunk.v1.json"
+        },
+        {
+          "slug": "c-4c6228a4732b",
+          "name": "太原市",
+          "label": "太原市",
+          "count": 99,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-4c6228a4732b/chunk.v1.json"
+        },
+        {
+          "slug": "c-196d8f5e8b04",
+          "name": "忻州市",
+          "label": "忻州市",
+          "count": 125,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-196d8f5e8b04/chunk.v1.json"
+        },
+        {
+          "slug": "c-1aa05222e2a9",
+          "name": "晋中市",
+          "label": "晋中市",
+          "count": 43,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-1aa05222e2a9/chunk.v1.json"
+        },
+        {
+          "slug": "c-531b13c4049b",
+          "name": "晋城市",
+          "label": "晋城市",
+          "count": 39,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-531b13c4049b/chunk.v1.json"
+        },
+        {
+          "slug": "c-bd98e253efa2",
+          "name": "朔州市",
+          "label": "朔州市",
+          "count": 11,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-bd98e253efa2/chunk.v1.json"
+        },
+        {
+          "slug": "c-b6a547e63a52",
+          "name": "运城市",
+          "label": "运城市",
+          "count": 39,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-b6a547e63a52/chunk.v1.json"
+        },
+        {
+          "slug": "c-2fcd86388ca8",
+          "name": "长治市",
+          "label": "长治市",
+          "count": 52,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-2fcd86388ca8/chunk.v1.json"
+        },
+        {
+          "slug": "c-2f67ebba3661",
+          "name": "阳泉市",
+          "label": "阳泉市",
+          "count": 37,
+          "url": "/data/community-facilities/p-a72a4c9cf9ae/c-2f67ebba3661/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-ee410024807c",
+      "name": "广东省",
+      "count": 1234,
+      "cities": [
+        {
+          "slug": "c-0d26b8d8c0dc",
+          "name": "东莞市",
+          "label": "东莞市",
+          "count": 66,
+          "url": "/data/community-facilities/p-ee410024807c/c-0d26b8d8c0dc/chunk.v1.json"
+        },
+        {
+          "slug": "c-ef8a50d81e32",
+          "name": "中山市",
+          "label": "中山市",
+          "count": 35,
+          "url": "/data/community-facilities/p-ee410024807c/c-ef8a50d81e32/chunk.v1.json"
+        },
+        {
+          "slug": "c-2294d9042107",
+          "name": "云浮市",
+          "label": "云浮市",
+          "count": 54,
+          "url": "/data/community-facilities/p-ee410024807c/c-2294d9042107/chunk.v1.json"
+        },
+        {
+          "slug": "c-7dbe8bedf8ce",
+          "name": "佛山市",
+          "label": "佛山市",
+          "count": 132,
+          "url": "/data/community-facilities/p-ee410024807c/c-7dbe8bedf8ce/chunk.v1.json"
+        },
+        {
+          "slug": "c-298485e175ee",
+          "name": "广州市",
+          "label": "广州市",
+          "count": 241,
+          "url": "/data/community-facilities/p-ee410024807c/c-298485e175ee/chunk.v1.json"
+        },
+        {
+          "slug": "c-a55f6c5ca308",
+          "name": "惠州市",
+          "label": "惠州市",
+          "count": 81,
+          "url": "/data/community-facilities/p-ee410024807c/c-a55f6c5ca308/chunk.v1.json"
+        },
+        {
+          "slug": "c-1fe3e5845c86",
+          "name": "揭阳市",
+          "label": "揭阳市",
+          "count": 13,
+          "url": "/data/community-facilities/p-ee410024807c/c-1fe3e5845c86/chunk.v1.json"
+        },
+        {
+          "slug": "c-7ecda8dc4a75",
+          "name": "梅州市",
+          "label": "梅州市",
+          "count": 45,
+          "url": "/data/community-facilities/p-ee410024807c/c-7ecda8dc4a75/chunk.v1.json"
+        },
+        {
+          "slug": "c-c72a44887ec6",
+          "name": "汕头市",
+          "label": "汕头市",
+          "count": 76,
+          "url": "/data/community-facilities/p-ee410024807c/c-c72a44887ec6/chunk.v1.json"
+        },
+        {
+          "slug": "c-a8c6e57e18f6",
+          "name": "汕尾市",
+          "label": "汕尾市",
+          "count": 41,
+          "url": "/data/community-facilities/p-ee410024807c/c-a8c6e57e18f6/chunk.v1.json"
+        },
+        {
+          "slug": "c-66e9ff4fd0cd",
+          "name": "江门市",
+          "label": "江门市",
+          "count": 16,
+          "url": "/data/community-facilities/p-ee410024807c/c-66e9ff4fd0cd/chunk.v1.json"
+        },
+        {
+          "slug": "c-d8684c6b1ac3",
+          "name": "河源市",
+          "label": "河源市",
+          "count": 126,
+          "url": "/data/community-facilities/p-ee410024807c/c-d8684c6b1ac3/chunk.v1.json"
+        },
+        {
+          "slug": "c-0d476b21c028",
+          "name": "深圳市",
+          "label": "深圳市",
+          "count": 133,
+          "url": "/data/community-facilities/p-ee410024807c/c-0d476b21c028/chunk.v1.json"
+        },
+        {
+          "slug": "c-31f9d4391e72",
+          "name": "清远市",
+          "label": "清远市",
+          "count": 54,
+          "url": "/data/community-facilities/p-ee410024807c/c-31f9d4391e72/chunk.v1.json"
+        },
+        {
+          "slug": "c-3831a619fcbb",
+          "name": "湛江市",
+          "label": "湛江市",
+          "count": 45,
+          "url": "/data/community-facilities/p-ee410024807c/c-3831a619fcbb/chunk.v1.json"
+        },
+        {
+          "slug": "c-d71709d07fa9",
+          "name": "潮州市",
+          "label": "潮州市",
+          "count": 8,
+          "url": "/data/community-facilities/p-ee410024807c/c-d71709d07fa9/chunk.v1.json"
+        },
+        {
+          "slug": "c-a27e70595281",
+          "name": "珠海市",
+          "label": "珠海市",
+          "count": 31,
+          "url": "/data/community-facilities/p-ee410024807c/c-a27e70595281/chunk.v1.json"
+        },
+        {
+          "slug": "c-b64e8009777b",
+          "name": "肇庆市",
+          "label": "肇庆市",
+          "count": 25,
+          "url": "/data/community-facilities/p-ee410024807c/c-b64e8009777b/chunk.v1.json"
+        },
+        {
+          "slug": "c-fbd521abbaa4",
+          "name": "茂名市",
+          "label": "茂名市",
+          "count": 2,
+          "url": "/data/community-facilities/p-ee410024807c/c-fbd521abbaa4/chunk.v1.json"
+        },
+        {
+          "slug": "c-b3c701b37e6d",
+          "name": "韶关市",
+          "label": "韶关市",
+          "count": 10,
+          "url": "/data/community-facilities/p-ee410024807c/c-b3c701b37e6d/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-ae809897af7a",
+      "name": "广西壮族自治区",
+      "count": 426,
+      "cities": [
+        {
+          "slug": "c-4d2153c4ee3c",
+          "name": "北海市",
+          "label": "北海市",
+          "count": 27,
+          "url": "/data/community-facilities/p-ae809897af7a/c-4d2153c4ee3c/chunk.v1.json"
+        },
+        {
+          "slug": "c-5dc72ed249c8",
+          "name": "南宁市",
+          "label": "南宁市",
+          "count": 158,
+          "url": "/data/community-facilities/p-ae809897af7a/c-5dc72ed249c8/chunk.v1.json"
+        },
+        {
+          "slug": "c-b3555be2eb0e",
+          "name": "崇左市",
+          "label": "崇左市",
+          "count": 15,
+          "url": "/data/community-facilities/p-ae809897af7a/c-b3555be2eb0e/chunk.v1.json"
+        },
+        {
+          "slug": "c-2f4ccf638005",
+          "name": "来宾市",
+          "label": "来宾市",
+          "count": 26,
+          "url": "/data/community-facilities/p-ae809897af7a/c-2f4ccf638005/chunk.v1.json"
+        },
+        {
+          "slug": "c-d58dc545b8fe",
+          "name": "柳州市",
+          "label": "柳州市",
+          "count": 40,
+          "url": "/data/community-facilities/p-ae809897af7a/c-d58dc545b8fe/chunk.v1.json"
+        },
+        {
+          "slug": "c-55e79fbc4a03",
+          "name": "桂林市",
+          "label": "桂林市",
+          "count": 27,
+          "url": "/data/community-facilities/p-ae809897af7a/c-55e79fbc4a03/chunk.v1.json"
+        },
+        {
+          "slug": "c-bda42896933e",
+          "name": "梧州市",
+          "label": "梧州市",
+          "count": 15,
+          "url": "/data/community-facilities/p-ae809897af7a/c-bda42896933e/chunk.v1.json"
+        },
+        {
+          "slug": "c-a3a7cdd91277",
+          "name": "河池市",
+          "label": "河池市",
+          "count": 21,
+          "url": "/data/community-facilities/p-ae809897af7a/c-a3a7cdd91277/chunk.v1.json"
+        },
+        {
+          "slug": "c-50274d986087",
+          "name": "玉林市",
+          "label": "玉林市",
+          "count": 40,
+          "url": "/data/community-facilities/p-ae809897af7a/c-50274d986087/chunk.v1.json"
+        },
+        {
+          "slug": "c-a445eedf8cc4",
+          "name": "百色市",
+          "label": "百色市",
+          "count": 14,
+          "url": "/data/community-facilities/p-ae809897af7a/c-a445eedf8cc4/chunk.v1.json"
+        },
+        {
+          "slug": "c-6a57befbe98c",
+          "name": "贵港市",
+          "label": "贵港市",
+          "count": 2,
+          "url": "/data/community-facilities/p-ae809897af7a/c-6a57befbe98c/chunk.v1.json"
+        },
+        {
+          "slug": "c-f76a8c51d59a",
+          "name": "贺州市",
+          "label": "贺州市",
+          "count": 8,
+          "url": "/data/community-facilities/p-ae809897af7a/c-f76a8c51d59a/chunk.v1.json"
+        },
+        {
+          "slug": "c-055094c2a3ed",
+          "name": "钦州市",
+          "label": "钦州市",
+          "count": 26,
+          "url": "/data/community-facilities/p-ae809897af7a/c-055094c2a3ed/chunk.v1.json"
+        },
+        {
+          "slug": "c-3715f5d0767a",
+          "name": "防城港市",
+          "label": "防城港市",
+          "count": 7,
+          "url": "/data/community-facilities/p-ae809897af7a/c-3715f5d0767a/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-cd0c29a578fb",
+      "name": "新疆维吾尔自治区",
+      "count": 534,
+      "cities": [
+        {
+          "slug": "c-a8ff64077e0f",
+          "name": "乌鲁木齐市",
+          "label": "乌鲁木齐市",
+          "count": 151,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-a8ff64077e0f/chunk.v1.json"
+        },
+        {
+          "slug": "c-f824dd229f08",
+          "name": "伊犁哈萨克自治州",
+          "label": "伊犁哈萨克自治州",
+          "count": 77,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-f824dd229f08/chunk.v1.json"
+        },
+        {
+          "slug": "c-4ed9f60f550e",
+          "name": "克孜勒苏柯尔克孜自治州",
+          "label": "克孜勒苏柯尔克孜自治州",
+          "count": 12,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-4ed9f60f550e/chunk.v1.json"
+        },
+        {
+          "slug": "c-ed384c3151b0",
+          "name": "克拉玛依市",
+          "label": "克拉玛依市",
+          "count": 67,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-ed384c3151b0/chunk.v1.json"
+        },
+        {
+          "slug": "c-8621b013f5a3",
+          "name": "博尔塔拉蒙古自治州",
+          "label": "博尔塔拉蒙古自治州",
+          "count": 4,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-8621b013f5a3/chunk.v1.json"
+        },
+        {
+          "slug": "c-d4c687e50746",
+          "name": "吐鲁番市",
+          "label": "吐鲁番市",
+          "count": 5,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-d4c687e50746/chunk.v1.json"
+        },
+        {
+          "slug": "c-d32cad6eab15",
+          "name": "和田地区",
+          "label": "和田地区",
+          "count": 47,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-d32cad6eab15/chunk.v1.json"
+        },
+        {
+          "slug": "c-2027f7fc1738",
+          "name": "哈密市",
+          "label": "哈密市",
+          "count": 17,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-2027f7fc1738/chunk.v1.json"
+        },
+        {
+          "slug": "c-30bd4bd065de",
+          "name": "喀什地区",
+          "label": "喀什地区",
+          "count": 61,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-30bd4bd065de/chunk.v1.json"
+        },
+        {
+          "slug": "c-6cb9b36199e8",
+          "name": "塔城地区",
+          "label": "塔城地区",
+          "count": 11,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-6cb9b36199e8/chunk.v1.json"
+        },
+        {
+          "slug": "c-08da9c8e33ec",
+          "name": "巴音郭楞蒙古自治州",
+          "label": "巴音郭楞蒙古自治州",
+          "count": 29,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-08da9c8e33ec/chunk.v1.json"
+        },
+        {
+          "slug": "c-d00e56fffaab",
+          "name": "昌吉回族自治州",
+          "label": "昌吉回族自治州",
+          "count": 31,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-d00e56fffaab/chunk.v1.json"
+        },
+        {
+          "slug": "c-acc7ea7b8cea",
+          "name": "阿克苏地区",
+          "label": "阿克苏地区",
+          "count": 22,
+          "url": "/data/community-facilities/p-cd0c29a578fb/c-acc7ea7b8cea/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-ac7240a660d1",
+      "name": "江苏省",
+      "count": 1839,
+      "cities": [
+        {
+          "slug": "c-78652ddd8163",
+          "name": "南京市",
+          "label": "南京市",
+          "count": 385,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-78652ddd8163/chunk.v1.json"
+        },
+        {
+          "slug": "c-db550baa654a",
+          "name": "南通市",
+          "label": "南通市",
+          "count": 272,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-db550baa654a/chunk.v1.json"
+        },
+        {
+          "slug": "c-8a1e9be58636",
+          "name": "宿迁市",
+          "label": "宿迁市",
+          "count": 71,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-8a1e9be58636/chunk.v1.json"
+        },
+        {
+          "slug": "c-0e6d8d515d1f",
+          "name": "常州市",
+          "label": "常州市",
+          "count": 15,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-0e6d8d515d1f/chunk.v1.json"
+        },
+        {
+          "slug": "c-c3ae1cc7e9ea",
+          "name": "徐州市",
+          "label": "徐州市",
+          "count": 54,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-c3ae1cc7e9ea/chunk.v1.json"
+        },
+        {
+          "slug": "c-c6acb548e5f8",
+          "name": "扬州市",
+          "label": "扬州市",
+          "count": 143,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-c6acb548e5f8/chunk.v1.json"
+        },
+        {
+          "slug": "c-95eaa6d29801",
+          "name": "无锡市",
+          "label": "无锡市",
+          "count": 731,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-95eaa6d29801/chunk.v1.json"
+        },
+        {
+          "slug": "c-2b9782d0a120",
+          "name": "泰州市",
+          "label": "泰州市",
+          "count": 16,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-2b9782d0a120/chunk.v1.json"
+        },
+        {
+          "slug": "c-83c7413809fb",
+          "name": "淮安市",
+          "label": "淮安市",
+          "count": 3,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-83c7413809fb/chunk.v1.json"
+        },
+        {
+          "slug": "c-eb18d31d477c",
+          "name": "盐城市",
+          "label": "盐城市",
+          "count": 67,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-eb18d31d477c/chunk.v1.json"
+        },
+        {
+          "slug": "c-58a7d56d19a3",
+          "name": "苏州市",
+          "label": "苏州市",
+          "count": 11,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-58a7d56d19a3/chunk.v1.json"
+        },
+        {
+          "slug": "c-c07ae4abc1a7",
+          "name": "连云港市",
+          "label": "连云港市",
+          "count": 17,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-c07ae4abc1a7/chunk.v1.json"
+        },
+        {
+          "slug": "c-fe983f2fd70d",
+          "name": "镇江市",
+          "label": "镇江市",
+          "count": 54,
+          "url": "/data/community-facilities/p-ac7240a660d1/c-fe983f2fd70d/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-6aad2fd5859c",
+      "name": "江西省",
+      "count": 777,
+      "cities": [
+        {
+          "slug": "c-3daed823e00b",
+          "name": "上饶市",
+          "label": "上饶市",
+          "count": 56,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-3daed823e00b/chunk.v1.json"
+        },
+        {
+          "slug": "c-60c59be3e88e",
+          "name": "九江市",
+          "label": "九江市",
+          "count": 90,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-60c59be3e88e/chunk.v1.json"
+        },
+        {
+          "slug": "c-2a79d5c81742",
+          "name": "南昌市",
+          "label": "南昌市",
+          "count": 38,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-2a79d5c81742/chunk.v1.json"
+        },
+        {
+          "slug": "c-83b1f4c711c7",
+          "name": "吉安市",
+          "label": "吉安市",
+          "count": 90,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-83b1f4c711c7/chunk.v1.json"
+        },
+        {
+          "slug": "c-079ec5647e68",
+          "name": "宜春市",
+          "label": "宜春市",
+          "count": 173,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-079ec5647e68/chunk.v1.json"
+        },
+        {
+          "slug": "c-145320d622ac",
+          "name": "抚州市",
+          "label": "抚州市",
+          "count": 44,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-145320d622ac/chunk.v1.json"
+        },
+        {
+          "slug": "c-fa025a6a30c0",
+          "name": "新余市",
+          "label": "新余市",
+          "count": 151,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-fa025a6a30c0/chunk.v1.json"
+        },
+        {
+          "slug": "c-95ef8517f4eb",
+          "name": "景德镇市",
+          "label": "景德镇市",
+          "count": 11,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-95ef8517f4eb/chunk.v1.json"
+        },
+        {
+          "slug": "c-6ac9dd4112ef",
+          "name": "萍乡市",
+          "label": "萍乡市",
+          "count": 4,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-6ac9dd4112ef/chunk.v1.json"
+        },
+        {
+          "slug": "c-8a8bac5369a9",
+          "name": "赣州市",
+          "label": "赣州市",
+          "count": 105,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-8a8bac5369a9/chunk.v1.json"
+        },
+        {
+          "slug": "c-8792e9f2d9d9",
+          "name": "鹰潭市",
+          "label": "鹰潭市",
+          "count": 15,
+          "url": "/data/community-facilities/p-6aad2fd5859c/c-8792e9f2d9d9/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-e69f6da6173d",
+      "name": "河北省",
+      "count": 10317,
+      "cities": [
+        {
+          "slug": "c-b9de3444b26a",
+          "name": "保定市",
+          "label": "保定市",
+          "count": 1547,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-b9de3444b26a/chunk.v1.json"
+        },
+        {
+          "slug": "c-1aca06aebd7d",
+          "name": "唐山市",
+          "label": "唐山市",
+          "count": 887,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-1aca06aebd7d/chunk.v1.json"
+        },
+        {
+          "slug": "c-c743ae7be531",
+          "name": "廊坊市",
+          "label": "廊坊市",
+          "count": 718,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-c743ae7be531/chunk.v1.json"
+        },
+        {
+          "slug": "c-9e73f7584812",
+          "name": "张家口市",
+          "label": "张家口市",
+          "count": 1864,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-9e73f7584812/chunk.v1.json"
+        },
+        {
+          "slug": "c-7a8c74930ac0",
+          "name": "承德市",
+          "label": "承德市",
+          "count": 252,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-7a8c74930ac0/chunk.v1.json"
+        },
+        {
+          "slug": "unassigned",
+          "name": null,
+          "label": "未标注地市",
+          "count": 10,
+          "url": "/data/community-facilities/p-e69f6da6173d/unassigned/chunk.v1.json"
+        },
+        {
+          "slug": "c-50fc84d78bdf",
+          "name": "沧州市",
+          "label": "沧州市",
+          "count": 922,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-50fc84d78bdf/chunk.v1.json"
+        },
+        {
+          "slug": "c-ba4cc16e04ba",
+          "name": "石家庄市",
+          "label": "石家庄市",
+          "count": 964,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-ba4cc16e04ba/chunk.v1.json"
+        },
+        {
+          "slug": "c-936e120c1062",
+          "name": "秦皇岛市",
+          "label": "秦皇岛市",
+          "count": 739,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-936e120c1062/chunk.v1.json"
+        },
+        {
+          "slug": "c-00e46273b6b4",
+          "name": "衡水市",
+          "label": "衡水市",
+          "count": 744,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-00e46273b6b4/chunk.v1.json"
+        },
+        {
+          "slug": "c-f67c352fcdb3",
+          "name": "邢台市",
+          "label": "邢台市",
+          "count": 430,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-f67c352fcdb3/chunk.v1.json"
+        },
+        {
+          "slug": "c-44b1e18757d1",
+          "name": "邯郸市",
+          "label": "邯郸市",
+          "count": 1240,
+          "url": "/data/community-facilities/p-e69f6da6173d/c-44b1e18757d1/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-f29569c0ead2",
+      "name": "河南省",
+      "count": 1439,
+      "cities": [
+        {
+          "slug": "c-facbc26d1cfc",
+          "name": "三门峡市",
+          "label": "三门峡市",
+          "count": 46,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-facbc26d1cfc/chunk.v1.json"
+        },
+        {
+          "slug": "c-af49183ecbd0",
+          "name": "信阳市",
+          "label": "信阳市",
+          "count": 10,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-af49183ecbd0/chunk.v1.json"
+        },
+        {
+          "slug": "c-867c1188ba33",
+          "name": "南阳市",
+          "label": "南阳市",
+          "count": 111,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-867c1188ba33/chunk.v1.json"
+        },
+        {
+          "slug": "c-ea0edbce0626",
+          "name": "周口市",
+          "label": "周口市",
+          "count": 39,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-ea0edbce0626/chunk.v1.json"
+        },
+        {
+          "slug": "c-de96b3cea1a4",
+          "name": "商丘市",
+          "label": "商丘市",
+          "count": 172,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-de96b3cea1a4/chunk.v1.json"
+        },
+        {
+          "slug": "c-cb237e8ef0df",
+          "name": "安阳市",
+          "label": "安阳市",
+          "count": 182,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-cb237e8ef0df/chunk.v1.json"
+        },
+        {
+          "slug": "c-fff3ebaa432c",
+          "name": "平顶山市",
+          "label": "平顶山市",
+          "count": 80,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-fff3ebaa432c/chunk.v1.json"
+        },
+        {
+          "slug": "c-d53d38e7876c",
+          "name": "开封市",
+          "label": "开封市",
+          "count": 117,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-d53d38e7876c/chunk.v1.json"
+        },
+        {
+          "slug": "c-217e83dc90c6",
+          "name": "新乡市",
+          "label": "新乡市",
+          "count": 63,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-217e83dc90c6/chunk.v1.json"
+        },
+        {
+          "slug": "c-723b6b3a6565",
+          "name": "洛阳市",
+          "label": "洛阳市",
+          "count": 83,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-723b6b3a6565/chunk.v1.json"
+        },
+        {
+          "slug": "c-95e428c8b9c4",
+          "name": "漯河市",
+          "label": "漯河市",
+          "count": 40,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-95e428c8b9c4/chunk.v1.json"
+        },
+        {
+          "slug": "c-cb9a89400aee",
+          "name": "濮阳市",
+          "label": "濮阳市",
+          "count": 11,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-cb9a89400aee/chunk.v1.json"
+        },
+        {
+          "slug": "c-85d1edcdee76",
+          "name": "焦作市",
+          "label": "焦作市",
+          "count": 155,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-85d1edcdee76/chunk.v1.json"
+        },
+        {
+          "slug": "c-30d70de9703d",
+          "name": "省直辖县级行政区划",
+          "label": "省直辖县级行政区划",
+          "count": 6,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-30d70de9703d/chunk.v1.json"
+        },
+        {
+          "slug": "c-692dcabc4641",
+          "name": "许昌市",
+          "label": "许昌市",
+          "count": 33,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-692dcabc4641/chunk.v1.json"
+        },
+        {
+          "slug": "c-8849915ddd85",
+          "name": "郑州市",
+          "label": "郑州市",
+          "count": 256,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-8849915ddd85/chunk.v1.json"
+        },
+        {
+          "slug": "c-d4eab9c208b3",
+          "name": "驻马店市",
+          "label": "驻马店市",
+          "count": 26,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-d4eab9c208b3/chunk.v1.json"
+        },
+        {
+          "slug": "c-ebb74167ac64",
+          "name": "鹤壁市",
+          "label": "鹤壁市",
+          "count": 9,
+          "url": "/data/community-facilities/p-f29569c0ead2/c-ebb74167ac64/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-5395aa561948",
+      "name": "浙江省",
+      "count": 3102,
+      "cities": [
+        {
+          "slug": "c-ea5baf02bf19",
+          "name": "丽水市",
+          "label": "丽水市",
+          "count": 393,
+          "url": "/data/community-facilities/p-5395aa561948/c-ea5baf02bf19/chunk.v1.json"
+        },
+        {
+          "slug": "c-d7176f92cd1d",
+          "name": "台州市",
+          "label": "台州市",
+          "count": 63,
+          "url": "/data/community-facilities/p-5395aa561948/c-d7176f92cd1d/chunk.v1.json"
+        },
+        {
+          "slug": "c-d78f470b539c",
+          "name": "嘉兴市",
+          "label": "嘉兴市",
+          "count": 59,
+          "url": "/data/community-facilities/p-5395aa561948/c-d78f470b539c/chunk.v1.json"
+        },
+        {
+          "slug": "c-e4bd56b04693",
+          "name": "宁波市",
+          "label": "宁波市",
+          "count": 241,
+          "url": "/data/community-facilities/p-5395aa561948/c-e4bd56b04693/chunk.v1.json"
+        },
+        {
+          "slug": "c-c15cd2df9311",
+          "name": "杭州市",
+          "label": "杭州市",
+          "count": 1883,
+          "url": "/data/community-facilities/p-5395aa561948/c-c15cd2df9311/chunk.v1.json"
+        },
+        {
+          "slug": "c-557d88b684cb",
+          "name": "温州市",
+          "label": "温州市",
+          "count": 106,
+          "url": "/data/community-facilities/p-5395aa561948/c-557d88b684cb/chunk.v1.json"
+        },
+        {
+          "slug": "c-617df00c5875",
+          "name": "湖州市",
+          "label": "湖州市",
+          "count": 29,
+          "url": "/data/community-facilities/p-5395aa561948/c-617df00c5875/chunk.v1.json"
+        },
+        {
+          "slug": "c-2a8e0ee2cd30",
+          "name": "绍兴市",
+          "label": "绍兴市",
+          "count": 78,
+          "url": "/data/community-facilities/p-5395aa561948/c-2a8e0ee2cd30/chunk.v1.json"
+        },
+        {
+          "slug": "c-e6b1c52ada66",
+          "name": "舟山市",
+          "label": "舟山市",
+          "count": 58,
+          "url": "/data/community-facilities/p-5395aa561948/c-e6b1c52ada66/chunk.v1.json"
+        },
+        {
+          "slug": "c-d2239107147b",
+          "name": "衢州市",
+          "label": "衢州市",
+          "count": 70,
+          "url": "/data/community-facilities/p-5395aa561948/c-d2239107147b/chunk.v1.json"
+        },
+        {
+          "slug": "c-01c0598d3d86",
+          "name": "金华市",
+          "label": "金华市",
+          "count": 122,
+          "url": "/data/community-facilities/p-5395aa561948/c-01c0598d3d86/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-41433e9d4bf5",
+      "name": "海南省",
+      "count": 262,
+      "cities": [
+        {
+          "slug": "c-911209c0349d",
+          "name": "三亚市",
+          "label": "三亚市",
+          "count": 33,
+          "url": "/data/community-facilities/p-41433e9d4bf5/c-911209c0349d/chunk.v1.json"
+        },
+        {
+          "slug": "c-b8baa2d8f9d3",
+          "name": "儋州市",
+          "label": "儋州市",
+          "count": 18,
+          "url": "/data/community-facilities/p-41433e9d4bf5/c-b8baa2d8f9d3/chunk.v1.json"
+        },
+        {
+          "slug": "c-321bb35aeead",
+          "name": "海口市",
+          "label": "海口市",
+          "count": 62,
+          "url": "/data/community-facilities/p-41433e9d4bf5/c-321bb35aeead/chunk.v1.json"
+        },
+        {
+          "slug": "c-ee36e0cc1de1",
+          "name": "省直辖县级行政区划",
+          "label": "省直辖县级行政区划",
+          "count": 149,
+          "url": "/data/community-facilities/p-41433e9d4bf5/c-ee36e0cc1de1/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-507b7d277646",
+      "name": "湖北省",
+      "count": 3909,
+      "cities": [
+        {
+          "slug": "c-dd67e6e81f14",
+          "name": "十堰市",
+          "label": "十堰市",
+          "count": 310,
+          "url": "/data/community-facilities/p-507b7d277646/c-dd67e6e81f14/chunk.v1.json"
+        },
+        {
+          "slug": "c-3e38c4fdc791",
+          "name": "咸宁市",
+          "label": "咸宁市",
+          "count": 381,
+          "url": "/data/community-facilities/p-507b7d277646/c-3e38c4fdc791/chunk.v1.json"
+        },
+        {
+          "slug": "c-0e750a2c06c3",
+          "name": "孝感市",
+          "label": "孝感市",
+          "count": 22,
+          "url": "/data/community-facilities/p-507b7d277646/c-0e750a2c06c3/chunk.v1.json"
+        },
+        {
+          "slug": "c-10db5d0a511d",
+          "name": "宜昌市",
+          "label": "宜昌市",
+          "count": 455,
+          "url": "/data/community-facilities/p-507b7d277646/c-10db5d0a511d/chunk.v1.json"
+        },
+        {
+          "slug": "c-e39ec5977866",
+          "name": "恩施土家族苗族自治州",
+          "label": "恩施土家族苗族自治州",
+          "count": 80,
+          "url": "/data/community-facilities/p-507b7d277646/c-e39ec5977866/chunk.v1.json"
+        },
+        {
+          "slug": "c-1c42919d6156",
+          "name": "武汉市",
+          "label": "武汉市",
+          "count": 417,
+          "url": "/data/community-facilities/p-507b7d277646/c-1c42919d6156/chunk.v1.json"
+        },
+        {
+          "slug": "c-ba5e7e526796",
+          "name": "省直辖县级行政区划",
+          "label": "省直辖县级行政区划",
+          "count": 533,
+          "url": "/data/community-facilities/p-507b7d277646/c-ba5e7e526796/chunk.v1.json"
+        },
+        {
+          "slug": "c-e933e0330efa",
+          "name": "荆州市",
+          "label": "荆州市",
+          "count": 165,
+          "url": "/data/community-facilities/p-507b7d277646/c-e933e0330efa/chunk.v1.json"
+        },
+        {
+          "slug": "c-5cf1d4189136",
+          "name": "荆门市",
+          "label": "荆门市",
+          "count": 77,
+          "url": "/data/community-facilities/p-507b7d277646/c-5cf1d4189136/chunk.v1.json"
+        },
+        {
+          "slug": "c-0a943437be73",
+          "name": "襄阳市",
+          "label": "襄阳市",
+          "count": 185,
+          "url": "/data/community-facilities/p-507b7d277646/c-0a943437be73/chunk.v1.json"
+        },
+        {
+          "slug": "c-9d5d81d4d575",
+          "name": "鄂州市",
+          "label": "鄂州市",
+          "count": 109,
+          "url": "/data/community-facilities/p-507b7d277646/c-9d5d81d4d575/chunk.v1.json"
+        },
+        {
+          "slug": "c-8170b51f569e",
+          "name": "随州市",
+          "label": "随州市",
+          "count": 34,
+          "url": "/data/community-facilities/p-507b7d277646/c-8170b51f569e/chunk.v1.json"
+        },
+        {
+          "slug": "c-44ef7a2d3449",
+          "name": "黄冈市",
+          "label": "黄冈市",
+          "count": 783,
+          "url": "/data/community-facilities/p-507b7d277646/c-44ef7a2d3449/chunk.v1.json"
+        },
+        {
+          "slug": "c-5fa3ed2920b5",
+          "name": "黄石市",
+          "label": "黄石市",
+          "count": 358,
+          "url": "/data/community-facilities/p-507b7d277646/c-5fa3ed2920b5/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-dcd1a5e042d4",
+      "name": "湖南省",
+      "count": 1677,
+      "cities": [
+        {
+          "slug": "c-e657f2b239af",
+          "name": "娄底市",
+          "label": "娄底市",
+          "count": 25,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-e657f2b239af/chunk.v1.json"
+        },
+        {
+          "slug": "c-e582fc1bdd7d",
+          "name": "岳阳市",
+          "label": "岳阳市",
+          "count": 86,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-e582fc1bdd7d/chunk.v1.json"
+        },
+        {
+          "slug": "c-7d8815b0c6f9",
+          "name": "常德市",
+          "label": "常德市",
+          "count": 122,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-7d8815b0c6f9/chunk.v1.json"
+        },
+        {
+          "slug": "c-c89b4b26afbc",
+          "name": "张家界市",
+          "label": "张家界市",
+          "count": 30,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-c89b4b26afbc/chunk.v1.json"
+        },
+        {
+          "slug": "c-6c1e3741294f",
+          "name": "怀化市",
+          "label": "怀化市",
+          "count": 184,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-6c1e3741294f/chunk.v1.json"
+        },
+        {
+          "slug": "c-f4ba97c55c98",
+          "name": "株洲市",
+          "label": "株洲市",
+          "count": 25,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-f4ba97c55c98/chunk.v1.json"
+        },
+        {
+          "slug": "c-c4131b5ab765",
+          "name": "永州市",
+          "label": "永州市",
+          "count": 88,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-c4131b5ab765/chunk.v1.json"
+        },
+        {
+          "slug": "c-51b843e50c0f",
+          "name": "湘潭市",
+          "label": "湘潭市",
+          "count": 24,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-51b843e50c0f/chunk.v1.json"
+        },
+        {
+          "slug": "c-68bfa5c6ecce",
+          "name": "湘西土家族苗族自治州",
+          "label": "湘西土家族苗族自治州",
+          "count": 57,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-68bfa5c6ecce/chunk.v1.json"
+        },
+        {
+          "slug": "c-467b488040b7",
+          "name": "益阳市",
+          "label": "益阳市",
+          "count": 27,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-467b488040b7/chunk.v1.json"
+        },
+        {
+          "slug": "c-e97bf4873771",
+          "name": "衡阳市",
+          "label": "衡阳市",
+          "count": 250,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-e97bf4873771/chunk.v1.json"
+        },
+        {
+          "slug": "c-1a8431dc6546",
+          "name": "邵阳市",
+          "label": "邵阳市",
+          "count": 75,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-1a8431dc6546/chunk.v1.json"
+        },
+        {
+          "slug": "c-dd4faa1c5acf",
+          "name": "郴州市",
+          "label": "郴州市",
+          "count": 243,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-dd4faa1c5acf/chunk.v1.json"
+        },
+        {
+          "slug": "c-ca6a3786c566",
+          "name": "长沙市",
+          "label": "长沙市",
+          "count": 441,
+          "url": "/data/community-facilities/p-dcd1a5e042d4/c-ca6a3786c566/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-bec3f0f9419b",
+      "name": "甘肃省",
+      "count": 2113,
+      "cities": [
+        {
+          "slug": "c-6ebda6c05060",
+          "name": "临夏回族自治州",
+          "label": "临夏回族自治州",
+          "count": 60,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-6ebda6c05060/chunk.v1.json"
+        },
+        {
+          "slug": "c-4bb62b50e02a",
+          "name": "兰州市",
+          "label": "兰州市",
+          "count": 112,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-4bb62b50e02a/chunk.v1.json"
+        },
+        {
+          "slug": "c-d4504552b980",
+          "name": "嘉峪关市",
+          "label": "嘉峪关市",
+          "count": 11,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-d4504552b980/chunk.v1.json"
+        },
+        {
+          "slug": "c-c1facb406cb9",
+          "name": "天水市",
+          "label": "天水市",
+          "count": 58,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-c1facb406cb9/chunk.v1.json"
+        },
+        {
+          "slug": "c-56b412dd7ebb",
+          "name": "定西市",
+          "label": "定西市",
+          "count": 106,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-56b412dd7ebb/chunk.v1.json"
+        },
+        {
+          "slug": "c-679ea3a6e556",
+          "name": "平凉市",
+          "label": "平凉市",
+          "count": 510,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-679ea3a6e556/chunk.v1.json"
+        },
+        {
+          "slug": "c-f4fc5d612cfc",
+          "name": "庆阳市",
+          "label": "庆阳市",
+          "count": 142,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-f4fc5d612cfc/chunk.v1.json"
+        },
+        {
+          "slug": "c-c102e2978c43",
+          "name": "张掖市",
+          "label": "张掖市",
+          "count": 564,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-c102e2978c43/chunk.v1.json"
+        },
+        {
+          "slug": "unassigned",
+          "name": null,
+          "label": "未标注地市",
+          "count": 39,
+          "url": "/data/community-facilities/p-bec3f0f9419b/unassigned/chunk.v1.json"
+        },
+        {
+          "slug": "c-ab7cac5940b5",
+          "name": "武威市",
+          "label": "武威市",
+          "count": 211,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-ab7cac5940b5/chunk.v1.json"
+        },
+        {
+          "slug": "c-7e81d0828ffa",
+          "name": "甘南藏族自治州",
+          "label": "甘南藏族自治州",
+          "count": 8,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-7e81d0828ffa/chunk.v1.json"
+        },
+        {
+          "slug": "c-aa94f34831e6",
+          "name": "白银市",
+          "label": "白银市",
+          "count": 161,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-aa94f34831e6/chunk.v1.json"
+        },
+        {
+          "slug": "c-1cf1ad682ce1",
+          "name": "酒泉市",
+          "label": "酒泉市",
+          "count": 79,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-1cf1ad682ce1/chunk.v1.json"
+        },
+        {
+          "slug": "c-1ede937d9d21",
+          "name": "金昌市",
+          "label": "金昌市",
+          "count": 11,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-1ede937d9d21/chunk.v1.json"
+        },
+        {
+          "slug": "c-c0d3415307ea",
+          "name": "陇南市",
+          "label": "陇南市",
+          "count": 41,
+          "url": "/data/community-facilities/p-bec3f0f9419b/c-c0d3415307ea/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-05e2ff124284",
+      "name": "福建省",
+      "count": 1303,
+      "cities": [
+        {
+          "slug": "c-0d02ae76b0a7",
+          "name": "三明市",
+          "label": "三明市",
+          "count": 5,
+          "url": "/data/community-facilities/p-05e2ff124284/c-0d02ae76b0a7/chunk.v1.json"
+        },
+        {
+          "slug": "c-97c579fb5ba8",
+          "name": "南平市",
+          "label": "南平市",
+          "count": 38,
+          "url": "/data/community-facilities/p-05e2ff124284/c-97c579fb5ba8/chunk.v1.json"
+        },
+        {
+          "slug": "c-69c446f32040",
+          "name": "厦门市",
+          "label": "厦门市",
+          "count": 406,
+          "url": "/data/community-facilities/p-05e2ff124284/c-69c446f32040/chunk.v1.json"
+        },
+        {
+          "slug": "c-b8259c37cb95",
+          "name": "宁德市",
+          "label": "宁德市",
+          "count": 34,
+          "url": "/data/community-facilities/p-05e2ff124284/c-b8259c37cb95/chunk.v1.json"
+        },
+        {
+          "slug": "c-53ba82e05a66",
+          "name": "泉州市",
+          "label": "泉州市",
+          "count": 1,
+          "url": "/data/community-facilities/p-05e2ff124284/c-53ba82e05a66/chunk.v1.json"
+        },
+        {
+          "slug": "c-9ac9c30fe9cf",
+          "name": "漳州市",
+          "label": "漳州市",
+          "count": 297,
+          "url": "/data/community-facilities/p-05e2ff124284/c-9ac9c30fe9cf/chunk.v1.json"
+        },
+        {
+          "slug": "c-8210e2a36789",
+          "name": "福州市",
+          "label": "福州市",
+          "count": 508,
+          "url": "/data/community-facilities/p-05e2ff124284/c-8210e2a36789/chunk.v1.json"
+        },
+        {
+          "slug": "c-2150f1d2a99a",
+          "name": "莆田市",
+          "label": "莆田市",
+          "count": 7,
+          "url": "/data/community-facilities/p-05e2ff124284/c-2150f1d2a99a/chunk.v1.json"
+        },
+        {
+          "slug": "c-269a08bfb570",
+          "name": "龙岩市",
+          "label": "龙岩市",
+          "count": 7,
+          "url": "/data/community-facilities/p-05e2ff124284/c-269a08bfb570/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-47b696932b19",
+      "name": "西藏自治区",
+      "count": 101,
+      "cities": [
+        {
+          "slug": "c-767b57ed329e",
+          "name": "山南市",
+          "label": "山南市",
+          "count": 14,
+          "url": "/data/community-facilities/p-47b696932b19/c-767b57ed329e/chunk.v1.json"
+        },
+        {
+          "slug": "c-be5455d236ce",
+          "name": "拉萨市",
+          "label": "拉萨市",
+          "count": 44,
+          "url": "/data/community-facilities/p-47b696932b19/c-be5455d236ce/chunk.v1.json"
+        },
+        {
+          "slug": "c-ed5b15663db3",
+          "name": "日喀则市",
+          "label": "日喀则市",
+          "count": 9,
+          "url": "/data/community-facilities/p-47b696932b19/c-ed5b15663db3/chunk.v1.json"
+        },
+        {
+          "slug": "c-32bb70a285c9",
+          "name": "昌都市",
+          "label": "昌都市",
+          "count": 3,
+          "url": "/data/community-facilities/p-47b696932b19/c-32bb70a285c9/chunk.v1.json"
+        },
+        {
+          "slug": "c-52e1e6041fb7",
+          "name": "林芝市",
+          "label": "林芝市",
+          "count": 15,
+          "url": "/data/community-facilities/p-47b696932b19/c-52e1e6041fb7/chunk.v1.json"
+        },
+        {
+          "slug": "c-599804dedcee",
+          "name": "那曲市",
+          "label": "那曲市",
+          "count": 12,
+          "url": "/data/community-facilities/p-47b696932b19/c-599804dedcee/chunk.v1.json"
+        },
+        {
+          "slug": "c-e189b77b4f23",
+          "name": "阿里地区",
+          "label": "阿里地区",
+          "count": 4,
+          "url": "/data/community-facilities/p-47b696932b19/c-e189b77b4f23/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-235a28935ebf",
+      "name": "贵州省",
+      "count": 446,
+      "cities": [
+        {
+          "slug": "c-0c8b38018409",
+          "name": "六盘水市",
+          "label": "六盘水市",
+          "count": 10,
+          "url": "/data/community-facilities/p-235a28935ebf/c-0c8b38018409/chunk.v1.json"
+        },
+        {
+          "slug": "c-b2ff38cb3a00",
+          "name": "安顺市",
+          "label": "安顺市",
+          "count": 9,
+          "url": "/data/community-facilities/p-235a28935ebf/c-b2ff38cb3a00/chunk.v1.json"
+        },
+        {
+          "slug": "unassigned",
+          "name": null,
+          "label": "未标注地市",
+          "count": 3,
+          "url": "/data/community-facilities/p-235a28935ebf/unassigned/chunk.v1.json"
+        },
+        {
+          "slug": "c-c7d7552586a3",
+          "name": "毕节市",
+          "label": "毕节市",
+          "count": 32,
+          "url": "/data/community-facilities/p-235a28935ebf/c-c7d7552586a3/chunk.v1.json"
+        },
+        {
+          "slug": "c-8c2d999a7a0c",
+          "name": "贵阳市",
+          "label": "贵阳市",
+          "count": 91,
+          "url": "/data/community-facilities/p-235a28935ebf/c-8c2d999a7a0c/chunk.v1.json"
+        },
+        {
+          "slug": "c-cffbf573b9a5",
+          "name": "遵义市",
+          "label": "遵义市",
+          "count": 155,
+          "url": "/data/community-facilities/p-235a28935ebf/c-cffbf573b9a5/chunk.v1.json"
+        },
+        {
+          "slug": "c-164286e17cb8",
+          "name": "铜仁市",
+          "label": "铜仁市",
+          "count": 42,
+          "url": "/data/community-facilities/p-235a28935ebf/c-164286e17cb8/chunk.v1.json"
+        },
+        {
+          "slug": "c-50971eacccc9",
+          "name": "黔东南苗族侗族自治州",
+          "label": "黔东南苗族侗族自治州",
+          "count": 43,
+          "url": "/data/community-facilities/p-235a28935ebf/c-50971eacccc9/chunk.v1.json"
+        },
+        {
+          "slug": "c-b39d35f13049",
+          "name": "黔南布依族苗族自治州",
+          "label": "黔南布依族苗族自治州",
+          "count": 37,
+          "url": "/data/community-facilities/p-235a28935ebf/c-b39d35f13049/chunk.v1.json"
+        },
+        {
+          "slug": "c-7a089088d4fa",
+          "name": "黔西南布依族苗族自治州",
+          "label": "黔西南布依族苗族自治州",
+          "count": 24,
+          "url": "/data/community-facilities/p-235a28935ebf/c-7a089088d4fa/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-71a432a047f7",
+      "name": "辽宁省",
+      "count": 808,
+      "cities": [
+        {
+          "slug": "c-8cc1aa2052b0",
+          "name": "丹东市",
+          "label": "丹东市",
+          "count": 5,
+          "url": "/data/community-facilities/p-71a432a047f7/c-8cc1aa2052b0/chunk.v1.json"
+        },
+        {
+          "slug": "c-1dd51d40ff44",
+          "name": "大连市",
+          "label": "大连市",
+          "count": 50,
+          "url": "/data/community-facilities/p-71a432a047f7/c-1dd51d40ff44/chunk.v1.json"
+        },
+        {
+          "slug": "c-97532d7a6a01",
+          "name": "抚顺市",
+          "label": "抚顺市",
+          "count": 21,
+          "url": "/data/community-facilities/p-71a432a047f7/c-97532d7a6a01/chunk.v1.json"
+        },
+        {
+          "slug": "c-53b3bb15a94e",
+          "name": "朝阳市",
+          "label": "朝阳市",
+          "count": 72,
+          "url": "/data/community-facilities/p-71a432a047f7/c-53b3bb15a94e/chunk.v1.json"
+        },
+        {
+          "slug": "unassigned",
+          "name": null,
+          "label": "未标注地市",
+          "count": 8,
+          "url": "/data/community-facilities/p-71a432a047f7/unassigned/chunk.v1.json"
+        },
+        {
+          "slug": "c-b007ec68efea",
+          "name": "本溪市",
+          "label": "本溪市",
+          "count": 15,
+          "url": "/data/community-facilities/p-71a432a047f7/c-b007ec68efea/chunk.v1.json"
+        },
+        {
+          "slug": "c-e45251fe41d3",
+          "name": "沈阳市",
+          "label": "沈阳市",
+          "count": 103,
+          "url": "/data/community-facilities/p-71a432a047f7/c-e45251fe41d3/chunk.v1.json"
+        },
+        {
+          "slug": "c-ba4b7512eaff",
+          "name": "盘锦市",
+          "label": "盘锦市",
+          "count": 166,
+          "url": "/data/community-facilities/p-71a432a047f7/c-ba4b7512eaff/chunk.v1.json"
+        },
+        {
+          "slug": "c-6d3e064e12f0",
+          "name": "营口市",
+          "label": "营口市",
+          "count": 48,
+          "url": "/data/community-facilities/p-71a432a047f7/c-6d3e064e12f0/chunk.v1.json"
+        },
+        {
+          "slug": "c-5c92d6899b20",
+          "name": "葫芦岛市",
+          "label": "葫芦岛市",
+          "count": 11,
+          "url": "/data/community-facilities/p-71a432a047f7/c-5c92d6899b20/chunk.v1.json"
+        },
+        {
+          "slug": "c-4e242e727946",
+          "name": "辽阳市",
+          "label": "辽阳市",
+          "count": 7,
+          "url": "/data/community-facilities/p-71a432a047f7/c-4e242e727946/chunk.v1.json"
+        },
+        {
+          "slug": "c-5ca871453cba",
+          "name": "铁岭市",
+          "label": "铁岭市",
+          "count": 4,
+          "url": "/data/community-facilities/p-71a432a047f7/c-5ca871453cba/chunk.v1.json"
+        },
+        {
+          "slug": "c-d2210dd69785",
+          "name": "锦州市",
+          "label": "锦州市",
+          "count": 199,
+          "url": "/data/community-facilities/p-71a432a047f7/c-d2210dd69785/chunk.v1.json"
+        },
+        {
+          "slug": "c-7d68b70c78c5",
+          "name": "阜新市",
+          "label": "阜新市",
+          "count": 45,
+          "url": "/data/community-facilities/p-71a432a047f7/c-7d68b70c78c5/chunk.v1.json"
+        },
+        {
+          "slug": "c-d17a74741eba",
+          "name": "鞍山市",
+          "label": "鞍山市",
+          "count": 54,
+          "url": "/data/community-facilities/p-71a432a047f7/c-d17a74741eba/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-ed1914eab54f",
+      "name": "重庆市",
+      "count": 990,
+      "cities": [
+        {
+          "slug": "c-c57ecda1810e",
+          "name": "重庆市",
+          "label": "重庆市",
+          "count": 990,
+          "url": "/data/community-facilities/p-ed1914eab54f/c-c57ecda1810e/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-45db5e6d5fd4",
+      "name": "陕西省",
+      "count": 1661,
+      "cities": [
+        {
+          "slug": "c-cf352ba7fb3e",
+          "name": "咸阳市",
+          "label": "咸阳市",
+          "count": 193,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-cf352ba7fb3e/chunk.v1.json"
+        },
+        {
+          "slug": "c-b16a8a8dafac",
+          "name": "商洛市",
+          "label": "商洛市",
+          "count": 33,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-b16a8a8dafac/chunk.v1.json"
+        },
+        {
+          "slug": "c-d02e3bca9359",
+          "name": "安康市",
+          "label": "安康市",
+          "count": 139,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-d02e3bca9359/chunk.v1.json"
+        },
+        {
+          "slug": "c-8b2e426960fb",
+          "name": "宝鸡市",
+          "label": "宝鸡市",
+          "count": 164,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-8b2e426960fb/chunk.v1.json"
+        },
+        {
+          "slug": "c-ca9a74b6ff53",
+          "name": "延安市",
+          "label": "延安市",
+          "count": 88,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-ca9a74b6ff53/chunk.v1.json"
+        },
+        {
+          "slug": "c-a138e17f212f",
+          "name": "榆林市",
+          "label": "榆林市",
+          "count": 379,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-a138e17f212f/chunk.v1.json"
+        },
+        {
+          "slug": "c-40d358e87fe7",
+          "name": "汉中市",
+          "label": "汉中市",
+          "count": 181,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-40d358e87fe7/chunk.v1.json"
+        },
+        {
+          "slug": "c-eb4c4f927c19",
+          "name": "渭南市",
+          "label": "渭南市",
+          "count": 90,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-eb4c4f927c19/chunk.v1.json"
+        },
+        {
+          "slug": "c-c9878b574f04",
+          "name": "西安市",
+          "label": "西安市",
+          "count": 352,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-c9878b574f04/chunk.v1.json"
+        },
+        {
+          "slug": "c-af8dd2a1ba3e",
+          "name": "铜川市",
+          "label": "铜川市",
+          "count": 42,
+          "url": "/data/community-facilities/p-45db5e6d5fd4/c-af8dd2a1ba3e/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-e968c3948733",
+      "name": "青海省",
+      "count": 233,
+      "cities": [
+        {
+          "slug": "c-1256da84abb6",
+          "name": "果洛藏族自治州",
+          "label": "果洛藏族自治州",
+          "count": 2,
+          "url": "/data/community-facilities/p-e968c3948733/c-1256da84abb6/chunk.v1.json"
+        },
+        {
+          "slug": "c-4a6f3aac03e1",
+          "name": "海东市",
+          "label": "海东市",
+          "count": 22,
+          "url": "/data/community-facilities/p-e968c3948733/c-4a6f3aac03e1/chunk.v1.json"
+        },
+        {
+          "slug": "c-37ad6a1a12ce",
+          "name": "海北藏族自治州",
+          "label": "海北藏族自治州",
+          "count": 30,
+          "url": "/data/community-facilities/p-e968c3948733/c-37ad6a1a12ce/chunk.v1.json"
+        },
+        {
+          "slug": "c-6a34800f6506",
+          "name": "海南藏族自治州",
+          "label": "海南藏族自治州",
+          "count": 24,
+          "url": "/data/community-facilities/p-e968c3948733/c-6a34800f6506/chunk.v1.json"
+        },
+        {
+          "slug": "c-5dc62cb66653",
+          "name": "海西蒙古族藏族自治州",
+          "label": "海西蒙古族藏族自治州",
+          "count": 5,
+          "url": "/data/community-facilities/p-e968c3948733/c-5dc62cb66653/chunk.v1.json"
+        },
+        {
+          "slug": "c-34cd644cd650",
+          "name": "玉树藏族自治州",
+          "label": "玉树藏族自治州",
+          "count": 8,
+          "url": "/data/community-facilities/p-e968c3948733/c-34cd644cd650/chunk.v1.json"
+        },
+        {
+          "slug": "c-f56c4d05d1f7",
+          "name": "西宁市",
+          "label": "西宁市",
+          "count": 135,
+          "url": "/data/community-facilities/p-e968c3948733/c-f56c4d05d1f7/chunk.v1.json"
+        },
+        {
+          "slug": "c-b0f88f85c9bc",
+          "name": "黄南藏族自治州",
+          "label": "黄南藏族自治州",
+          "count": 7,
+          "url": "/data/community-facilities/p-e968c3948733/c-b0f88f85c9bc/chunk.v1.json"
+        }
+      ]
+    },
+    {
+      "slug": "p-0aa517841b8b",
+      "name": "黑龙江省",
+      "count": 2198,
+      "cities": [
+        {
+          "slug": "c-c5b8d7c12f03",
+          "name": "七台河市",
+          "label": "七台河市",
+          "count": 196,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-c5b8d7c12f03/chunk.v1.json"
+        },
+        {
+          "slug": "c-b791f01c3fb8",
+          "name": "伊春市",
+          "label": "伊春市",
+          "count": 19,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-b791f01c3fb8/chunk.v1.json"
+        },
+        {
+          "slug": "c-01f0339ef46e",
+          "name": "佳木斯市",
+          "label": "佳木斯市",
+          "count": 27,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-01f0339ef46e/chunk.v1.json"
+        },
+        {
+          "slug": "c-efac1b9e7fa1",
+          "name": "双鸭山市",
+          "label": "双鸭山市",
+          "count": 72,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-efac1b9e7fa1/chunk.v1.json"
+        },
+        {
+          "slug": "c-941374f7bbe2",
+          "name": "哈尔滨市",
+          "label": "哈尔滨市",
+          "count": 202,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-941374f7bbe2/chunk.v1.json"
+        },
+        {
+          "slug": "c-a10c8af6299f",
+          "name": "大兴安岭地区",
+          "label": "大兴安岭地区",
+          "count": 8,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-a10c8af6299f/chunk.v1.json"
+        },
+        {
+          "slug": "c-76d533347301",
+          "name": "大庆市",
+          "label": "大庆市",
+          "count": 14,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-76d533347301/chunk.v1.json"
+        },
+        {
+          "slug": "c-e54182a7e3d2",
+          "name": "牡丹江市",
+          "label": "牡丹江市",
+          "count": 13,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-e54182a7e3d2/chunk.v1.json"
+        },
+        {
+          "slug": "c-a499dbc5d3c7",
+          "name": "绥化市",
+          "label": "绥化市",
+          "count": 95,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-a499dbc5d3c7/chunk.v1.json"
+        },
+        {
+          "slug": "c-c4ce2be98bc6",
+          "name": "鸡西市",
+          "label": "鸡西市",
+          "count": 29,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-c4ce2be98bc6/chunk.v1.json"
+        },
+        {
+          "slug": "c-bb29b358d496",
+          "name": "鹤岗市",
+          "label": "鹤岗市",
+          "count": 46,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-bb29b358d496/chunk.v1.json"
+        },
+        {
+          "slug": "c-5bfd4bfadf64",
+          "name": "黑河市",
+          "label": "黑河市",
+          "count": 482,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-5bfd4bfadf64/chunk.v1.json"
+        },
+        {
+          "slug": "c-cff2b5a9b978",
+          "name": "齐齐哈尔市",
+          "label": "齐齐哈尔市",
+          "count": 995,
+          "url": "/data/community-facilities/p-0aa517841b8b/c-cff2b5a9b978/chunk.v1.json"
+        }
+      ]
+    }
+  ]
+}

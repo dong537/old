@@ -1,0 +1,2726 @@
+{
+  "schemaVersion": "1.0",
+  "province": "新疆维吾尔自治区",
+  "city": "乌鲁木齐市",
+  "recordCount": 151,
+  "records": [
+    {
+      "id": "00747febb76d0033fd9ff510516dcfb0",
+      "name": "乌鲁木齐市高新区喀什东路睦邻养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新疆乌鲁木齐市高新区（新市区）喀什东路街道喀什东路665号105号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "070d79cfb379f48ab131cd41fed08732",
+      "name": "北站东路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "北站东路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "096425047e614b77b907fe97fd0744ae",
+      "name": "石油新村街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "西环北路1221号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e7fd9a393fa86e37db38cf7034b3d04",
+      "name": "新疆润泽孝康养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "米东区米东南路1302号创业小区12幢2单元2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11c78d852398452aad1ce72a1dfe4ce1",
+      "name": "泰裕社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "青峰路633号青峰丽景小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17759f9c50f6da7ff8bc8be1aec08a9a",
+      "name": "新疆慈愿养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "天上区中山路新拓大厦1302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "177b0319b9ee8859e036a632cd8109a6",
+      "name": "新疆承乾健康管理有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "新疆乌鲁木齐市沙依巴克区伊宁路388号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a56765b25e52f9d221c1de4141dcd5c",
+      "name": "水西沟镇养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "address": "水西沟镇平西梁子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c20d69bf25645799348076dfa27a38e",
+      "name": "和平路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "大湾北路359号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1cbeae10031546018d85d3b135c5a1db",
+      "name": "天津路社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "天津北路320号太和广场4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1fc84dfd442e82eaf37789ec104244c7",
+      "name": "乌鲁木齐市米东区润疆社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "古牧地东路街道民康中路972号阳光国际公寓商住小区7幢公寓1113室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20859eebd17c4d2489f6e77c90d57090",
+      "name": "南昌路社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "南昌路131号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22208ae7763741f3a46e9a35ee45ef0d",
+      "name": "天山区延安路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "新疆乌鲁木齐市沙依巴克区西山路104号华美怡和山庄1栋3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25b8f98aaab540aa80ca01002b54cc47",
+      "name": "花都社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "锦州东路203号名筑花都小区花都社区一楼活动室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c5444daf7ff341d0cd988a1420c376b",
+      "name": "地窝堡乡养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "北辰三街500号北辰友爱小区北区活动中心1-3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2cb8e2bc54be4a18b5911fd5d00fd326",
+      "name": "幸福路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "大湾北路360号幸福城市花园7期广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e2a944d6897e1b528019944827ca758",
+      "name": "板房沟镇养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "address": "板房沟镇合胜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f1acaebe6fb231bdfbd8360607a91ef",
+      "name": "鸿雁社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "河滩北路451号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f82a6c2d6e148a4b22026bc949f1486",
+      "name": "北纬三路社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "河北西路137号和兴润园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "322021be60439eb173b6549391148ab3",
+      "name": "锦江社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "阿勒泰路2414号粮运司小区5号楼侧面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3492fb419c7446aab252a8df1c0b8496",
+      "name": "呈祥社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "苏州西街246号一建家属院14号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34f9d8f535ec4f24bbd93aa75ad9b644",
+      "name": "五建社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "喀什东路165号五建大板厂小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36c0ff3c20ca4139b14af7d67bd50f38",
+      "name": "头屯河街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "新疆乌鲁木齐经济技术开发区（头屯河区）柯坪路1栋205号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36c2f59711ca430598217b4bd93155b6",
+      "name": "白石桥社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "经开区（头屯河区）太原路923号39号楼3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38a450d0aef677b277e00fed21b1c492",
+      "name": "变电站社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "仓房沟路水泥厂街59号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d7abac3d12afe8e5620b73a3a62b17d",
+      "name": "乌鲁木齐市华芝康健康科技服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市水磨沟区西虹东路南六巷14号（中国（新疆)自由贸易试验区)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e956e635b4afa07fca7c751cd4932e9",
+      "name": "新疆康乃馨健康管理有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市沙依巴克区西八家户 路273号3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f6a948203a140799e03729ce9d8c6af",
+      "name": "奇台路北社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "奇台路679号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3fdfedec5fa15ab93e3a6693c32ff1ba",
+      "name": "新兴社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "喀什东路221号和兴嘉苑小区院内博达兴幼儿园旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "416fd291ef704f5caf2d9cfafb939a7a",
+      "name": "新民路片区片区居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "原红山路社区办公用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44c43b8bfb57495fb73e51c716dc66a9",
+      "name": "六十户乡星火村老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "星池南路1332号星火村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45cea7b2f0904252b070c1e0ba9c0527",
+      "name": "冷库社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "奇台路北二巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4655f03b55ef4b1889aaa08ac5636d3c",
+      "name": "燕儿窝街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "新疆乌鲁木齐马市住宅小区7-8栋5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46e7dde9835e0513d137685beef9d2c5",
+      "name": "新疆好朋友城市科技有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "新疆乌鲁木齐市水磨沟区西虹东路456号腾飞大厦1栋1单元311号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "475b207f676f966df32b6bc413f56cd6",
+      "name": "新疆好朋友城市科技有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新疆乌鲁木齐市水磨沟区西虹东路456号腾飞大厦1栋1单元311号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4848055db74f41a59c35d3a11f8dca48",
+      "name": "米东区羊毛工镇东方村日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "497460ed331be19deb01ec4237b74031",
+      "name": "正扬路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "冬融街481号正扬路街道3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "499c3bea2b37127f87679b0a33b7460a",
+      "name": "振安街街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "八道湾路振安街春和怡苑二期15号楼雅馨老年养护院4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49b92ff4f0b84e8d83c6f1457dfa2257",
+      "name": "天山区解放北路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "天山路158号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b102dd0974ad2147800af1f2c668054",
+      "name": "甘肃好柿到家家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "绿城广场B座",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4bf6e54214a4405ab973df1509fa25d3",
+      "name": "安宁渠镇养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "高新区（新市区）安宁渠镇东戈壁二街229号君威景苑小区23号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c98c6077d2e5c58f734f274f28402d3",
+      "name": "瑞和天生健康科技有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "乌鲁木齐新市区天津南路682号创业大厦",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e83eae0b8901e2631c83f2c2e53292e",
+      "name": "仓房沟街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "仓房沟中路482号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "519b1d4236693b5dcc882ff0cb2c55b8",
+      "name": "乌鲁木齐石榴花巾帼家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "新疆乌鲁木齐市水磨沟区新民路420号A栋2单元102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51d025816e3014f76f48cd3bd4565d7e",
+      "name": "汇展园社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "建新巷105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55d30c0d896b444d95f40436f236e887",
+      "name": "三工社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "北京北路199号东风花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57822d830a0a4f1a813408a426467b56",
+      "name": "河滩社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "昆仑路北一巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d809943ebbe2e4afd1bc5ff9de8bfbc",
+      "name": "新疆傻根物业服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "天山路158号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d8f58f2536a00e70f450321d69b7218",
+      "name": "骑马山街道养老服务中心(新疆诚祥智慧养老服务有限公司乌鲁木齐骑马山街道分公司)",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市沙依巴克区万盛大街1660号万科未来城S13栋2-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64167ebf3b0c4d79b92f3f7e50ceb619",
+      "name": "米东区地磅片区东山社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "矿务局家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64c66fb48d3ceb6599541d1d086b9abb",
+      "name": "东路街道益民社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "古牧地东路南5巷235号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66cc2ede8ff1a1c38bd577d2cb5d3dee",
+      "name": "新疆慈愿养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "天上区中山路新拓大厦1302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67f7455cb1f0591462f482e83bc18aad",
+      "name": "七道湾街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "：乌鲁木齐市水磨沟区七道湾龙舞路1168号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68c0cf1d846443efa757982696a632ec",
+      "name": "天津路街道八家户社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "鲤鱼山南路1140号金色家园小区18号楼2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b283933893a40f09df6fa4083acf13b",
+      "name": "青年社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "仓房沟中路297号锂盐厂一区小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6bfde5669c9945748e7fb140a33132b9",
+      "name": "杭州路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "太原南路610号和兴润园门面房2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f79af52bccf4da78cdeb4f179f23a7e",
+      "name": "青峰社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市青峰路619号惠民小区五期12号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70f59cfffbf346c5b76fa514067a428d",
+      "name": "六道湾街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "南湖东路289号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "72d88eed0d569fa341df8b7d3e2b308c",
+      "name": "新疆爱智吉健康管理有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "建国路73号4层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76e7b2a5bf4371d98af96329ad188f09",
+      "name": "新疆阳光爱心健康管理服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新疆乌鲁木齐高新区（新市区）新医路165号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79c3952b64c831210154522a6fed1906",
+      "name": "胜利路街道新疆养乐康养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "新疆乌鲁木齐市天山区三屯碑路北巷166号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b45e0fa054748e3aa9e585f5124ba02",
+      "name": "牛奶巷社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "黑龙江路338号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dd570601ccd433da011b3181bed40f1",
+      "name": "河滩北路西社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "银鑫路466号御园世家B7二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e2373afa7baf4133e9694758112d222",
+      "name": "安宁渠镇北大路村养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "北辰八街3101号北大路安置小区11号楼一至三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "838dc337dc2f36afc491b7e4c90cadde",
+      "name": "工运司社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "西环北路1195号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88c171d44d96926a068a2d168964390f",
+      "name": "火车西站街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "乌鲁木齐经济技术开发区（头屯河区）北塔街91号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89d4e0e722cc2a91bf40def0700a428a",
+      "name": "新疆心连心健康管理有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市沙依巴克区西山路104华美怡和山庄1栋3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ab36968c9ef4d498cf709aae2b1eedd",
+      "name": "东门街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "东风路257号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b676bc7eb724193a80dad58328117d0",
+      "name": "碱泉街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "青年路868号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f50a670b9254e99b1e31209b631c5f3",
+      "name": "米东区卡子湾片区创业社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "新疆乌鲁木齐市米东区卡子湾片区创业社区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f9b69d7a094420d88a6e2be6a5df951",
+      "name": "国道社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "西虹西路769号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "903335959ef3ff11711c04611439d563",
+      "name": "新疆慈愿养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "天上区中山路新拓大厦1302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "904f3886d30d4f558b81bba6f2dabdfe",
+      "name": "南湖南街道居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "水墨沟区天山老年公寓",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "950b156836e5d6ddfb78bdcfe750a0db",
+      "name": "永泰社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "高新区（新市区）友谊路南十一巷32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96d3a1e79bb9e20b12e90b0600873325",
+      "name": "新疆心连心健康管理有限公司(新市区杭州路片区管委会金谷社区老年人日间照料站)",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新疆乌鲁木齐市沙依巴克区西山路104号华美怡和山庄1栋3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97c4bfd3e9fd4ca49aa22d3f7d729b2d",
+      "name": "迎宾路街道新明社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "城北大道4719号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "981c42f0bc233a0c2807ff312ae141b0",
+      "name": "不晚幸福俱乐部",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新疆乌鲁木齐市高新区(新市区)高新街街道北京南路422号新发大厦20层2011室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ac9d2f27d2688803140c558d1e49cf3",
+      "name": "京都社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "府友巷40号京都小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bc19980668843b985dd3707f0c8b4b0",
+      "name": "杭州路街道金谷社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "喀什东路950号四季风情园北区小二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f1ffe51a2ca42eebf14f4e1d6d48da1",
+      "name": "高铁街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "经济技术开发区（头屯河区）喀纳斯湖路139号兰庭•仙湾里小区四号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ffd2c05dcb926ce917cda61d925d270",
+      "name": "新疆好朋友城市科技有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "新疆乌鲁木齐市水磨沟区西虹东路456号腾飞大厦1栋1单元311号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0b4c2ac1dd2402a95788be56e7bfd09",
+      "name": "晨光社区居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "喀什东路育新巷100号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a39dccb443ee3f7482e714ce2766181d",
+      "name": "湖州路西社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "宁波街1111号明月兰庭29号楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6aa3cc8db6d4f8abfae706bdc62a315",
+      "name": "新医社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新医路8号86号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6cf2d635b244732b8d4bf3962240616",
+      "name": "永康一巷东社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "骑马山路389号香林美庭4-1-101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6f4b57b19ec09ddda27531e7056e1d6",
+      "name": "新疆诚祥智慧养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "红光山路2588号绿地中心201/205商业办公17层5室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9b96c6c24ec3f58ee4248df16778173",
+      "name": "团结路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "胜利路183号 教育厅家属院10号楼旁独栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aab1870f1121416a9f0140f315713182",
+      "name": "银川路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "乌鲁木齐高新区（新市区）银川路党群活动中心（天山博雅文轩院内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac88c2e4074144bf9c26dad7e243f5a4",
+      "name": "二工乡养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "长春北路669号新馨美寓小区17号楼门面房2楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae250774ec1d4340bbcb6a0d40d5c588",
+      "name": "东站北社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "东站路228号万科四季花城5号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae67baba3b7e4b3d8c930b4f984a2e70",
+      "name": "青格达湖乡天山村老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "联合北路63号青格达湖乡天山村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0927fd275889e8f861a6c1a5ecc99cf",
+      "name": "新疆八宇慧居养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "新疆乌鲁木齐市经济技术开发区(头屯河区)万盛大街568号A3办公楼05-04-98",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1616433507144cc9b3ea49c34b4a0d8",
+      "name": "石化片区管委会居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "石化街道石化三巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1e1007af57b9fb3c9615b44c88e2cf1",
+      "name": "新疆尚贤人力资源服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "address": "新疆乌鲁木齐市水磨沟区七道湾路32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3ba852d664e24d376e9ec00e8dd4c5b",
+      "name": "新疆傻根物业服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "新疆乌鲁木齐市新民路333号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba2bef0809090ee2a03ae8a23675494e",
+      "name": "永丰镇养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "address": "永丰镇公盛村3组81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba6468e2032eab81be408e0abf336a40",
+      "name": "新疆万事慧美家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "乌鲁木齐高新区（新市区）北京南路442号新发大厦2309-01室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bdced92e21010ecc5854b43ca713364b",
+      "name": "卡子湾街道华兴社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "新疆乌鲁木齐市米东区卡子湾街道华兴社区永祥街451号小区7号楼一单元103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be5b3005d67641189bf9004b9efe48f1",
+      "name": "友兴街南社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "友兴街666号友兴街南社区二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be6f06d1e677bc889aaeedd5d6191623",
+      "name": "乌鲁木齐同盛人力资源服务有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "新疆乌鲁木齐头屯河区魏沪滩路399号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfce4f4e47794d3ab9f3197c5d54e54e",
+      "name": "长青社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "河南东路南二巷118号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3322a7730358be31551ef5d8c915d51",
+      "name": "南湖北路街道居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "东八家户街75号南湖北街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c37befa7f8dd7412c7eb363c2468f2a1",
+      "name": "宁波街社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "长春北路1169号幸福西北嘉园16号楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4a81f22579c4dadb890e978ff1dd6d2",
+      "name": "师大社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新医路125号师范大学家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c76f709aa60e81102c65c07ea3235c0d",
+      "name": "新疆医顺康医疗服务有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "155号阳光城璟澜府B区11号楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7c5c32e50b5ff5477220190f6f1a1fa",
+      "name": "新疆春雨家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "address": "新疆乌鲁木齐市沙依巴克区西北路1085号金都大厦五层-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c803dc1a779b4f76b8570d0b62806c90",
+      "name": "天平社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "南湖东路222号南湖花苑小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c978ee94bd85443bb3334647950c1a4b",
+      "name": "天山社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "高新区（新市区）迎宾路1341号机场南区165号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cad07dbedcdf41cb9af48cae036669e4",
+      "name": "友谊路片区养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "友谊路156号永盛老年养护院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd51e29ec20612edf6299c0e494b1cca",
+      "name": "新疆承乾健康管理有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "沙依巴克区伊宁路388号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf6231934c35ec913d205f28b2015d2d",
+      "name": "虹桥北社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆大公馆C座二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfb2e66ad90cb96a07dedb66c4d03a74",
+      "name": "东村老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "北辰八街3101号北大路安置小区19号楼首层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d288ad28334f5b306da42ae40a8f7d18",
+      "name": "百园路街道区域养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "天津北路1111号保利堂悦1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3ca7c682c924beb826c9059bbbbeb65",
+      "name": "骑马山社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "西山西街271号怡和山庄门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d69a35ec9296926b21f60f0f59601038",
+      "name": "新疆承乾健康管理有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "德汇万达C栋1412室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d709fa3ba23229ac9be80375e9d868cc",
+      "name": "不晚幸福俱乐部",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市高新区（新市区）高新街街道北京南路422号新发大厦20层2011室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7f49c831d4e4bae9e4cb4b4a9ddd3f3",
+      "name": "迎宾路街道三友社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新港世纪花园小区物业楼三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d809b4ca31d50f8e23a4136629fde4a7",
+      "name": "小地窝堡西街社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新疆乌鲁木齐市高新区（新市区）北辰二街5000号宣仁新居小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8e265bb033918b598a99da9d85a253e",
+      "name": "新疆润泽孝康养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "address": "新疆乌鲁木齐市沙依巴克区西山西街海棠巷850号保利西山林语D5#D6商业楼商业204室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9cd8ad7a70c8bb55bc6d6477ebc7cbd",
+      "name": "新疆帮小弟科技信息服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "高新区(新市区)长沙路558号上悦城商住小区2栋210商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9f5d7f0692048c8bd662549fa38bb6e",
+      "name": "宝山社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "宝山路161号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da019c596eff4663bdb82c85e0be534c",
+      "name": "锦域社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "文昊巷与文青巷交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da818c532602e16c7ab337d2c4c237f3",
+      "name": "新疆好朋友城市科技有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市水磨沟区西虹东路456号腾飞大厦1栋1单元311号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc8e554664c249179313a3fcb0f11842",
+      "name": "祥和社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "北京北路260号北京城花园小区社区平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "def6fb16774f440f84af376076c55f09",
+      "name": "宝地社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "克东街北巷115号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df2f1bed693f4e95a396df8618796138",
+      "name": "长胜街道综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "乌市沙区仓房沟南路长胜大队富民安居小区东四巷60号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e015cb9c55874606b50c9f3009d68d3c",
+      "name": "经一路社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "经一路东巷280号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2c0faada3aae0ba52a29fca44937b10",
+      "name": "芦草沟乡人民庄子村日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "芦草沟乡人民庄子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e33eb9f87eb54af39954552181ec05d4",
+      "name": "银川路街道上八家户社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "银川路河滩北路999号中海熙岸珑园25号楼底商铺101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e50162a8892d4cfba039b799d5e7d0b5",
+      "name": "苇湖梁街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "七道湾南路1186号昌盛祥社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5461b7a12a645cba2696631ade575df",
+      "name": "三工街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "乌鲁木齐高新技术产业开发区（新市区）北京北路29号傅琳杰座1号底商住楼商业104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6105d6396a4f1b90e756309f5c17295",
+      "name": "河马泉街道居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "河马泉街道华瑞街新疆大学对面小区14号楼1楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7e6b015226cfb02e1ff7ed0bec5b1b2",
+      "name": "友好南街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "明园西路91号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8f75b32664240f8910a78929cbe87e9",
+      "name": "榆树沟街道居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "观园路水墨兰庭内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea07ad12471d1ec7f4c5c918f25c1dda",
+      "name": "东门街道前进东路社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "天山区",
+      "address": "碱泉街57号社区卫生服务站旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb10514366e4635bff89c55def5f6b5e",
+      "name": "新疆帮小弟居家生活服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "新疆乌鲁木齐高新技术产业开发区(新市区)友谊路158号坤嘉园商住小区2号底商住宅楼商铺1室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec3791b3a864d0f7bc5d26ee56075541",
+      "name": "甘肃江子为民养老服务股份有限公司新疆分公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "新疆乌鲁木齐市水磨沟区红光山路888号绿城广场01栋1#商业综合楼（A、B座）B单元商务办公室701室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec75d172d4fec38aaf6c52a2b70629d9",
+      "name": "新疆慈愿养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "天上区中山路新拓大厦1302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed3fa92ba466120975f8d58dd848591a",
+      "name": "长江北路社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "五一路325号3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed9b8c4fd483c7d51f6966b27f3d3460",
+      "name": "北京路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "（高新区）新市区新医路720号电业局南院小区17-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee5144883ca94a34a486ca44e4e5f23a",
+      "name": "长春中路片区锦程社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "恒顺街735号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "effae55a11f466162bd487db6858c44d",
+      "name": "新疆睦禾颐养养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "八道湾南五巷11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f21ec412982d13e9f84cebe4ff74283b",
+      "name": "乌鲁木齐高新区杭州路街道区域养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "杭州东街66号天境云筑6号楼2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f39e3230e9d8ec8708ae2d552387020a",
+      "name": "西盛社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "西盛社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4d1394050a3c6e28dff0bcb9da511d5",
+      "name": "水磨沟区养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "address": "新疆乌鲁木齐市水磨沟区六道湾路103号安达畅园3期1楼及2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6a031f67d4cd8114e0db4c3d64261ec",
+      "name": "中亚北路日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "头屯河区",
+      "address": "新疆乌鲁木齐市经济技术开发区（头屯河区）太原北路999号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8cb0173a16146019236bbc9f9b66249",
+      "name": "鸿阳社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "鲤鱼山北路298号领世华府小区1号楼三楼党群务服中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9dd544c2e391722cc443d7083be9191",
+      "name": "沙区友好北路街道养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "新疆乌鲁木齐市沙依巴克区新村路 87号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc3468b0739d43b9ae07d358cf739ec7",
+      "name": "米东区米东南路小水渠社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "米东区",
+      "address": "米东南路 5280号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fdf6d967abad4c1bbecf0673c03f717b",
+      "name": "石油学院社区老年人日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "沙依巴克区",
+      "address": "友好南路189号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff785b38561d83177bd5592e52c3cfc1",
+      "name": "新疆傻根物业服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "新市区",
+      "address": "天山路158号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

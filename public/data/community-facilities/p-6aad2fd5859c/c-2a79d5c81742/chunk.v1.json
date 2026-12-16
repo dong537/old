@@ -1,0 +1,692 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江西省",
+  "city": "南昌市",
+  "recordCount": 38,
+  "records": [
+    {
+      "id": "02dabb81092b2c3eee7d52c0feb30706",
+      "name": "南昌市西湖区宁康居家养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "西湖区",
+      "address": "前进路38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03f27f38b8955c7e3698b3cb54258c27",
+      "name": "南昌泽美家政服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "进贤县",
+      "address": "民和街道青岚小区26栋3单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0775cc01e4b8e8a042b23c6a7c894ce6",
+      "name": "永溪村养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "东湖区",
+      "address": "永溪村文教北路587号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09ab4833f140262be68c0586c1d9dcfd",
+      "name": "南昌柏延养老服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": null,
+      "address": "经济技术开发区白玉路888号宇泽花园商业104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "102887397f9a419997b254aed48a6c90",
+      "name": "银栖健康管理有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青云谱区",
+      "address": "洪都街道洪园社区21栋二单元1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a263310e9a70d2c4d0f38b293315884",
+      "name": "壹马当先经济技术合作有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "安义县",
+      "address": "南昌县小蓝大道346号尚荣产业园8栋6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b2bac027654a32374dfc11bc0455c66",
+      "name": "南昌市青云谱区怡养普康养老服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青云谱区",
+      "address": "洪都南大道237号凯旋国际一期2202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3089da3dd4b1320b1525462ba9201a48",
+      "name": "江西长护养老服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": null,
+      "address": "西湖区系马桩113号1单元215室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "394f8a89228647a51db0832fcbd506c9",
+      "name": "江西和善家政有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "安义县",
+      "address": "香榭大道小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a30c200e556574e83da16192bac5369",
+      "name": "南昌市颐享养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "进贤县",
+      "address": "民和镇胜利北路沁河园小区33栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4117fa72d618b3321ea12e8c98a50f19",
+      "name": "南昌慈睦家养老服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青云谱区",
+      "address": "阳明东路奥斯卡大厦3层329室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4270e070aa0c29137c2d909ee6fbfeb4",
+      "name": "壹马当先经济技术合作有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "南昌县",
+      "address": "小蓝大道346号尚荣产业园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ab1e03a27a6f8a8d3988c3651e43228",
+      "name": "南昌金葵花社会服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "新建区",
+      "address": "红谷滩区龙兴大街953号安丰花园二期B区B1栋102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4edc7bd5b230d3eba7582f1b9ebd2adb",
+      "name": "南昌市巾帼居家养老有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青云谱区",
+      "address": "西湖区站前西路240智慧养老综合体106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ff81c89d42d7ae94b4a2b2b0b514208",
+      "name": "江西首善养老产业发展有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "西湖区",
+      "address": "青山区阳光家园小区D区6#二楼商业楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c5924afa4a1e1991366b6da17bce9a6",
+      "name": "江西省南昌市领头雁家政服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "红谷滩区",
+      "address": "凤凰家园4区6栋2单元901室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f49e704261c68fd681cf2efa7ced543",
+      "name": "江西省长天健康产业发展有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "南昌县",
+      "address": "东岳四路98号(长天医养中心第19号至20号楼一楼中间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "727e8a0d6a57c15223665361035d449e",
+      "name": "小橙长护健康管理有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青云谱区",
+      "address": "青山湖区湖滨东路1269号青山湖香溢花城一区27栋202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75b49b413afbbe24136f54a02aa21bd1",
+      "name": "小橙长护健康管理有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": null,
+      "address": "青山湖区湖滨东路1269号青山湖香溢花城一区27栋202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78192a1c3204b78888d96a4a2c3a6bd1",
+      "name": "前洲村养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "东湖区",
+      "address": "扬子洲镇前洲路53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80c4382575f4af9af2fef1badbdf12e4",
+      "name": "江西福康通健康产业有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青山湖区",
+      "address": "西湖区金环路318号朝阳滨江大厦1#楼(办公)503室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81026f431e5ab04c497cb23e2013d3e3",
+      "name": "溪霞镇绿谷社区居家养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "新建区",
+      "address": "溪霞镇绿谷社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95358dab3ea67b069dfe5be89f8e8791",
+      "name": "南昌市巾帼居家养老有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "南昌县",
+      "address": "西湖区站前西路240号智慧养老产业园综合楼106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96f99f1231b099e18bf898feaf899930",
+      "name": "阳门村颐养之家",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": null,
+      "address": "南昌高新技术产业开发区昌东镇创新大道与艾溪湖北路交叉口东南方向370米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000050345",
+      "name": "上海路街道福康社区居家养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青山湖区",
+      "address": "上海路街道上海路住宅区83栋101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000051628",
+      "name": "进贤县明珠居家养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "进贤县",
+      "address": "塘湾佳苑4栋滨湖社区旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000051742",
+      "name": "万科南社区居家养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": null,
+      "address": "南昌高新技术产业开发区高新七路999号万科四季花城南区临湖轩90栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99f62c7b03545c47fe17025221d50d63",
+      "name": "湾里管理局洁佳幸福养老院",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": null,
+      "address": "梅仙路333号阳光城丽景湾小区14栋1-2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9be48a57dde828c8aa4a85a3ee7c5f38",
+      "name": "青山路街道潘坊社区居家养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青山湖区",
+      "address": "青山路街道青山湖大道北口富大有路799号江西国桥宿舍区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9516c4fc6b6c4dd12b9c718dbd83381",
+      "name": "小橙长护健康管理有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "红谷滩区",
+      "address": "青山湖区湖滨东路1269号青山湖香溢花城一区27栋202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adbe721f691bc4fb00dc4b1441c5e5ca",
+      "name": "小橙长护健康管理有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "进贤县",
+      "address": "青山湖区湖滨东路1269号山湖香溢花城一区27栋202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af45090259b967cfabb4dd11d7c50d98",
+      "name": "南昌市巾帼居家养老有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "红谷滩区",
+      "address": "西湖区站前西路240号智慧养老产业园综合楼106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bab97ec12343fea5b0bd74c2d0611ba8",
+      "name": "裘家厂社区居家养老服务中心",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "东湖区",
+      "address": "东万宜巷86号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6ad8789e53cd4c3650e6308e36b56a7",
+      "name": "江西吉家健康管理有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "西湖区",
+      "address": "站前西路240号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1a754f28db32163636062920afb439f",
+      "name": "南昌清海木弦养老服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青云谱区",
+      "address": "洪都北大道636号西格玛商务中心503室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "decd8ada07e81bf82b028ab44d13584e",
+      "name": "长堎街道礼贤社区幸福食堂",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "新建区",
+      "address": "长堎街道礼贤南路45号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f10f1b45428c97aa98aaffad181410f6",
+      "name": "南昌青云谱区福宁养老服务有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": "青云谱区",
+      "address": "朱桥东路518号/520号双子座写字楼B座15A楼15A11、15A12、15A13、15A88室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f14630b59ef3d08cc4f157515d944f61",
+      "name": "安徽福康通健康产业有限公司",
+      "province": "江西省",
+      "city": "南昌市",
+      "district": null,
+      "address": "合肥市包河区方兴社区办公楼B栋3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

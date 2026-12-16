@@ -3,14 +3,14 @@
 import React, { useEffect, useRef, type MouseEvent, type FormEvent, type ReactNode } from 'react';
 import { directoryGetFormHref, directoryLinkHref } from '@/lib/directory-navigation';
 
-let pendingHref: string | null = null;
+let pendingNavigation: { href: string; focusResults: boolean } | null = null;
 
 /** Next's native History API integration updates useSearchParams without reloading the static page. */
-export function navigateDirectory(href: string): boolean {
+export function navigateDirectory(href: string, focusResults = false): boolean {
   const next = new URL(href, window.location.href);
   if (next.origin !== window.location.origin || next.pathname !== window.location.pathname) return false;
   if (next.href !== window.location.href) {
-    pendingHref = next.href;
+    pendingNavigation = { href: next.href, focusResults };
     window.history.pushState(null, '', next.pathname + next.search + next.hash);
   }
   return true;
@@ -36,9 +36,10 @@ function focusResults(root: HTMLDivElement) {
 export function DirectoryNavigation({ children }: { children: ReactNode }) {
   const rootRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (pendingHref !== window.location.href || !rootRef.current) return;
-    pendingHref = null;
-    focusResults(rootRef.current);
+    if (pendingNavigation?.href !== window.location.href || !rootRef.current) return;
+    const shouldFocusResults = pendingNavigation.focusResults;
+    pendingNavigation = null;
+    if (shouldFocusResults) focusResults(rootRef.current);
   });
   const onClick = (event: MouseEvent<HTMLDivElement>) => {
     const anchor = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null;
@@ -51,9 +52,11 @@ export function DirectoryNavigation({ children }: { children: ReactNode }) {
     });
     if (href === null) return;
     event.preventDefault();
+    const pagination = anchor.closest('nav[aria-label*="分页"]');
+    const shouldFocusResults = Boolean(pagination || anchor.rel.split(/\s+/).some(value => ['first', 'prev', 'next', 'last'].includes(value)));
     const unchanged = new URL(href, window.location.href).href === window.location.href;
-    navigateDirectory(href);
-    if (unchanged && rootRef.current) focusResults(rootRef.current);
+    navigateDirectory(href, shouldFocusResults);
+    if (unchanged && shouldFocusResults && rootRef.current) focusResults(rootRef.current);
   };
   const onSubmit = (event: FormEvent<HTMLDivElement>) => {
     if (event.defaultPrevented || !(event.target instanceof HTMLFormElement)) return;
@@ -68,9 +71,7 @@ export function DirectoryNavigation({ children }: { children: ReactNode }) {
     const href = directoryGetFormHref(action, new FormData(form, button), window.location.href, { method, target });
     if (href === null) return;
     event.preventDefault();
-    const unchanged = new URL(href, window.location.href).href === window.location.href;
     navigateDirectory(href);
-    if (unchanged && rootRef.current) focusResults(rootRef.current);
   };
   return <div ref={rootRef} style={{ display: 'contents' }} onClick={onClick} onSubmit={onSubmit}>{children}</div>;
 }

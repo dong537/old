@@ -1,0 +1,3122 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江西省",
+  "city": "宜春市",
+  "recordCount": 173,
+  "records": [
+    {
+      "id": "03797c48f7505784c8c8e11e8bb6079d",
+      "name": "宜春市袁州区温汤镇潭下村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "温汤镇潭下村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0781dbc0f98dd3ae112ac1179f51b088",
+      "name": "高安市小迪管家智慧居家养老服务有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "瑞州中路211号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1032695032119214194",
+      "name": "樟树市昌傅镇孟塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇孟塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1032695032119214195",
+      "name": "樟树市昌傅镇安岗村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇安岗村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1032695032119214200",
+      "name": "樟树市友爱康养有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "鹿江街道锦绣天盛18幢一楼店面(自主承诺)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970056",
+      "name": "樟树市黄土岗镇黄岗居委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇黄岗社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970057",
+      "name": "樟树市黄土岗镇管付村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇管付",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970058",
+      "name": "樟树市黄土岗镇荻斜村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇荻斜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970060",
+      "name": "樟树市经楼镇两江村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "经楼镇两江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970061",
+      "name": "樟树市临江镇芦塘村委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇芦塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970062",
+      "name": "樟树市临江镇庙前村委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇庙前村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970064",
+      "name": "樟树市鹿江街道大路口村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "鹿江街道大路口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970065",
+      "name": "樟树市吴城乡东塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡东塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970066",
+      "name": "樟树市吴城乡湛溪村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡湛溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970072",
+      "name": "樟树市中洲乡新屋村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡新屋村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970073",
+      "name": "樟树市中洲乡石桥村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡石桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1044994905779970077",
+      "name": "樟树市观上镇陈家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇陈家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1238530662232342528",
+      "name": "高安市建山镇上前村幸福食堂",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "建山镇上前村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14c7be37932ee27907fcf417f4c64824",
+      "name": "宜爱居康养科技有限公司宜春分公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "袁州区湛郎街道东园社区东园小区15栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24a01f89cf7c2999c97e9a59e04a1ec9",
+      "name": "建设北路城市老年助餐点",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "上高县",
+      "address": "宣春市上高县敖阳街道宣化路2-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29464b56513fe951593a671f65bce08c",
+      "name": "壹马当先经济技术合作有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "南昌县小蓝大道346号尚荣城8栋6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e1c0d0fbc20a5999436c8ee2033f6ef",
+      "name": "樟树市张家山街道回龙村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道回龙村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f6e50f3b20e528e23c7147e7718d9da",
+      "name": "宜春市袁州区温汤镇水口村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "温汤镇水口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ddf71dc653b94b032643db67d8e59a6",
+      "name": "高安市上游水库高安市上游居家养老有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "上游水库管理局上游林场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "567a57116f7a3740b7860ef50d1d4937",
+      "name": "宜春市袁州区洪江镇布星村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "洪江镇布星村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "582eef83383885fc6a9d2c0ab4d16004",
+      "name": "宜春市袁州区温汤镇刘坊村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "温汤镇刘坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58dcc375df63e7bcf0ce31fb4963351b",
+      "name": "宜春市袁州区洪江镇年坪村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "洪江镇年坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7198cfcb33184d2f29d7b20ea30b669a",
+      "name": "宜春市袁州区湛郎街道东园社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "袁州区",
+      "address": "湛郎街道东园社区珠泉路669号东园小区15栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a29a8e35413dba8d7f195996cb8bc34",
+      "name": "宜春市袁州区温汤镇谢坪村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "温汤镇谢坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80602f9b0f9ddf1b70eca3160752efbc",
+      "name": "高安茶寿老年服务有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "瑞州街道连锦熊家九栋二单元1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86a4b8f79aa585f69a8693c282c22341",
+      "name": "万载康尔乐商业管理有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "万载县",
+      "address": "御桂园三期八栋3单元102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86cff4d6b74aa2ed916332795673d651",
+      "name": "宜春市袁州区温汤镇温汤村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "温汤镇温汤村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97026faec55505ad1fc1708129fd7d19",
+      "name": "江西省链帮管家家政服务有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "靖安县",
+      "address": "清华大道6号综合大市场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659008",
+      "name": "樟树市淦阳居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "金杏路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659009",
+      "name": "樟树市金太阳养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "淦阳路7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659011",
+      "name": "樟树市淦阳街道下墎社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "金都路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659012",
+      "name": "樟树市淦阳街道药王街社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "药都南路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659018",
+      "name": "樟树市淦阳街道府桥社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "府桥路19号（中央大街1栋农贸市场旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659020",
+      "name": "樟树市淦阳街道共东社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "四特大道169号航天未来城大门右侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659030",
+      "name": "樟树市鹿江街道边街社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "锦绣天成小区西门门口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659037",
+      "name": "樟树市福城街道福城社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "曼哈顿会所侧边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588943659038",
+      "name": "樟树市福城街道垱下亭社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "福城街道垱下亭社区锦绣路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853314",
+      "name": "樟树市阁山镇黄家巷村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "阁山镇黄家巷村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853315",
+      "name": "樟树市阁山镇孙家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "阁山镇孙家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853318",
+      "name": "樟树市淦阳街道郭里村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "淦阳街道郭里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853320",
+      "name": "樟树市鹿江街道西堡村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "鹿江街道西堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853321",
+      "name": "樟树市福城街道誉洲村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "福城街道誉家洲小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853322",
+      "name": "樟树市福城街道龙溪村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "福城街道龙溪村邹家山组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853323",
+      "name": "樟树市义成镇肖家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇肖家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853324",
+      "name": "樟树市义成镇黎墟村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇黎墟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853325",
+      "name": "樟树市义成镇狮山村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇狮山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853326",
+      "name": "樟树市义成镇刘家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇刘家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853327",
+      "name": "樟树市义成镇前坑村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇前坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853329",
+      "name": "樟树市义成镇乌塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇乌塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853330",
+      "name": "樟树市义成镇广德村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇广德村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853332",
+      "name": "樟树市义成镇泉港村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "义成镇泉港村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853333",
+      "name": "樟树市张家山街道槎市村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道槎市村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853335",
+      "name": "樟树市张家山街道蛟湖村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道蛟湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853336",
+      "name": "樟树市张家山街道杏塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道杏塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853337",
+      "name": "樟树市张家山街道礼洲村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道礼洲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853338",
+      "name": "樟树市张家山街道麻埠村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道麻埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853340",
+      "name": "樟树市张家山街道张家山居委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道张家山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853341",
+      "name": "樟树市张家山街道徐家堎村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道徐家堎村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853342",
+      "name": "樟树市张家山街道朱山村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道朱山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853343",
+      "name": "樟树市张家山街道洲上村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道洲上村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853345",
+      "name": "樟树市张家山街道朱坊村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道朱坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853347",
+      "name": "樟树市张家山街道门楼里居委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道门楼里社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853349",
+      "name": "樟树市张家山街道郭坊村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "张家山街道郭坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853350",
+      "name": "樟树市店下镇枫林村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "店下镇枫林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853351",
+      "name": "樟树市店下镇乌溪村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "店下镇乌溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853352",
+      "name": "樟树市店下镇洞塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "店下镇洞塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853353",
+      "name": "樟树市店下镇源江村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "店下镇源江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853354",
+      "name": "樟树市店下镇店下居委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "店下镇店下居",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853356",
+      "name": "樟树市店下镇官塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "店下镇官塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853357",
+      "name": "樟树市观上镇横里村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇横里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853358",
+      "name": "樟树市观上镇巷里村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇巷里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853359",
+      "name": "樟树市观上镇堎头村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇堎头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853360",
+      "name": "樟树市观上镇曹溪村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇曹溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853361",
+      "name": "樟树市观上镇定安村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇定安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853362",
+      "name": "樟树市观上镇北堡村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇北堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853364",
+      "name": "樟树市观上镇上埠村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "观上镇上埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853366",
+      "name": "樟树市中洲乡来陂村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡来陂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853367",
+      "name": "樟树市中洲乡江平村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡江平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853368",
+      "name": "樟树市中洲乡西塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡西塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853369",
+      "name": "樟树市中洲乡车塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡车塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853370",
+      "name": "樟树市中洲乡中洲居委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡中洲社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853371",
+      "name": "樟树市中洲乡甘竹村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡甘竹村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853372",
+      "name": "樟树市中洲乡石头村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "中洲乡石头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853374",
+      "name": "樟树市洲上乡小洲村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洲上乡小洲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853375",
+      "name": "樟树市洲上乡天符村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洲上乡天符村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853380",
+      "name": "樟树市洲上乡湖西村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洲上乡湖西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853387",
+      "name": "樟树市吴城乡塘下村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡塘下村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853388",
+      "name": "樟树市吴城乡举塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡举塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853389",
+      "name": "樟树市吴城乡麾塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡麾塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853391",
+      "name": "樟树市吴城乡路口村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡路口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853392",
+      "name": "樟树市吴城乡双港村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡双港村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853394",
+      "name": "樟树市吴城乡沽塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "吴城乡沽塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853396",
+      "name": "樟树市刘公庙镇滁山村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "刘公庙镇滁山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853397",
+      "name": "樟树市刘公庙镇肖塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "刘公庙镇肖塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853398",
+      "name": "樟树市刘公庙镇南保村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "刘公庙镇南保村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853399",
+      "name": "樟树市刘公庙镇塘祖村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "刘公庙镇塘祖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853400",
+      "name": "樟树市刘公庙镇北坑村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "刘公庙镇北坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853401",
+      "name": "樟树市刘公庙镇五洲村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "刘公庙镇五洲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853405",
+      "name": "樟树市大桥街道松湖村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "大桥街道松湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853406",
+      "name": "樟树市大桥街道土塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "大桥街道土塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853407",
+      "name": "樟树市大桥街道下汽村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "大桥街道下汽村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853408",
+      "name": "樟树市大桥街道东村居委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "大桥街道东村社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853409",
+      "name": "樟树市大桥街道毗泽村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "大桥街道毗泽村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853411",
+      "name": "樟树市大桥街道湾里村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "大桥街道湾里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853414",
+      "name": "樟树市经楼镇沿园村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "经楼镇沿园村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853415",
+      "name": "樟树市经楼镇湾头村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "经楼镇湾头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853416",
+      "name": "樟树市经楼镇水溪村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "经楼镇水溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853417",
+      "name": "樟树市经楼镇皎湖村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "经楼镇皎湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853420",
+      "name": "樟树市经楼镇后窑村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "经楼镇后窑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853423",
+      "name": "樟树市永泰镇大观村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "永泰镇大观村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853425",
+      "name": "樟树市永泰镇孔埠村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "永泰镇孔埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853426",
+      "name": "樟树市永泰镇灌山村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "永泰镇灌山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853427",
+      "name": "樟树市永泰镇永泰村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "永泰镇永泰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853428",
+      "name": "樟树市永泰镇石岗村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "永泰镇石岗村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853429",
+      "name": "樟树市永泰镇园艺居委乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "永泰镇园艺社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853430",
+      "name": "樟树市洋湖乡古亭村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洋湖乡古亭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853431",
+      "name": "樟树市洋湖乡武林村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洋湖乡武林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853432",
+      "name": "樟树市洋湖乡东阁村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洋湖乡东阁村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853433",
+      "name": "樟树市洋湖乡双溪村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洋湖乡双溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853435",
+      "name": "樟树市洋湖乡洋湖村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洋湖乡洋湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853436",
+      "name": "樟树市洋湖乡荷园村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "洋湖乡荷园村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853437",
+      "name": "樟树市临江镇姜璜村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇姜璜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853438",
+      "name": "樟树市临江镇尹家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇尹家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853439",
+      "name": "樟树市临江镇武塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇武塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853440",
+      "name": "樟树市临江镇双洲村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇双洲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853441",
+      "name": "樟树市临江镇寒山村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇寒山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853442",
+      "name": "樟树市临江镇彻埠村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇彻埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853443",
+      "name": "樟树市临江镇王家圳村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "临江镇王家圳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853447",
+      "name": "樟树市黄土岗镇横坑村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇横坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853448",
+      "name": "樟树市黄土岗镇裴家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇裴家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853449",
+      "name": "樟树市黄土岗镇皮洲村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇皮洲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853451",
+      "name": "樟树市黄土岗镇柘湖村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇柘湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853452",
+      "name": "樟树市黄土岗镇谢家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇谢家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853453",
+      "name": "樟树市黄土岗镇方家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇方家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853454",
+      "name": "樟树市黄土岗镇沃塘村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇沃塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853455",
+      "name": "樟树市黄土岗镇天井村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇天井村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853458",
+      "name": "樟树市黄土岗镇黄家村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇黄家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853459",
+      "name": "樟树市黄土岗镇丁皮村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇丁皮村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588947853460",
+      "name": "樟树市黄土岗镇下蒋村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇下蒋村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047616",
+      "name": "樟树市黄土岗镇窑下村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "黄土岗镇窑下村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047617",
+      "name": "樟树市昌傅镇太平村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇太平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047618",
+      "name": "樟树市昌傅镇塘边村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇塘边村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047619",
+      "name": "樟树市昌傅镇下房村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇下房村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047620",
+      "name": "樟树市昌傅镇袁江村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇袁江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047621",
+      "name": "樟树市昌傅镇兰溪村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇兰溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047622",
+      "name": "樟树市昌傅镇新江村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇新江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047623",
+      "name": "樟树市昌傅镇邹岗村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇邹岗村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047624",
+      "name": "樟树市昌傅镇港东村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇港东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "988766588952047626",
+      "name": "樟树市昌傅镇洛湖村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇洛湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000063426",
+      "name": "袁州区湖田镇湖田村党建+乐龄中心幸福食堂",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "袁州区",
+      "address": "湖田镇湖田村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000063682",
+      "name": "宜春市袁州区温汤镇昌坑村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "温汤镇昌坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000064121",
+      "name": "锦江镇锦南村党建+乐龄中心幸福食堂",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "上高县",
+      "address": "锦江镇锦盛路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000064307",
+      "name": "城西社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "宜丰县",
+      "address": "桥西乡山峰坳南路13号金福小区7栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000064308",
+      "name": "城南社区居家养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "宜丰县",
+      "address": "柏树南路30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000064423",
+      "name": "丰城市剑光街道中山巷社区嵌入式养老服务中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "丰城市",
+      "address": "剑光街道中山巷东方红大街251号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000065272",
+      "name": "高安市八景镇樟坑村幸福食堂",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "八景镇樟坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000065303",
+      "name": "高安市灰埠镇钧山村幸福食堂",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "灰埠镇钧山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000065402",
+      "name": "高安市相城镇善坊洪石村幸福食堂",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "相城镇善坊洪石村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8a51f021a56adcae2d91e76536bfe8e",
+      "name": "宜春市袁州区温汤镇大布村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "温汤镇大布村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a987ca469c81bd6ea287eba8fa0bab3b",
+      "name": "宜春市袁州区洪江镇汤溪村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "洪江镇汤溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae21cec155f174914d67d136cfcd71ba",
+      "name": "宜春市袁州区洪江镇塘佳山村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "洪江镇塘佳山村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba3a4ebb3f1dcb146fa5c4673f8fde15",
+      "name": "万载县喜牛康养有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "万载县",
+      "address": "康乐街道城北佳园18栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c01f218abdc70c00ed76cd4e1947b989",
+      "name": "宜春市袁州区洪江镇古庙村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "洪江镇古庙村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0d6cba59c482f87065e1bb4c38f4634",
+      "name": "宜春乐椿龄居家养老服务有限公司",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "奉新县",
+      "address": "冯川镇赤角村张家队幸福新苑1栋1单元205",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c13d3fcce1fdb7853408dfc8dac9b4e8",
+      "name": "樟树市昌傅镇忠心村乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "樟树市",
+      "address": "昌傅镇忠心村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d86237348f95f5b7622ede504d562f39",
+      "name": "高安市好阿姨养老服务队",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "高安市",
+      "address": "青城林语西区51幢2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6fcf45bca8579c98a67d4d0dbd2ee0a",
+      "name": "敖阳街道和平路社区常青食堂",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "上高县",
+      "address": "敖阳街道和平路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f942c1fa13ed2be1024fd106529e1083",
+      "name": "宜春市袁州区洪江镇仰峰村党建+乐龄中心",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": null,
+      "address": "洪江镇仰峰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

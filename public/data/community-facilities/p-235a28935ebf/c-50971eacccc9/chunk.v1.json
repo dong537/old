@@ -1,0 +1,782 @@
+{
+  "schemaVersion": "1.0",
+  "province": "贵州省",
+  "city": "黔东南苗族侗族自治州",
+  "recordCount": 43,
+  "records": [
+    {
+      "id": "03c6ce82feef6cde50e076804fb94f39",
+      "name": "贵州万宇家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "洗马河街道文化北路22号世纪兴城会所1层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a90222516cbec8be12c9374bb45e5ef",
+      "name": "镇远县大树常青居家养老服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "镇远县",
+      "address": "舞阳镇共和社区共和街云龙洞观光电梯口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c9c8a977653ff5e87680f3617a15ee5",
+      "name": "三穗黔灵女家政服务中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "三穗县",
+      "address": "文笔街道东门南路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26e2a0815e4ddec04e3188c4b75fee4e",
+      "name": "黄平嘉安月嫂家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "黄平县",
+      "address": "新州镇北门街烟厂桥头",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2729a5a22b13e06251d0a949f93b77cb",
+      "name": "贵州福圆爱养老服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "洗马河街道华联路幸福巷40号潘华岳自建 房二层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b41409715460a92b916aaa877487959",
+      "name": "贵州省百年康泰养老服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "城西街道温州大道6号国际商贸城38栋众创产业园三楼303号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c8d724b4ad0153610aa24e8f22e7efd",
+      "name": "贵州优洁邦家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "三穗县",
+      "address": "文笔街道米兰广场B栋一单元B-1-15门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46ab381ee6e1c5aca781d9a223a2bf54",
+      "name": "贵州宏源家政有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "天柱县",
+      "address": "凤城镇凤城街道南门社区南门路100号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4919af7201a517c9762e6a8db5985d27",
+      "name": "岑巩县黔灵女家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "岑巩县",
+      "address": "思阳镇五一路27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a3106d28b1e95e7ac118406e37b4c19",
+      "name": "台江县方黎湾社区养老服务中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "台江县",
+      "address": "方黎湾社区桃园小区1栋2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f8a71a53c99601016960d2fb99e95bd",
+      "name": "凯棠镇农村区域性养老服务中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "黔东南州凯里市凯棠镇宣教中心办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f96244674e199cb56bb66416e92ae9e",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "三穗县",
+      "address": "贵阳市云岩区毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "551c426a14707bba223a9522ef83c46a",
+      "name": "白果井街道思源社区日间照料中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "黔东南州凯里市白果井街道思源社区11栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e5f197a02cbaf193f35b89931b22443",
+      "name": "锦屏县黔灵女家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "锦屏县",
+      "address": "三江镇赤溪坪社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6436c1e0feb312abb3a395a8086e4808",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "剑河县",
+      "address": "贵阳市云岩区毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "657157351232f856e90eebfbe79433ee",
+      "name": "贵州宏呈福安养老服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "剑河县",
+      "address": "仰阿莎街道文化创意园C区8号楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "697232e3c21ca74b7c4f6161a8718d17",
+      "name": "黔东南州凯里市嘉婴母婴生活护理服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "城西街道银桂大道1号未来城城市之门D座15层-15-1506号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d06aabe0b107fe9bf5b9b3141c228d2",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "贵阳市云岩区毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71faccb88174e884d3eedb075bf90b52",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "锦屏县",
+      "address": "贵阳市云岩区毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7525c669e30adb3bca6fa42c29d6cc03",
+      "name": "贵州丝优养老护理综合服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "雷山县",
+      "address": "雷公山大道204号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f80d01fd7d4c106fccfc18f428afb66",
+      "name": "城西街道未来城社区养老服务站",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "城西街道未来城社区服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "825bf0595d3fc603102bf7dcf04af81a",
+      "name": "炉山镇海星村幸福院",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "黔东南州凯里市炉山镇海星村高山堡组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "851fde6a76b1b9c62bff07034b806fd2",
+      "name": "西门街道清江社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "黔东南州凯里市西门街道清江社区清江小区43栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "878274d0e488fb5e4bde117d17e29afe",
+      "name": "施秉县慧乐助老服务中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "施秉县",
+      "address": "城关镇沿河北路50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87e0815dfe0877703060f17d8a6d5229",
+      "name": "施秉聪益家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "施秉县",
+      "address": "城关镇文化南路58号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92355502f8038590c7fb77dcce15f10b",
+      "name": "贵州村嫂家政服务有限责任公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "营盘西路37号1号商品房2单元502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92b4861a208e61ebb0f1b702ac346553",
+      "name": "贵州苗溪暖护家政有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "丹寨县",
+      "address": "黔东南州丹寨县扬武镇羊排村活动室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92f925035d7e0046bad79f17b75c18d5",
+      "name": "贵州乐游家庭管理服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "城西街道迎宾大道未来城城市之门D座1505-1506",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96b32e5b92c6e1a568c8024d1e96704a",
+      "name": "大十字街道和谐社区养老服务站",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "大十字街道凯棉路52号和谐社区左侧办公楼二楼、三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99ee45efefbc49ab7dd6eda020b648ad",
+      "name": "凯里暖巢上门养老服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "西门街道营盘东路州委讲师团办公楼1层1号门面-38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ff74c0a61a3a8ae5eefad0b8487ad24",
+      "name": "凯里市开怀街道上马石社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "上马石移民小区19栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a085cd8647f25a3545892b28a5a3bc9f",
+      "name": "贵州黎平黔灵女家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "黎平县",
+      "address": "德风镇北门大猪圈金源家园旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9f6d798bb038c900be2aa4a0e33572c",
+      "name": "贵州彤馨养老服务管理有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "岑巩县",
+      "address": "大园路金秋巷10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b140a98ba8a324c4e932b2f82de4f446",
+      "name": "贵州家门口智慧养老服务中心",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "大十字街道博南路西侧荷香居2幢1层01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5051e058a1e7b019359c8b7f80aacbd",
+      "name": "贵州得康护送服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "大十字街道韶山南路与宁波路交叉处、原环保局大楼东侧12号负一楼门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca3f80e7b573c9912993c4a356e50430",
+      "name": "天柱县黔灵女家政有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "天柱县",
+      "address": "缤纷天地写字楼5楼3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d04851064f42ebcfbe2ca940ce2b7ebe",
+      "name": "锦屏县宏锦家政有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "锦屏县",
+      "address": "三江镇赤溪坪社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d112ff7888997e32f995989d95286e11",
+      "name": "凯里市辰海职业培训学校有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "黔东南州凯里市北京西路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eaf04de7aa13474a9348dd154d1bed0c",
+      "name": "麻江县凤凰社区养老服务站",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "麻江县",
+      "address": "金竹街道办事处环城东路53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed09633e3de479a617c517a579a5bd9f",
+      "name": "贵州居家煲生活服务有限责任公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "博南路西侧荷香居2幢1层01号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f41e61de44f656649ae48bbc3aeab6bf",
+      "name": "麻江县城江社区养老服务站",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "麻江县",
+      "address": "杏山街道利民街安居4栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f915485fe6a09fda2f0602988c8b30bf",
+      "name": "凯里立盛家政服务有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "凯里市",
+      "address": "城西街道温州大道6号国际家居建材广场A馆四楼1431、1413门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fcec1f989239a850968d72ddd6301b3f",
+      "name": "丹寨雅洁家政有限公司",
+      "province": "贵州省",
+      "city": "黔东南苗族侗族自治州",
+      "district": "丹寨县",
+      "address": "龙泉大道和丰云溪郡一栋一单元二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

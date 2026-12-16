@@ -1,0 +1,1862 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "沈阳市",
+  "recordCount": 103,
+  "records": [
+    {
+      "id": "029eeb28f9d2f77f660ddc8d123d8de2",
+      "name": "沈阳丞涵幸福之家居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "皇姑区崇山中路49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "037f90d885ce4ef0bf63d000266ced2c",
+      "name": "沈阳市浑南区万佳宜康首创光和城居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "沈中大街26-118号6门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "043b774fe3bf4e9594aa6d7feb7fc316",
+      "name": "沈阳市皇姑区翼护金太阳养老中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "华山路190号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06c64e6d0938bf0142638dfd0d3b0d03",
+      "name": "铁西区楠山有约揽军路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "揽军路30-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "077432557c164b3b9c69e673a846e871",
+      "name": "沈阳市大东区五彩馨苑居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "address": "凯翔一街50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08060f4f69df47e49d3f295514e31f4f",
+      "name": "沈阳市浑南区碧桂园公园上城居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "智慧三街51-6#10门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08107419a0d7407ca8a3ee960c5d508c",
+      "name": "沈阳市大东区阳光家园观泉苑居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "address": "观泉路94-15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a5f93a74c9b48bab3acc8aff6d6d8cf",
+      "name": "沈阳市沈河区现代家园居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "金觉寺街86-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f56d05bc0e7b55852c6aac70fb91923",
+      "name": "沈阳市苏家屯区民主居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "苏家屯区",
+      "address": "丁香街283-17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10bace267b984abc986d371618da1966",
+      "name": "沈阳市皇姑区润德居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "黄河北大街266号1单元3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10cd0fba530d444f9a82cf1663287387",
+      "name": "沈阳市皇姑区楠山有约延河街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "延河街44号，楠山有约居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "121ecedbb54e977db4f7309ae87a27ba",
+      "name": "沈阳幸福之家养生养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "重工南街6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "131bf1edf55c8bd1f635118395850f6a",
+      "name": "沈阳尊康养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "鸭绿江北街77-18号1-2门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15724c5aa7ba4054a2d874675a8312f6",
+      "name": "沈阳市辽中区宏璐养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "辽中区",
+      "address": "辽中蒲西街道北环社区中心街33号3层门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "171d67770fb24966adfdaaa5d904484d",
+      "name": "沈阳市浑南区万佳宜康浦江苑居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "绮霞街6甲号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a2f93944e084f3e80470ef6c6b0d0b8",
+      "name": "沈阳市恒爱居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "方家栏路30-9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a9825ecc2b047f2b038c041d325a4af",
+      "name": "沈阳市皇姑区楠山有约步云山路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "步云山路53号楠山有约居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2087f4ea7b3346d08ad5a752d7b739a4",
+      "name": "沈阳市皇姑区楠山有约明廉居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "昆山西路147-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2260b5f4ab514bcba38f7c0283b8bbac",
+      "name": "沈阳市于洪区五彩阳光城养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "于洪区",
+      "address": "西江北街153-29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2755fa0b028e4841aaed3328ff7ba0d0",
+      "name": "沈阳市大东区望花居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "address": "望花中街95-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28ff649d5efe4a9da47a80d1582834ce",
+      "name": "沈阳市苏家屯区解放居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "苏家屯区",
+      "address": "冬青街58号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a2c667b48aa4f25a3d89c98308eee02",
+      "name": "沈阳市皇姑区楠山有约昆山西路中海西社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "昆山西路75-51号7门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c2673172ef34d7a9eae0b68b6d1cfed",
+      "name": "沈阳市铁西区霁虹街道新湖养安享养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "兴华北街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "354a88255fbd4b7bafd1557843a7b26d",
+      "name": "沈河区北二经街松乔居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "十一纬路北二经街91号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35f2c286f2f72f274e6428e6fb2f774a",
+      "name": "沈阳市浑南区长者汇金地樾檀山居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "华园东路99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b9e65c8a854c59bffbb966b05589cea",
+      "name": "小橙长护养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "皇姑区昆山西路1号（7门）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4720ece8fb3a44fc8a5f2b435b6c59a4",
+      "name": "沈阳市皇姑区润德北塔居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "崇山东路49号甲2第8门、9门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4aa5620e877c0dcc9877ab7c52a97dc2",
+      "name": "沈阳市铁西区重工新村社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "南七中路32-1号8门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4cef025f908443d0b7846f20a11c8b96",
+      "name": "沈阳市沈河区嘉予康乐居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "望云寺路79号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e8ae2a3922d4a4d87243b1d479fcff6",
+      "name": "沈阳市皇姑区新世纪居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "牡丹江街39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50a790bc9b6a9699a8b1249ce030bac1",
+      "name": "沈阳鑫百善养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "经济技术开发区沈新路127-2号（8门）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5196af3b71002afb0993b9e41422d6d2",
+      "name": "沈阳孝馨养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "砂阳路942号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5502d7406d61b411a5628c82283f653a",
+      "name": "恒申养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "长白南路199-15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "551e1fbd4b937b01758a6d469f0ac4aa",
+      "name": "辽宁启航信息科技股份有限公司康平分公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "康平县",
+      "address": "顺山四路19-网点5号网点1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5544ec1db763464d85639ce107076a8d",
+      "name": "沈阳市沈河区碧泉居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "广宜街100号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56ba65dd444219ffde71fcce61e14400",
+      "name": "沈阳市和平倚理家庭护理服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "北塔街道五一社区辽河路55巷2-1（五一社区养老服务站）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a4e513ac97c4df38d610a8e485c3596",
+      "name": "沈阳璞家全运村养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "浑南新区全运路93-8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5dd7e5a4bc824aebb2f8d9fc0aa4c9be",
+      "name": "沈阳市浑南区楠山有约彩霞街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "彩霞街5-29号S1门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fc6fffcfef64c869d00b3c726227943",
+      "name": "沈阳市大东区泰呈居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "address": "江东街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6201f2554ac84d5c98d49f60b4df4687",
+      "name": "沈阳市皇姑区百年乐龄居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "松花江街27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65999dc7361e3cdda02131fa397c8272",
+      "name": "沈阳市浑南区长者汇莫子山居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "全运一东路2-59号3门、4门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "673739a244e475e309de999d2937397c",
+      "name": "沈阳市大德居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "仙岛南路55甲1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "694f00b53ac547969ed619cd5a6e00a4",
+      "name": "皇姑区楠山有约文大路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "文大路347-10",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b7c17aeed4ffdd00f46c647ceff0c2d",
+      "name": "法库县祥乐福居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "法库县",
+      "address": "吉祥街道十字街超市发三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fed20cb6a004b249356f8cf378f4ff2",
+      "name": "沈阳市沈河区养安享御龙居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "方圆街11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77071107bd540b8ed5080008bf1190a8",
+      "name": "沈阳市和平区蔚来新世界花园二社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79333ac42d484634b3732f21b96c1ce8",
+      "name": "沈阳市辽中区久益居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "辽中区",
+      "address": "六间房镇中心街235号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c9a0cd90c054e628e1582b850cbd128",
+      "name": "沈阳市浑南区楠山有约沈营大街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "沈营大街741-18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8108e10f31ee45a5a9db8f3f87fecc40",
+      "name": "沈阳市辽中区德智居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "辽中区",
+      "address": "六间房镇马三家子村中心街218甲号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8704e5bbe4996a768159feff212a817a",
+      "name": "沈阳市浑南区长者汇锦绣居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "浑南中路53甲-31号社区1门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cc0bd2b741b41cc78492c57288c2da3",
+      "name": "沈阳市菠萝家政服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "建设东路53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91be6f19aff147ed8ff12f9e56b233e0",
+      "name": "沈阳市浑南区楠山有约汇泉东路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "汇泉东路5-29号8门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "921e1f6eee54f16c514f2c06d824fc5a",
+      "name": "沈阳市于洪区中海和悦府示范型居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "于洪区",
+      "address": "滨江街57号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d8d0e96aea227f6e2d5444938b76fe3",
+      "name": "沈阳市七政云社会工作服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "新民市",
+      "address": "皇姑区克莱斯特国际花园南门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ea491d008b8c137473b0a46f23e783b",
+      "name": "中康养养老投资管理有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "皇姑区昆山西路85—35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0af2ade49e44f47b7a4c5068f74fcec",
+      "name": "沈阳市沈河区青阳居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "方青北路32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1bcd12dafd046de88e0d64236ce5b19",
+      "name": "沈阳市苏家屯区丹泉中兴居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "苏家屯区",
+      "address": "银杏路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4164b1300159b989ec2425ad2d2074a",
+      "name": "沈阳市大东区嘉寓养老有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "address": "观泉路258-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5d53f5645984e7683e6aba66e602af3",
+      "name": "沈阳市皇姑区楠山有约文大路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "文大路223-29#",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a62b3c513ce49295e0ad3df711b8d603",
+      "name": "沈阳市铁西区启园养安享居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "南七中路32-1号8门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a878a45fcafeeb4c6503cc7da478ad7a",
+      "name": "沈阳市浑南区长者汇文德居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "浑南中路50-12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aacf27ba16bc4cf48ef8f6e98d2f86e0",
+      "name": "沈阳市铁西区万佳宜康居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "红粉路37-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "acdf1ae66dee7ddaba460b4386704341",
+      "name": "沈阳幸福印象养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "于洪区长江北街46号41幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af65cfcd31424793994ee5b2466ed423",
+      "name": "沈阳市沈河区楠山有约文萃路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "文萃路天坛小区151-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3c3fea97739616e93d1d96009f05e99",
+      "name": "沈阳爱志德澜医养产业发展有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "全运路1-6号3门、4门、5门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b689770231d94ad99be2ed2596e8092f",
+      "name": "沈阳市沈河区新时代居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "热闹路50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc8dee4c783343df8d125a7a3a4c7eca",
+      "name": "沈阳市和平区金太阳居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "南三马路69号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bdf5e3ee3a6142b588e95c2ff6e49dce",
+      "name": "沈阳市铁西区楠山有约燕塞湖街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "燕塞湖街53甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bed7a4ac6e83d292815ad5a4305f46e3",
+      "name": "皇姑区润德居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "文大路213号14门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c36c83c105733f5a028fd9a9c578c200",
+      "name": "辽宁彭祖之道养老产业有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "长白南路199-7号（2/3/4/5/6门）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3f13b9edd9f4df596f45ef10bf80e9e",
+      "name": "沈阳市沈河区楠山有约广昌路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "广昌路37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7ad13170d476e4bce96134bde1a7b64",
+      "name": "辽宁省安康通健康管理有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "白塔河路55-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c83ef27079f87166155a090619a5997b",
+      "name": "楠山有约文东街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "address": "文官街道文东街20-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8c9c03ecdfa4916add7435884cc3fc4",
+      "name": "沈阳市铁西区楠山有约奖工南街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "奖工街南街43-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9d36eba49634f64a0cb40006b96f640",
+      "name": "沈阳市铁西区笃工街道北一中路社区养老服务站",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "景星北街11号网点2门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb7a572a95fa4c259132dd8d597f311a",
+      "name": "沈阳市浑南区万佳宜康恒大江湾居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "王家湾211-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbc9ce7a79637b3b77ec7b612f9f53ea",
+      "name": "沈阳尊康养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "皇姑区鸭绿江北街77-18号1-2门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd1e77fc534246d8b52cdc48a61b342b",
+      "name": "沈阳市皇姑区松汇居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "梅江西街28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd6f06d490a545a39aa35cadfe05614c",
+      "name": "沈阳市大东区海漫居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "address": "工农路120号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce18990c9d4e33c4ff0c083961fa0516",
+      "name": "皇姑区福寿康居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "鸭绿江北街77-18号1-2门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d00799621cce0700fc8ef5e55ce914e8",
+      "name": "辽宁省安康通健康管理有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "浑南区白塔河路55-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1b9bd3d5be6693cd453dc3ed7a9c2b7",
+      "name": "沈阳市和平区万佳宜康文安路居家养护中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "文安路56甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3c0eef21782aab0893622e62b747760",
+      "name": "蕾娜范居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "明廉路40号6门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8c9a6a3064f44229cc399c17a495bbe",
+      "name": "沈阳市于洪区银龄居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "于洪区",
+      "address": "北陵乡沙河子村（方溪湖）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d956244eb6f508e836d39ce19f0c979b",
+      "name": "辽宁积善养老管理有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "铁西区",
+      "address": "建业路13巷4甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db9e1eaf8d1202f861d17ee651f0a6f3",
+      "name": "沈阳市苏家屯区沈水街道平乐社区养老服务站",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "苏家屯区",
+      "address": "香梨路9-37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de8ff3bcb7de4258b7f9861371a3fd04",
+      "name": "沈阳市皇姑区乐老汇居家养老服务中心新乐店",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "香炉山路3-12",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df1808d7f8744c1b98281599a9bcee5d",
+      "name": "沈阳市沈河区山东堡居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "惠工街241号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6ebfff7308dc2c9edff25639899fc51",
+      "name": "辽宁戎通居家养老科技服务有限公司",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "延边街28-5号 S1#14门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e74c1b530e4542d8a2f40b0a5cb55676",
+      "name": "沈阳市辽中区宏泰居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "辽中区",
+      "address": "蒲西街道中心街158-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eca2a9e311084c50a8f9e22aa6a8cd18",
+      "name": "沈阳市浑南区神龙康福缘居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "金辉街9-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edf7bc858d1741508764a51958cc3bb3",
+      "name": "沈阳市皇姑区楠山有约明廉路居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "昆山西路147-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1d30a7d07a9e3d6dc11989f3ca570e7",
+      "name": "新民市阳光养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "新民市",
+      "address": "辽宁沈阳市新民市辽滨街道城南社区南郊路2-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6d041bd6ddde942ca63fc4b7de8989e",
+      "name": "沈阳市和平区盛京小福堂居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "南京南街362-3号6门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f838dd32bca0051ef33d8d9f49b8fffa",
+      "name": "沈阳市和平区彭祖之道新世界花园三社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "香港北路143号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f91643ad59744354b0f3c88471747cab",
+      "name": "沈阳市沈河区五里河地区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "南塔街90号1-3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f989b425708a45f0a74601a0a22f9bfe",
+      "name": "沈阳市皇姑区万佳宜康牡丹社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "皇姑区",
+      "address": "沈阳hi皇姑区牡丹江街2号甲",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9a1a021ffcc4ddbbaa59e5bf079a966",
+      "name": "沈阳市浑南区楠山有约白塔三街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "白塔三街20-39",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc3a31ca5f224b02a0f3ab08a410aac2",
+      "name": "沈阳市和平区助力生活社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "九纬路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe03673a60f441db846a06dfcb93fd55",
+      "name": "楠山有约南塔街居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "楠山有约南塔街63-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fea3130a4480455fba51b6cb4833093e",
+      "name": "沈阳市和平区怡园之家居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "和平区",
+      "address": "高雄路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fef4c0eb698a4114b81bcf3b26c92586",
+      "name": "沈阳市浑南区亿家和合小石城居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "浑南区",
+      "address": "红椿东路2甲-124号 一门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff6f8cc60a33461781b0244fb0dcb12a",
+      "name": "沈阳市沈河区颐百会凯旋居家养老服务中心",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "沈河区",
+      "address": "敬宾街15-8",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

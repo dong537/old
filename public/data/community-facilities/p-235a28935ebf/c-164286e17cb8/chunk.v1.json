@@ -1,0 +1,764 @@
+{
+  "schemaVersion": "1.0",
+  "province": "贵州省",
+  "city": "铜仁市",
+  "recordCount": 42,
+  "records": [
+    {
+      "id": "01e740a8a278ecc328c91e3b6009c47b",
+      "name": "松桃颐安馨家政服务有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "蓼皋街道大十字金松购物中心B栋2-2-4室（仅办公）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03013e26af780b31f65229cb44ae7502",
+      "name": "江口县水平家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "江口县",
+      "address": "双江街道梵净山南路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13b4a1619aaf25a6703f308cf9555a22",
+      "name": "贵州安康优护家政服务中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "思南县",
+      "address": "关中坝街道多维国际A03负二层14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15980b5597cd4c83f3d3c6fc93dfba44",
+      "name": "贵州宜宜护理服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "玉屏侗族自治县",
+      "address": "田坪镇杨柳新区(玉屏君宜瑞丰汽贸有限公司内)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b1fe6fa11f929f1f71211c97a27a9b6",
+      "name": "铜仁市椿萱蜗艾蜗家艾公馆保健服务有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "碧江区",
+      "address": "江华小区B栋一楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "216aa55d64df892dff7b44087b7ff4b6",
+      "name": "玉屏侗族自治县大龙城市中心敬老院",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "玉屏侗族自治县",
+      "address": "大龙镇大龙堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2476924cceb3026ad7818ece2745fcd3",
+      "name": "印江辰瑞养老服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "印江土家族苗族自治县",
+      "address": "印江县峨岭街道东城一号1栋141号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30ff90975e0c2a4c0652d3e709cf66db",
+      "name": "松桃暖居养老服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "蓼皋街道汽车北站湘渝大道麻旦社区湘渝大道松桃县商会大厦ABC栋1-105",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3dab5428f180325a45b327cc58a33ceb",
+      "name": "铜仁市万山区谢桥社会养老服务中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "万山区",
+      "address": "谢桥街道冲广坪社区教师公租房2栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4157b5bd26518a23db7a7173cce70906",
+      "name": "贵州贵赢科技有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "德江县",
+      "address": "城北工业园区清水路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c281d18b8bf0f8e0628b3e710e26298",
+      "name": "江口县平寨残疾人托养中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "江口县",
+      "address": "闵孝镇平寨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4dd845cb25e0413384a7103f1abc16ce",
+      "name": "松桃优帮家政服务有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "阳光丽苑B栋B-4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "515c5da600fbaa209bbade5edaf26742",
+      "name": "铜仁市印江县圣兴家政保洁服务有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "印江土家族苗族自治县",
+      "address": "印江县龙津街道办事处昌园路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "537303b74cb03cae47a505e7bb804a3d",
+      "name": "石阡县安幸养老服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "石阡县",
+      "address": "泉都街道大关社区碧波水岸",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "664f699c3e5d1d3b1d25c8c9f2578f66",
+      "name": "思南双双嘉安月嫂服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "思南县",
+      "address": "思唐街道盐市街河堤上2号楼-22",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "682cc010da93f5657a2794fd3533ff90",
+      "name": "多多熊家政服务有限责任公司铜仁分公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "碧江区",
+      "address": "锦江南路349号世纪时代天街A区1栋20层5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f178e70b4d4ad835fffafbdef3728a1",
+      "name": "玉屏黔湘家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "玉屏侗族自治县",
+      "address": "皂角坪街道河滨小区B区3号楼一单元一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "814b4d4984957f0ef8368412155a243a",
+      "name": "贵州省铜仁市锦心居家养老服务有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "碧江区",
+      "address": "文笔峰康颐养老院二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87912066cce8ce80b81b2a0148030460",
+      "name": "贵州印江嘉安壹站家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "印江土家族苗族自治县",
+      "address": "峨岭街道凯旋城29、30、31、C、D栋第29-31号楼商业（裙楼）2层2-9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90a324107e8aa1f2847e1c36fb07eb8c",
+      "name": "贵州安护通养老服务有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "江口县",
+      "address": "凯德街道沙子坳建材城12栋1 -2- 3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96fe03b3a146c969026d0d7d79857390",
+      "name": "贵州锦东护理服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "松桃县世昌街道沟咀社区五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a12b5e6a40ccc83442b72802be79722a",
+      "name": "沿河土家族自治县黔灵女家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "沿河土家族自治县",
+      "address": "迎将桥上6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b245748461ba41bc85a2707da05e5177",
+      "name": "仁山街道贵苑社区养老服务中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "万山区",
+      "address": "观山雅居10栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b508360ceb686be966d11185a987f0d2",
+      "name": "松桃康原家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "蓼皋街道金阳商业广场19栋2单元27层10号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7fd8eb5cf68d09c791ed06cb8709165",
+      "name": "松桃苗族自治县青春社会工作服务社",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "蓼皋街道彩虹桥下松桃苗族自治县社区戒毒社区康复阳光服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9b3ec3e0df71f4beb27e70ad304d77c",
+      "name": "沿河土家族自治县惠民社会工作服务站",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "沿河土家族自治县",
+      "address": "田坝路口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1e256019ba809924dcefa7b0212c287",
+      "name": "石阡嘉安家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "石阡县",
+      "address": "临江社区鲜花花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d49db8dd3aab46b8aad044f5523de1c3",
+      "name": "德江黔灵女家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "德江县",
+      "address": "玉水街道四平社区环西路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d50fc6f61ff1af1e50c620083050c458",
+      "name": "国基康养产业发展有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "玉屏侗族自治县",
+      "address": "玉屏县大龙经济开发区大龙堡村龙坡320国道旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d583db1216871d94bc9ddc6eb4fe60c1",
+      "name": "印江自治县悦居居家养老服务中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "印江土家族苗族自治县",
+      "address": "多维时代4-15铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d883494ec4d16c13cdcf2bfb8f4c4be5",
+      "name": "松桃慈佑康养有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "蓼皋街道月亮谷6号楼一层15号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc81619bbc548445ef766e9c403ac59b",
+      "name": "思南暖馨家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "思南县",
+      "address": "思唐街道思南县化工厂廉租房2栋1单元5-4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd950a6d562877344d4f5bea6317721a",
+      "name": "贵州永健康养服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "蓼皋街道高峰村高峰组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3a03372a4d1da7a83e9419e1e349413",
+      "name": "铜仁市青霖家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "碧江区",
+      "address": "妇幼保健院旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee15c866629e9d8412cdaf0a148434d1",
+      "name": "贵州福圆爱养老服务有限公司铜仁分公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "碧江区",
+      "address": "滨江大道149号2栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efc89e30ad08a8b57b7afb42ba44bdb2",
+      "name": "思南县民慈社会工作服务中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "思南县",
+      "address": "双塘街道丽景社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2e833f4fe249e9b787431c89bab3dcc",
+      "name": "贵州印江黔灵女家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "印江土家族苗族自治县",
+      "address": "峨岭街道紫薇路63号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f40320af3df1e52e8826e1eaa8b6cdae",
+      "name": "思南县阳光社会发展服务中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "思南县",
+      "address": "邵家桥镇邵家桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6598a74ca4164de1cc0326362747304",
+      "name": "贵州仁鑫康养服务有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "松桃苗族自治县",
+      "address": "蓼皋街道鑫海陆安驾校前100米斜对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8c3d66749f1266cf4f1b3f4901e8a87",
+      "name": "铜仁市黔灵女家政服务有限公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "碧江区",
+      "address": "民族风情园欧缇蔓月子会所内一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff216f3114750964e6bc395806f8602e",
+      "name": "德江百达家政有限责任公司",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "德江县",
+      "address": "青龙街道多维国际二期2栋22-23号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff464bf71e59465bf4c5d3657d405bb8",
+      "name": "石阡县致远社会工作服务中心",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "district": "石阡县",
+      "address": "泉都街道大关社区佛顶山",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

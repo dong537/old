@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "宣城市",
+  "recordCount": 13,
+  "records": [
+    {
+      "id": "0a1b86ff0cc7438bb1f37c58c9575718",
+      "name": "宣城市宣州区福康通碧桂园养老服务中心(澄江街道思佳社区养老综合服务中心)",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "宣州区",
+      "address": "澄江街道敬亭路与宛陵路交叉口东北角新华世家16幢一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "162d3ebed57840bcb4680e90b86c0a9a",
+      "name": "宣城市宣州区澄江街道桃源养老综合服务中心",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "宣州区",
+      "address": "澄江街道澄江社区 20-21栋2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3de3fcce17b14b47abc6584e30e0456c",
+      "name": "宣城市宣州区济川街道国鑫养老综合服务中心",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "宣州区",
+      "address": "国鑫世纪城21幢3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6512e7154a2b4cee83ada0ff0764d68b",
+      "name": "宣城市福安康健康管理有限公司(向阳街道碧桂园天玺养老综合服务中心)",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "宣州区",
+      "address": "向阳街道夏渡社区碧桂园天玺17栋门面3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d14098d6c054075ba2fe720d1d11d32",
+      "name": "宣城三联健康产业发展有限公司",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "宣州区",
+      "address": "澄江街道水阳江北大道以南、拱极路东侧祥生云境小区11幢养老用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d41e2f410364f28a34833c24e037c8d",
+      "name": "宣城市宣州区济川街道东河社区养老综合服务中心",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "宣州区",
+      "address": "济川街道中山路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9177527d91128bf478b206b4410d475b",
+      "name": "苏州普康智慧产业科技有限公司",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "郎溪县",
+      "address": "十字镇通站路金都花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a181593a8ae3f7fa469f7a67fa510e73",
+      "name": "绩溪县皖嫂家政服务中心",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "绩溪县",
+      "address": "华阳镇经开区印潭路（洪川路4号一楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7b121c065d04787ad3c4b0b56759b18",
+      "name": "宣城市宣州区福康通碧桂园养老服务中心",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "宣州区",
+      "address": "澄江街道大唐凤凰城2号地2-13",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b81a1583464358b40f3055c8fff129e7",
+      "name": "旌德县安心物业管理有限公司",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "旌德县",
+      "address": "旌阳镇解放街26号307室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbf3f3b2003ba05fef3b4902ce36e5dd",
+      "name": "郎溪孝馨养老服务有限公司",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "郎溪县",
+      "address": "金茂大厦6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c938e9a846d4a678ac68d22e9bc70fea",
+      "name": "郎溪禾康养老服务有限公司",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "郎溪县",
+      "address": "建平镇亚太新天地B12幢二单元2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dceaf66174cc8ac786499114f8dd55a7",
+      "name": "南京天一智慧养老有限公司",
+      "province": "安徽省",
+      "city": "宣城市",
+      "district": "广德市",
+      "address": "大观国际1409室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

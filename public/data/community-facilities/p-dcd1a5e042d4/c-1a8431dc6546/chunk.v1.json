@@ -1,0 +1,1358 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖南省",
+  "city": "邵阳市",
+  "recordCount": 75,
+  "records": [
+    {
+      "id": "02b68d460ca84abbbd100d93b3003bb1",
+      "name": "石柱镇区域性养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "石柱镇兰河村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06400511b64c4df1a8847731c1ddae1d",
+      "name": "邵阳市和谐社会工作服务中心(新滩镇街道居家和社区养老服务中心)",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "北塔区",
+      "address": "新滩镇街道资新社区39栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a7be6c380bc4e88be3925d27843c5c8",
+      "name": "邵阳县金江乡综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "金江乡枇杷村10组4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c9d491163417e04daea220ce3c3e957",
+      "name": "新邵捷茂养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新邵县",
+      "address": "酿溪镇大坪内环西路大坪村6组16号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10ae3ed8c06cb1552a7149ad85be1fea",
+      "name": "新邵康晚居养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新邵县",
+      "address": "雀塘镇黄泥新村17组41号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "183ed6acd54844b094bd8060df8b7a8a",
+      "name": "岩山镇综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "岩山镇月塘村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bb161b5fa24f6c7fd3358155619292f",
+      "name": "邵东市温馨智慧养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵东市",
+      "address": "宋家塘街道新辉社区兴和路805-807号1楼门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f33eecc2b1a4bcdbab51cc823dec667",
+      "name": "邵阳县康颐祥健康管理有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "眉峰路24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20e41f9ea1a153c8f38ada74d2baa075",
+      "name": "邵东市老写养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵东市",
+      "address": "灵官殿镇乔庄冲村高兴组7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "283a060288bf9c43eb2cc34937bd8d47",
+      "name": "邵阳市新鹏家政服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新宁县",
+      "address": "金石镇园艺路九庵塘",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b4ceae790612ae67deea8d7b55f15c8",
+      "name": "邵阳方源养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "塘渡口镇东风凤凰城小区s18#栋L1-1036室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f1e19fc79d72e420d6d51c86d0dcea",
+      "name": "邵阳君福养老服务中心有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新邵县",
+      "address": "酿溪镇大坪大应北路23号自来水公司综合楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36bab7ec83e17003a1b06d77c420d0f6",
+      "name": "邵阳星怡养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新邵县",
+      "address": "酿溪镇雷家坳社区安置地第七排八栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37243cf282a64644a3e1afbc65c3a394",
+      "name": "七江镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "七江镇七家铺社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3edc7c96157b4f9fa8611b9f617763e8",
+      "name": "绥宁县爱陪养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "绥宁县",
+      "address": "长铺镇中心街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3eec7195069c05f0e9261495f29ad5ac",
+      "name": "邵阳立鸿飞颐康养有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "大祥区学院路街道雪峰南路9号(湘泰·九龙城1#楼)-020101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40a0ebc0d9d54f01b4c32249195b2aee",
+      "name": "羊古坳镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "羊古坳中团社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41c55b6492791622421b072553b1f2be",
+      "name": "邵阳正源养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "九公桥镇宝庆森林公园东100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4292c8f0fcb1b1a2e78d24de792f8a50",
+      "name": "邵阳雯颐医养服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "塘渡口镇振羽新区祥达夫夷城市广场C-13栋21404室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43c125c7e3454a52ba70efaf2320f2e9",
+      "name": "六都寨镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "六都寨镇寨上社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44acb006958e791d7c6d1b8d630457c0",
+      "name": "新宁县鑫盛家政服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新宁县",
+      "address": "金石镇藕塘村6组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b1f963f99cf782911c9711a25e43cb2",
+      "name": "邵阳市金碧养老服务有限公司1",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵东市",
+      "address": "杨桥镇枫树社区10组24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66a4bcd1c67bffea4e06a97e6af30385",
+      "name": "邵阳市怡馨养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "大祥区",
+      "address": "资江南路14号地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cd2c8d80daecb03e0d53de01afe055c",
+      "name": "绥宁县福康社会养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "绥宁县",
+      "address": "长铺镇大公坪路77号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fe580abf554b40e60d7d22eec56e145",
+      "name": "邵阳市正康智惠养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "大祥区",
+      "address": "百春园街道敏州西路安置地7-3#2栋1-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78f54ba744144684804a3cd2f4555d1a",
+      "name": "荷田乡居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "荷田乡黄皮乐村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c7e57391a3540e79ae55a8656716afe",
+      "name": "小沙江镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "小沙江镇小沙江社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7de346580a3344d1bc9dc9a705432c3a",
+      "name": "大水田乡居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "大水田乡和平村1组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "874ff879e168d8fef30a73279e47b405",
+      "name": "邵阳小橙长护养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新邵县",
+      "address": "大祥区百春园街道敏州西路华夏田园2栋13号、16号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a7cc9f06db14a4da68c1b8ab8c47b7a",
+      "name": "鸭田镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "鸭田镇乐桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8fd9a986a1f54b2786db70624fdb7b86",
+      "name": "罗洪镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "罗洪镇中罗洪社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90898678fd9c4608ab40fe7accba3154",
+      "name": "竹市镇综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "竹市镇金龙村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "918150faf952486f87783ac33301d9d6",
+      "name": "高平镇街道居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "高平镇居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9223d67d08cce2d3e6b00a02a3dda0e6",
+      "name": "邵阳市爱君养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "北塔区",
+      "address": "大祥区西湖路湘林综合楼29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "932993d4808ecb75cae6e618ad14ced5",
+      "name": "邵东市邻距离养老服务有限公司1",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵东市",
+      "address": "宋家塘街道新辉社区公园路149-155号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9693d904f39e4c54b2885812df8eece7",
+      "name": "西洋江镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "西洋江镇张家庙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96ffc13f4e4f48c89f853df849167e42",
+      "name": "横板桥镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "横板桥镇横板桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98e6caa382fed614e07fdd54692d23cd",
+      "name": "新宁县友乾家庭服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新宁县",
+      "address": "金石镇广兴路38号2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "992faf54bc1349a2a748867b56d5f3e7",
+      "name": "花门街道居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "花门街道横江社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d3ef1f45f604f7cbbfbb2d5a31d9e87",
+      "name": "月溪镇综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "月溪镇月溪村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab701a77aad745f58d306c4f612fa5f8",
+      "name": "文昌街道八角田社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "八角田社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad0a4052427e439d88fff0f691dbb449",
+      "name": "石江镇区域性养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "石江镇七姓塘社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af291f85cf844912b78a7641ab1faad1",
+      "name": "武冈市马坪乡综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "武冈市",
+      "address": "团圆村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b15ff348bfa0daa3f579b28a53c067f8",
+      "name": "邵东市安星养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵东市",
+      "address": "团山镇团山社区田塘组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b449ba709bf2496d839b1d5caaa5192c",
+      "name": "花古街道综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "花古街道城南村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5fd6c9985264fc19c39c122f0f04a02",
+      "name": "武冈市法相岩街道综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "武冈市",
+      "address": "紫甸村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b606cdc26e29817a35204b78e5d02a6d",
+      "name": "湖南益民养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "白仓镇白仓社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b83a2567110447a3acd4c0df5785485a",
+      "name": "北山镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "北山镇北山居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9bd90d23c184a2a86181d1a1a0b83a3",
+      "name": "古楼乡综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "古楼乡古楼村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb82fa6ae14bd9ce662f08131312ec14",
+      "name": "邵阳市爱君养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "大祥区",
+      "address": "西湖路湘林综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf6b2567437a4b68a4d30e9a1b59916d",
+      "name": "司门前镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "司门前镇中山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c131dd20c1a2584d6991e48e26d0b880",
+      "name": "邵阳市隆回县正康社会工作服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "桃花坪街道城东南工业园创众街路口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2077f9911dc6a3f58516f409f8ff80b",
+      "name": "邵东市皓祥养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵东市",
+      "address": "宋家塘街道北岭路569-577号1602室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2dc4c19b7dc92507c955b174b454be7",
+      "name": "邵阳市舒安健康管理有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "北塔区",
+      "address": "双清区东风路街道大汉步行街续期5栋1901房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3e9d65205ea4556a53295a8e9b05650",
+      "name": "荷香桥镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "荷香桥镇城中社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c42d4d0eb6bf9a0d5bd68d6405dce9d3",
+      "name": "邵阳市舒安健康管理有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "双清区",
+      "address": "东风路街道大汉步行街续期5栋1901房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7f690047cae46c79fcbae0eee677dc9",
+      "name": "南岳庙镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "南岳庙镇南岳庙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c96af9a6b008cdb97d9b10fe0f243112",
+      "name": "邵东市爱心健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵东市",
+      "address": "宋家塘街道兴和三路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2253261f094607d77c7a57ce2311df7",
+      "name": "崀山养老护理服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新宁县",
+      "address": "金石镇崀山医院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d28574579bb267519ee9ecfef98d637a",
+      "name": "隆回县德舍养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "洪塘社区文体路62号附29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2fa2059920d37c2ba8a5750c0339757",
+      "name": "新宁县康铭家政服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新宁县",
+      "address": "大兴路开发区a6栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7d121b26ffbbc3db62b36e575e24bd6",
+      "name": "隆回县瀚宁养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "南岳庙镇南清社区8组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8c67770e8e647f1672afb3ada6a5b3e",
+      "name": "新宁县佳欣护理服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新宁县",
+      "address": "金石镇崀山御景A17栋201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9b24e2ec29d470b887e10467342e5da",
+      "name": "岩口镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "岩口镇温里社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbf11883cf214196a8ca6c173bd9fda0",
+      "name": "周旺镇居家和社区养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "周旺镇居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df90e779951011b527f67beb1a50d411",
+      "name": "新宁县康悦养老管理有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新宁县",
+      "address": "金石镇棉塘路-130门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4907434b5984807a143515a9151cdf2",
+      "name": "滩头镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "滩头镇东坡社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7d2592bd0464ec6bb4b9bcd18204ad3",
+      "name": "麻塘山乡居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "麻塘山乡八角楼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8f64ce83a911e1b4ed6150766dd714d",
+      "name": "邵阳县九公桥镇爱民养老中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "邵阳县",
+      "address": "桥西路701",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9bb3603dc014f51913bb482f2ca699f",
+      "name": "水东镇综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "洞口县",
+      "address": "水东镇水东村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebacb062398b42c3b543ab2b0e378369",
+      "name": "东风路街道居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "双清区",
+      "address": "建设南路步步高新天地颐鑫苑小区对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f387d882189e46839a9ecc2948e9677d",
+      "name": "河口新团农村互助养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "绥宁县",
+      "address": "河口乡新团村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f81014a1dce348439e2a018bde8100d9",
+      "name": "桃花坪街道居家和社区养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "桃花坪街道双井社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb4ea8874aaf4e93badf173b65eb2ebd",
+      "name": "金石桥镇居家和社区综合养老服务中心",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "隆回县",
+      "address": "金石桥镇上花园村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe609b4a780e81728e4b5491fb3c25fb",
+      "name": "新邵云清养老服务有限公司",
+      "province": "湖南省",
+      "city": "邵阳市",
+      "district": "新邵县",
+      "address": "严塘镇陡岭村12 组3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

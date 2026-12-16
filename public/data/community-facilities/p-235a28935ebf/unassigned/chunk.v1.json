@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0",
+  "province": "贵州省",
+  "city": null,
+  "recordCount": 3,
+  "records": [
+    {
+      "id": "28def8f7a7e037aaa8e18dae350b5c39",
+      "name": "湖潮贵安1号养老服务站",
+      "province": "贵州省",
+      "city": null,
+      "district": null,
+      "address": "湖潮乡人民大道11号山语城商业街B段1单元3层49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6737e0e8ea4c5f62e368ee02d953078d",
+      "name": "贵州省惠馨蕊家政服务有限公司",
+      "province": "贵州省",
+      "city": null,
+      "district": null,
+      "address": "产业大道中段泰豪e时代1幢2楼6、7室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd32f995cc86d69852cafad5a2698d56",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": null,
+      "district": null,
+      "address": "云岩区毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

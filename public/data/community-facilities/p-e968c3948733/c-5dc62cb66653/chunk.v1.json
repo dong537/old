@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "province": "青海省",
+  "city": "海西蒙古族藏族自治州",
+  "recordCount": 5,
+  "records": [
+    {
+      "id": "1dc9c730ae54f261c33ef5f8d4b7d53f",
+      "name": "西宁市湟中区荣康居家养老服务中心",
+      "province": "青海省",
+      "city": "海西蒙古族藏族自治州",
+      "district": "德令哈市",
+      "address": "西宁市湟中区多巴镇多巴南街95-A号15幢0101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "606fa7bab06db915f5817274c5067615",
+      "name": "都兰县颂暖社会工作服务中心",
+      "province": "青海省",
+      "city": "海西蒙古族藏族自治州",
+      "district": "都兰县",
+      "address": "海西蒙古藏族自治州都兰县锦都广场社区老年人日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ace2a2b8ae3293608e78d40398791d64",
+      "name": "格尔木市为民社会工作服务中心",
+      "province": "青海省",
+      "city": "海西蒙古族藏族自治州",
+      "district": "乌兰县",
+      "address": "格尔木市昆仑路371号21幢4住所:楼10室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca9b8c29676813e4db31ca21991b1b6d",
+      "name": "青海乐龄健康管理咨询有限公司",
+      "province": "青海省",
+      "city": "海西蒙古族藏族自治州",
+      "district": "德令哈市",
+      "address": "西宁市城中区大同街26号1号楼2单元262 室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e113422482c56222faef13e52c00c85b",
+      "name": "格尔木市为民工作服务中心",
+      "province": "青海省",
+      "city": "海西蒙古族藏族自治州",
+      "district": "格尔木市",
+      "address": "柴达木中路55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

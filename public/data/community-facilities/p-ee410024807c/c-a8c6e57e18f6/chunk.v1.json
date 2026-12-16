@@ -1,0 +1,746 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "汕尾市",
+  "recordCount": 41,
+  "records": [
+    {
+      "id": "096772a7ec18b4e75b1f7970df9565c0",
+      "name": "(壹保养老康复产业有限公司)",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "海丰县",
+      "address": "海城镇城北社区铜湾商务大厦4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1de50d35c2cf2fcda3c77d3d7757ddec",
+      "name": "深圳市桃花石商贸有限公司分公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "附城镇富嘉名城第18栋101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20cda0f1b96e64d1baefea9adf6c7c99",
+      "name": "深圳市桃花石商贸有限公司分公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "附城镇富嘉名城第18栋101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "223165574cf8cf0bda9d5d7464cacb98",
+      "name": "海丰县幸福家人力资源服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "海丰县",
+      "address": "附城镇海丽大道248号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3281942a54e6201f96dac3dd02a6d505",
+      "name": "陆丰市德寿康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "桥冲镇白沙村委会白沙六村公园一巷16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33391cd014fb89f27ae4b7650dd640dd",
+      "name": "汕尾市粤安芯智慧养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "香洲东路万福黄金海岸玉湾七栋B单元102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3803bcafbe4146e990d5b3d8d92af891",
+      "name": "南万镇深渡村居家养老服务站",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "河田镇人民北党校二街52号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39c4c233c43b0870dca9213050b27139",
+      "name": "南万镇万东村居家养老服务站",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "南万镇万东村村委旧址",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5223bb9ddaf2bfaf0b3a19fea73c9a7e",
+      "name": "汕尾安康通健康管理服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "和顺下村安置楼二栋铺面C座101号（自主申报）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "527829756733817211",
+      "name": "南万镇综合养老服务中心",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "南万镇万全村（位于南万镇卫生院旁）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "527830469698388368",
+      "name": "新田镇综合养老服务中心",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "新田镇新田村委会丰山村坑角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "545742355928449409",
+      "name": "汕尾市兵哥家政服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "东涌镇碧桂园清湖上品十二街30号；汕尾市城区文明南路12号二栋二梯103",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "545742355928449423",
+      "name": "汕尾市兵哥家政服务有限公司城区分公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "凤山街道金玉湾十二栋西梯204",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "548184b7bbe995ed500542ac8c4b4958",
+      "name": "汕尾市和善智慧养老有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "城区汕尾大道中273-277号东海大厦A座吉仁康家政产业园暨孵化基地304室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59fc461ba8162486bf73cf622343e0e6",
+      "name": "汕尾市吉康智慧养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "河田镇溪东村陆河碧桂园商业街36号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bc0fd9b5651ce8b9f568018daae08e5",
+      "name": "勤牛家政服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "汕尾大道中273-277号东海大厦A座吉仁康家政产业园暨孵化基地306室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "649ae6be5e25f8646cff9b1bc077a552",
+      "name": "海丰康瑞达养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "海丰县",
+      "address": "梅陇镇联兴新村四巷七单元永发楼1楼西套",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d08c5d47f12492f4a163e4c08ff1110",
+      "name": "陆丰市丰颐安养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "东海街道建设西路中海豪园二座40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f6ae022c64dfb2de5acde62c2083c57",
+      "name": "汕尾市南粤智慧养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "香洲东路万福黄金海岸金玉湾七栋B单元102A3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "710e76876584f4883d3015b13bafe2dd",
+      "name": "陆丰市健德康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "东海街道白村一村西七巷2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "786919c4db105c0ed651eacda27e425a",
+      "name": "汕尾市康陪家政服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "品清圩后山埔下片6号（自主申报）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bfdc3391fce4c0f02aa24776beed1e1",
+      "name": "A汕尾社康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "海丰县三环路海丽南路第一城北07--1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c4bccf5cf18439e869ae2c7c2542ac5",
+      "name": "东坑镇福新村居家养老服务站",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "东坑镇福新村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83ee6f2aa07e891cb7f275f17198d566",
+      "name": "汕尾智汇康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "通港路390号市老人活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "880bba5dc30edef8b6007ce8cfcdf70b",
+      "name": "汕尾市益民养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "海丰县",
+      "address": "附城镇荣山村委会横排六巷5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95566ae3d2d5253d7d76c660fb46d4b0",
+      "name": "汕尾市晓安养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "河田镇人民北路95号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9adfdc9d6f733452de4d2594aeb5d56e",
+      "name": "深圳市桃花石商贸有限公司分公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "海丰县",
+      "address": "附城镇富嘉名城第18栋101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ee9bc0f2d7d49556f4b402f57cbb027",
+      "name": "陆丰瑞祥养老有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "河东镇后坎村委会后坎一村5巷5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a22c3604364ef7a85bde647da3166ce3",
+      "name": "汕尾市南粤智慧养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "海丰县",
+      "address": "香洲东路万福黄金海岸金玉湾七栋B单元102A3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4ae26e0d9d8e3970fa6fcadf0f4bc7e",
+      "name": "汕尾市沐安养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "河田镇吉祥北路6号102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7f2493d8e56103852b3590c1b6f301f",
+      "name": "南粤颐年养老服务有限责任公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "水唇镇东兴北五街22号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4de4a4524d445a13c1ba9f49034d789",
+      "name": "汕尾市和善智慧养老有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "汕尾大道中273-277号东海大厦A座吉仁康家政产业园暨孵化基地304室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5978730f8a0818c60d6f080d96d1ade",
+      "name": "汕尾市南粤智慧养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "香洲东路万福黄金海岸金玉湾七栋B单元102A3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c94ee1c43fdcd319e4408bed1cddf8a8",
+      "name": "汕尾市爱信医护服务管理有限责任公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "香洲街道西小区公园路46号(自主申报)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb1704cbbad4ec14591c592af3a66521",
+      "name": "汕尾社康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "海丰县",
+      "address": "三环路海丽路西侧第一城9栋北07-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc4fda3ec0a44deb3ba55d029b0a0f5b",
+      "name": "陆丰市好家康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "城东街道水墘一村63号之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ceffc89ca0c98318b1b98409f90bc4ea",
+      "name": "深圳市桃花石商贸有限公司分公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆河县",
+      "address": "海丰县附城镇富嘉名城第18栋101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e56f28b14b2c419e2cd9a6439fd5709c",
+      "name": "陆丰鑫康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "陆丰市",
+      "address": "内湖镇小坞村委小坞村西巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f30100f2ba8957a4758491d4b1aaf4d7",
+      "name": "汕尾市宇众护理服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "新港街道二马路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f30743b5c03613696248ab47141641f3",
+      "name": "汕尾市和众家政服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "民主广场二巷22号A栋105",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8ef8045e1e60cd4f9a2925bffd9183f",
+      "name": "善美壹家养老服务有限公司",
+      "province": "广东省",
+      "city": "汕尾市",
+      "district": "城区",
+      "address": "滨海小区鸿景园1期3栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

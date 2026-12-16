@@ -1,0 +1,368 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "宿州市",
+  "recordCount": 20,
+  "records": [
+    {
+      "id": "1d6784249b9844c8b09092a24c798387",
+      "name": "东关街道北苑社区养老服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "同科城市花园小区35栋内院9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1dc69e0bfb924d82ab27133c2ab651ea",
+      "name": "宿州市埇桥区时村镇时西村服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "时村镇时西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a51c5895b3c433992cd13df46f3562e",
+      "name": "埇桥街道东仙桥社区养老服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "埇桥街道东仙桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ac4793f9d734d0eb5419a202ebf3818",
+      "name": "宿州市爱程乐养老服务有限公司",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "杨庄镇程庄村1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51454a158ae5b05a41952d7d33abbda3",
+      "name": "萧县残疾人托养中心",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "萧县",
+      "address": "龙城镇世纪大道1038号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6314af029e8f48898d7ebb264c661db6",
+      "name": "萧县龙河街道城西社区日间照料中心",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "萧县",
+      "address": "城西社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66260cead08945f7b54df9338021ef2b",
+      "name": "萧县永固镇胜利村幸福院",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "萧县",
+      "address": "永堌镇胜利村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "72cbc01f1fb248f883a330214bc6dbc3",
+      "name": "南关街道一中社区养老服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "南关街道一中社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b0b69d6539647e79e1aab7353a08b57",
+      "name": "三里湾街道三里湾社区养老服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "浍纺路三里湾社区居委会2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7def0701d1d5ea9571beb2465fc63c85",
+      "name": "安徽兰希康养产业有限公司灵璧分公司",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "灵璧县",
+      "address": "灵城镇罗和花园小区南门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90caa1e4f1e447f5bfe71bd5e7211a96",
+      "name": "宿州市埇桥区苗安乡李圩村服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "苗庵",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98871e5604517583d32b51f210029cbb",
+      "name": "灵璧禾康养老服务有限公司",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "灵璧县",
+      "address": "南姚里东北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98bf44e2baf74dceb71f4168b0b851b5",
+      "name": "道东街道东方社区养老服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "道东街道东方社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98ee595da6024d828f8db8b2209b26bd",
+      "name": "宿州市埇桥区朱仙庄镇二铺村服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "朱仙庄二铺村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0f46e366e304c1eb9d291d173c208c7",
+      "name": "宿州市埇桥区桃沟乡耿家村服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "桃沟",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4eb4bcf604262c93a8e63de9975be45",
+      "name": "宿州市萧县康颐养老服务有限公司",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "萧县",
+      "address": "龙城镇财贸巷169号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1f4cf06f61b43cdb926aa6ffbcf9115",
+      "name": "三八街道三八社区养老服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "三八街道三八社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9bca1cbf0d64e42928538129c356626",
+      "name": "北关街道华地社区养老服务站",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "埇桥区",
+      "address": "北关街道华地社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f43e5fc6bd9c5c4ad22a0042771a5097",
+      "name": "砀山县乐然养老服务有限公司",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "砀山县",
+      "address": "砀城镇中原社区华迪时代广场25栋111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f740240a64d25d9334692bddef313ee5",
+      "name": "宿州市润森堂养老服务有限公司",
+      "province": "安徽省",
+      "city": "宿州市",
+      "district": "砀山县",
+      "address": "阳光花园5栋103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

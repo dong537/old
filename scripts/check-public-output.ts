@@ -5,7 +5,7 @@ import path from 'node:path';
 import { parse } from 'csv-parse/sync';
 import { validateInstitutionReferenceFiles, type InstitutionReferenceLock } from './check-qcc-institutions-output';
 import { validateInstitutionReferenceLinks } from './check-qcc-institution-links-output';
-import { validateInstitutionRegistryLinks } from './check-qcc-institution-registry-links-output';
+import { validateInstitutionRegistryLinks, type InstitutionReferenceHistoricalCodeLock } from './check-qcc-institution-registry-links-output';
 import { QCC_SOURCE_FIELD_NAMES } from '../lib/qcc-types';
 import { REFERENCE_SOURCE_FIELD_NAMES } from '../lib/institution-reference-types';
 import { validateMcaObservedOutput } from './check-mca-observed-output';
@@ -180,6 +180,72 @@ const nationalManifestPath = 'data/qcc-national/manifest.v1.json';
 const nationalIndexPath = /^data\/qcc-national\/(p-[a-f0-9]{12})\/(c-[a-f0-9]{12})\/index\.v1\.json$/;
 const nationalChunkPath = /^data\/qcc-national\/(p-[a-f0-9]{12})\/(c-[a-f0-9]{12})\/(chunk-\d{3}\.v1\.json)$/;
 const enterpriseArticleFile = /^data\/enterprise-articles\/(?:manifest\.v1\.json|p-[a-f0-9]{12}\/c-[a-f0-9]{12}\/(?:index|chunk-\d{3,})\.v1\.json)$/;
+const topicBankFile = /^data\/topic-bank\/(?:manifest\.v1\.json|(?:general-knowledge|province-policy|city-articles|district-queries|institution-services|policy-news)\.v1\.json)$/;
+const topicBankCategoryKeys = [
+  'general-knowledge', 'province-policy', 'city-articles', 'district-queries', 'institution-services', 'policy-news',
+] as const;
+const topicBankRecordFields = ['title', 'question', 'topic', 'province', 'city', 'district'];
+type TopicBankCategoryKey = typeof topicBankCategoryKeys[number];
+type TopicBankCategoryProjection = { key: TopicBankCategoryKey; label: string; count: number; file: string };
+type TopicBankManifestProjection = {
+  schemaVersion: 'topic-bank-manifest.v1'; snapshotId: string; totalCount: number;
+  source: { label: string; categoryCount: number };
+  categories: TopicBankCategoryProjection[];
+};
+
+function validateTopicBankManifest(value: unknown, location: string): TopicBankManifestProjection {
+  assertFields(value, ['schemaVersion', 'snapshotId', 'datasetId', 'title', 'description', 'source', 'totalCount', 'categories'], location, '选题库manifest');
+  const manifest = value as Record<string, unknown>;
+  if (manifest.schemaVersion !== 'topic-bank-manifest.v1' || manifest.datasetId !== 'national-eldercare-article-topic-bank' ||
+    typeof manifest.snapshotId !== 'string' || !manifest.snapshotId.trim() ||
+    typeof manifest.title !== 'string' || typeof manifest.description !== 'string' ||
+    !Number.isSafeInteger(manifest.totalCount) || !Array.isArray(manifest.categories)) {
+    throw new Error('选题库manifest结构错误：' + location);
+  }
+  assertFields(manifest.source, ['label', 'categoryCount'], location + ' 来源', '选题库manifest');
+  const source = manifest.source as Record<string, unknown>;
+  if (typeof source.label !== 'string' || !source.label.trim() ||
+    source.categoryCount !== topicBankCategoryKeys.length) {
+    throw new Error('选题库来源信息错误：' + location);
+  }
+  const categories = manifest.categories.map((value, index): TopicBankCategoryProjection => {
+    const categoryLocation = `${location} 分类 ${index + 1}`;
+    assertFields(value, ['key', 'label', 'count', 'file'], categoryLocation, '选题库分类');
+    const category = value as Record<string, unknown>;
+    if (typeof category.key !== 'string' || !topicBankCategoryKeys.includes(category.key as TopicBankCategoryKey) ||
+      typeof category.label !== 'string' || !Number.isSafeInteger(category.count) || (category.count as number) < 1 ||
+      category.file !== `${category.key}.v1.json`) {
+      throw new Error('选题库分类信息错误：' + categoryLocation);
+    }
+    return category as unknown as TopicBankCategoryProjection;
+  });
+  if (categories.length !== topicBankCategoryKeys.length ||
+    new Set(categories.map(category => category.key)).size !== topicBankCategoryKeys.length ||
+    categories.reduce((sum, category) => sum + category.count, 0) !== manifest.totalCount) {
+    throw new Error('选题库分类数量或总数不一致：' + location);
+  }
+  return manifest as unknown as TopicBankManifestProjection;
+}
+
+function validateTopicBankShard(value: unknown, location: string, category: TopicBankCategoryProjection): void {
+  assertFields(value, ['schemaVersion', 'category', 'categoryLabel', 'recordCount', 'records'], location, '选题库分片');
+  const shard = value as Record<string, unknown>;
+  if (shard.schemaVersion !== 'topic-bank.v1' || shard.category !== category.key ||
+    shard.categoryLabel !== category.label || shard.recordCount !== category.count || !Array.isArray(shard.records) ||
+    shard.records.length !== category.count) {
+    throw new Error('选题库分片与manifest不一致：' + location);
+  }
+  for (const [index, value] of shard.records.entries()) {
+    const recordLocation = `${location} 第 ${index + 1} 条`;
+    if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('选题库记录结构错误：' + recordLocation);
+    const record = value as Record<string, unknown>;
+    if (Object.keys(record).some(key => !topicBankRecordFields.includes(key)) ||
+      typeof record.title !== 'string' || !record.title.trim() ||
+      Object.entries(record).some(([key, field]) => !topicBankRecordFields.includes(key) || typeof field !== 'string' || !field.trim())) {
+      throw new Error('选题库记录含无效或非公开字段：' + recordLocation);
+    }
+  }
+}
 const nationalIndexFields = [
   'id', 'rowNumber', 'sourceId', 'name', 'province', 'city', 'district',
   'subjectType', 'registrationStatus', 'chunk',
@@ -266,12 +332,17 @@ type OfficialChunkSummary = {
   records: (OfficialRecordIdentity & { facts: NationalOfficialFact[] })[];
 };
 
-function assertFields(value: unknown, fields: string[], location: string): asserts value is Record<string, unknown> {
-  if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('QCC投影结构错误：' + location);
+function assertFields(
+  value: unknown,
+  fields: string[],
+  location: string,
+  subject = 'QCC投影',
+): asserts value is Record<string, unknown> {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error(subject + '结构错误：' + location);
   const keys = Object.keys(value).sort();
   const expected = [...fields].sort();
   if (keys.length !== expected.length || keys.some((key, index) => key !== expected[index])) {
-    throw new Error('QCC投影字段不在白名单：' + location);
+    throw new Error(subject + '字段不在白名单：' + location);
   }
 }
 
@@ -745,7 +816,7 @@ function validateQccProjection(relative: string, text: string): void {
   }
 }
 
-export async function scanPublicOutput(directory: string, privateIdentifiers: string[] = [], withheldMobileNumbers: string[] = [], requireNational = false, sourceLock?: NationalSourceLock, requireOfficial = false, officialLock?: OfficialSourceLock, requireInstitutionReference = false, institutionReferenceLock?: InstitutionReferenceLock, requireInstitutionLinks = false, requireInstitutionRegistryLinks = false, requireMcaCatalog = false, requireEnterpriseArticles = false): Promise<{filesScanned: number}> {
+export async function scanPublicOutput(directory: string, privateIdentifiers: string[] = [], withheldMobileNumbers: string[] = [], requireNational = false, sourceLock?: NationalSourceLock, requireOfficial = false, officialLock?: OfficialSourceLock, requireInstitutionReference = false, institutionReferenceLock?: InstitutionReferenceLock, requireInstitutionLinks = false, requireInstitutionRegistryLinks = false, requireMcaCatalog = false, requireEnterpriseArticles = false, institutionHistoricalCodeLock?: InstitutionReferenceHistoricalCodeLock): Promise<{filesScanned: number}> {
   let filesScanned = 0;
   let hasEnterpriseArticles = false;
   const verifiedSubjectFiles = new Map<string, string>();
@@ -763,6 +834,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
   const officialReferenceFiles = new Map<string, string>();
   const mcaObservedFiles = new Map<string, string>();
   const mcaCatalogFiles = new Map<string, string>();
+  const topicBankFiles = new Map<string, string>();
   const renderedCatalogProse = new Map<string, string>();
   const renderedOfficialFacts = new Map<string, string>();
   let guangdongReferenceContent: string | undefined;
@@ -815,6 +887,9 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
         // Every article is rebuilt from this export's approved QCC data below.
         // This narrow exception does not permit arbitrary registration payloads.
         hasEnterpriseArticles = true;
+      } else if (relative.startsWith('data/topic-bank/')) {
+        if (!topicBankFile.test(relative)) throw new Error('选题库目录含未经批准文件：' + relative);
+        topicBankFiles.set(relative, fileContent);
       } else if (relative.startsWith('data/qcc/')) {
         if (!qccPath.test(relative)) throw new Error('QCC投影目录含未经批准文件：' + relative);
         validateQccProjection(relative, content);
@@ -908,6 +983,23 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
     }
   }
   await walk(directory);
+  if (topicBankFiles.size > 0) {
+    const manifestText = topicBankFiles.get('data/topic-bank/manifest.v1.json');
+    if (!manifestText) throw new Error('选题库缺少manifest');
+    let manifestData: unknown;
+    try { manifestData = JSON.parse(manifestText); } catch { throw new Error('选题库manifest不是有效JSON'); }
+    const manifest = validateTopicBankManifest(manifestData, 'data/topic-bank/manifest.v1.json');
+    const expectedPaths = new Set(manifest.categories.map(category => `data/topic-bank/${category.file}`));
+    if (topicBankFiles.size !== expectedPaths.size + 1 || [...expectedPaths].some(file => !topicBankFiles.has(file))) {
+      throw new Error('选题库分片缺失或多余');
+    }
+    for (const category of manifest.categories) {
+      const relative = `data/topic-bank/${category.file}`;
+      let shardData: unknown;
+      try { shardData = JSON.parse(topicBankFiles.get(relative)!); } catch { throw new Error('选题库分片不是有效JSON：' + relative); }
+      validateTopicBankShard(shardData, relative, category);
+    }
+  }
   if (verifiedSubjectFiles.size > 0) validateVerifiedSubjectsOutput(verifiedSubjectFiles);
   if (hasEnterpriseArticles || requireEnterpriseArticles) await checkEnterpriseArticlesOutput(directory);
   validateMcaObservedOutput(mcaObservedFiles);
@@ -1117,7 +1209,7 @@ export async function scanPublicOutput(directory: string, privateIdentifiers: st
   if (institutionRegistryLinkFiles.size > 0 || requireInstitutionRegistryLinks) {
     if (!nationalManifest) throw new Error('机构线索—登记主体关联缺少全国主体manifest');
     validateInstitutionRegistryLinks(institutionRegistryLinkFiles, institutionReferenceFiles,
-      nationalManifest, nationalIndexes, nationalChunks, guangdongRegistryFiles);
+      nationalManifest, nationalIndexes, nationalChunks, guangdongRegistryFiles, institutionReferenceLock, institutionHistoricalCodeLock);
   }
   if (filesScanned === 0) throw new Error('公开输出没有可扫描文件，不能判定隔离成功。');
   return { filesScanned };
@@ -1145,7 +1237,8 @@ async function main() {
   }
   const officialLock = JSON.parse(await readFile('data/raw/national-official-source-manifest.json', 'utf8')) as OfficialSourceLock;
   const institutionReferenceLock = JSON.parse(await readFile('data/raw/qcc-institutions-source-manifest.json', 'utf8')) as InstitutionReferenceLock;
-  const result = await scanPublicOutput(outputDir, identifiers, withheldMobileNumbers, true, sourceLock, true, officialLock, true, institutionReferenceLock, true, true, true, true);
+  const institutionHistoricalCodeLock = JSON.parse(await readFile('data/raw/qcc-institutions-historical-code-lock.json', 'utf8')) as InstitutionReferenceHistoricalCodeLock;
+  const result = await scanPublicOutput(outputDir, identifiers, withheldMobileNumbers, true, sourceLock, true, officialLock, true, institutionReferenceLock, true, true, true, true, institutionHistoricalCodeLock);
   console.log('公开隔离扫描通过：' + result.filesScanned + '个文件；' + (identifiers.length ? '包含本机已知标识检查' : '无私有输入，已检查工商字段特征') + '。');
 }
 

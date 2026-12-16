@@ -1,0 +1,296 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江苏省",
+  "city": "泰州市",
+  "recordCount": 16,
+  "records": [
+    {
+      "id": "14760f17bcc2490ea3dc4f5b8f1a049d",
+      "name": "靖江市城南办事处康兴新村社区居家养老服务中心",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "靖江市",
+      "address": "中鼎花苑7号楼104、105、106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18789d2a2dd48c25b538a04138517f22",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "上海市普陀区祁连山路111弄6号1层107室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f2dea61a2d1f46cd77e7b5664d0d88e",
+      "name": "泰州申丞溱湖护理院有限公司天目山综合为老服务中心",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "文和雅居21幢-101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f6b75fd8ab8d56b367836ff587f9c88",
+      "name": "江苏瑞德信息产业有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "海上海中心街区8-22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "487e6b6a47223b8214b8f355015bf589",
+      "name": "泰兴福康健康产业有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "泰兴市",
+      "address": "文江路东侧、羽惠河西侧、兴南路南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "509ef03b21f847a296631714eb61e287",
+      "name": "泰州市姜堰区罗塘综合为老服务中心",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "府东路79号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60be73f9375e8f8fa07f8fd3ed6eb467",
+      "name": "南京天一智慧养老服务有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "殷塘路296号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "624fc2553d55481399ad43b3d264a794",
+      "name": "斜桥镇博爱老年人助餐点",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "靖江市",
+      "address": "斜桥镇市河东二弄七号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6eddfce7bf0c5c5d4b0736e299232a18",
+      "name": "泰州市尊康养老服务有限公司泰州姜堰区护理站分公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "罗塘街道高教路427号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f6e0e4f86c6500ea1b14d860c607ad1",
+      "name": "康力元医疗科技有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "海陵区春兰路56号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1704f0f6fd6456e960b4b210b5383cb",
+      "name": "靖江市城南办事处鼎和花苑社区居家养老服务中心",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "靖江市",
+      "address": "鼎和庄小区一号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1e3b9f9101b9c094e814bf1af3313f6",
+      "name": "泰州丰光养老有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "蒋垛镇嘉田路372号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc08cab0fcc506d7f0ee09f45a09b3e6",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "泰兴市",
+      "address": "黄桥镇银溪北路341号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da6e09a44a36fbbe7d9b69b803c1054d",
+      "name": "德寿养老产业有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "医药高新技术产业开发区药城大道799-2号数据大厦B座809、811室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7a44b23f67e7b66ae6eee988679e877",
+      "name": "泰州市宸果便民服务有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "姜堰区",
+      "address": "罗塘街道振宇东路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd8ec4bf06ec3dd6b50e51c9f8f67519",
+      "name": "泰兴市奥体家政服务有限公司",
+      "province": "江苏省",
+      "city": "泰州市",
+      "district": "泰兴市",
+      "address": "三泰新村一区8排801室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0",
+  "province": "贵州省",
+  "city": "六盘水市",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "061fa87b59796c5c0074223e14b9cd92",
+      "name": "盘州市睦兰家政服务有限公司",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "盘州市",
+      "address": "亦资街道胜境大道(工行综合楼1幢1单元7层704号)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "159da5d71eff234718caac62b35e6eed",
+      "name": "六枝震华娘子军家政有限公司",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "六枝特区",
+      "address": "银壶街道火车站旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d4594f2b5d35d559e47b3c27753a6dc",
+      "name": "盘州市联艾企业管理服务有限公司",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "盘州市",
+      "address": "亦资街道残疾人托养 第2层2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58698d46f59431bc4048f22904c2a19c",
+      "name": "红岩街道东风西路老年人助餐点",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "钟山区",
+      "address": "荷泉街道钟山住 中段556栋2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b1276853ff3675cf2e204b3da0e0e56",
+      "name": "水城区双水街道双水社区老年助餐点",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "水城区",
+      "address": "双水街道双水社区箐林路塔山印象4号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88488e36c047ea25c7007d1301ea0b49",
+      "name": "贵州省当家理事家政服务有限公司",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "盘州市",
+      "address": "亦资街道胜境大道中黔金交4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a5f888bc10b40529338be924d41895f",
+      "name": "六枝特区九龙社区嵌入式养老机构",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "六枝特区",
+      "address": "塔山街道办六枝村南极西路581号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93b35406a76439ec04cc3498eb36c61a",
+      "name": "贵州楷桦泉峻养老管理有限公司",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "水城区",
+      "address": "双水街道明碉社区水城区民政大院3号楼3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9744209c791ec148a712e41d882f5637",
+      "name": "北京泰源国际养老产业发展有限公司",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "水城区",
+      "address": "2016年塔山棚户区2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af66c6be851d7637b6ce55c55cb75a90",
+      "name": "盘州市惠航家政服务有限公司",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "盘州市",
+      "address": "胜境大道工行综合楼1单元13层13-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

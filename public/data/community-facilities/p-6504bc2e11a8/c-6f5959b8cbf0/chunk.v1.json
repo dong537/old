@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "province": "吉林省",
+  "city": "四平市",
+  "recordCount": 13,
+  "records": [
+    {
+      "id": "0d789602ebe27080dd0cc2b62e5d0474",
+      "name": "四平市恒吉养老服务有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁东区",
+      "address": "恒大 首府8号楼101 102 103",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d2af40bbee3a29e5c948888e1654bcc",
+      "name": "双辽市金豪薇居家养护服务中心",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "双辽市",
+      "address": "钰诚花园20号楼1-2层20室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a35a0d5bad9ee0dded15d72e29840c3",
+      "name": "四平市西园老年人养护服务有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁西区",
+      "address": "星源世纪城小区A区14号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5735115aca7021dca64407661abee018",
+      "name": "四平市资生家睦养老服务有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁东区",
+      "address": "红嘴经济技术开发区创业路999号医养中心综合楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6114db83d650add96452e5302411093a",
+      "name": "吉林省颐居康养产业有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁东区",
+      "address": "铁西区华宇熙和园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73f357d6e64c3371352c3f7bb3763606",
+      "name": "吉林省资生健康产业有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁东区",
+      "address": "红嘴技术开发区创业路南侧北迎宾街西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9918dd8b19cea751c3cb4fdba0d26a30",
+      "name": "四平市乐康养老服务中心",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁西区",
+      "address": "中央公园（翡翠园）19#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3f1d7aa7f86e8b7f70e226cb9f9c988",
+      "name": "四平市伊通满族自治县铭康颐家养老服务有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "伊通满族自治县",
+      "address": "伊通镇人民大路南侧育才小区1号楼13单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb10749c0ccbafb0a2db8d0e5a3e38a9",
+      "name": "双辽市嵌入式居家养老服务中心",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "双辽市",
+      "address": "辽河路2399号等4处（双辽市自然资源局后院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca6394162c6bbf288a986120fe6a5b87",
+      "name": "吉林省达贤医养医疗器械有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁西区",
+      "address": "英雄街河西委华宇城小区33/720幢D11—102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d10d03577b86a8a9527e0feb58e09aa2",
+      "name": "吉林省资生健康产业有限公司四平颐养分公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁西区",
+      "address": "英雄街西桥委1至5层102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8ce458c5c44d7e4cc6ed5976e918ce3",
+      "name": "吉林省颐居康养产业有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁西区",
+      "address": "华宇熙和园小区H20号楼养老中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eee60e6536fbc30fae3eff39eee965de",
+      "name": "四平市资生家睦养老服务有限公司",
+      "province": "吉林省",
+      "city": "四平市",
+      "district": "铁西区",
+      "address": "红嘴经济技术开发区创业路999号医养中心综合楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

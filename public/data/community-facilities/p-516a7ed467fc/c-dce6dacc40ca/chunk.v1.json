@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "阿坝藏族羌族自治州",
+  "recordCount": 14,
+  "records": [
+    {
+      "id": "094eedd7a37b4b6cdc4f040174ac8840",
+      "name": "小金县阳光社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "松潘县",
+      "address": "小金县美兴镇喇嘛寺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ecf65251b844a12b6e8ab3681fb0f75",
+      "name": "马尔康镇美谷社区",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "马尔康市",
+      "address": "马尔康镇崇列街22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f47ce00f05067200e318e7147b0d997",
+      "name": "汶川县大同社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "汶川县",
+      "address": "威州镇盛世天苑桑坪路39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f719c5edbbb86e6f7c1bc98f7c5ebc4",
+      "name": "金川县和谐社区养老服务有限责任公司",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "金川县",
+      "address": "勒乌镇临江路43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11426eb03d6ade682e94ec4f955e1488",
+      "name": "金川县暖阳社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "金川县",
+      "address": "勒乌镇金州华府二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ccb06ae70e2dad4e85f0c63192cabd2",
+      "name": "金川县尚帮社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "金川县",
+      "address": "滨河路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78558ccb6ac74b8d9799b713897025d6",
+      "name": "理县桃坪镇广柔社区日间照料中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "理县",
+      "address": "桃坪镇广柔社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e6b86386045861e08231467e609176d",
+      "name": "茂县益民社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "茂县",
+      "address": "滨河路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87357daaa6a5d314f2b480791aec6fc0",
+      "name": "阿坝州嘉绒养老服务有限公司",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "金川县",
+      "address": "马江街250号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8798af8e250553f187228e54fbab5013",
+      "name": "阿坝兴富医院管理有限责任公司",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "茂县",
+      "address": "凤 仪镇禹羌大道北段信用社旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91ab4af86b4526f15ee8bddddd00feda",
+      "name": "阿坝州博润健康管理有限公司",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "茂县",
+      "address": "阿坝州茂县凤仪镇河西二期462号一栋二单元二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a64dfd1f3b5764dcaf9d54e18663a070",
+      "name": "九寨沟县金色时光社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "九寨沟县",
+      "address": "新区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6e8327c62f4eac41cbac1b91a1ff8b8",
+      "name": "阿坝州黑籽儿社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "汶川县",
+      "address": "马尔康市马尔康镇崇列街22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c02837b3840bbb72f5555d11bb2f07c4",
+      "name": "汶川县启创社会工作服务中心",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "汶川县",
+      "address": "水磨镇吉祥小区45栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

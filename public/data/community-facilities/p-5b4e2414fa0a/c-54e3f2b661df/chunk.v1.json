@@ -1,0 +1,926 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "红河哈尼族彝族自治州",
+  "recordCount": 51,
+  "records": [
+    {
+      "id": "01dffffb2e4ad4e8e7b1105ca97e772c",
+      "name": "爱延养老服务有限责任公司建水分公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "建水县",
+      "address": "临安镇福润街P2-7号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "054670ec41bce632506871aa76b022dc",
+      "name": "蒙自羽翔陪护服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "个旧市",
+      "address": "蒙自市 观澜街道振兴社区居民委员会护国路金色碧海小区120幢2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d1401ad08dc59ea60c08db580d1c2ee",
+      "name": "石屏宏丽家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "石屏县",
+      "address": "逸景花园一期二号门5幢5单元1-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10156a001f426d08d534a1b6a3a1be75",
+      "name": "弥勒市康馨养老服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "弥勒市",
+      "address": "弥阳街道古城社区上清路38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14651dcb6b3d158f97d6ff340109d9f6",
+      "name": "云南涵源物业服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "石屏县",
+      "address": "异龙镇锦湖小区A幢2室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "147a6d90260cd3e169e348b552c329a8",
+      "name": "弥勒乾瑞商业管理有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "弥勒市",
+      "address": "弥阳街道温泉社区温泉小区社区活动中心1-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20f6d64fa55eb6eb53c9fc6e04b5ff40",
+      "name": "九州养老有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "建水县",
+      "address": "蒙自市文萃街道春光社区居民委员会北京路鼎基贵园10栋301单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "210a2bf329ad68ee07c77ce214c9775e",
+      "name": "开远市万享服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "开远市",
+      "address": "春雨路90号迎晖集贸市场5-2-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a63312965b48cda894404ea663c37e8",
+      "name": "蒙自兵兵家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "红河县",
+      "address": "蒙自市文萃街道文萃路南延和平小区（一期）D-09",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2de23a16c1b3e96d5741e74381197570",
+      "name": "云南昌鼎人力资源服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "河口瑶族自治县",
+      "address": "红河州蒙自市云霞路绿春小区10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f05e0b26c1c0c7ecc1d55bbdf99ced7",
+      "name": "云南昌鼎人力资源服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "个旧市",
+      "address": "红河州蒙自市云霞路绿春小区10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f8c2dda3a67320ed5b7728808b5a510",
+      "name": "开远一家人家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "开远市",
+      "address": "灵泉街道办事处下南村238号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32c6de7f3046c660620f108f0693721d",
+      "name": "个旧市锡阳红养老服务中心",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "个旧市",
+      "address": "红河州个旧市国有企业退休人员社会化管理党群服务中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "438ad12d46520aa89dffc0126097e49b",
+      "name": "金平安泰康养服务中心",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "金平苗族瑶族傣族自治县",
+      "address": "金河镇政府后面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "443f0bd4021dac18b54e76e8d983b605",
+      "name": "元阳安怡养老服务有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "元阳县",
+      "address": "红河州元阳县新街镇土锅寨村委会大鱼塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d2d05d02769aa4c658d099fe7d8450e",
+      "name": "云南昌鼎人力资源服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "元阳县",
+      "address": "红河州蒙自市云霞路绿春小区10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50de9c2b7b2583594f5db42bfabda4d5",
+      "name": "九州养老有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "屏边苗族自治县",
+      "address": "蒙自市文萃街道春光社区居民委员会北京路鼎基贵园10栋301单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55b6a70807ecb3b808085f75bc42bd11",
+      "name": "九州养老有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "石屏县",
+      "address": "蒙自市文萃街道春光社区居民委员会北京路鼎基贵园10栋301单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58b9a836ccc6b003b7f9c1e904594c41",
+      "name": "蒙自兵兵家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "建水县",
+      "address": "蒙自市文萃街道文萃路南延和平小区(一期）D-09",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bd938892486cb081d7aac08b1094da6",
+      "name": "九州养老有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "开远市",
+      "address": "蒙自市文萃街道春光社区居民委员会北京路鼎基贵园10栋301单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e7fdd189d151447b280adb17cf8cbc1",
+      "name": "云南昌鼎人力资源服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "红河县",
+      "address": "红河州蒙自市云霞路绿春小区10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f94aad246cb384b0e18c08b7787fec9",
+      "name": "开远市万享服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "个旧市",
+      "address": "人民路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69132c5c5da4a569ebc9d8a2d408b49e",
+      "name": "红河民安养老服务管理有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "红河县",
+      "address": "迤萨镇跑马路社区安邦一号路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "743482e0160ef4277b321eb44a2aff99",
+      "name": "蒙自兵兵家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "文萃街道文萃路南延和平小区（一期）D-09",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74dfd0989d14efe98ed4a74c97732cf6",
+      "name": "悦嫂多家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "过桥米线小镇E区16栋2.3.4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78626f17bf6f3a183bb2731abac6eafe",
+      "name": "九州养老有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "个旧市",
+      "address": "蒙自市鼎基贵园10栋三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f1553167f972ca6a68b4f3dc8b3ae02",
+      "name": "康诚养老服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "泸西县",
+      "address": "中枢镇寺门前村（中心敬老院商铺）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81cebe30227eed4662a28a8b343be764",
+      "name": "红河鸿福堂养老服务有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "建水县",
+      "address": "临安镇钟灵路东段鑫源居10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a2da05fbe97913643b5ee101117d353",
+      "name": "云南昌鼎人力资源服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "屏边苗族自治县",
+      "address": "红河州蒙自市云霞路绿春小区10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92b8b134d34507af1631569496724c7a",
+      "name": "陪护通(云南健康产业集团有限公司红河分公司)",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "双河小区安康路11号4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "939135a247b522c4f228257effdbe048",
+      "name": "蒙自羽翔陪护服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "开远市",
+      "address": "蒙自市 观澜街道振兴社区居民委员会护国路金色碧海小区120幢2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9423f929c27002ee5aeb41c13432eb1c",
+      "name": "云南昌鼎人力资源服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "红河州蒙自市云霞路绿春小区10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b68e89a7a7b66d138f05aa566e016de",
+      "name": "云南禧邦医疗咨询服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "红河州蒙自市文澜街道和顺街11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a03e7d2ffaf6c997cf10b87fd05a75e9",
+      "name": "开远博康银林健康产业有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "开远市",
+      "address": "乐白道街道乐春路198号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9d5b5ba9a6a914401d32f8a29d90d04",
+      "name": "开远市万享服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "兽医站1幢（东村西路南）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "befa730194f34ac4be9a75363b9ba90e",
+      "name": "个旧市爱之延养老服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "个旧市",
+      "address": "街道办事处胜利社区居委会胜利路95号04幢2单元802",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf95965f1db721870b8c09ef0d37fc53",
+      "name": "开远市痒痒挠居家养老服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "开远市",
+      "address": "杰特广场中心1栋1层1-158号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c26774e783223c93c33bb44168f38d54",
+      "name": "泸西县康馨陪护服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "泸西县",
+      "address": "中枢镇泸发大街B1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cca10cf430a673bc37dc60aef2258f4d",
+      "name": "开远市万享服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "红河县",
+      "address": "侨乡园下面安置房3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d83a97e017332c27268666b45682224c",
+      "name": "石屏县和悦家政服务部",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "石屏县",
+      "address": "异龙镇紫砚街正丰广场对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db98a3d6b3f78529e78bfeee3ed8e9c9",
+      "name": "蒙自兵兵家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "个旧市",
+      "address": "文萃街道文萃路南延和平小区(一期）D-09",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df98128bde9bcbb6df78d653a5b76c5e",
+      "name": "九州养老有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "文萃街道春光社区居民委员会北京路鼎基贵园10栋301单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0119446ebd20fb1ea80e6033e1c9737",
+      "name": "九州养老有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "绿春县",
+      "address": "蒙自市文萃街道春光社区居民委员会北京路鼎基贵园10栋301单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e222922b1834b3d6d514f6b2c62faa82",
+      "name": "红河县祥德养老服务管理有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "红河县",
+      "address": "迤萨镇莲花大道云尚盛景（801）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7af51acf8fa4229db510ae9b07483b9",
+      "name": "泸西希哲养老服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "泸西县",
+      "address": "中枢镇洪剑财富中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f277d054db9895dcbe2e905b211dd218",
+      "name": "蒙自羽翔陪护服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "河口瑶族自治县",
+      "address": "蒙自市 观澜街道振兴社区居民委员会护国路金色碧海小区120幢2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f39e2c857b4ea236e8945665f144b055",
+      "name": "蒙自兵兵家政服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "元阳县",
+      "address": "文萃街道文萃路南延和平小区（一期）D-09",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f825951cab54c503f18acd294712203d",
+      "name": "蒙自羽翔陪护服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "蒙自市",
+      "address": "金色碧海小区120幢2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fcd7ffb841af2655e12c59b0fc28cc57",
+      "name": "云南省昌鼎人力资源服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "绿春县",
+      "address": "红河州蒙自市云霞路绿春小区10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd9d0716e24ad0aebbd5c458c07b7836",
+      "name": "屏边县嘉缘养老服务有限责任公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "屏边苗族自治县",
+      "address": "玉屏镇新荣村委会玉水寨9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff26a95b6217bd5af077f91d0ba59b96",
+      "name": "红河幸福居养老服务有限公司",
+      "province": "云南省",
+      "city": "红河哈尼族彝族自治州",
+      "district": "弥勒市",
+      "address": "弥阳街道湖泉东路山水人间23-4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

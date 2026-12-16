@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "乌海市",
+  "recordCount": 27,
+  "records": [
+    {
+      "id": "07f0c496339641b8a839ca0a95f7c5a3",
+      "name": "西卓子山街道祥苑社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "西卓子山街道办事处祥苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10e756ddcfa747e6912523e1c2b4846c",
+      "name": "拉僧仲街道养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "新苑社区旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "126ae7c323ddb05fd7a7619cb7973a27",
+      "name": "海南区养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "公乌素街南广场拉僧仲社区卫生服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15f18f42e03942e1a2585d715c396d51",
+      "name": "拉僧仲街道新桥社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "拉僧仲街道办事处新桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1D0A18A635D74C73A177E2083228253E",
+      "name": "巴音陶亥镇一棵树村居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "巴音陶亥镇一棵树村委会旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a75c5c821154bfba93d609d4be9c13d",
+      "name": "拉僧庙镇曙光村社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "拉僧庙镇党群服务中心院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21671cbc2ffac35ab14ed46c8390a3da",
+      "name": "颐乐为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "乌达区永昌佳苑四区南侧社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "295023f07ef641439d0595765d45085c",
+      "name": "公乌素镇利民社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "公乌素镇利民社区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ee4a39f018b4af099aef9ca39e4bed4",
+      "name": "拉僧仲街道新世纪社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "拉僧仲街道新世纪社区党群服务中心旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "376F73D554C64002BF0D938BB79DE3B7",
+      "name": "巴音陶亥镇四新村居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "巴音陶亥镇四新村村委会旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3919aebe7556b126c433a495af63df63",
+      "name": "小橙长护养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "美林国际1830室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46ab60ec83d04b549c853e34e013f042",
+      "name": "乌海市海勃湾区泰吉养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "千里山东街14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d489925172add84292baa57627711cd",
+      "name": "乌海市宜年家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "海北街道黄河东街北二街坊钻石广场7号楼130、230、330室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6D7D11BD38B24FD19C048C74A1A430CA",
+      "name": "巴音陶亥镇羊路井村居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "巴音陶亥镇羊路井村委会旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e764637f37db4aadb3a996539bbeb0c",
+      "name": "乌海市迅洁信息科技服务有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "森林半岛金街8-301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "747b7cbae3133e70ee8427b6fb9ff70d",
+      "name": "乌海市乌达区颐乐为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "乌达区",
+      "address": "永昌佳苑四区南侧社区综合服务中心2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bc174ee48b54f83a80fa42956a5c8bf",
+      "name": "海南区拉僧庙镇养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "拉僧庙镇赛汗乌素村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "CF0095E8783842979B544B26EC206CB5",
+      "name": "巴音陶亥镇渡口村居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "巴音陶亥镇渡口村村委会旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0bb91c2f8564df4a5c4ffb703b9ef1d",
+      "name": "西卓子山街道泽苑社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "泽苑社区党群服务中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a39ce42cc2b5a3166329dce52e1b675a",
+      "name": "海勃湾区宜和养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "新华东街东山社区50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad6296b50fe0cf06e12575ba54237a43",
+      "name": "乌海市锦涵综合养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "凤凰岭东街北四街坊方兴家园小区14号楼114,214室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae923196decb4549a12638bf14552600",
+      "name": "内蒙古鹿畅养老服务有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "新华街道居家社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c673851c8b1044cfa61fbe4e69217f92",
+      "name": "西卓子山街道养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "华苑社区后",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3070fcef2b19c4d8f7b31deb28948da",
+      "name": "乌海市优谦琪康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "中孚花园南一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d571e8edb2e04e53a7a0c26a6a6102e5",
+      "name": "巴音陶亥镇养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "巴音陶亥镇东兴村委会附近",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecae861a9d9e487391f8a2d51f181e86",
+      "name": "公乌素镇养老综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海南区",
+      "address": "公乌素镇建设社区旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f61f3db16880d4aa15f323143cd47e39",
+      "name": "乌海东媛家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "district": "海勃湾区",
+      "address": "狮城东街北一街坊中孚人和小区22号楼3单元402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

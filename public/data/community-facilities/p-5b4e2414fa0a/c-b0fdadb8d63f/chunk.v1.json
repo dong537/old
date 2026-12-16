@@ -1,0 +1,512 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "玉溪市",
+  "recordCount": 28,
+  "records": [
+    {
+      "id": "0a654a71753e8368fd318be97ac596ab",
+      "name": "云南颐耆养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "凤凰街道红塔社区桂山路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ef7ec6bc5142e3c6a6354d1531b6a68",
+      "name": "麦瑞康康养服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "玉兴街道办事处右所社区居委会玉湖路16号右所社区办公楼5楼515号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1db7e8e53306d9ea641ff1e0d56da8af",
+      "name": "玉溪润泽康养服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "玉带街道冯井社区冯井44幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2994e880101501475283a3a011833017",
+      "name": "玉溪文信养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "高新区凤凰街道办事处葫田社区居委会抚仙路51号2幢二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2cf58867802648f20a6f695c8dc42e8d",
+      "name": "澄江益翔康养有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "澄江市",
+      "address": "凤麓街道办事处揽秀社区振兴路4号云珠花园1幢110号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "363d3af063c719ec71249aea414d6db8",
+      "name": "云南颐耆养老服务有限公司江川分公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "江川区",
+      "address": "星云街道抚仙路南段(佳榕公寓)一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "428dd5c1128c55076e45c99b8ba764ae",
+      "name": "云南壹嫂健康产业有限公司玉溪分公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "高新区凤凰街道办事处葫田社区居委会教师小区龙泉路2号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5786a690528d6a53461af6a24fdbacee",
+      "name": "玉溪莯澜加服务管理有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "通海县",
+      "address": "红塔区李棋街道李棋社区谢家坝10栋7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e8c200eeb6b069a08d0a378da73cbe6",
+      "name": "云南莯澜康养产业发展有限公司华宁分公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "华宁县",
+      "address": "宁州街道美食文化城A-14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6058a3dd580d99516705ea2c6c279b8f",
+      "name": "玉溪怡年养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "明珠路94号5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61e2e16f79296e57702aea7c511730d3",
+      "name": "云南颐耆养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "通海县",
+      "address": "高新区凤凰街道办事处红塔社区桂山路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ebf39502c3dc27f4e152950a0899b22",
+      "name": "云南莯澜康养产业发展有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "李棋街道李棋社区谢家坝10栋7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b294f0a18c6fc14009e2b24e35ef363",
+      "name": "云南颐耆养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "华宁县",
+      "address": "高新区凤凰街道红塔社区桂山路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cd47ec09bf9fef013e44dfcff327dc0",
+      "name": "元江县颐孝康居家养老服务中心",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "元江哈尼族彝族傣族自治县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "838c8b725006019b1ad21982d663d2c3",
+      "name": "峨山县康颐居家养老服务中心",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "峨山彝族自治县",
+      "address": "小街街道由义社区党群服务中心内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "902e260f28fcda55670f504f5b91b411",
+      "name": "易门县福临康养老馆",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "易门县",
+      "address": "龙泉街道办事处中心街社区居民委员会师苑路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bf288f7a90b2f233064433412dbf1d4",
+      "name": "云南春颐康养老服务管理有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "易门县",
+      "address": "龙泉街道西环路社区居民委员会南屯湖东路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cc959d431c31ebb75d84eab39d32897",
+      "name": "云南春润康养老服务管理有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "峨山彝族自治县",
+      "address": "双江街道双江社区居民委员会锦山路68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3a806da0587648f331e2769b9733629",
+      "name": "云南臻善养老产业发展有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "澄江市",
+      "address": "凤麓街道办事处鼎新社区居民委员会纳东花园一期养老用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aafc98b2b8c029bbee0833353dae95e9",
+      "name": "昆明善品兆福家政服务有限公司玉溪分公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "玉带街道玉成社区万和家园玉苑64/65号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2c9d7bdae0d70713c98a9f91d54fc53",
+      "name": "云南太尔健康管理咨询服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "玉兴街道迎春街34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4438659a93b696bb08d9bc104ab9e6f",
+      "name": "易门清莲家政服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "易门县",
+      "address": "龙泉街道东和路永佳怡景花园3幢3单元201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cae8991b763585dc7e249401b5e53916",
+      "name": "云南春意健康养老产业有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "北苑路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd2903970c86a8c5fe4fd3aaed84eb1e",
+      "name": "云南颐耆养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "澄江市",
+      "address": "高新区凤凰街道办事处红塔社区桂山路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f10034a1ac3fbc38b32622829c78fbe1",
+      "name": "易和通养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "易门县",
+      "address": "龙泉街道办事处西环路社区居民委员会湖畔佳苑七幢12层 1202号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3ec37cedaa86121ee7b346f14b58092",
+      "name": "玉溪泰颐健康管理有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "彩虹路14号3栋202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9d68e4ce3f5293d034a48da46effc64",
+      "name": "沃医溯康养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "红塔区",
+      "address": "玉溪市人民医院陪护服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbfdef009f148c50a37e98f632a4a9ca",
+      "name": "云南颐耆养老服务有限公司",
+      "province": "云南省",
+      "city": "玉溪市",
+      "district": "峨山彝族自治县",
+      "address": "高新区凤凰街道办事处红塔社区桂山路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

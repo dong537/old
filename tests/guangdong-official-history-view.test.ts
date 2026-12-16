@@ -6,17 +6,23 @@ import { GuangdongOfficialHistoryFacts } from '../components/GuangdongOfficialHi
 import { InstitutionReferenceDetailContent } from '../components/InstitutionReferenceDetailView';
 import { provinceOfficialHistory } from '../lib/province-public';
 import type { ReferenceDetailRecord, ReferenceManifest } from '../lib/institution-reference-types';
+import type { ProvinceHistoryAssociation } from '../lib/province-history-types';
 
 Object.assign(globalThis, { React });
+
+const missingAddressAssociation: ProvinceHistoryAssociation = {
+  referenceId: 'qi-6bc157e26959-32157',
+  status: 'address-unavailable',
+  creditCodeMatch: 'match',
+  addressMatch: 'reference-missing',
+};
 
 test('official historical facts render separately and disclose an uncheckable lead address', () => {
   const record = provinceOfficialHistory.records.find(item => item.recordId === 'gd-src-000673');
   assert.ok(record);
-  const relation = record.associations.find(item => item.referenceId === 'qi-6bc157e26959-32157');
-  assert.ok(relation);
   const html = renderToStaticMarkup(React.createElement(GuangdongOfficialHistoryFacts, {
     record,
-    association: relation,
+    association: missingAddressAssociation,
     sourceBedsValue: 0,
   }));
 
@@ -47,8 +53,7 @@ test('exact credit-code and address match is labeled verified', () => {
 test('reference detail renders linked historical evidence without replacing lead values', () => {
   const historical = provinceOfficialHistory.records.find(item => item.recordId === 'gd-src-000673');
   assert.ok(historical);
-  const association = historical.associations.find(item => item.referenceId === 'qi-6bc157e26959-32157');
-  assert.ok(association);
+  const association = missingAddressAssociation;
   const record: ReferenceDetailRecord = {
     id: association.referenceId, sourceRow: 32157, name: historical.name, region: '广东省东莞市', address: null,
     beds: 0, creditCode: historical.creditCode, codeStatus: 'valid', sourceFields: {},

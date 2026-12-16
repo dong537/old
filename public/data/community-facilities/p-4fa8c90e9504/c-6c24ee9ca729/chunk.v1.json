@@ -1,0 +1,764 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "锡林郭勒盟",
+  "recordCount": 42,
+  "records": [
+    {
+      "id": "0518442bc76ed0957d3f20bd7a58feef",
+      "name": "锡林浩特市尊安养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "希日塔拉街道民幼西巷众力景尚园临街1-10#01015号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "066d3b3fe94a7cdf621e7d74824c2d58",
+      "name": "多伦县兴家物业管理有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "多伦县",
+      "address": "北二环路龙凤西苑小区3号商业楼105铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "084450290ea0b70ca3a01cfeb51e9f68",
+      "name": "锡市锡林浩特市静德之家综合养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "额尔敦路馨缘小区一号楼东数11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12c4b229f12a4807bd3ac785c4d974a6",
+      "name": "乃日音希热社区日间照料中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "自由市场内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "198dadbf67bdfd03f2c0b7c95a395342",
+      "name": "正镶白旗嗨日泰爱心便民服务社",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正镶白旗",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1df37d3804f147ef91a3b9de15e9bfaf",
+      "name": "正蓝旗上都镇伊日勒吉呼嘎查区域养老服务站",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "上都镇伊日勒吉呼嘎查",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "231168035579826a37db5241865dad7a",
+      "name": "内蒙古可盛项目管理有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "二连浩特市",
+      "address": "锡林浩特市未来城写字楼7号楼4层4011",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f1de3fff61940aba44c371abe80dc5d",
+      "name": "温都尔额日格社区日间照料中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "锡盟正蓝旗上都镇腾飞路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50d60dcf90f9cc6f85817c883086e8b4",
+      "name": "科右中旗振兴职业培训学校",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正镶白旗",
+      "address": "明安图镇陶林南路北京庄园西北20米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52765bb78d5041e7157b6c223473b2f7",
+      "name": "苏尼特左旗中兰养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "苏尼特左旗",
+      "address": "满都拉图镇满达拉街宝达尔路交叉路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56d37e26258d2fd6cb5fa3343599b953",
+      "name": "兴安盟乐龄银发信息咨询服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "镶黄旗",
+      "address": "兴安盟突泉县文明路与建设街交汇口西100米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57bbb59ee4fbccb736cc0123829861b5",
+      "name": "世纪夕霞综合养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": null,
+      "address": "巴音胡硕镇东风大街13组1号2016",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b4c36d00e9546b48341eb43943a5240",
+      "name": "内蒙古自治区五一种畜场六分场养老服务站",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "内蒙古正蓝旗五一种畜场总场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62328854f06adc934bad28772025650c",
+      "name": "内蒙古暖夕家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "上都镇夏尔登吉区上都嘉苑小区万缘一号楼108-208室商铺楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69ab2c5731aac85204c0ea07092a95d4",
+      "name": "锡林郭勒盟小橙养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "希日塔拉街道额尔敦路125号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "704dc084674c2512e8b55f3af404c3a0",
+      "name": "锡林浩特市博济社会组织综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "内蒙古锡林浩特市察哈尔大街西段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74780a87356859fcbd6d3249d4957dd2",
+      "name": "锡林郭勒盟和泰社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "东乌珠穆沁旗",
+      "address": "锡林浩特市锡盟杭盖路111号社会组织示范园207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78d6e515a075e2aad578f8dba139fe4a",
+      "name": "内蒙古安鑫优护养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "镶黄旗",
+      "address": "白音D区103街面楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8148a1826fba40c79277c1d66edf8398",
+      "name": "阿音奈居家社区养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "东乌珠穆沁旗",
+      "address": "乌里雅斯太镇萨嘎麦社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "895c7bb69f40d7ffbe65d36939c7449e",
+      "name": "锡林浩特市博济社会组织综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": null,
+      "address": "内蒙古锡林浩特市察哈尔大街西段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b8bd56d3bb19f4fcb95acf23a35bdc8",
+      "name": "正蓝旗上都镇洁然家政服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "上都镇乃日音希热1区10028号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "996530b6375a7cb67cf4ba832c5b5151",
+      "name": "内蒙古中蘭养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "太仆寺旗",
+      "address": "锡林浩特市额尔敦路办事处浩勒包路东侧，希日塔拉街北侧20米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ec18858adb1a7dcb4fac29a0c3923ac",
+      "name": "锡林郭勒盟乌拉盖管理区优家家政服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": null,
+      "address": "巴音胡硕镇东风大街A段101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f8da4ddd38e354a19742c3f583449a3",
+      "name": "锡林郭勒盟和泰社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正镶白旗",
+      "address": "锡林浩特市锡盟杭盖路111号社会组织示范园207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a547c2514cf250e9f7b14971ef3778d1",
+      "name": "锡林郭勒盟双维为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "锡林浩 特市唐舒格小区西门5号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b74f90039c4d738041ebe34a106f72e8",
+      "name": "内蒙古辰驰悦龄颐养有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "二连浩特市",
+      "address": "呼和浩特市回民区新华桥北街星河御园BC座2405",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b93ed5083d21a34f2ee60000faab0aab",
+      "name": "乌海市乌达区颐乐为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "苏尼特左旗",
+      "address": "乌海市乌达区永昌佳苑四区南侧社区综合服务中心2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2c8348aa62e4f7e8ab25b6a6bca8728",
+      "name": "浩雅日宝恩巴社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "上都镇侍郎城路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c757e553567f2b957a90343174dec091",
+      "name": "锡林郭勒盟乌拉盖管理区康伦商贸有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": null,
+      "address": "金浩园商住楼102铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c76ae1a19b953c0cf1df1002272e92c4",
+      "name": "内蒙古华瑞壹品物业服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "巴办塔林社区鑫泰苑小区B4-2-201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca855d7b341e25014247952c44a1982f",
+      "name": "锡林郭勒盟益方生活有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "额尔敦街道华油大街北额尔德木腾街11-6号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce2f6546030c48d5977c236155370ecf",
+      "name": "敖包希热社区日间照料中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正蓝旗",
+      "address": "上都镇敖包希热社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d58c9a29a54c4cc3a66b0e2c38c9cb80",
+      "name": "西乌珠穆沁旗百思乐为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "西乌珠穆沁旗",
+      "address": "恩克门德养护院东侧一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7182c15524839d30918e892117ead68",
+      "name": "锡林浩特市馨颐综合养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dac7d9d8d89a8e6619ed76cd13d1359b",
+      "name": "内蒙古二连浩特市众一服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "二连浩特市",
+      "address": "北疆社区活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd25e723c7e0d554e963b23aaf71b88a",
+      "name": "内蒙古寿康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "宝力根幼儿园北悦康老年托养中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e197d942ea34a2ac2e507490d0a83e20",
+      "name": "锡林浩特市彗心养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "富华裕名苑小区14号楼101号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7de37accb662368b8120cc2409c8ab4",
+      "name": "锡林郭勒盟弘心博爱民族文化服饰有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "南广场路花园社区326号锡林浩特市弘心博爱残疾人辅助性就业基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea41e9584deb0e19138e271f2991489e",
+      "name": "锡盟锡林郭勒盟天一家政服务有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "海河路148号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f73eb8456f970082c5a35f9c110b9de3",
+      "name": "内蒙古暖夕家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "正镶白旗",
+      "address": "正蓝旗上都镇夏尔登吉区上都嘉苑小区万缘一号楼108-208室商铺楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f932c6a4075a56727a06bec18d05998f",
+      "name": "苏尼特右旗正坤社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "苏尼特右旗",
+      "address": "内蒙古苏尼特右旗赛罕塔拉镇乌兰社区办公室乌日根街杭盖路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe7d759c31e76e6ba22a115afb741002",
+      "name": "锡林郭勒盟和泰社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "district": "锡林浩特市",
+      "address": "锡盟杭盖路111号社会组织示范园207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

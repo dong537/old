@@ -1,0 +1,2384 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "佛山市",
+  "recordCount": 132,
+  "records": [
+    {
+      "id": "036412588d154c719d0860b11c8a191d",
+      "name": "佛山市顺德区陈村镇赤花中山公园星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇赤花赤水街15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "077d4f381d984ab79d214331da788db5",
+      "name": "佛山市顺德区容桂街道和美长者综合服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道麒龙路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08014920d07e46e2a8a29935e8362414",
+      "name": "佛山市顺德区杏坛镇蒲洲星光老人之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "蒲洲北路聚源坊二巷3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0888c26c898544821dcc17b10c6773dd",
+      "name": "佛山市顺盛乐享居家养老服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "均安镇均安社区居民委员会百安北路13号天汇公馆5座502",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08adad55b0d74ec58b264845db4fa074",
+      "name": "佛山市顺德区勒流街道江义村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道江义东西环村路1号旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b003d6fed1242e3a55c991fa205f466",
+      "name": "伦教长者综合服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "伦教街道人民路占地坊1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "107ce826c8404166a0942b6915938d68",
+      "name": "大良街道北区星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "大良街道锦岩路33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "115a058bd7f7e32b30d804ac0f1c7672",
+      "name": "佛山市顺德区乐从镇颐乐居家养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "荔南路B31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "135279cb77fb32be5405e5113aa36f10",
+      "name": "高黎社区美的御海东郡康乐中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "高黎社区美的御海东郡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "136bfbbab9224194ad54af53d7504d9c",
+      "name": "北滘镇三洪奇星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇三洪奇裕丰大街1号之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b0300d94dbe6121e4b541cfe6187b9e",
+      "name": "陈村镇综合养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇旧圩园林路36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20c69842ecba6a88850539dff5f654dc",
+      "name": "佛山市顺德区伦教金晖居家养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "伦教街道常教社区伦羊路北主帅坊一巷12号一楼和二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2400ecff6ac4636dfa77990db40f34ce",
+      "name": "佛山市顺德区乐善家园养老服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道环安路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24cf4d2b8cf440208e910f6cdc46b89f",
+      "name": "大良街道众善乐融大门社区长者服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "大良大门田心村圣堂街14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28a85377be824c7c9a29013954bdacfe",
+      "name": "陈村镇勒竹星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒竹牌坊路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c4b9935f60a42529d6ca5f1637c2add",
+      "name": "乐从镇大罗村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇大罗大道47号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f03f9b6b729786a0ef3e8c33ac0859e",
+      "name": "佛山源生健康管理有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "高明区",
+      "address": "更合镇先烈西路23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f1daa984b5a44c3ad585a4c1d43aa06",
+      "name": "龙江镇西溪社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "龙江镇西溪校北路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31b7f7cfd76847209ffc21f9f3de692c",
+      "name": "北滘镇碧江长者综合服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇碧江社区承德路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "335da793ad3d228eb4688c60dbb19e04",
+      "name": "长健颐康健康产业有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "龙光碧桂园悦府(工业路)乐平社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280843",
+      "name": "容桂街道红旗社区老人康乐中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道红旗社区桂田路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280844",
+      "name": "容桂街道卫红社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂环安路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280845",
+      "name": "容桂街道振华社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "三符里文化楼（容桂街道环锦街7号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280846",
+      "name": "容桂街道东风社区星光老人之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "新住地大街三巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280847",
+      "name": "容桂街道容山社区星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道容山路73号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280848",
+      "name": "容桂街道海尾星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道长源路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280849",
+      "name": "容桂街道四基社区星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道长塘新路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280850",
+      "name": "容桂街道南区星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道新容中路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280851",
+      "name": "容桂街道容里社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道容里昌宝西路50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280852",
+      "name": "佛山市顺德区容桂街道上佳市红善园",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "顺德容桂街道上佳市云里大街86号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280853",
+      "name": "容桂街道大福基社区星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道大福路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280854",
+      "name": "容桂街道穗香村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道穗福西路1号之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280863",
+      "name": "勒流街道勒北村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道勒北村龙湾路五巷7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280866",
+      "name": "勒流街道上涌社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道上涌村昌平路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280868",
+      "name": "勒流街道东风村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道东风东路14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280870",
+      "name": "勒流街道扶闾星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道扶闾村南市街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280878",
+      "name": "陈村镇永兴社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇永兴桂华路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280890",
+      "name": "北滘镇林头社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "林头大道95号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280893",
+      "name": "北滘镇三洪奇社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇三洪奇新基街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280895",
+      "name": "北滘镇西海村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇西海大道3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280896",
+      "name": "北滘镇莘村大夫祠星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇莘村义学街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280900",
+      "name": "北滘镇马龙星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇马龙村云溪黄公祠",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280901",
+      "name": "北滘镇上僚星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇上僚村上僚大道25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280903",
+      "name": "北滘镇桃村星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇桃村兰石大街20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280907",
+      "name": "乐从镇葛岸村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇葛岸村北区东头街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280911",
+      "name": "乐从镇新隆村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇新隆大道28号（新隆人民公园内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280913",
+      "name": "乐从镇上华村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇上华村委会北街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280916",
+      "name": "乐从镇荷村村星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇荷村大道15号刘道沾纪念楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280922",
+      "name": "龙江镇龙江社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "龙江人民南路110号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280924",
+      "name": "佛山市顺德区龙江镇坦西星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "龙江镇坦西社区坦田直街13号（张氏九世祠）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280929",
+      "name": "龙江镇文华社区智爱扬善长者活动中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "龙江镇文华路7号文华社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280942",
+      "name": "龙江镇旺岗村幸福院",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "龙江镇旺岗路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855008110280952",
+      "name": "均安镇天湖社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "均安镇天湖德星街4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36a692a2bf05453e9ba5f0cd6367e72d",
+      "name": "容桂街道朝阳星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道北潮直街108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d941587103b48b4ac29b2f0f290b472",
+      "name": "容桂街道华口社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道华口社区沙河路沙河坊1号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e40d6f001c3ad99fefeb80a12139347",
+      "name": "佛山市联全家政服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "西南街道西青大道18号综合楼304",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "455265386619732339",
+      "name": "北滘镇坤洲星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇碧江社区坤洲二街一巷1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "455265386619732433",
+      "name": "北滘镇桃村村长者服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇桃村曹地北街5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "455265386619732445",
+      "name": "北滘镇广教社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇广教兰西街12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "455643524130406834",
+      "name": "容桂街道容新社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道环山路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46fad92be0480f93654208eea7dbe8de",
+      "name": "佛山家康智慧健康管理有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "顺德区乐从镇乐从居委会荔南路B64号（美德居）112、113A、113B号铺位",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "483780533491335507",
+      "name": "乐从慈善会水藤综合服务楼",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇水藤村水藤大路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "488497833511485951",
+      "name": "北滘镇顺江星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇美的海岸花园小区西环路物业管理公司旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4afbfa12ebff7e3635eecaf52a9dc1b4",
+      "name": "岭南红脚艾大健康产业有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "南海区",
+      "address": "西樵碧霞一路樵山金茂悦4栋103单元红脚艾幸福社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5703c82801064a2997c32bd61e8d4d2f",
+      "name": "陈村镇周涌星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇周涌路42号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b321818f93f48afbc5226049e8f4608",
+      "name": "佛山市顺德区容桂街道红星社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道红星新路四街12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c22f83210aa086423bd7579d1c1238e",
+      "name": "长健颐康养老服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "禅城区",
+      "address": "石湾镇街道魁奇二路6号首层55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5eb34fe8ce66447d8cae88ec3227e001",
+      "name": "佛山市顺德区勒流街道西华村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道西华村大元里1号（梁氏大宗祠）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "621427fcb8fc7a32bb2069e1c20a4927",
+      "name": "陈村镇仙涌村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "仙涌双洲路北1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62a58922485f45b4b30d98ebd6a3de47",
+      "name": "杏坛镇右滩村星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "杏坛镇右滩村委会大道北2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e053dcfc7b644568c9ddd2d1301a573",
+      "name": "陈村镇锦龙社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "锦龙坛冲大道2号之二",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "707f0128748c40dba4475ece3dbc7129",
+      "name": "佛山市三水健翔健康养老产业发展有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "广海大道西1号三层之三",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "730f01d949f640e494e7dfdd7f741fc3",
+      "name": "佛山市顺德区北滘镇都宁星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇碧江社区都宁拱北街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77c1ae9bc7f74e1191b62e9a3fa50b7f",
+      "name": "佛山益节视界数智科技有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇乐从社区居民委员会东平新城文华南路8号保利商务中心4座1306房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ff23c7331c3321d3c4df55d3b91beaa",
+      "name": "江门市德爱健康产业发展有限公司佛山高明分公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "高明区",
+      "address": "荷城街道莲花路33号1层1-4卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "841e3ded72310994196269b5ebfced2e",
+      "name": "容桂街道龙涌口村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道龙源西路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c578d5403d348d7b6fa94ad9e7a7181",
+      "name": "佛山市顺德区容桂街道马冈村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道马冈村委会马东路银松巷2号佘文安松柏院一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ffe268600734a6788dc6ebb3fe3046a",
+      "name": "众善乐融容边社区长者服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街容边天河大道14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90f5c71976da1edb1c0e26490eb631cc",
+      "name": "佛山市南海区春晖养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "南海区桂城街道简平路1号天安南海数码新城1期B座606室自编E室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91ad1d1a15818370407ea1f5a130e93e",
+      "name": "佛山市建晖养老投资有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇北滘社区跃进南路1号跃进中心大楼（原文化广场）1座四楼412铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94214775f25846acb295013bf3c88eff",
+      "name": "佛山市顺德区北滘镇坤洲星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇碧江社区坤洲白门口街10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94e46422048f409793c885083b0922b2",
+      "name": "佛山市顺德区容桂街道幸福社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道幸福路49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95fd023a010318d201ce1fbf2ff26648",
+      "name": "佛山顺德大良福寿康护理站有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "大良街道办事处新桂社区居民委员会云桂路十七街3号碧怡阁7号、8号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96065f39cb6649a2b61067e22f01d358",
+      "name": "北滘镇黄龙村黄涌星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇黄龙村黄涌善宝居10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "961cb7f52519486999d4a3c5ba7552bb",
+      "name": "陈村镇永兴镇北星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇永兴镇北西岸",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "972ebc5fac7d4d7bab09645353850092",
+      "name": "逢沙农村幸福院",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "大良街道逢沙大道93号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97d20538cfbe46848eadeb0329de37a4",
+      "name": "乐从镇路州村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇路州村南街后街三巷8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984bd46b90771894467f2e0f84278067",
+      "name": "佛山市广粤家政服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "西南街道三兴路 11 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990799c975584f99afe8682df01f35a1",
+      "name": "佛山市顺德区容桂街道细滘社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道细滘德宝北路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9abf34037ac14a92bc98684ba4daf657",
+      "name": "伦教街道霞石村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "伦教霞石村祥顺路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b184bbe862dc2f2c11cb76f9b459a82",
+      "name": "立泰智慧康养有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "南海区桂城街道夏平西路北侧、佛山一环西侧千灯湖智造产业中心A座102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9baf681141be51a9519700e2166bbb22",
+      "name": "佛山家康智慧健康管理有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇乐从居委会荔南路64号（美德居）121.113A.113B号铺位",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c41baa82a7341d180af4d064f05c21a",
+      "name": "陈村镇南涌下村星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇迅发路敬老院巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e2e59003a83432ea40048e874852395",
+      "name": "广东省佛山市顺德区勒流长者综合服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道友谊路29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a196621649a54870a030c7c4cbd2af68",
+      "name": "佛山市顺德区陈村镇南涌上村星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇南涌上村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1e8b788a3b24dc2ba9e20ae3128847a",
+      "name": "佛山市顺德区勒流街道大晚社区养老服务中心(佛山市顺德区勒流融乐康复服务中心)",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "勒流街道大晚社区巷头大街1号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2eb23c4c2c948a594ba525f379b2927",
+      "name": "乐从镇平步社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇平步社区义成新园1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a47ce5fcd00c49d588b9365ac0f53247",
+      "name": "容桂街道德胜星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道西巷南路30号颐澳花园66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a50ac2ef112a4b0298da1a24ee3a4818",
+      "name": "容桂街道小黄圃星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道眉蕉路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7f8aeb8115d41ff9085b297be87a35e",
+      "name": "佛山市顺德区勒流街道黄连社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "黄连社区澳心街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a91f7fe9522b4a89bf7b83b56a5d5f88",
+      "name": "乐从镇沙滘社区东村康乐苑星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇沙滘东村后街9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a92728e37a4e42eba5e2c6edddc9b84c",
+      "name": "佛山市顺德区均安镇天连村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "天连南滘北路53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abae0f7fb6974029961c1860e030cc12",
+      "name": "马齐星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "杏坛镇马齐牌坊路28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac6d651cf82d4fd7bf9220c116017d0b",
+      "name": "容桂街道扁滘星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道扁滘兴滘南路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac6e3c0428bc6d368c93ba932d6e124d",
+      "name": "佛山市惟精惟诚远程健康管理服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "大良街道文秀社区绿田十三街15号首层之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "accd900202ad40fba4e966ae7418957b",
+      "name": "东海村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "龙江镇东海村东海路80号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad1e889154852ea41955fc1281938693",
+      "name": "红旗社区星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "红旗中路71号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af7d27bb305b489db50b47fb015efbe4",
+      "name": "杏坛镇安富村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "杏坛镇安富大路27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8c177cd86fab9d6faebbea75c24d7cf",
+      "name": "佛山市顺德区星宇社会工作服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "大良街道中区社区东康三街2号东城花园西山上筑6号商铺之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd550512482b2020195eb94542360b67",
+      "name": "北滘镇坤洲星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇碧江增基新村29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bef7578691f74939813f82e1be6e8cb0",
+      "name": "乐从镇小布社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇小布村桂圃大道15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c25e93d277e73c86217312f627febe71",
+      "name": "广东省顺德合众完美家庭服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "伦教街道常教社区花园北路4号凯邦商务中心F307（住所申报）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca295d0fcc394520a96ad882d1363293",
+      "name": "陈村镇永兴屯教星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇屯教市场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce1e69b301d048bb7463e1d4b54f0336",
+      "name": "佛山市三水区西南街好邦伲家居清洁服务部",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "西南街德兴路37号107",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1010a02940cc85616266710852b6fac",
+      "name": "佛山市顺德区威权康复服务中心大良专科门诊部",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "大良街道金榜社区河西德政路3号1楼之一、2楼之一、3楼之一、4楼之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3e3317a7057c098e83ddfc7bafd2ba7",
+      "name": "广东国康经营管理有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "西南街道健力宝北路33号二楼之五",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6e52919ad6d169d40a5916f22037825",
+      "name": "佛山市馨业家政服务有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "西南街道口岸大道22号颐安雍悦华府1座108",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbd2ca655f9a485699a876abdbe1c6d5",
+      "name": "佛山市顺德区北滘镇林头太平沙星光老人之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇太平西8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df7710cbd6364490bf6d607efa75d9d9",
+      "name": "佛山市顺德区伦教街道永丰村养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "伦教街道永丰村旧地南路三巷1号旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dffc2be46cca4a0fb15e2bdeaa16d936",
+      "name": "佛山市顺德区陈村镇赤花硃砂围星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇赤花珠砂围新村二巷10号对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e021192d8fc965092353333e2b04a3bb",
+      "name": "立泰智慧康养有限公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "南海区桂城街道夏平西路北侧、佛山一环西侧千灯湖智造产业中心A座102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e04ad96434e5c411a5d7cc5dbb8daf2e",
+      "name": "容桂街道振华社区星光老年之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "容桂街道培才路23号之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e54f85176f7a1689df9864f206046571",
+      "name": "佛山市三水区九如城养老服务有限公司三水博雅分公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "三水区",
+      "address": "西南街道文锋西路55号博雅滨江花园1座103、104、105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb3f434db39b4c4282d2d2b949fa446c",
+      "name": "佛山市顺德区容桂街道桂洲社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "小洛阳桥大街38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee092934f1294e4ca00669d166d26247",
+      "name": "北滘镇社区养老服务管理中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇跃进中路戏院巷4号（春晖园）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0f2896fe455410cbf46ff733c883c53",
+      "name": "佛山市顺德区陈村镇赤花太和星光之家",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "陈村镇赤花太和大街68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3ff298825605562c67ed992b226feeb",
+      "name": "水口村敬老活动中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇水口村东街坊1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa1556b84a35b055e6575dd846d16114",
+      "name": "乐从镇沙边村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇沙边村沙边大道34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faf887013d7d45f7905f312302e07682",
+      "name": "仓门社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "均安镇仓门石步街31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbaa6542dd3e4e2799f351927820add2",
+      "name": "乐从镇综合养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "乐从镇荔南路B31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe106bab4596495690c4c92a05b9cbcd",
+      "name": "北滘镇黄龙村社区养老服务中心",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "顺德区",
+      "address": "北滘镇黄涌东路17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fedc69dc0170ad4bbbb44f2e008c1277",
+      "name": "佛山市德爱养老服务有限公司荷城分公司",
+      "province": "广东省",
+      "city": "佛山市",
+      "district": "高明区",
+      "address": "荷城街道竹园社区莲花路20号首层1卡、2卡、3卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

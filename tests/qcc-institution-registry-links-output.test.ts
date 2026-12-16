@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
-import { validateInstitutionRegistryLinks } from '../scripts/check-qcc-institution-registry-links-output';
+import { validateInstitutionRegistryLinks, type InstitutionReferenceHistoricalCodeLock } from '../scripts/check-qcc-institution-registry-links-output';
 
 const p = 'p-aaaaaaaaaaaa';
 const c = 'c-bbbbbbbbbbbb';
@@ -27,7 +27,8 @@ function fixture() {
   const links = new Map<string, string>();
   const referenceManifest = { schemaVersion: 1, snapshotId: 'v1-ref', rowCount: 1, provinces: [
     { slug: p, name: '广东省', count: 1, cities: [{ slug: c, name: '广州市', count: 1, indexPath: `${p}/${c}/index.v1.json` }] },
-  ] };
+  ], source: { sha256: 'a'.repeat(64) } };
+  const sourceLock = { schemaVersion: 1 as const, filename: '养老机构信息.xlsx', sha256: 'a'.repeat(64), bytes: 100, rowCount: 1 };
   const nationalManifest = { schemaVersion: 1, snapshotId: 'v1-national', rowCount: 1, provinces: [
     { slug: np, name: '广东省', count: 1, cities: [{ slug: nc, name: '广州', count: 1, indexPath: `${np}/${nc}/index.v1.json` }] },
   ] };
@@ -53,9 +54,36 @@ function fixture() {
   guangdong.set('data/qcc/index.v1.json', file({ schemaVersion: 1, snapshotId: 'v1-guangdong', records: [] }));
   links.set('data/qcc-institution-registry-links/manifest.v1.json', file(manifest));
   links.set(linkPath, file(cityFile));
-  const check = () => validateInstitutionRegistryLinks(links, reference, nationalManifest, nationalIndexes, nationalChunks, guangdong);
+  const check = (historicalCodeLock?: InstitutionReferenceHistoricalCodeLock) => validateInstitutionRegistryLinks(links, reference, nationalManifest, nationalIndexes, nationalChunks, guangdong, sourceLock, historicalCodeLock);
   const save = () => { links.set('data/qcc-institution-registry-links/manifest.v1.json', file(manifest)); links.set(linkPath, file(cityFile)); };
-  return { check, links, manifest, link, cityFile, linkPath, save, nationalChunks, reference };
+  return { check, links, manifest, link, cityFile, linkPath, save, nationalChunks, reference, sourceLock };
+}
+
+function historicalLock(records: InstitutionReferenceHistoricalCodeLock['records']): InstitutionReferenceHistoricalCodeLock {
+  return { schemaVersion: 1, sourceSha256: 'a'.repeat(64), sourceRowCount: 2,
+    evidence: { filename: '养老机构信息.xlsx', parser: 'scripts/build-qcc-institutions.py#code_status', verifiedAt: '2026-12-16' },
+    records, recordsSha256: createHash('sha256').update(JSON.stringify(records) + '\n').digest('hex') };
+}
+
+function mergedFixture(retainCode = true) {
+  const files = fixture();
+  const chunkPath = `data/qcc-institutions/${p}/${c}/chunk-001.v1.json`;
+  const chunk = JSON.parse(files.reference.get(chunkPath)!) as { records: Record<string, unknown>[] };
+  const aliasId = 'qi-aaaaaaaaaaaa-3';
+  const alias = { id: aliasId, sourceRow: 3, reason: 'official_verified_duplicate', ...(retainCode ? { creditCode } : {}) };
+  const detail = chunk.records[0];
+  detail.mergedFrom = [alias];
+  files.reference.set(chunkPath, file(chunk));
+  files.sourceLock.rowCount = 2;
+  files.manifest.referenceRowCount = 2;
+  files.manifest.eligibleReferenceCount = 2;
+  files.manifest.uniqueCodeHitCount = 2;
+  files.manifest.linkedReferenceCount = 2;
+  const redirected = { ...files.link, redirectedFrom: aliasId };
+  files.cityFile.links.push(redirected);
+  files.save();
+  return { ...files, chunkPath, chunk, detail, alias, aliasId, redirected,
+    saveReference: () => files.reference.set(chunkPath, file(chunk)) };
 }
 
 test('published code links resolve to the same-province registry detail', () => {
@@ -92,4 +120,80 @@ test('code links reject stale snapshots, altered totals and extra city files', (
   files.manifest.linkedReferenceCount = 1; files.save();
   files.links.set('data/qcc-institution-registry-links/extra/links.v1.json', '{}');
   assert.throws(files.check, /文件|白名单/);
+});
+
+test('merged source rows retain distinct exact-code links and historical totals', () => {
+  const files = mergedFixture();
+  assert.doesNotThrow(() => files.check());
+  files.cityFile.links.reverse(); files.save();
+  assert.doesNotThrow(() => files.check());
+  files.manifest.eligibleReferenceCount = 1; files.save();
+  assert.throws(() => files.check(), /计数/);
+});
+
+test('redirected links reject wrong ownership, repeated aliases and nonexistent aliases', () => {
+  const files = mergedFixture();
+  files.redirected.referenceId = 'qi-aaaaaaaaaaaa-4'; files.save();
+  assert.throws(() => files.check(), /归属|来源ID/);
+  files.redirected.referenceId = refId;
+  files.cityFile.links.push(files.redirected); files.save();
+  assert.throws(() => files.check(), /重复/);
+  files.cityFile.links.pop();
+  files.redirected.redirectedFrom = 'qi-aaaaaaaaaaaa-4'; files.save();
+  assert.throws(() => files.check(), /归属|来源ID/);
+  files.redirected.redirectedFrom = files.aliasId;
+  files.detail.mergedFrom = [files.alias, files.alias]; files.saveReference(); files.save();
+  assert.throws(() => files.check(), /重复/);
+});
+
+test('first-round aliases require complete source-verified historical codes', () => {
+  const files = mergedFixture(false);
+  const lock = historicalLock([{ id: files.aliasId, sourceRow: 3, codeStatus: 'valid', creditCode }]);
+  assert.throws(() => files.check(), /历史代码锁/);
+  assert.doesNotThrow(() => files.check(lock));
+  assert.throws(() => files.check(historicalLock([])), /缺失/);
+  assert.throws(() => files.check(historicalLock([lock.records[0], lock.records[0]])), /重复/);
+  assert.throws(() => files.check({ ...lock, sourceSha256: 'b'.repeat(64) }), /SHA/);
+  assert.throws(() => files.check({ ...lock, recordsSha256: '0'.repeat(64) }), /摘要/);
+  assert.throws(() => files.check(historicalLock([{ ...lock.records[0], creditCode: 'INVALID' }])), /代码/);
+  assert.throws(() => files.check(historicalLock([{ ...lock.records[0], codeStatus: 'invalid' }])), /状态/);
+  assert.throws(() => files.check(historicalLock([{ ...lock.records[0], id: refId }])), /ID/);
+});
+
+test('historical aliases never inherit their surviving record code', () => {
+  const files = mergedFixture(false);
+  files.cityFile.links.pop();
+  files.manifest.uniqueCodeHitCount = 1;
+  files.manifest.linkedReferenceCount = 1;
+  files.save();
+  const lock = historicalLock([{ id: files.aliasId, sourceRow: 3, codeStatus: 'valid', creditCode: alternateCode }]);
+  assert.doesNotThrow(() => files.check(lock));
+  assert.throws(() => files.check(historicalLock([{ ...lock.records[0], creditCode }])), /计数|链接/);
+});
+
+test('corrected canonical codes use their original state for the frozen link manifest', () => {
+  const files = mergedFixture();
+  files.detail.codeFrom = 'merged:' + files.aliasId;
+  files.detail.sourceFields = { '统一社会信用代码': 'invalid-original-code' };
+  files.saveReference();
+  files.cityFile.links.shift();
+  files.manifest.eligibleReferenceCount = 1;
+  files.manifest.uniqueCodeHitCount = 1;
+  files.manifest.linkedReferenceCount = 1;
+  files.save();
+  const lock = historicalLock([{ id: refId, sourceRow: 2, codeStatus: 'invalid', creditCode: null }]);
+  assert.doesNotThrow(() => files.check(lock));
+  assert.throws(() => files.check(historicalLock([{ ...lock.records[0], codeStatus: 'missing' }])), /原件字段/);
+  assert.throws(() => files.check(historicalLock([...lock.records, { id: files.aliasId, sourceRow: 3, codeStatus: 'valid', creditCode } ])), /多余/);
+  files.detail.codeFrom = 'merged:qi-aaaaaaaaaaaa-99'; files.saveReference();
+  assert.throws(() => files.check(lock), /合并来源/);
+});
+
+test('link validation refuses unknown reference rows and altered retained alias codes', () => {
+  const files = mergedFixture();
+  files.alias.creditCode = alternateCode; files.saveReference();
+  assert.throws(() => files.check(), /归属|计数|代码|来源ID/);
+  files.alias.creditCode = creditCode;
+  files.alias.sourceRow = 4; files.saveReference();
+  assert.throws(() => files.check(), /来源ID/);
 });

@@ -1,0 +1,1142 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "包头市",
+  "recordCount": 63,
+  "records": [
+    {
+      "id": "02637269f8569c528777010e55810259",
+      "name": "包头市首康医药有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "北梁新区北四区商业小区7号楼第2层113号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08a64c3c5472405395bf9af6e3ea0105",
+      "name": "大德恒街道综合养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "石拐区",
+      "address": "/包头市/石拐区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "093d4544a115737e4808596ddaed9020",
+      "name": "内蒙古长护养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "昆都仑区",
+      "address": "呼和浩特市回民区中梁·首府11号楼东边底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0caedf441d88ee02d6edb68b96061d9f",
+      "name": "国民医养健康管理服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "青山区科学路东端健康阳光城26-503",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "146d0fb05575ffce9c1b092931afc08d",
+      "name": "包头市首康医药有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "沙河街东西商业街22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a14f67d1bb556f32e0ae4a07893a8dc",
+      "name": "内蒙古好好帮智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "内蒙古包头市青山区劳动路4号（恒通三鹿综合商厦）-B914",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2023aad4818f15a8b46053ebc5dba243",
+      "name": "内蒙古寿福康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "青山区钢铁大街10号中环大厦A-503",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b127644c46d287aa17635a092d5eaa1",
+      "name": "包头市昆都仑区包钢三医院临家老年照护中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "青山区",
+      "address": "昆都仑区青年路15号包钢三医院妇幼康复楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b686edb11f9d6d132970f359cf52e71",
+      "name": "包头市行健东创创业有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "东河区南门外大街18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d19e7abc7000be15bb5252e6ef60ec6",
+      "name": "内蒙古仁德康养产业有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "固阳县",
+      "address": "内蒙古包头市昆区青山路锦枫华写字楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e30bf256ca045159060b8015c59cfc8",
+      "name": "包头市昆区如新便民服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "昆都仑区",
+      "address": "东亚世纪城五期8栋101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2eedec04afe9492a12dd944c618ee6f8",
+      "name": "包头市艾康康复康养中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "内蒙古包头市青山区青福镇赵家店村党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "325e94fe90d6428a927e05d23db7485a",
+      "name": "九原区沙河街道老少颐惠园黄金驿站",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "沙河街道黄金小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "393f1fe49e8d314b399eb8170230b6b2",
+      "name": "内蒙古自治区包头市固阳县康护安泰综合养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "固阳县",
+      "address": "金山镇龙兴嘉园养老服务站2号楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "397e6669490721966039bc19e1160218",
+      "name": "内蒙古惠锦信息科技有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "钢铁大街8号华茂大厦15楼1505",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a17375c43962c6511b4cc6267bf2f33",
+      "name": "包头市九原区益鹿爱社区服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "赛汗街道鹿原社区党群服务中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ebaf46fab7a1bf190e9bddb458f5d87",
+      "name": "内蒙古温安综合服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "内蒙古包头市九原区麻池镇明天科技党群服务中心二楼西侧207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f754afe300055af25fe11a08eba27e7",
+      "name": "内蒙古玖玖康服务管理有限公司白云鄂博矿区分公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "白云鄂博矿区",
+      "address": "通阳道街道星光社区党群服务中心一楼东12号楼14栋-15栋之间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "430539306f667ef5d6422ee07de5ac4f",
+      "name": "包头市昆都仑区包钢三医院临家老年照护中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "昆曲仑区青年路15号包钢三医院妇幼康复楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46b725275360a853ee6720f67a64584b",
+      "name": "包头乐老汇养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "昆都仑区",
+      "address": "九原区哈屯高勒路10号振翔小区S2-30",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48c5adeb0739b4f27e2028c0fe471ed7",
+      "name": "内蒙古八维智能新科技服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "财神庙街道银龄生活馆",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "497e88c4df134d91872f42dd6184f2b0",
+      "name": "包头市高新区恒祥养老院",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "包头稀土高新区油坊幸福家苑1#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a09cdf99b70288ab27c2ee02fa78081",
+      "name": "包头市首康医药有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "沼潭东路15号三江尊园凯旋苑S12-106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4abe454533dac6f1aba2d0999bcc1339",
+      "name": "内蒙古和家欢智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "固阳县",
+      "address": "稀土高新区黄河大街98号金融广场C-1702",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b54232a497baf31582fe88302d5b763",
+      "name": "内蒙古温安综合服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "内蒙古包头市九原区沙河街鄂日登街消防三中队西侧恒源家政大厦",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "503c72ae9accec4ffcdff2853824eaab",
+      "name": "内蒙古鹿洁物业管理有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "固阳县",
+      "address": "内蒙古包头市固阳县金山镇旧车站阿拉塔街十号底店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "530a23ffc27b9532d0d5ef40f389f2a8",
+      "name": "固阳县家里家外养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "固阳县",
+      "address": "金山镇支农路北3号底店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56b184e2be230e40c125c8ef8c5e2370",
+      "name": "内蒙古暖馨宝家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "公园南路公三街小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ed3e89aa05fed2753f1b58910f5fba5",
+      "name": "内蒙古仁德康养产业有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "昆都仑区昆北街道华盛社区锦枫华小区29号楼3层306",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68dc671c9b1840ddbbdec6440fe703e7",
+      "name": "大发街道综合养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "石拐区",
+      "address": "/包头市/石拐区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c22ba5f72894c5bb1fb219e65f42cd2",
+      "name": "五当召镇区域养老服务示范中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "石拐区",
+      "address": "/包头市/石拐区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e036f2ecb959539a82a7b575b624298",
+      "name": "包头市一铭养老护理有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "土默特右旗",
+      "address": "萨拉齐镇车站街汇宾花园小区6号605商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6eb7b712b7fa03954986e0819d4ea2ef",
+      "name": "内蒙古惠锦信息科技有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "青山区钢铁大街8号华茂大厦15层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78e0232d989a98151f18da53c70bc1eb",
+      "name": "内蒙古承邦物业管理服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "北梁新区惠民新城底店E14-101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fdb8fd49959b685ff5ae3a1fe130e81",
+      "name": "内蒙古养育恩养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "白云鄂博矿区",
+      "address": "昆都仑区昆北街道番茄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80686483597e4dff9eac2255079cc4ae",
+      "name": "包头市艾康康复康养中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "青山区",
+      "address": "青福镇赵家店党群服务中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8788c906945d86aa947cacf2101aad11",
+      "name": "内蒙古寿福康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "青山区钢铁大街10号中环大厦A-503",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c81dff425258105f491f4cea0e055bb",
+      "name": "包头乐老汇养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "九原区沙河街道黄金小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8db75282d93ce47fd62f31495e601479",
+      "name": "包头市行健东创创业有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "西脑包南门外大街18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90de15c6efcfeed65c2b547db993e0e9",
+      "name": "包头市达茂联合旗益民社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "达尔罕茂明安联合旗",
+      "address": "达茂旗百灵庙镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94bf283daa1f6929df1254d59fc0116f",
+      "name": "内蒙古蒙家帮家庭服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "钢铁大街中环国际大厦A-1216",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "954f37f276931f8bae62795bb8fa22d7",
+      "name": "包头市昆都仑区包钢三医院临家老年照护中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "昆都仑区青年路15号包钢三医院妇幼康复楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "977b552797f854cebb7d0a771ae32b15",
+      "name": "内蒙古寿福康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "青山区钢铁大街10号中环大厦A-503",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f88d8c0374143da96ef8bedc71f96c2",
+      "name": "大磁街道综合养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "石拐区",
+      "address": "康宁路神发社区（神包家园内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a13e3e584c0b944a63bb349f8b0351cf",
+      "name": "国民医养健康管理服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "青山区",
+      "address": "科学路街道纺织社区二楼205、206、207",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a60c08833adb415da7e5b8eb9c2b46a1",
+      "name": "团结街道团十七百欣轩社区餐厅",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "昆都仑区",
+      "address": "青年路宁馨家园5栋和7栋之间百欣轩社区餐厅",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b19c4f3befba01cf30cb56558243c00d",
+      "name": "包头市青山区幸福里社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "青山区幸福路五号街坊老少乐园繁荣站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1d41049967147d981d1aa418c29fdc2",
+      "name": "阿尔丁街道居家社区养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "昆都仑区",
+      "address": "青松小区广场北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2fb37bff3efc052d5606552c0a42b3d",
+      "name": "包头市艾康康复康养中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "青山区赵家店阳光上城上景园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbefd4e22c144bb79c71dc158978e3e7",
+      "name": "鞍山街道团12居家社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "昆都仑区",
+      "address": "团12#社区阿吉耐道与白彦道交叉口团12大院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c130b45ad1e764a02a0c55c296c33f35",
+      "name": "包头市东河区天骄街道二里半社区服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "西二里半路112号 119",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c512ca866881e31f9dc494e4ffcaf302",
+      "name": "内蒙古玖玖康服务管理有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "东河区南圪洞街道菜园街理想嘉苑15号楼西墙复圣元社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da3b55588c12279f4075edf7d5b0dcee",
+      "name": "国民医养健康管理服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "青山区科学路街道纺织社区二楼205、206、207",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbfa4494558127430e9632e616c5e070",
+      "name": "内蒙古仁德康产业有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": null,
+      "address": "锦枫华小区写字楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd431ea95e50e3823a2ae8156242050c",
+      "name": "包头市鑫德家政服务有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "达尔罕茂明安联合旗",
+      "address": "内蒙古包头市达茂旗百灵庙镇白云路26号楼7号底店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e09515b4c001363b33a3361ad010882a",
+      "name": "内蒙古合宜生活有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "青山养护院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6c91bc3c695d30a962bd865e2012f5d",
+      "name": "内蒙古寿福康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "达尔罕茂明安联合旗",
+      "address": "青山区钢铁大街10号中环大厦A-503",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9711b7b5952173a76fb44fe02bcc711",
+      "name": "康宁智慧康养有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "固阳县",
+      "address": "龙兴嘉园养老服务站2号楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eca4672f4561ed657252719edaa9ca01",
+      "name": "包头稀土高新区享你所想社区服务中心",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "土默特右旗",
+      "address": "包头稀土高新区幸福南路46号万合学府小区1号楼2单元西侧二楼社区服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efef57237994a96971f9a28667d68e45",
+      "name": "内蒙古玖玖康服务管理有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "东河区",
+      "address": "内能古包头市东河区南圪洞街道菜园街理想嘉苑15号楼西墙复圣元社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f52cd3534f7eda9609877520c3cc8559",
+      "name": "包头乐老汇养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "青山区",
+      "address": "丰产道2号街坊丰产社区老少乐园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f94b6bca79a78ab6a2c02000de3b6530",
+      "name": "内蒙古合宜生活有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "青山区",
+      "address": "繁荣道12号1楼底店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa9c79e2a53b41419c525c44623032c5",
+      "name": "内蒙古仁德康养产业有限公司",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "九原区",
+      "address": "昆都仑区昆北街道华盛社区锦枫华小区29号楼写字楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

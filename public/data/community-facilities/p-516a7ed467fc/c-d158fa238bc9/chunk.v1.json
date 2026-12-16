@@ -1,0 +1,980 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "雅安市",
+  "recordCount": 54,
+  "records": [
+    {
+      "id": "0200fcbdc9c44cd99a8c5ad0f8631663",
+      "name": "雅安市名山区百丈镇百丈社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "名山区",
+      "address": "百丈镇百丈社区东街4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08e420bb1a48a29a00988d7a15e717e0",
+      "name": "四川颐杰康养服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "天全县城厢镇建设路32号附7号、8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e742f114661d7e657f537d2035a637b",
+      "name": "四川省雅安市天全县好家净清洗服务部",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "天全县",
+      "address": "城厢镇向阳大道人大门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ff4ef0f96546bd5664c828c0dd0907f",
+      "name": "雨城区大兴街道综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "大兴街道前进社区9组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "204b5169ccd9790e181f84cc9b9b1ca8",
+      "name": "芦山县人民医院",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "芦阳镇东风路203#",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26fa98cd067d4096a32ab003b7f8d942",
+      "name": "石棉县美罗镇方元村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "方元村3组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c4714967a13414bb2be62008b553302",
+      "name": "宝兴县蜂桶寨乡民治村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "address": "蜂桶寨乡民治村三组30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d44a1cdc80b430983bc17ff951efd77",
+      "name": "雅安市名山区蒙阳街道综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "名山区",
+      "address": "蒙阳街道西大街180号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fe4fea71a5b442ca1dff0beca30b9d1",
+      "name": "石棉县新棉街道西区社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "翼王路99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30c01723b0494e438455e5f6fa31c93f",
+      "name": "芦山县姜城社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "南兴街11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3200e2951186447a89856669d983f729",
+      "name": "芦山县先锋社区综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "先锋社区平安小区37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "351d7ec068504cc080b99772f93aa137",
+      "name": "荥经县严道街道综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "荥经县",
+      "address": "严道街道南罗坝5组25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4cfb65f995a247ecbb6a72dc22212666",
+      "name": "宝兴县五龙乡东风村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "address": "五龙乡东风村五组8号附1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f84998016dd4dc79f0aa3495b55a839",
+      "name": "丰乐乡三星村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "三星村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52d2ac012837411faac4810f29ed045f",
+      "name": "石棉县草科乡和坪村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "和坪村二组村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59020226176309e5a3da83a28dd6f944",
+      "name": "宝兴县陇东镇老场村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "address": "陇东镇老场村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61c729a990ac496d979883842a63ee0b",
+      "name": "芦山县西川村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "西川村4组23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "663ef49a356ed37ab5fc85259dea0449",
+      "name": "雅安市长护康护理机构服务部",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "雨城大道60号16幢3楼309号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68a785d460b58926f3391a99b61648d0",
+      "name": "成都众心养老服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "汉源县",
+      "address": "成都市简阳市简城白塔路408号（天成国际）B区13幢1层7-8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cecfb9f2f339bf2f022c51a6c983be8",
+      "name": "雅安市农康颐苑养老服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "西城街道西大街76号1栋2单元1层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70d7e35f992d4a8f8312b58b0ddec07a",
+      "name": "宝兴县灵关镇钟灵社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "address": "灵关镇钟灵社区泸州路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "732a6d507120068d12fcbee9fec9f0d1",
+      "name": "四川颐杰康养服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "天全县",
+      "address": "城厢镇建设路32号附7号、8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7336384928c04d589a96a4968dafc359",
+      "name": "芦山县凤禾村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "凤禾村村委会2组11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74251b2a4386b13d7c946ee072abfccb",
+      "name": "汉源县清溪镇同心村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "汉源县",
+      "address": "清溪镇同心村1组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "792dd8b1765947bfc2bc14d99294c76c",
+      "name": "四川安瑞养老服务有限责任公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "汉源县",
+      "address": "成都市简阳市外四路269号7栋4层10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a2c6c1986cdbec8df740d5ec2216087",
+      "name": "芦山县家帮汇家政服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "芦阳街道先锋社区平安小区39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d89b7fdc84f4e51b4a5fa8e1fee85ec",
+      "name": "雅安市名山区前进镇六坪村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "名山区",
+      "address": "前进镇六坪街7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81086053d554977ef3c9d9ad6a5ce2ba",
+      "name": "雅安本真元气健康管理有限责任公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "雅安雨城区青江街道孝廉综合为老服务中心雅东丽都2栋2层2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82c8942a29c68ef197d6309458b9a35c",
+      "name": "西大街社区综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "前街235号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84036fe763b138a830e1df06c03949c1",
+      "name": "雅安康馨商务服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "安康路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84654eca80b84f88aa7aba1d0ddaa78f",
+      "name": "芦山县隆兴村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "隆兴村4组33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86d813cf0d7187f0c2b8f0e630a39ec1",
+      "name": "雨城区青江街道孝廉社区综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "汉阙路1号1栋2楼5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8789bea40fc62143b4a6d14ad39c809b",
+      "name": "雅安市农康颐苑养老服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "美罗镇狮子村5组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cd8b1ae7a2344cf9d0159adfd36bf65",
+      "name": "芦山县中坝村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "中坝村水老上组129号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b4b301a36e4037e2b967b327c1f9d21",
+      "name": "新民乡海耳村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "新民藏族彝族乡海耳村1组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aaed2eb3eb214708a619fafd882e52b5",
+      "name": "宝兴县穆坪镇穆坪社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "address": "穆坪镇穆坪北街76号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac65867a802a5d4f3ca9e64518f13fb9",
+      "name": "雨城区河北街道综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "碧峰峡路283号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2485d63b6104a91b2611135e9fb1559",
+      "name": "宝兴县灵关镇灵关社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "address": "灵关镇灵关北路211号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2825dfda27c466ff649206e0faee3d4",
+      "name": "芦山县三江村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "三江村锁江殿组500号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b773b407ad24a563fc5ae755ee29d94c",
+      "name": "汉源县金鸿桥家政服务有限责任公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "汉源县",
+      "address": "九襄镇周家村4组140号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b810a8ab6d0aad04287cda05ca9b23cd",
+      "name": "王岗坪乡挖角村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "王岗坪乡挖角村5组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9a36f1fd25b7e54363784ffac397f40",
+      "name": "石棉县万家馨社会服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "汉源县",
+      "address": "、石棉县、汉源县",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd107699438b4be3bcbfcb27bba354ff",
+      "name": "芦山县青龙场村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "青龙场村上场口组青龙大道8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c198387be52d481fa633d7172ada755a",
+      "name": "芦山县火炬社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "金花路128号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "caa9df5066c01dc64f2c420d01704009",
+      "name": "雅安职业技术学院附属医院",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "育才路132",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc71451cb9197479035b8cdb3e87a8d3",
+      "name": "雨城区多营镇综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "雨城区",
+      "address": "多营镇对岩村5组500号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cef20ec43ae42335f5e2ad65a9199905",
+      "name": "四川安瑞养老服务有限责任公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "成都市简阳市外四路269号7栋4层10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d24611c875442e0a09084162e0485d29",
+      "name": "城厢镇综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "天全县",
+      "address": "城厢镇九龙路902号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3e12f1d64c24715846454beeb665dbb",
+      "name": "四川省雅安市名山区黑竹镇黑竹社区日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "名山区",
+      "address": "黑竹镇拥军路288号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd847ffb847b4e60a485e3f60a5d2aaf",
+      "name": "永和乡白马村日间照料中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "address": "永和乡白马村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df499e5e40b9abaa397b9b136c338dd9",
+      "name": "雅安市农康颐苑养老服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "汉源县",
+      "address": "富林镇黎红小区三单元4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e17ef29b704130b3936117d7a2eba758",
+      "name": "颐乐健康养老科技有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "芦山县",
+      "address": "飞仙关镇凤禾村陆坪组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edd6319505596ced615dc9f2d685a177",
+      "name": "新场镇综合为老服务中心",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "天全县",
+      "address": "新场镇新场村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f195487575d8419ad19359cff69a6800",
+      "name": "乐山康护养老服务有限公司",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "天全县",
+      "address": "乐山高新区高港大道489号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "淮南市",
+  "recordCount": 4,
+  "records": [
+    {
+      "id": "13b938291ba7411f95d2eb6f6f9a870c",
+      "name": "凤台县城关镇明珠社区养老服务站",
+      "province": "安徽省",
+      "city": "淮南市",
+      "district": "凤台县",
+      "address": "城关镇农水西路城关镇社区日照服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a4557f5217546dbb701026a877e8e7c",
+      "name": "淮南市三和镇养老服务中心",
+      "province": "安徽省",
+      "city": "淮南市",
+      "district": "田家庵区",
+      "address": "三和镇大郢村111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8069351459604b95b2424f9b92333231",
+      "name": "田家庵区洞山街道黎明社区养老服务站",
+      "province": "安徽省",
+      "city": "淮南市",
+      "district": "田家庵区",
+      "address": "黎明社区黎明楼小区7号楼附近",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd910915e8ea48bfbe0c0775c10512e3",
+      "name": "田家庵区朝阳街道柏园社区养老服务站",
+      "province": "安徽省",
+      "city": "淮南市",
+      "district": "田家庵区",
+      "address": "朝阳街道柏园社区柏园菜市场南头",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

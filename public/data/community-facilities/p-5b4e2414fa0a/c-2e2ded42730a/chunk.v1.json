@@ -1,0 +1,332 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "大理白族自治州",
+  "recordCount": 18,
+  "records": [
+    {
+      "id": "024f591e23933ed67ef3ef955d0d42e1",
+      "name": "云龙县育芳教育咨询有限责任公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "云龙县",
+      "address": "诺邓镇石门社区龙泉街19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05b6df3bf39f0dff9263766f25f0c7ad",
+      "name": "宾川县越析家政服务有限责任公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "宾川县",
+      "address": "金牛镇金川路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0615c6bcd20cf6973a7d0107d7a7504d",
+      "name": "云南海智颐养老服务有限公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "鹤庆县",
+      "address": "大理市太和街道太和村委会人民北路西侧清逸堂纸业公司旁58号大关邑村委会综合楼五楼右侧办公室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791350779915",
+      "name": "龙街镇田心村居家养老服务中心",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "永平县",
+      "address": "龙街镇田心村田心村完小",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791363362832",
+      "name": "云南海智颐养老服务有限公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "剑川县",
+      "address": "大理州剑川县金华镇腾龙三期 19 栋 4 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791363362833",
+      "name": "剑川县爱君居家养老服务有限责任公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "剑川县",
+      "address": "金华镇东门社区居民委员会老年协会院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1618795623620025613345401225",
+      "name": "弥渡彩瑞养老服务有限公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "弥渡县",
+      "address": "弥城镇天桥路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c1317b283d3daa0d65fea1d9956db7e",
+      "name": "弥渡县乐善社会工作服务中心",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "弥渡县",
+      "address": "红岩镇班局村委会院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35a85b25df201fe98c5b5fa99b6c9ea8",
+      "name": "永平县书香庭院日间照料中心",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "永平县",
+      "address": "书香庭院小区10幢101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ac6ffd13599036a0561d44e811165d0",
+      "name": "云南海智颐养老服务有限公司洱源分公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "洱源县",
+      "address": "茈碧湖镇腾飞社区居委会东湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ec305e518c9f266445d690e45f9cbfc",
+      "name": "巍山县暖心居民服务部",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "巍山彝族回族自治县",
+      "address": "南诏镇碉楼巷42号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45b7e8bf73ff80b924fbc110bd939233",
+      "name": "永平安馨养老服务有限公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "永平县",
+      "address": "博南镇万利御园小区1幢103号商铺-03室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c179e629abad022554e877ac57aa148",
+      "name": "大理市下关街道宁和社区居家养老日间照料服务中心",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "大理市",
+      "address": "下关街道泰业国际广场禧园3栋1单元1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9778ed67707531607d280a203650c818",
+      "name": "云南云朴归养老服务有限公司巍山分点",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "巍山彝族回族自治县",
+      "address": "南诏镇群建街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a9c161e94d81d573a1f87185669a1cb",
+      "name": "永平县龙盘居家养老服务中心",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "永平县",
+      "address": "博南镇营门小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "JJ-532928-0003",
+      "name": "大理州永平县杉阳镇居家养老服务中心",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "永平县",
+      "address": "振阳路40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d15fc6551aee3e527ddf17a89deeb615",
+      "name": "大理市太和街道榆华社区龙悦华府日间照料中心",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "大理市",
+      "address": "太和街道榆华社区龙悦华府17栋1楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de6cfb84d13bfdca03bdd49a458ef050",
+      "name": "南涧县几度夕阳养老服务有限公司",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "district": "南涧彝族自治县",
+      "address": "南涧镇南街社区振兴南路书香华府一栋一单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

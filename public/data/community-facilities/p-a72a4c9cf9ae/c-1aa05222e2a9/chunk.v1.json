@@ -1,0 +1,782 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "晋中市",
+  "recordCount": 43,
+  "records": [
+    {
+      "id": "01f1e8ba687d0086302b21b2a1b0534a",
+      "name": "晋中暖桐生活服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "安宁街道426号御璟城市花园二期18幢明域商务楼8层807室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05ed80d044b17e00ec2cd64d1264a4c1",
+      "name": "平遥县城西街道办峰岩社区幸福养老工程",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "平遥县",
+      "address": "峰岩社区富瑞一期北门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07e21f774b5b4500c93c86364b9e270f",
+      "name": "左权县志康养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "左权县",
+      "address": "后峪路安居苑小区理事会一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11814ac2183a07d2eab4ec0805c7c98e",
+      "name": "左权县颐康护居家养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "左权县",
+      "address": "营盘社区一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "121326bfcf7d09e2a1f01e4a7177cb97",
+      "name": "寿阳县华亿达物业管理有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "寿阳县",
+      "address": "新上城二期东侧商业房6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1551d3de4c6c86f6646787d3f11efe6b",
+      "name": "介休市温馨有爱养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "介休市",
+      "address": "城关乡西关村光明10巷19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c24516a49317c5473660a6f3bbf6c18",
+      "name": "寿阳县御秀保洁有限责任公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "寿阳县",
+      "address": "御景豪庭15栋2单元102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31c08e47721fae042c4968d954025d04",
+      "name": "山西商祺人力资源服务有限公司榆次分公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆社县",
+      "address": "雍锦府漳源大道与西大街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31cf8f4b27601d08acad9f910638aa0d",
+      "name": "平遥青荷陪诊生活服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "平遥县",
+      "address": "东城小区1号楼2单元502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35a6fd98f1fe9347f6728fa229b89995",
+      "name": "山西小橙长护养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "晋华街道康乐路39号新晋北苑4号楼底商215",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3988cf1f63415c5d3170e39167c0736a",
+      "name": "寿阳新威健康体检中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "寿阳县",
+      "address": "滨河新区16号地块临街商铺（瑞泽商苑）B座一层西区、二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b0ec54d32bdf830335adc46ae0cb2f6",
+      "name": "平遥县春蕾社区幸福养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "平遥县",
+      "address": "城西街道桃李街83号平遥社会福利中心院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e7d0b76451c694e9771e9ba1db45ab3",
+      "name": "介休市金融路幸福养老工程项目养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "介休市",
+      "address": "金华街119号山印小区院内幸福养老工程",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "427427c1bdb84e5ac0a586c3847301d5",
+      "name": "榆社县旭日升养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆社县",
+      "address": "东升西街新华社区老年人助餐点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "477c0881e350b5ce6fb0d0db03b72b12",
+      "name": "山西尚巾养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "祁县",
+      "address": "丹枫西路路北（尚巾大院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48444ed488c7f588f8086016d2fec61d",
+      "name": "夕阳红养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "寿阳县",
+      "address": "嘉华新城A区9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d18946b25a8181bd5b670ba707beab1",
+      "name": "平遥县阿莲爱心护工中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "平遥县",
+      "address": "东城村园艺街十四排9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5670bb683f8f1640ff31d3f47c0d7a01",
+      "name": "斑马我帮你网络科技有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "灵石县",
+      "address": "翠峰镇张家庄中盛矿区招待所一楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "649dc9e9823f03e4922d75d14d1edd91",
+      "name": "晋中元东居民服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "介休市",
+      "address": "宋古乡上站村卧马圪塔3排1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cac8dcce4423edda287ee4598a9213d",
+      "name": "灵石县华晟咱家智慧社区居家养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "灵石县",
+      "address": "原翠峰镇卫生院旧址",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f11cabdfe87411f9ae46d9e699d22fe",
+      "name": "晋中市太谷区西苑社区养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "太谷区",
+      "address": "城区内环路32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "741f2c8b943e423fb0d6006cb0a2b6b1",
+      "name": "张翼社区老年日间照料中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "和顺县",
+      "address": "滨河路梁余新苑小区1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b1b01d6b06075e627d9e31431da420e",
+      "name": "灵石县金安社会工作服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "灵石县",
+      "address": "翠峰镇小河北街粮食局宿舍院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "826d619ab4bcafffa832ed99e15c8071",
+      "name": "和顺县北城社区幸福养老工程",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "和顺县",
+      "address": "北内环安居五区8-9号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84e76a96f184b5941dd1cf22a35fadd3",
+      "name": "祁县新建北路社区幸福养老中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "祁县",
+      "address": "新建北路251号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90dbf784beee6e872d95950f6954826d",
+      "name": "介休市介公东路社区幸福养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "介休市",
+      "address": "介公东路62号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9655126138ce4845a54a7eb686a47e39",
+      "name": "晋中市太谷区文庙社区养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "太谷区",
+      "address": "东关村辛庄前街20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "970f10d57dd8d8323ddc096c516f87f6",
+      "name": "晋中万福安养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "郭家堡乡使赵社服中心王杜村临街商铺1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ff5a3bac96d546fe14784bc52cabff4",
+      "name": "晋中市榆次区家伴护理站有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "汇通路229号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3a5df0bcf833b86b36137139d09c795",
+      "name": "左权县昶安家政服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "左权县",
+      "address": "城北大街5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4491160a69c223a9b481a40b7782d74",
+      "name": "祁县城区社区养老中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "祁县",
+      "address": "晋商西路（原林招宾馆）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a497a24fb26d1802734ceaacf67a8a25",
+      "name": "山西小橙长护养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "平遥县",
+      "address": "榆次区晋华街道康乐路39号新晋北苑4号楼底商215",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4bdf8ba6eb6c59b021289fb8388189a",
+      "name": "山西商祺人力资源服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "介休市",
+      "address": "文体中心B区一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5b68997e28ce125a17072ef1adb89ab",
+      "name": "山西商祺人力资源服务有限公司榆次分公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "新建街道晋丰一品C区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c744ac1a61bbc7115ae26dfa18a601c4",
+      "name": "寿阳县晋仁和医疗服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "寿阳县",
+      "address": "新开南路瑞泽商苑16号B座商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce72cc7144e851a9dfbb07408ae85ab4",
+      "name": "山西一刻钟斑马生活服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "西南街道东顺城街6号阳光花园小区体委北楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0387729d86ae8b54ceb249a36fd33f2",
+      "name": "介休市乐龄优品健康产业有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "介休市",
+      "address": "三官楼巷正达小区2号楼10号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d977552006510a00d3d2e4e61d0571c5",
+      "name": "山西易到家服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "东森超市外围58到家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd00a3bee85abf96ebebe58a768fe431",
+      "name": "山西晋新家政有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "路西街道顺城西街188号保利壹号公馆2区2幢1-2层111室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df078b9741ee4e58988b8ae1defb11fb",
+      "name": "晋中市榆次区华晟咱家智慧社区居家养老服务中心",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "迎宾西街462号-34号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2426346fd5f2b8847caedaea394341d",
+      "name": "夕阳红养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "昔阳县",
+      "address": "迎宾东街新城广厦10号楼6号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4b19e0c02da0aab7632f247af24c5c5",
+      "name": "平遥县爱心月嫂家政有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "平遥县",
+      "address": "古陶镇南城书林家园兴平路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8bcf1449fd44aa7b97551e07ca45bd7",
+      "name": "晋中怡家亲养老服务有限公司",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "address": "晋华街道菜园西街39号新晋南苑2幢2层212室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

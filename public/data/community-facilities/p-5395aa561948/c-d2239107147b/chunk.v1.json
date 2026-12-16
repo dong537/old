@@ -1,0 +1,1268 @@
+{
+  "schemaVersion": "1.0",
+  "province": "浙江省",
+  "city": "衢州市",
+  "recordCount": 70,
+  "records": [
+    {
+      "id": "099bb202e637d76217c58932e60b6ab5",
+      "name": "开化泰寿养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "音坑乡音铿村大路自然村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ZyJi6q",
+      "name": "大洲镇东岳村居家照料中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "大洲镇东岳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a7ad68cacf12c705bf372d5693cb3d2",
+      "name": "衢州市半边天家政服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "清莲里28-10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310126676374073344",
+      "name": "大桥镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "大桥镇新桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310421462712725504",
+      "name": "何家乡居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "何家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310783670508466176",
+      "name": "凤林镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "凤林镇白沙村水碓於",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310874117331365888",
+      "name": "江山市虎山街道示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "东门社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1311230540263337984",
+      "name": "贺村镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "贺村镇中原江山府未来生活馆",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1314739562731941888",
+      "name": "龙游县龙洲街道示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "龙游县",
+      "address": "太平东路465号西门农贸市场2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316267219604877312",
+      "name": "衢州市衢江区浮石街道姜家坞村居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "姜家坞",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316323376813977600",
+      "name": "常山县天马街道居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "天马街道定阳社区桃园路258号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316326692998492160",
+      "name": "常山县紫港街道居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "紫港街道柚苑社区4-28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1319091565574631424",
+      "name": "衢江区高家镇高家村居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "高家镇高家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1319454737615695872",
+      "name": "衢州逸和源养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "湖南镇湖南村湖电路29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1332881350344716288",
+      "name": "衢州市衢江区上方镇百岁加居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "上方镇金扬村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "133605e5011ffaa834f6edd2aadfe4f9",
+      "name": "衢州璞缘养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "荷花街道荷花四路201号608室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1413791818249981952",
+      "name": "常山县辉埠镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "辉埠镇宋畈乡上宋畈79号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1413796201163444224",
+      "name": "常山县芳村镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "芳鑫北路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1414027608062218240",
+      "name": "同弓乡示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "刘家丘",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1414811812117491712",
+      "name": "白石镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1415190664450813952",
+      "name": "青石镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "溪口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1453606635016171520",
+      "name": "衢州逸和源养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "莲花镇桥东村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1453653737486299136",
+      "name": "衢州逸和源养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "大桥村峡川镇中心学校西北约155米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1460143158630600704",
+      "name": "龙游县庙下乡示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "龙游县",
+      "address": "庙下乡庄平寺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1460175354173468672",
+      "name": "江山市廿八都镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "入口西南约143米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1461152867227586560",
+      "name": "东案乡居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "东案乡政府",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1461178524380745728",
+      "name": "常山县金川街道居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "金川街道上埠村1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1461183236601597952",
+      "name": "常山县大桥头乡居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "大桥头乡浮河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1462669482417336320",
+      "name": "衢州逸和源养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "云溪乡清源村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "163f5ee91bac07bc7180952ccb8a7611",
+      "name": "开化暖心居家养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "苏庄镇毛坦村云台街23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24831b786c5a8219b2750cd96365b5b1",
+      "name": "衢州德礼荟家政有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "衢州柯城区荷花街道清莲里117号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c6618fd696c518d2a3655cc16ec7919",
+      "name": "衢州柯明智慧生活服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "信安街道西安路57-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2rlbVGl",
+      "name": "衢州逸和源养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "樟潭街道霞飞路165号府前社区二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "335074cef2a0935ef36ae60d6d771062",
+      "name": "衢州中山教育咨询有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "石梁镇碧云路303号（石梁镇居家养老服务中心）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "336db1a7117db6edf63dba68d8a289b3",
+      "name": "浙江福康通智慧养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "杭州市西湖区文二路391号西湖国际科技大厦5号楼4层407室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4uia7nZ",
+      "name": "石门镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "石门镇溪底村原中心幼儿园毛氏祠堂",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53f250d15358ee40e78250479b70b03a",
+      "name": "浙江鹤龄养老服务有限公司常山分公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "金川街道教工路80号 2 幢 202",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5455f4e9c0a893675eeb1186de76bad0",
+      "name": "福寿康医养服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "得阳大厦A座1210室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5af93dc7669ebdf8c5b6ef671183f346",
+      "name": "衢州康久第二医院",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "衢州三衢路88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b5ed3e9057f158a007a9b419b80cb21",
+      "name": "衢州市伟康医养服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "沟溪乡河山村留山46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ce0fd4a9cbbd23ebfc8939a5ae7de59",
+      "name": "浙江汇辰健康养老管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "荷花小区南区82-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "665d7f0b805e5859b23442f2fa167f3d",
+      "name": "开化润诚物业服务公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "华埠镇一品梧墅36幢二单元602室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68d07214d3575b02b034d10d3bbc1675",
+      "name": "衢州源颐隆泰健康管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "芹阳办事处桃溪村横坑口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b615ee9e12f64710724801fd2da765e",
+      "name": "衢州开化德寿护理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "长虹乡北源村南畈24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7570a9e03f623a38d885b4a019061ba5",
+      "name": "衢州尊康医养服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "财富中心3号楼806",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76e93ba5f45d459d7cf677d84d3c9a70",
+      "name": "浙江钱江养老服务有限责任公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "池淮镇航头村48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7QdRCdQ",
+      "name": "衢州逸和源养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "双桥乡溪滩村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bafb1e7a0551f3a59b172735968fc83",
+      "name": "衢州方祺养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "音坑乡城畈村上城7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c807b2e4a65d6f33497899afa79ac51",
+      "name": "开化悦居养老服务有限公司1",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "衢市开化县音坑乡底本村上底本村192号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8949ee368e2dd2db4f950a0523b69cc4",
+      "name": "开化全康阳护理服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "临湖路144号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89b68e2c44195ddde564d541b5d25d07",
+      "name": "杭州怡欣养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "杭州市西湖区西溪街道教工路198号1幢2层227室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a811f2749fbc449940d9fef1e17fd07",
+      "name": "衢州华昕养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "金川街道教工路80号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b965843dc80af35c1f53c0d8904fd8f",
+      "name": "衢州嘉科济禾养老服务有限公司常山分公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "天马街道大街3-2、3-3号二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "BJUdol8",
+      "name": "溪口镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "龙游县",
+      "address": "溪口镇曙光路82号原蓝天宾馆",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "GSjKRla",
+      "name": "龙游县湖镇镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "龙游县",
+      "address": "湖镇镇溪底杜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "R4IxTYG",
+      "name": "衢州市衢江区浮石街道久润居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "衢江区",
+      "address": "浮石街道塔石塘村265号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "RgE3hdW",
+      "name": "江山市峡口镇示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "峡口镇示范型居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba425971fbcea1b85f5eda57dd92e2fa",
+      "name": "开化老姚养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "马金镇新欣路56号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be4ccfdc4f81df6e32152d23b7a90f02",
+      "name": "衢州易佳益物业服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "桐村镇华山村下塘坞7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ddeab81a3045ad40ab7d990f2b038bf3",
+      "name": "开化诚心家政服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "苏庄镇毛坦村毛坦12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "deaddbbdbbdbb2dc11b3dd67a2d5f965",
+      "name": "上海朗馨智慧养老服务有限公司衢州分公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "万田乡万兴路2号2幢403室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1283c478acc9ea1c941c23a388ade63",
+      "name": "衢州开化天一云华护理服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "华埠镇小桥头村马园3号楼5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee1aab2ce72c4e8fa9d163b9a233b124",
+      "name": "浙江鹤龄养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "华埠镇小桥头村三里亭自然村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f061c86b1286934ac02c415cae07ae0e",
+      "name": "衢州市博纳人力资源有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "柯城府山街道新桥街18-2幢2单元501-1室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0cf3316fc9655747076e819ddc76c6f",
+      "name": "衢州恒宁养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "航埠镇严村村189号201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbb7c49374212993337141e836a0ebd2",
+      "name": "衢州市颐家养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "柯城区",
+      "address": "白云街道盈川东路66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe4c15903a4134e654b970bc9cd99cfb",
+      "name": "开化戴莱养老服务有限公司",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "开化县",
+      "address": "音坑乡音铿村大路自然村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "hUkH1qG",
+      "name": "常山县新昌乡居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "常山县",
+      "address": "新昌乡新昌村新昌32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "pl6aXhq",
+      "name": "石佛乡示范型居家养老服务中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "龙游县",
+      "address": "石佛乡下洪自然村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "zcKQJ4d",
+      "name": "江山市虎山街道市心社区居家养老服务照料中心",
+      "province": "浙江省",
+      "city": "衢州市",
+      "district": "江山市",
+      "address": "虎山街道市心社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

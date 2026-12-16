@@ -1,0 +1,1556 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "蚌埠市",
+  "recordCount": 86,
+  "records": [
+    {
+      "id": "03823f9928964962919d45617c34039e",
+      "name": "龙子湖区治淮街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "国强路173号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "038f3aeac862171af1b088eb3030766c",
+      "name": "王庄镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "王庄镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03e8835dcdd64dfeb913ed870f5bbdd8",
+      "name": "淝河乡养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "淝河乡敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03f1a8caebdc53897949e4c178437d3f",
+      "name": "任桥镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "任桥镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "066ed3adf67b4326a5fa6587fc1bddd2",
+      "name": "申集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "申集镇申集村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a1825ee536e407fbb1581220d40433a",
+      "name": "马城镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "禹会区",
+      "address": "马城镇政府一楼为民服务大厅",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a979bbd3be743499e3b3726f75e7d10",
+      "name": "唐集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "唐集镇山前村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e892d7712a7463bd8d744decdfb915a",
+      "name": "安徽省慧珠城智慧养老服务有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "蚌山区纬二路街道二马路商业广场C块地的C 1号楼3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1541bf8ad74844e1a671de687b4f5b36",
+      "name": "蚌埠市淮上区曹老集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "淮上区",
+      "address": "曹老集镇路西街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17c0cd3301564c6293ef2d5059c663da",
+      "name": "白莲坡镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "白莲坡镇姚山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25ced74e0beb018ec65a99a594cf27fc",
+      "name": "湖沟镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "湖沟镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32a7b429881547f0a48678e248af0f40",
+      "name": "沱湖乡养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "沱湖乡浍光村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33c0195267e7a1fbf0db63686138a367",
+      "name": "蚌埠高新区秦集镇九塘养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": null,
+      "address": "蚌埠秦集镇九塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "389f5fd2d9d0c823c22c4a8e2643006e",
+      "name": "石湖乡养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "石湖乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f6ae959fb3848baa2e555f44bff219e",
+      "name": "龙子湖区李楼乡养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "李楼乡大卢村委会西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40247920b6a146cdb301ce4aa34f5a41",
+      "name": "龙亢镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "龙亢镇新街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42eb6a3dec074c478767f879d0806f76",
+      "name": "新集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "新集镇许场居",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4301a11660484d7ea1cb371397fce871",
+      "name": "蚌埠市淮上区沫河口镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "淮上区",
+      "address": "沫河口镇团结村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "471a606ec67cb9d4e1a5dc850d9e381e",
+      "name": "蚌埠高新区嘉和豪庭社区卫生服务站",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": null,
+      "address": "华光大道1336号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4832b9cd9c666a82a1f23951096884f1",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "上海市普陀区祁连山路111弄6号1层107室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "484b5aece4aff4bfc664c7dde4822efe",
+      "name": "秦集社区彭巷村养老服务站",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": null,
+      "address": "彭巷村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49c47bc4601f4f4fa518070986022f2f",
+      "name": "蚌埠市淮上区吴小街镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "淮上区",
+      "address": "吴小街镇养老服务中心双路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51862361ea2949209c9a324242b9208a",
+      "name": "纬四街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "禹会区",
+      "address": "红旗一路506号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "577bbe6614a5417c85e55174391f994b",
+      "name": "褚集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "褚集镇池庙敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "585d057c8a00467ba9cde34b4c7628ce",
+      "name": "兰桥镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "兰桥镇敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d59dbbd2f80ab848a457c6b5ad329d4",
+      "name": "蚌埠安康通健康管理有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "禹会区张公山街道涂山路和顺第九街商业街S7-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e215526dc3d47fc8f1195193496cd94",
+      "name": "蚌山区胜利街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "蚌山区",
+      "address": "胜利路1516号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e7b6d8a807f4d1793fccd5768cdc609",
+      "name": "怀远县养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "榴城镇榴城路229号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62ccb8c072664470bb202f9001aae780",
+      "name": "固镇县谷阳镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "谷阳镇漓涧小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6433503798b74410a601b17015f617e6",
+      "name": "小圩镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "小圩镇大圩村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66006c84c1174c9a9d2235b3be8fe640",
+      "name": "龙子湖区东升街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "沿淮路747号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "673f338f9f1040c19f70a29e8fb44f59",
+      "name": "大庆街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "禹会区",
+      "address": "涂山路849号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6bdf70560f534fcd9f65063dcbbc870b",
+      "name": "龙子湖区养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "治淮路与龙河路交叉口西120米养老服务指导中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c2e674d538048c382839889897f8103",
+      "name": "荆山镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "荆山镇猴洞村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e5ebb58a4504d658f777b8c3a959d2d",
+      "name": "龙子湖区曹山街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "凤阳东路68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "721bf3b0e9144c03b8d6dc7dbfd9bafa",
+      "name": "朱顶镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "朱顶镇朱顶村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74177ba5932c45cf86bd342b6eb239b4",
+      "name": "河溜镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "河溜镇敬老院院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7656bab522d64f70af41f35657af7756",
+      "name": "蚌埠市淮上区梅桥镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "淮上区",
+      "address": "梅桥镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76c6688bd96f56953fdd267fe0839e6f",
+      "name": "蚌埠高新区方圆机电社区卫生服务站",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": null,
+      "address": "方圆机电小区1号楼一楼西门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76f3eea517214658a10f9e56d5767cd0",
+      "name": "双桥集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "双桥集镇赵集敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "771ce9642774d57d0de284a92802ac24",
+      "name": "蚌埠安康通健康管理有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "禹会区张公山街道涂山路和顺第九街商业街S7-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7967e513b36f49c59909f7c5e5796d79",
+      "name": "东刘集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "东刘集镇小吴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "797e1a1f2f234996938b9065f82db81b",
+      "name": "武桥镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "武桥镇武桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79bd0f303bfc8e06957d69535297027e",
+      "name": "天河叶姚村养老服务站",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": null,
+      "address": "叶姚村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a8b0929f1bae9222a2f7e8dae5a9871",
+      "name": "连城镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "连城镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dedc949842a424afeb86254b430d508",
+      "name": "合肥市方圆社会工作事务所",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "合肥市庐阳区东怡金融广场C座907室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82a7402b3ed543f0b778983fa6e215e7",
+      "name": "榴城镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "榴城镇魏郢村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87eccc3dd2d4474fbb35a1718b0d2417",
+      "name": "浍南镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "浍南镇小农场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "896f7f8273f04dc893472cbdba6a257e",
+      "name": "蚌埠市淮上区小蚌埠镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "淮上区",
+      "address": "小蚌埠镇桃花园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89b56415d984bba57485243b6e99f399",
+      "name": "引凤街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "榴城镇榴城路229号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a00509caac66efe246ba6035e669f7f",
+      "name": "固镇县社会福利院",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "谷阳镇胜利北路108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b0b396db5114c85be59807528886e0f",
+      "name": "龙子湖区解放街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "解放三路501号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b28706d51014e8a9ad3776036630b90",
+      "name": "魏庄镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "魏庄镇敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9404cd6cf2474bd49e7db84ab044081a",
+      "name": "万福镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "万福镇敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96d3d2fcba8f952091e3a1c586dcccd8",
+      "name": "蚌埠高新区文锦路社区卫生服务站",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": null,
+      "address": "兴中路483号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96df00e3aef443d0804941a7666a67ee",
+      "name": "古城镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "古城镇双路村（古城镇敬老院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3b371c639c248eea5d669f46681a70f",
+      "name": "徐圩乡养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "徐圩乡敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a71f0c85e9304a9ea14f2fa6f89b6d41",
+      "name": "陈集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "陈集镇敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af7034ac7e504e4e957c2c4e70ca31eb",
+      "name": "城关镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "城关镇衡台社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0360070ba514e36aad1062e9f532788",
+      "name": "长青乡养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "禹会区",
+      "address": "长青乡宗洼老年公寓",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b093387db0c9f22c0fabc4ad9111b382",
+      "name": "刘集镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "刘集镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b38a2ce39ff3d82afaeb81cdc8f28103",
+      "name": "合肥瑶海静安养亲护养院",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "浍河路与东延河路交叉口北侧200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b86f2508cff24a2dab59541e247be6ad",
+      "name": "龙子湖区延安街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "胜利东路1483号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba34b1032024b02f0b63b397580679d9",
+      "name": "经开区淮光嘉苑中心村卫生室",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": null,
+      "address": "淮光嘉苑24栋北侧5号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfb8752f9b564b9dbe6f3451ca2534ba",
+      "name": "小溪镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "小溪镇小溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c054ef103a73736ffd4aed24d0101fbb",
+      "name": "望淮街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "望淮街道迎宾花园C区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c383e9447fd9bbf433618e94da3ac6ae",
+      "name": "安徽三合世纪后勤管理服务有限公司蚌山区分公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "蚌山区",
+      "address": "雪华乡（宏业村街道）荣盛南山郦都昌南路433号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c77925f92ca54f92bab99991fa64dfbc",
+      "name": "包集镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "包集街道北206国道旁包集敬老院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9b9effdbcede7f58f9243c90d82dba2",
+      "name": "新马桥镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "新马桥镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbb738f4b8d945d9964540a7b17f77a3",
+      "name": "常坟镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "常坟镇中心敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1a2cc2b98374dc89e5242ae9d6cabb3",
+      "name": "朝阳街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "禹会区",
+      "address": "朝阳街道原亮晶晶幼儿园内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5c7e4b031da40d492abc32a922ecab4",
+      "name": "张公山街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "禹会区",
+      "address": "吴湾路690号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dca4a45f6e694d5a8142aaddb9ebf10c",
+      "name": "固镇县湖沟镇瓦疃养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "湖沟镇大桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e19254cec87a44fc91bd26e89515b1dc",
+      "name": "双忠庙镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "双忠庙镇双忠庙村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e302d06be2f1f2a7d947403ccc667a36",
+      "name": "安徽省慧珠城智慧养老服务有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "龙子湖区",
+      "address": "蚌山区纬二路街道二马路商业广场C块地的C 1号楼3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7048e5b941e4c98ab1a25a7531bf2a7",
+      "name": "头铺镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "头铺镇民政大楼院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8d2eb758cf79bb12fce985bc93f26ca",
+      "name": "五河县玖晟家政服务有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "城关镇新天地商业街3号楼1054号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edea84ace6da01b76f0c2f1a58736898",
+      "name": "杨庙镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "杨庙镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee46cde9e42f4bc78cd3a3a0a68013f3",
+      "name": "大新镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "五河县",
+      "address": "大新镇大新村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efa84a94d9d4bc15948606f51c49ef32",
+      "name": "蚌埠禾康养老服务有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "淮上区",
+      "address": "蚌埠龙子湖区新淮路76号智慧养老服务指导中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f11da7ed21e599c0bb7eb2d1493193bc",
+      "name": "白乳泉街道养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "荆山镇白乳泉街道三清财富城109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f396418d6c5ba0fb52523359fbeceba6",
+      "name": "益寿堂居家养老服务有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "蚌山区",
+      "address": "老蚌山区政府东楼一楼101-103",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8f2347981e50c391f98aa683e96f422",
+      "name": "濠城镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "濠城镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faf4fd429d6e4cd09753dfd8c96fd0e7",
+      "name": "淝南镇养老服务中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "怀远县",
+      "address": "淝南镇燕集敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe28c1674074f4fc0c9c663eedcded1f",
+      "name": "仲兴镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "固镇县",
+      "address": "仲兴镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fedda9e70ee05cb5ee5ced437361679e",
+      "name": "蚌埠臻爱养老服务有限公司",
+      "province": "安徽省",
+      "city": "蚌埠市",
+      "district": "蚌山区",
+      "address": "宏业村街道鸿运名苑商业8栋107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

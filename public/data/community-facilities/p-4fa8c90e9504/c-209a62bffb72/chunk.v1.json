@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "阿拉善盟",
+  "recordCount": 5,
+  "records": [
+    {
+      "id": "0b72e12bf2e848258a6d2aacdcbd2082",
+      "name": "阿左旗王府街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "阿拉善盟",
+      "district": "阿拉善左旗",
+      "address": "阿拉善西城佳苑院内公建楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42241ac8d8a3e83f0268d902650bb246",
+      "name": "阿拉善盟驼乡情便民为老服务有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "阿拉善盟",
+      "district": null,
+      "address": "内蒙古阿拉善盟民政局205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7372505ab6981eb3ef1da48b1ff8368b",
+      "name": "阿拉善高新技术产业开发区睦邻社区服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "阿拉善盟",
+      "district": null,
+      "address": "高新技术产业开发区乌斯太镇腾格里小区A-1-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d192495f73da4d35b28713c6af216bb7",
+      "name": "阿拉善左旗额鲁特街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "阿拉善盟",
+      "district": "阿拉善左旗",
+      "address": "安达社区一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d964a72a8882459d9d297d4aabcd06d2",
+      "name": "阿左旗巴彦浩特镇养老服务示范中心",
+      "province": "内蒙古自治区",
+      "city": "阿拉善盟",
+      "district": "阿拉善左旗",
+      "address": "/阿拉善盟/阿拉善左旗/巴彦浩特镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

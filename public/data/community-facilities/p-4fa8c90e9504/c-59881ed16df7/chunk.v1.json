@@ -1,0 +1,980 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "鄂尔多斯市",
+  "recordCount": 54,
+  "records": [
+    {
+      "id": "03347a7a316f95c4ecc98165586ba6a5",
+      "name": "伊金霍洛旗寿福康助老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "伊金霍洛旗",
+      "address": "阿勒腾席热镇宝彦路与柳沟巷交叉处通格朗社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0398ed61168d4f23943499ecd135bcdf",
+      "name": "康新街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "悦和社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07ee6e258c42c51f5dfc3867dda05f8f",
+      "name": "鄂尔多斯市康巴什区智康养老服中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "神华康城社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0810a0bab99749eda459f3a965c4d8e9",
+      "name": "青春山街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "青春9e0山街道珠江社区一楼东侧惠邻小馆",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0959e3640cb5ba61f057b4f545e8ee1f",
+      "name": "纺织街道曙光社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "奥林花园B区南门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13a0cc3ad89a916cf412b775b59680d6",
+      "name": "鄂托克旗蜂小蜜中医诊所",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "鄂托克旗",
+      "address": "乌兰镇乌兰西街西质监站北50米处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15f2e84147df7ecfc59ab00bc26e2c6a",
+      "name": "鄂尔多斯市寿福康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "达拉特旗",
+      "address": "东胜区宝日陶亥东街18号科技会展中心6层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "190353cfd11e00ca4061bbdb7225b9c9",
+      "name": "内蒙古寿康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "高新技术产业园区开发区孵化器B座601室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19c37d50aab475d142a6c0fdbdb84de1",
+      "name": "内蒙古上维天启智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "伊金霍洛旗",
+      "address": "文明小区内综合养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1aabf5f8c483251907e0f582531d84e5",
+      "name": "蓝创智慧康养有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "幸福街道达拉特街南百花园西路 B 座商业楼 1 楼 101 室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bb0c7c5826aeacb27bb89881c87c148",
+      "name": "鄂尔多斯市明城人力资源有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "纺织东街1号鄂尔多斯花园商住小区Z21号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e02911f89db12a473a4596c6aaf4d5c",
+      "name": "晋城市城区乐康养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "准格尔旗",
+      "address": "山西省晋城市城区西上庄北闫庄村村民委员会闫玉路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1fa17f6b7e1bbf80dfa34502f8643c4d",
+      "name": "乌审旗萨拉乌素社区综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "乌审旗",
+      "address": "人民路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23ee3d06a61d3bcd859d7211f1d2c1bf",
+      "name": "鄂尔多斯市寿福康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "宝日陶亥东街18号科技会展中心6层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27db7dc23e004b05b8dffd2407d76580",
+      "name": "林荫街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "林荫街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bd290c2203c73769f817e78fe2857ab",
+      "name": "伊金霍洛旗图雅巾帼为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "伊金霍洛旗",
+      "address": "阿勒腾席热镇西山佳苑C区西墙外",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bdfac9ff042276f864b53d4575bab48",
+      "name": "林荫街道文苑社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "杭锦南路15号附2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38e71018a0ac858ad48a2aee2944ea51",
+      "name": "内蒙古暖城助家康养有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "兴胜路与越山路交叉口东南方向瑞德大厦1403室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c07c5e3bf8c336574f667c73861efc6",
+      "name": "准格尔旗蜂小蜜中医诊所有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "准格尔旗",
+      "address": "鑫凯盛7号楼2楼西户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42a98318d98a01e327d703de89b1fcd3",
+      "name": "伊金霍洛旗红袋鼠社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "伊金霍洛旗澜园水岸花园社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "467eb745310e3865308ba1ffd01c1f00",
+      "name": "内蒙古昶熙养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "鄂托克旗",
+      "address": "东胜区东仕戴斯酒店7楼728室/昊远海派倾城8号楼6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ad4a415647847728a3ae5dc4880aefa",
+      "name": "鄂托克前旗康乐为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "鄂托克前旗",
+      "address": "敖勒召其镇巴音社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53f7ddb1a8e380c4f2fc8f75bae8a43a",
+      "name": "鄂尔多斯市东胜区鑫海社区居家养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "鄂尔多斯东街12号街坊鑫海建筑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58353258c1fd4e17510042e6fd11a840",
+      "name": "乌审旗嘎鲁图镇文苑社区社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "乌审旗",
+      "address": "嘎鲁图镇文苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5857148cbf3d44578e9909cf55511d60",
+      "name": "富兴街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "/鄂尔多斯市/东胜区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5eb7705d64904607a395540f7793a9da",
+      "name": "鄂尔多斯市东胜区和惠社会工作综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "团结路48号巴音门克街道办事处办公楼南楼和北楼的1-4层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d51213e608e9c45a2d2380ae93794bb",
+      "name": "鄂托克旗颐康护理站",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "鄂托克旗",
+      "address": "棋盘井镇尔格图街宏园尚品A区乌珠尔社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "820ac915209e90abc2f13eae9cfe234e",
+      "name": "乌审旗呼热胡社区社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "乌审旗",
+      "address": "/鄂尔多斯市/乌审旗",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8365a47f8e448ac827e67921301ce458",
+      "name": "鄂尔多斯市东胜区馨月家政服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "太古国际A区1号楼1单元1403",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88cfb5ccea00484b807dd5b1b84ac52a",
+      "name": "公园街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "头道巷1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8aa208b057aabf74cd261f9645bd65e1",
+      "name": "包头市一铭养老护理有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "幸福街道补拉塔东街南百花路西B座商业楼1楼101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e6705089dfeb37c8df0794b7aa85b9e",
+      "name": "小橙长护养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "铁西方圆一厦27层2723室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91026893d10433c8f43be00592346621",
+      "name": "内蒙古寿康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "高新技术产业园区开发区孵化器B座601室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94980465e7b6003a3a50f9087dd4f254",
+      "name": "鄂尔多斯市蓝创家门口福颐汇康养有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "交通街道吉劳庆社区北路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98b26bcc33b56f7d7fb43c710ae1be5e",
+      "name": "内蒙古昶熙养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "东胜区东仕戴斯酒店7楼728室/昊远海派倾城8号楼6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bf278ddd2afc6a772411792b6431888",
+      "name": "鄂尔多斯东胜区和惠社会工作综合服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "鄂托克旗",
+      "address": "东胜区巴音门克街道养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cbc00d0ec27d381c63f35ba627e49ee",
+      "name": "伊金霍洛旗红袋鼠社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "伊金霍洛旗",
+      "address": "澜园水岸花园社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa5b63b817574a158d962f726fcd192d",
+      "name": "滨河街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "滨河街道办事处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac3688d5a5bb59b5d96ce34675d041d1",
+      "name": "兴胜街道新园社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "新园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b296f8a5015190c90acf25ddda98c475",
+      "name": "内蒙古暖城助家康养有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "准格尔旗",
+      "address": "东胜区兴胜路与越山路交叉口东南方向瑞德大厦1403室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b76599594f38c18de830859e304d4a72",
+      "name": "伊金霍洛旗蜂小蜜中医诊所有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "伊金霍洛旗",
+      "address": "阿勒腾席热镇乌兰佳苑小区4号楼1单元402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9c61e4e2bbf36847f2188f93e992947",
+      "name": "鄂尔多斯市蜂小蜜世元中医诊所有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "那日松南路富兴花园底商1A号楼3号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1d92d47d539b4b53ab28aed1dcb70d2",
+      "name": "天骄街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "/鄂尔多斯市/东胜区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c32e7e559ca4791e856a3293d30e73ab",
+      "name": "准格尔旗康乐寿养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "准格尔旗",
+      "address": "沙圪堵镇福路村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c74cf22b575a309fde6a00fd70cbe572",
+      "name": "内蒙古雅居家政保洁有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "现代城C座104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf3164eb5e208020f0b62369be29ac52",
+      "name": "东胜区兴胜街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "兴胜街道富庭和苑三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d59f239c13d1283493232e773ccc8f53",
+      "name": "鄂尔多斯市康巴什区宜康尚德园颐养中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "甘德尔街与青春路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7baf366eb398f6ea36b7719937e5957",
+      "name": "鄂尔多斯市丹诺康养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "金辉大厦B座1206室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e242a18d77f5a672dac63b5314aaa51c",
+      "name": "内蒙古上维天启智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "康巴什区",
+      "address": "青春山街道3楼302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb6fcd1b03348576adc59b364642d788",
+      "name": "鄂尔多斯市德寿养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "天骄街道天骄北路金辉大厦B座6号楼01-1201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb92185bd3d02570e48382711636f435",
+      "name": "内蒙古寿康智慧养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "鄂托克旗",
+      "address": "高新技术产业园区开发区孵化器B座601室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ede3e56e03bcad1812dec18a5bf49393",
+      "name": "鄂托克旗社区社会组织联合会",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "鄂托克旗",
+      "address": "乌兰镇育英社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4365cd92e4623c33e58060a4dcb64bb",
+      "name": "达拉特旗瑞德为民服务中心",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "达拉特旗",
+      "address": "西园街道文苑社区三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4c857ca58e69c17814807c862dfcdad",
+      "name": "内蒙古昶熙养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "address": "东仕戴斯酒店7楼728室/昊远海派倾城8号楼6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

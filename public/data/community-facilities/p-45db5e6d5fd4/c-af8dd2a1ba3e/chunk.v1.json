@@ -1,0 +1,764 @@
+{
+  "schemaVersion": "1.0",
+  "province": "陕西省",
+  "city": "铜川市",
+  "recordCount": 42,
+  "records": [
+    {
+      "id": "03c732d09d7de347619523be65ae8d62",
+      "name": "陕西巾帼匠心家政服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "耀州区",
+      "address": "新区邻家铺子步行街B12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "077bbd518ab44bb096b7b16fba5be730",
+      "name": "棋盘镇黄埔寨村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "棋盘镇黄埔寨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c57047425f4483d95a37a9d74e5b3f1",
+      "name": "宜阳街道办善家河村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "宜阳街道办善家河村善家河组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22da6241eb194646b648edf9d564ae62",
+      "name": "棋盘镇马泉村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "棋盘镇马泉村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ab5acd4feee4c26853e61c972eb06ac",
+      "name": "宜阳社区日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "宜阳北街48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b99c7692198d837789631ed8af6e882",
+      "name": "铜川市王益区康乐托养服务中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "王益区",
+      "address": "宜古村敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3551f3960bf543ab803cc93ceb43db87",
+      "name": "红旗街道育才社区日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "王益区",
+      "address": "利群新城人防中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b7a966860824a818e8c9a848d6bbe28",
+      "name": "陈家山社区日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "耀州区",
+      "address": "庙湾镇陈家山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4309282d60d04b81b40687e1cf061a13",
+      "name": "彭镇白塬村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "彭镇白家塬村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47c9aad14ec13299e230005eac93f53b",
+      "name": "铜川市爱家馨家庭服务业发展有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "耀州区",
+      "address": "新区咸丰路街道邻家铺子步行街B-12",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47f96b7706a07cae69cb1feccb8e9b6b",
+      "name": "铜川市印台区压疮烧伤医院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "印台区",
+      "address": "泥阳路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c0744e24d4c4450bf6e9688a65b2aa7",
+      "name": "青年路街道五一社区日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "王益区",
+      "address": "五一路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4cada0dc874b4b00b1b4122a7375a8a6",
+      "name": "彭镇东村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "彭镇东村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50e23a269859489cad4cf2bafdfe3a7d",
+      "name": "宜园社区日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "西园小区易地扶贫搬迁一站式便民服务大厅",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "521ff35a68534f1895205acf74074fe2",
+      "name": "五里镇星星坡村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "五里镇星星坡村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581e9c20812643c0b5d08c1a205a8d77",
+      "name": "棋盘镇棋盘村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "棋盘镇棋盘村西组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58d819db45eb6959cf682f2b1ca5dc07",
+      "name": "铜川市王益区德祥居养老服务中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "王益区",
+      "address": "王家河街道东风社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7598968707614575a01593d9d263b0ee",
+      "name": "尧生镇雷塬村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "尧生镇雷塬综合服务中心雷塬村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76a287b19059e5bbbf805b6e06c1c1aa",
+      "name": "铜川爱老爱到家养老有限责任公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": null,
+      "address": "耀州区咸丰路街道玉皇阁村二组163号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ce775dd7f1a4498a74fa5a2f781a5b9",
+      "name": "华原社区日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "耀州区",
+      "address": "东鑫城美居中心4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ebea0e48a23e3fcd2135b5fa40c995b",
+      "name": "铜川爱老爱到家养老有限责任公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "耀州区",
+      "address": "天宝路街道办花园商务广场A座五楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87314f10cf7c4640a0adf1aba5240b20",
+      "name": "红土街道社区日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "印台区",
+      "address": "红土镇街道社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a24cd56f1ce6594a6e72ddb4a7492771",
+      "name": "陕西巾帼匠心家政服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "王益区",
+      "address": "新区长丰北路鼎丰国际四路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b03fe00ab6af439b9ac15e56d95bdae0",
+      "name": "彭镇东湖村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "彭镇东湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b50d1da9a9748782926ec43aaec878e8",
+      "name": "陕西中健福托养服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "王益区",
+      "address": "青年路街道五一社区五一路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b79a7be449544d288eec1cd757880af3",
+      "name": "邻德社区老年日间照料中心(铜川市耀州区大槐树养老服务中心)",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "耀州区",
+      "address": "邻德巷39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba0c2474c7006d4677dbed3a1d7afaae",
+      "name": "陕西华圣智慧养老服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": null,
+      "address": "崇文街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb5d44c6f9868df5671c53decf19845a",
+      "name": "铜川市长寿老年公寓",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": null,
+      "address": "新金裕路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb810eca75e528f7d3e894bde0fa2027",
+      "name": "铜川小鹿之家养老服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "印台区",
+      "address": "印台街道办顺河村党群服务中心2楼西侧205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "beb792886d2db8a3ba0a3c10da6bdda9",
+      "name": "铜川慈佑居养老有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": null,
+      "address": "铜川新区鸿基路碧桂园翡翠公馆",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c10acf4f133e4c3cafd6a9e47b9c5cdc",
+      "name": "太安镇焦坪村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "太安镇焦坪村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6bacb8d08b94c94804856d6abb18b63",
+      "name": "太安镇马场村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "太安镇马场村马王庙组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c887f9d0dcc43d7876a5845341572322",
+      "name": "宜君县爱康养老服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "宜阳街道办十里铺村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0e4fd5312e637444416e5eca7f821d8",
+      "name": "陕西巾帼匠心家政服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": null,
+      "address": "长丰北路鼎丰国际四楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d292d39e697e49488bbb1cc892fb7ecf",
+      "name": "彭镇布庄村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "彭镇布庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5a6ce4805970d4a197d619e3db0f35d",
+      "name": "铜川市印台区方泉智慧养老日间照料中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "印台区",
+      "address": "方泉小区教师大院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd082517b98c47b9b882d60818d58b03",
+      "name": "云梦乡许家茆村农村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "云梦乡县口村许家茆安置点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "debcc86f8ea37a7052a8e655726f4569",
+      "name": "铜川市印台区颐爱居家养老服务中心",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "印台区",
+      "address": "三里洞芳草社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e00c11b04a3c456ab2b10f6718631d2b",
+      "name": "尧生镇桃村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "尧生镇桃村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1a6412c8b7a37b356a1a677a56c79a0",
+      "name": "铜川逸舒妍生活服务有限公司",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": null,
+      "address": "正大路博爱综合楼A座10楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f31bab0a3167da57abc7348fa13e6834",
+      "name": "五里镇兴市村幸福院",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "宜君县",
+      "address": "五里镇兴市村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc115a0ad1ec0dc83f7b422e6f3b3999",
+      "name": "铜川市印台区启慧养老服务部",
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "印台区",
+      "address": "红土镇太和寺村原苏东小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

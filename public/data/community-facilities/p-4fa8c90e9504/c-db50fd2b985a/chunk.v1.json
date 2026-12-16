@@ -1,0 +1,944 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "呼伦贝尔市",
+  "recordCount": 52,
+  "records": [
+    {
+      "id": "055ff94b99e9486585bf6d736629d514",
+      "name": "呼伦贝尔市乐享养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "鄂温克族自治旗",
+      "address": "新城社区党群服务中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0af4f9d85a94d33992e8cc8f8a15bf3d",
+      "name": "呼伦贝尔市海拉尔区瑛子家的养生坊",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "健康街道海晨嘉园12号楼14号库",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fa5b18a5807618d95a6d0ad6dbeb7ee",
+      "name": "呼伦贝尔市欣德泰商贸有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "尚品国际大厦1号楼3单元303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1de5a0291f014ae48c549f6b2756503a",
+      "name": "站前社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "满洲里市",
+      "address": "东湖区廉租楼门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1eaa2580ba5ee1628610ee10c3bd01c6",
+      "name": "呼伦贝尔市一缕阳光养老发展服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "瓷都佳苑一期5号楼对面三层红楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2369ff172850653feef18ca3bacec7d3",
+      "name": "呼伦贝尔众维家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "鄂伦春自治旗",
+      "address": "阿里河镇怡兰艾丽家园5B-102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "265089a3c05c44d998c2e754dce5dcde",
+      "name": "阿拉坦额莫勒镇呼伦社区为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "新巴尔虎右旗",
+      "address": "阿拉坦额莫勒镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2924086b13456433e269a5b6e9a9b946",
+      "name": "牙克石惠民养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "新城区金水家园一期社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c5b2bcd2da66632d33cd0c242aa10db",
+      "name": "扎兰屯市中恩社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "扎兰屯市",
+      "address": "社区社会组织孵化中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30d25b7eb52e077e63f7f34766ddb646",
+      "name": "内蒙古盈康健康管理服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "阿荣旗",
+      "address": "那吉镇阿伦小镇106号商服",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "421a504be0f40ae4c9e7cf84c65be090",
+      "name": "根河市益平康健康养老有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "森工街道惠泽苑B区2号门市楼33号门市房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46dd269cbb963b0d3dd0ee8917f3f17f",
+      "name": "呼伦贝尔市海拉尔区丛姐家政服务站",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "康居小区14号楼8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e13d8b4e50240b8a267c2a63f50e29d",
+      "name": "湖东社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "满洲里市",
+      "address": "湖东社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f2100aa4b5522eae99830a492a9ee6d",
+      "name": "免渡河镇养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "免渡河镇三道街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50fd3c5e605a1f9a057a83da1a9a006c",
+      "name": "小橙长护养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "额尔古纳市",
+      "address": "/呼伦贝尔市/海拉尔奋斗镇学府路天骄嘉园16号楼A别墅4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53e9981ffb33413898c61bb04f957464",
+      "name": "呼伦贝尔市巾帼家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "海桥家园9号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56b7a203b1ab1192b622d3ab81cc4504",
+      "name": "新巴尔虎右旗颐养为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "新巴尔虎右旗",
+      "address": "老年养护院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "599fba96b419327e8f0dbd52e256b5d6",
+      "name": "呼伦贝尔市一缕阳光养老发展服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "河西四核加油站旁工商所一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59c7ae3004367d238ee18494aff54cf7",
+      "name": "牙克石市友孚养老服务中心免渡河",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "免渡河三道街养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a7ac59a6bdb408793012a41bf364a0f",
+      "name": "金河镇养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "/呼伦贝尔市/根河市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a88eac6a867c5bbeea9250363f4b20e",
+      "name": "新工街道服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "安康A小区27号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7938bd49b17049dc8adaabf2f57c4904",
+      "name": "满归镇养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "/呼伦贝尔市/根河市/满归镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e2237a280514391964dc4ac0a968055",
+      "name": "怡园社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "满洲里市",
+      "address": "怡园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83e1b86cc0ce4c1a8154a45d905838cf",
+      "name": "河西街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "迎宾路11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "867f410d66c26097a74251641875a123",
+      "name": "陈巴尔虎旗暖阳社会工作服务中心.",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "陈巴尔虎旗",
+      "address": "巴彦库仁镇盛世华庭小区2号楼18号车库",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e53920165e66132b2057e699bd37d2b",
+      "name": "根河市利缘物业有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "内蒙古呼伦贝尔根河市沿山小区2号楼5单元101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92deecf193e3498514e064d686a68942",
+      "name": "呼伦贝尔海旭社会工作事务所",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "鄂温克族自治旗",
+      "address": "海拉尔区东山岭上家园E区45号楼东山街道党群服务中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96d7b43173f143dcbc9838622168d7b5",
+      "name": "阿荣旗那吉镇西阳红为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "阿荣旗",
+      "address": "/呼伦贝尔市/阿荣旗那吉镇建设街民政福利综合楼一楼1-1号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c1d00794b680e55dfac488ec18b9b91",
+      "name": "牙克石市安居养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "御景华庭小区内社区二楼用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e9e72b2cd4048b6bf127fb6b612cbec",
+      "name": "根河市好里堡街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "好里堡街道中央路12",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f16a7d1c282af1b7c9a84807988ef40",
+      "name": "呼伦贝尔幸福9号孝老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "北国经典社区活动中心三楼幸福9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a11a1e9cb63240e59046c890c78d0071",
+      "name": "兴华街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "满洲里市",
+      "address": "兴华街道华埠社区二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a309d8bcaf2f6f28bd3ed509842d5992",
+      "name": "鄂温克族自治旗社区便民服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "鄂温克族自治旗",
+      "address": "巴彦托海镇海天新村7号楼203号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4ede1ff6f7da54d74d64bbf77294077",
+      "name": "呼伦贝尔市承安养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "陈巴尔虎旗",
+      "address": "内蒙古呼伦贝尔市海拉尔区远津风景K-M区21-0-127",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a58441ff83df4990de89c5cbb5f0f634",
+      "name": "阿荣旗那吉镇锦霖康复养老服务中心A",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "阿荣旗",
+      "address": "那吉镇生态街9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab10c6612d054fef8d1874986ad20af8",
+      "name": "森工街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "动力街北光明小区东门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae2a658e30e8deacf93a91845d9d55a3",
+      "name": "鄂伦春自治旗阳光养老服务中心1",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "鄂伦春自治旗",
+      "address": "大杨树",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf82ace01c08d175aa54aa88e9333a5d",
+      "name": "呼伦贝尔市仁居家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "陈巴尔虎旗",
+      "address": "海拉尔区远津风景F区21-0-127门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3be6e1667be0c17cd4a663c9d032c62",
+      "name": "呼伦贝尔市海拉尔区安馨为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "正阳街道西头道街福城综合楼21号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4228540f0089e149972c09562273078",
+      "name": "牙克石市安心养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "桥龙山小区8号楼11号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5c442a13d71715078502498be80dfb5",
+      "name": "小橙长护养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "奋斗镇学府路天骄嘉园16号楼A别墅4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c852e4e771214441913556d45a08b900",
+      "name": "阿荣旗新发乡福慧为老服务站",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "阿荣旗",
+      "address": "呼伦贝尔阿荣旗新发乡东光村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cac8a3b428a84a209ff434547466b438",
+      "name": "东山街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "满洲里市",
+      "address": "社会福利服务中心院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d65367daa9744b6a7b8886908f704362",
+      "name": "小橙长护养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "鄂温克族自治旗",
+      "address": "/呼伦贝尔市/海拉尔单位通信详细地址:奋斗镇学府路天骄嘉园16号楼A别墅4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e03bf75d7b91bc15e5f054c0ac86fd73",
+      "name": "海拉尔区综合为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "远津风景小区C区与D区交汇处海拉尔区综合为老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e70d791dab09e84a310f72da750a16c7",
+      "name": "新巴尔虎左旗双信社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "新巴尔虎左旗",
+      "address": "阿木古郎镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea15011827e56e0596c43dc6cdae21e6",
+      "name": "呼伦贝尔市卓诚养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "额尔古纳市",
+      "address": "内蒙古呼伦贝尔市额尔古纳市哈撒尔农贸市场4号楼东北侧10号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb9d9fb3d2467d99cfdc3a0923d3e51c",
+      "name": "呼伦贝尔市扎赉诺尔区晨希社会工作服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "扎赉诺尔区",
+      "address": "民政局一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4ce2abb7f2f9518580d8c8ede0df4bd",
+      "name": "呼伦贝尔海旭社会工作事务所",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "address": "东山岭上家园E区45号楼东山街道党群服务中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5b27533ac8da6d4f5a1fd03d7f6b128",
+      "name": "呼伦贝尔市乐享养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "莫力达瓦达斡尔族自治旗",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa0b033400a961f934f25e74ea99fb59",
+      "name": "牙克石市玥妡养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "牙克石市",
+      "address": "内蒙古牙克石市宏岭小区1号楼会所一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff3c51fa78464027b3d968eda7f608e8",
+      "name": "阿龙山镇养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "根河市",
+      "address": "阿龙山镇解放路繁荣街9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

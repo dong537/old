@@ -1,0 +1,908 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "德阳市",
+  "recordCount": 50,
+  "records": [
+    {
+      "id": "040d0edbcceaef75e10ae4480a88ed6d",
+      "name": "豆阿嫂家庭服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "旌阳区岷山路二段456号元友南城都汇B栋3-4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07966817c825ff7bee005753288ca137",
+      "name": "四川清和居护理服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "汉州街道顺河社区浙江路北二段116号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "143885bd656d575b296dd0ce00258407",
+      "name": "四川风飞扬养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "绵竹市",
+      "address": "茶盘街安置房剑南街道智慧养老服务中心249-251",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19001f6561fe21d31db3b47f826d778c",
+      "name": "德阳爱弥尔家政服务有限责任公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "长江东路180-182号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e3694e3d9c73f636f01a840a250176f",
+      "name": "新孝道养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "万安镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1faca7a85ca389352da5e6a0f4fcada5",
+      "name": "四川恒信万家养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "中国(四川)自由贸易试验区成都高新区府城大道西段399号6栋1单元9层6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26eab40dacc801803d94a91ea3b0fa9a",
+      "name": "四川呱啦健康科技有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "泰山南路三段367号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30e993a7364422ff14d01149e95ca4be",
+      "name": "四川锦润天一医疗科技有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "成都市青羊区日月大道一段978号3栋1单元4层401号、402号、403号、432号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "311abb801063304832acd054e7721b80",
+      "name": "四川云霖养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "东汽馨苑9栋1单元1-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "315f42d6903bf187949fe3485836e426",
+      "name": "四川家好护理服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "旌阳区岷山路一段55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "330e747fdcd7613aa88337873309f3bc",
+      "name": "德阳市罗江区永乐社会工作服务中心",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "万安镇童山街72号附88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e911bc79d43a56cb11fb6237c10a2e6",
+      "name": "德阳悬济科技服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f57354155fe0ec689cd7a6f0471de77",
+      "name": "广汉福寿康健康管理有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "浏阳路东四段29号江岸铭座2栋1-16号，117号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "429e250395423faeb7ef1cab37c9b9d0",
+      "name": "广汉市汉州街道社区卫生服务中心",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "深圳路西四段2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "430e31ea71dd72c6887117ca6a502bf6",
+      "name": "四川颐康长护养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "顺德路二段148号3栋3单元4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4750c4dc816ca7a477dcb4eb14f23026",
+      "name": "四川德养健康管理有限公司城北分公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "黄河西路127号东方明城AB区A栋4-1-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d6783d2ad4bdedac8b34838fe8fd939",
+      "name": "四川家好护理服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "旌阳区岷山路一段55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51c97e8c52a3f3c49ef370e9c55bebbc",
+      "name": "绵竹市中新家政服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "绵竹市",
+      "address": "回澜大道二段256号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5289f23a329c2837170f9c44c416958a",
+      "name": "德阳市罗江区聚乐源社会工作服务中心",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "景乐南路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52a900e1aa6139a0b3016040ec47c46a",
+      "name": "德阳罗江荣德医院有限责任公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "万安镇万安北路223号附1至231号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c58670e71fcb14fe30fd340ccc9f8eb",
+      "name": "德阳家道家政服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "泰山北路一段115-119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66608bf91489e2aa4d1c5098340847c2",
+      "name": "四川乐于铭爱生活服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "旌阳区银松巷30号饶益小区8栋1单元1-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6811dc11fda9d1416a1780c6f1e42e3d",
+      "name": "德阳福寿年健康养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "什邡市",
+      "address": "师古镇回龙社区居委会（四川省什邡市师古镇慈山北路108号“师古华庭二期”1号楼1层13号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d29e984d6e10e2450ae59bff663dfd1",
+      "name": "德阳颐居养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "绵竹市",
+      "address": "紫岩街道城东新区金山街3号B幢商铺1跃2层108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6de177bf68ba46bb63c18805c4b96467",
+      "name": "广汉安辰守护护理服务有限责任公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "雒城街道站北路8、10、12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b18c119537d426d17f86c3ffd8b88a5",
+      "name": "四川乐于铭爱生活服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "绵竹市",
+      "address": "剑南街道大南路385号安国静苑1幢1层1号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8669c08b8a669cc90f7a7f63b5fe5a6c",
+      "name": "四川中青家政服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "长江西路99号财富中心B座B幢201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cfecb0692824d299631364c00c5ecf1",
+      "name": "德阳市康姆得养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "旌阳区市区岷山路107-30幢1、2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "903985a3a6de435faf6520fb55365b96",
+      "name": "三星堆镇楠林村老年人日间照料中心",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "楠林村木雅新村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9363dd334fd0d8b7b73ef3961365340f",
+      "name": "什邡市川妹子家政有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "什邡市",
+      "address": "蓥华山路南段7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93a6c905bb96b0068b3917c1340ceaa9",
+      "name": "四川百年悬济健康管理咨询有限公司社区养老服务机构",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "旌阳区东湖街道天山北麓235号A3栋1楼1-1-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96c60e1f757ee00be7ac910f0f2d9508",
+      "name": "四川孺子牛物业服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "什邡市",
+      "address": "雍城西路66-70号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c80914ebdea33b1345c51d615fd38e1",
+      "name": "德阳易得康养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "丁香巷6号丁香巷党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e2695fd3cde42d898b1750839d23bcf",
+      "name": "广汉市三星堆镇南兴社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "三星堆镇南兴场镇社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa7a9f108997654c517b04ed1015bd76",
+      "name": "1德阳丁香万势养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "九顶山路22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aff9cb0b29ea1aa22425ac54fd568213",
+      "name": "德阳市旌阳区双东镇卫生院",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "双东镇场镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1206497995d69738717ec70a11f7f8a",
+      "name": "四川悦享华年健康养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "广汉市新丰镇三亚路二段27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5dd8f24a5337f3a90e042f402090a3f",
+      "name": "四川蜀祥健康管理有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "岷山路一段55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7ff5b15330fe34c19fc2973f1606d85",
+      "name": "德阳市旌阳区孝泉镇卫生院",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "孝泉镇正阳街19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c90ee72b8963d9f482be6b1c09a4addc",
+      "name": "德阳君媄家政服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "天山南路二段西侧b-3办公楼3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7c7020463088a44e5b8f3173554731f",
+      "name": "四川悦享华年健康养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "绵竹市",
+      "address": "飞凫村13栋1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d931fda492bdcc628fd07d7853d403be",
+      "name": "四川恒信万家养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "中国(四川)自由贸易试验区成都高新区府城大道西段399号6栋1单元9层6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1370b8d8ea1f775daa85c09a0c34125",
+      "name": "德阳市旌阳区柏隆镇卫生院",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "旌阳区",
+      "address": "柏隆镇解放街108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e56b72930bf7458eb54f6328abe0bad0",
+      "name": "广汉市小汉镇新兴村老年人日间照料中心",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "小汉镇新兴村十组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e708c6b59580b797cb7efc50b98d15b3",
+      "name": "1绵竹市聚康养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "绵竹市",
+      "address": "紫岩街道城东新区苏绵大道中段33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebbcb310c6d7f2ef2836133769a8ac6d",
+      "name": "四川中青家政服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "旌阳区长江西路9号财富中心B座B幢204号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1f8780ad79a155a6be9265743d81d7b",
+      "name": "四川悦享华年健康养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "广汉市",
+      "address": "新丰镇三亚路二段27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f510e72c6816c3a8ab136cba03a926b6",
+      "name": "颐享家养老服务有限公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": null,
+      "address": "洋河街227号229号231号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc2c1fede5e1faa392c7dab61f303fa8",
+      "name": "德阳爱弥尔家政服务有限责任公司",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "罗江区",
+      "address": "长江东路180-182号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe193c3ba371434aaeae84f41019fb6f",
+      "name": "绵竹市剑南街道剑南镇五路口社区日间照料中心",
+      "province": "四川省",
+      "city": "德阳市",
+      "district": "绵竹市",
+      "address": "剑南镇茶盘街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": "1.0",
+  "province": "浙江省",
+  "city": "嘉兴市",
+  "recordCount": 59,
+  "records": [
+    {
+      "id": "0118b5bf0a5e6cb59f6cb13412be2997",
+      "name": "浙江福如海医养服务有限公司南湖分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "东栅街道纺工南路东侧A幢4楼412室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "085a3fad2dd463a1e18c5e3f73b5e245",
+      "name": "浙江国康养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "银河路400号3号楼5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e923118f452ee6551f66a63ee257211",
+      "name": "秀洲区养老服务指导中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "新城街道秀湖路725号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0eb02ffc4f4a81dc12517ddde0a2f72f",
+      "name": "浙江椿熙堂养老服务管理有限公司海宁分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "海昌街道皮都路39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f67ce2e7fc3668038d8e9af93215c49",
+      "name": "浙江金色年华养老产业集团有限公司平湖分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "平湖市",
+      "address": "当湖街道金领银座415室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "125bb835ed83acee680bd97dbd8483f7",
+      "name": "海宁森灏家政服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "海洲街道长丰路469号国金大厦1幢502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12bce432a87168784fe0f331f0d7bb47",
+      "name": "平湖市老龄事业发展指导中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "平湖市",
+      "address": "当湖街道乐园路1-75号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1314752496740741120",
+      "name": "澉浦镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海盐县",
+      "address": "澉浦镇石帆路392号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1315901991738290176",
+      "name": "梧桐街道文昌社区居家养老服务照料中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "桐乡市",
+      "address": "梧桐街道文昌社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14f6c2a016a0065e68f6254056bcd833",
+      "name": "浙江椿熙堂养老服务管理有限公司嘉兴分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "城东路786号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2353309a369f8646db8c441bc48aa1ad",
+      "name": "嘉兴市月亲医养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "斜桥镇云川路36号盛天云中心9幢903室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "238c12eda446473706ba51a736a17b64",
+      "name": "海宁至善医养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "许村镇安义街111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23de0a1ab92b7cec6594bd6ae9ac8b4e",
+      "name": "海宁易护康医养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "硖石街道农丰路440弄18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "287c7ff074a52e2e75189ff56d82bdd0",
+      "name": "浙江嘉科智慧养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "洪波路310号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a1aa5c9219109e3de1e9d6386575ba5",
+      "name": "浙江椿熙堂养老服务管理有限公司平湖分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "平湖市",
+      "address": "新埭镇大齐塘村平兴公路段雅诺箱包北侧 100米(大齐塘村居家养老服务照料中心内)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d362250b8e6b3ad42871241d843b307",
+      "name": "海宁市卫夷健康管理服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "鹃湖科技城创新园1幢2楼B区206/207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e9d1f7a95c9e3ce4fd42e25880f905c",
+      "name": "嘉兴市寸草心社会服务发展中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "南湖区中瑞商厦13楼1302室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "384b70a76570bc0ecb990f0418c34a7c",
+      "name": "嘉兴市南湖区管佳社会工作服务中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "中山路153号1幢606室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39ee118ae6c78e210be80bc38bbfd05b",
+      "name": "浙江管佳医养管理有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "凤桥镇大星村陆家兜37号101室房屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41c8a1b9b8a1a37a3a87859656863fba",
+      "name": "嘉兴市南湖区养老服务指导中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "湘溪路22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4699233199b1438d54bc77db03ad8b71",
+      "name": "浙江嘉科智慧养老服务有限公司平湖分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "平湖市",
+      "address": "当湖街道胜利路55号301室-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49f8297b9f6941a3cf7c868d8b59c99f",
+      "name": "嘉兴市正阳社会公益发展中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "王店镇永乐路342号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50748241fba8ecf56af1b35ea7d57c0a",
+      "name": "浙江长护健康养老有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "南湖区大桥镇亚太路906号16号楼403室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "532e75848e7a360b341d4121e8587282",
+      "name": "嘉兴佑安养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "经开区中山路672号A栋902室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f0a1bfea766b95df34de49664640d01",
+      "name": "江苏居家乐健康产业有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "苏州市姑苏区吴中西路909号四楼F402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fed632bd86206c08c0591b8c2dbf85d",
+      "name": "嘉兴孝馨养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "长水街道华隆广场2幢北1609室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60c13a35c222a3d52115baf190e37832",
+      "name": "嘉兴福寿康医养健康管理有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63888a59e77e36cd869b762356e44678",
+      "name": "嘉兴市卫夷医养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "中环城市富邦B区2幢4室201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fb7bcf3aab3fac9c7ffafb1b9e2f9d8",
+      "name": "浙江福如海医养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "硖石街道竦秀社区水月亭东路291-A5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7be743dec2135b4b735a482cfb312f56",
+      "name": "浙江嘉科智慧养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "洪波路310号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cd0acd84efb22f8fbb45b2420c8165c",
+      "name": "平湖宜康养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "平湖市",
+      "address": "林埭镇东方红村花胡浜7号底楼东间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d854c574d93aa68c9e120e772600267",
+      "name": "社会化养老服务指导中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "嘉善县",
+      "address": "魏塘街道环北东路518号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "831614dac19b5d485b6e8729bf870243",
+      "name": "嘉兴市康悦医养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "王店镇吉蚂西路183号5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86e580ee488a66eab966c967d87e0be2",
+      "name": "嘉兴市康华养老服务有限责任公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "南湖区建设街道南门农贸市场商住楼9号商店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c34cd3bb738f43045e5c191166a7046",
+      "name": "嘉兴秀洲区管佳社工服务社",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "殷秀路1090号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92fa1ac35f2ebe56afb8c5d32404fb8f",
+      "name": "嘉兴市管佳现代服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "南湖区中瑞商厦 1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b74383118cd33a77e3ecf09115430c4",
+      "name": "嘉兴康润丰健康管理有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "高照街道97号0003幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9dcc1a148bb346727c62a4488cad0e25",
+      "name": "椿熙堂养老服务管理有限公司嘉兴分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "经济技术开发区颐高数码大厦 1-2幢2-2001室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a24394afc37b972c2acfbdf482a74293",
+      "name": "浙江鸿城康养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "为民路27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a53ebe1e6406f59b609dbf610f780e50",
+      "name": "浙江福如海医养服务有限公司南湖分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "南湖区东栅街道纺工南路东侧A幢4楼412室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a594c170f7776fa36657cbfcc0c75e97",
+      "name": "浙江国康养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "银河路400号3号楼5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a729c7eb08e6c5fee18d2df9aa8f12a7",
+      "name": "嘉兴市孝慈项目策划服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "新塍镇兴镇路99号2楼2-3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad551ecde7843ff2051b4471aa5cbc05",
+      "name": "海宁九久夕阳红医养管理有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "马桥街道吉恩仕大道28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae5a575e7e46acbd313a0b5416cb0ca9",
+      "name": "嘉兴佑安养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "经济技术开发区中山路672号A 902室办公室房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b14b6d53351e8b4a09755d8c9699597f",
+      "name": "嘉兴市寸草心社会服务发展中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "中瑞商厦13楼1302室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b19fbde4b12cb5166ebac607cff08b4f",
+      "name": "嘉兴市卫夷医养服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "南湖区中环城市富邦B区2幢4室201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b233c14172212fde0cbccfb341b9df9e",
+      "name": "浙江福康通智慧养老服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "平湖市",
+      "address": "杭州市西湖区文二路391号西湖国际科技大厦5号楼4层407室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b69c5f789edd7535ea921260df7a5346",
+      "name": "浙江管佳医养管理有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "南湖区凤桥镇大星村陆家兜37号101室房屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b964bf1fb7e075912dcd93470f66ee2e",
+      "name": "嘉兴市管佳现代服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "中瑞商厦1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbbc240a54868f6cc3087cff620d4abc",
+      "name": "海宁市月亲社工服务中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "梅园路227号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d07910c470fc9c4c2f9913a1e4ea1f5f",
+      "name": "嘉兴康茵健康管理有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "秀洲区嘉北街道禾平街228号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d59d188e1d4111a7f6aae59158987539",
+      "name": "海盐县养老服务指导中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海盐县",
+      "address": "武原街道海兴东路63号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df19a2fa755127533775f75b394d1eb5",
+      "name": "嘉兴市金管佳家庭服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "南湖区",
+      "address": "秀洲区新城街道启蒙路1号康养中心二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e76cfd220fedc41bda2b82a176572158",
+      "name": "海宁市至善社工事务所",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "许村镇报国村郭家庄68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e87ed82ff890d4e824bddb9ee44e6ce2",
+      "name": "海宁市硖美文旅发展有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "硖石街道风和丽苑风和二路86号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec5690c491370f954134c6a74329ced5",
+      "name": "嘉兴经济开发区嘉北街道振兴社区和悦公益服务中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": null,
+      "address": "嘉北街道城北路与沐阳路进交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2a04853f0679193768cb3d38a7e69da",
+      "name": "海宁市养老服务指导中心",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "海宁市",
+      "address": "南苑路358号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f388cd6c8365bba773be4578674662f3",
+      "name": "嘉兴市金管佳家庭服务有限公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "秀洲区",
+      "address": "新城街道启蒙路1号康养中心二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe9c04332ece2ebc59c3f0cdda22092e",
+      "name": "浙江皓月朝阳科技有限公司平湖分公司",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "district": "平湖市",
+      "address": "当湖街道当湖西路388号209室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

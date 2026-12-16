@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河北省",
+  "city": null,
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "0684b55efab74eb7ac1ffa8328c7a393",
+      "name": "京新社区老年人日间照料服务站",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "京新风景园a区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10ce198cb0191e1cbc4b2746410f3bfd",
+      "name": "圈头乡医养结合服务中心",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "保定市安新县圈头乡东街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2eb9aaa3be6741bebe17c6386609a595",
+      "name": "渥城西老年人日间照料服务站",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "安新县南大街164号渥城西社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44398cdc1013e1e03a1d2f8da6a9b206",
+      "name": "龙化乡医养结合服务中心",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "保定市高阳县龙化乡龙化村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4fb896eddc4f4a7f906e762af4ea6e89",
+      "name": "雁翎社区老年人日间照料服务站",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "雁翎东路南侧88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b43b0248ae490774b0cd9a94bd8ec2c",
+      "name": "安州镇医养结合服务中心",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "安新县安州镇西角村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9da35560a6e74be4a2013641cec0b51f",
+      "name": "迎晖社区日间照料服务中心",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "雁翎东路明珠湾小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "baad0c3e899405ab2b94d946d9e5ff6c",
+      "name": "刘李庄镇医养结合服务中心",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "安新县刘李庄镇郝庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bad230a739c445e9ab209ac6074ebd2a",
+      "name": "正义社区老年人日间照料服务站",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "正义路法院西行100米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7664c1a71a147c1aac17911da38cb70",
+      "name": "育才社区老年人日间照料服务站",
+      "province": "河北省",
+      "city": null,
+      "district": null,
+      "address": "育才东路136号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

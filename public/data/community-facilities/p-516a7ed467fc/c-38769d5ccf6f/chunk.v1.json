@@ -1,0 +1,890 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "广安市",
+  "recordCount": 49,
+  "records": [
+    {
+      "id": "011b765664db28b4257d7c940bbe8214",
+      "name": "广安巧嫂家政服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "武胜县",
+      "address": "沿口镇弘武大道东段145号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0280fde223474253e81b984873e09473",
+      "name": "邻水县亿豪养老服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "邻水县",
+      "address": "鼎屏镇古邻大道北段335号201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "063a75a4c281479293942251ed48759d",
+      "name": "代市镇龙泉社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "代市镇龙泉路396号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e2eebc3233f0be2056806ed6f781aa1",
+      "name": "武胜暖阳养老服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "武胜县",
+      "address": "沿口镇振兴路413号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2597c5d358aa0c9f573f9a742c8ad2a9",
+      "name": "广安幸福家园养老服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "华蓥市",
+      "address": "双河街道廨院社区红光南路棚户区项目4号楼42号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26825262ecf377b4cd43293c6129f801",
+      "name": "广安市前锋区观阁镇社区养老服务综合体",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "观阁镇东街6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28e1e1e026e2ae37c3501eba3e6a4b92",
+      "name": "大佛寺街道滨河花园老年活动室",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "大佛寺街道红辉社区滨河南路106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d89d296af1c808dd647fec514ed54eb",
+      "name": "龙塘街道福兴苑老年活动室",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "龙塘街道永前大道永前大道中段166号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f2c39f6f0b241d2aaf4f99834a87f8f",
+      "name": "大佛寺街道中城社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "文艺路7号3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f3e933dbc5c305e02a491f44f1c2355",
+      "name": "川东家瑞城市管理服务有限责任公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "岳池县",
+      "address": "九龙镇翔凤大道下段277号东城明珠商铺4栋2-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4139f3b6f43a4a1e858b5ad7cd58e325",
+      "name": "观阁镇观音阁社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "观阁镇正东街81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4324ad57692252e5647d158e5c5b91d4",
+      "name": "广安市广安区居家和社区嵌入式养老服务中心",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "广安区",
+      "address": "民和街79-99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b178b9b56c3a285040a73d8a2669222",
+      "name": "广安賨州姐妹家政服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "岳池县",
+      "address": "广安区建设路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ff4a9049535256a0a3f5e76765d1964",
+      "name": "华蓥市蓥光护理服务有限责任公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "华蓥市",
+      "address": "望月街11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51711b32ccc918cec700c3095900ff22",
+      "name": "四川省民新巾帼家政服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "广安区",
+      "address": "万盛中路212号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53c4c6299ef04e6b840eae4a824299f9",
+      "name": "代市镇光明社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "代市镇光明社区永兴街132号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "593fd0b516554fd79c82a703699c0a9f",
+      "name": "虎城镇百佛社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "虎城镇尚志街73号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5cfff0b3366e4a2d82420f362788ef5b",
+      "name": "大佛寺街道幸福社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "大佛寺街道幸福社区幸福路57号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e97435ec68a438ca201336a76eda0f9",
+      "name": "大佛寺街道得胜社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "大佛寺街道得胜社区大石场路中段761号—773号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61df1cc1aa4e4433b6241ac10ef621f8",
+      "name": "广安市广安区浓洄街道综合为老服务中心",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "广安区",
+      "address": "新平街（柑子园社区旁）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62a60b2caff047db8c084a2e60d7eda4",
+      "name": "观塘镇观新路社区日间照料中心",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "观塘镇鸽子岭街27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "645eb69ab7b9ba3ec3f557f8c586a9a2",
+      "name": "广安世纪医院有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "文艺路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75429c4bc4364a2c8606517659ad7388",
+      "name": "广兴镇广龙社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "广兴镇广兴街32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f4935259493910ec3ae642ac41ae61f",
+      "name": "四川仁睦养老服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "武胜县",
+      "address": "南充市顺庆区吉庆巷105号1层14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "822b236f09773665bc1ce05343a1a6bd",
+      "name": "四川志静希科技服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "武胜县",
+      "address": "广安区凌云东路578号5幢、407、408号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90154f70689c4fa3990756f2a35f5c72",
+      "name": "观塘镇朝阳社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "观塘镇兴朝路101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94964d4948f4769d8d4b7bb8667995b6",
+      "name": "四川瑞康佑健康管理有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "武胜县",
+      "address": "工业集中区中滩桥片区创业路88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95c0f521d48c8674a2e900795202043f",
+      "name": "四川志静希科技服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "广安区凌云东路578号5幢、407、408号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9d73993310cc4ff63b973174fc2ddda",
+      "name": "邻水弘扬健康养老服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "邻水县",
+      "address": "兴仁镇河边街23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bab0ec6546024664885dbbb8af031d39",
+      "name": "枣山街道黎明社区日间照料中心",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "广安区",
+      "address": "物流大道西段2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc78b344715a0e5ee1bcb393a0d4a9b8",
+      "name": "广安市前锋区龙塘街道泰和小区老年活动室",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "龙塘街道永前大道北段50-56号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bddc67889eb8c52492f2e80cc0b477c3",
+      "name": "广安賨州姐妹家政服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "广安区建设路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be4636b2c100e24367b1e30b1936b7ba",
+      "name": "广安市前锋区阳光社会工作服务中心",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "永前大道435号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0d5c915937c41b3b8f03de9eb8eaf54",
+      "name": "大佛寺街道红辉社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "大佛寺街道滨河南路36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c183b88d58c58d4b8577880fb18f904f",
+      "name": "新孝道养老服务有限公司德阳分公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "邻水县",
+      "address": "德阳市旌阳区庐山北路一段38号德阳万达广场11栋15-17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3cf23e05c614da7af4ea81e4d056478",
+      "name": "龙塘街道综合为老服务中心",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "弘前大道246号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd28b2a2134c475688e191bc710f1476",
+      "name": "观阁镇六方碑社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "观阁镇六方碑社区兴民街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfea6033f1e6bfd1428183e9054a60ac",
+      "name": "广安市前锋区茂源家政服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "福安巷83号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2fe61c41df565d4f9c86f584b568ca4",
+      "name": "广安市前锋区代市镇养老服务综合体",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "代市镇利民街104-106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4095f0e5903b22a9ffcc502c40d40b4",
+      "name": "广安賨州姐妹家政服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "广安区",
+      "address": "建设路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ddbd175c143c4d60889b8a6388d7fd2f",
+      "name": "龙塘街道平桥社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "龙塘街道文明巷14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dfb53337626786c90d2825cf8b1ac135",
+      "name": "广安强鸿养老服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "武胜县",
+      "address": "沿口镇真静街10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dff771eaf9104deba30664bbd56d555f",
+      "name": "大佛寺街道为老服务中心",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "永前大道461号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e02d5d42ad186488788cf36b6e78a11b",
+      "name": "广安市前锋区虎城镇紫龙村善美大院多功能养老服务站点",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "虎城镇紫龙村第三村民小组154号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e60e9675a10a4f30a51521232233eec5",
+      "name": "广安区北辰街道为老服务综合体",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "广安区",
+      "address": "北辰街道辰湖路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef990a688e974d1856565a9929450cbc",
+      "name": "广安賨州姐妹家政服务有限公司",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "邻水县",
+      "address": "广安区建设路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5da906561d94efbadd75ad0c8016f58",
+      "name": "龙塘街道大桥社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "广前大道539号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb06a8abfedc455a90e76ff92f8defc3",
+      "name": "龙塘街道玉堂社区养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "民生路中段74号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fee787cabf2e4327a5d3aec55f745aff",
+      "name": "观阁镇石船村养老服务驿站",
+      "province": "四川省",
+      "city": "广安市",
+      "district": "前锋区",
+      "address": "观阁石船村9组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

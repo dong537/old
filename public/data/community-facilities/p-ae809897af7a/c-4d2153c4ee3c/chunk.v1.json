@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "北海市",
+  "recordCount": 27,
+  "records": [
+    {
+      "id": "1f4ad928f0955554804f592dd4a11f9c",
+      "name": "广西优护养老服务有限公司合浦分公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "合浦县",
+      "address": "廉州镇廉田路中三巷8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a17eef3a2e7e747de17d97c0e0cbff8",
+      "name": "天赐良缘居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "天赐良缘小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33d041347f3287ed33430bb877810b2c",
+      "name": "银滩新区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "银滩镇北背岭村委旧村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3de0a602c540a9f87eabb1588811e26e",
+      "name": "合浦县天与智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "合浦县",
+      "address": "廉州镇龙门路1号龙门馨园一期2幢一单元1-2号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4138d7b2871a0c33475be5696beb25f9",
+      "name": "北海天与智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "铁山港区",
+      "address": "银海区长沙路102号吾悦华府26幢101号铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "461fb587102be41f0f7443c661501491",
+      "name": "广西旅发集团北海健康养老有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "海城区中街街道广西北海市海城区北部湾中路北、文明里109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59c8ec17f21b0b1c3c674584d414475f",
+      "name": "北海市易得康养老服务有限公司合浦护理站",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "合浦县",
+      "address": "廉州镇锦华花园A12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86eb6562c6509209d93fbeab5801d39e",
+      "name": "北海市乐龄文化养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "海城区云南路171号未成年人保护中心604室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "880959eafbac66760532ad28c4896adc",
+      "name": "北海市铁山港区优享养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "铁山港区",
+      "address": "南康镇朝阳大道南原福利中心办公楼101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8dc6d284630a339b0ad9cc52ea363b22",
+      "name": "北海天与智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "海城区",
+      "address": "银海区长沙路102号吾悦华府26幢101号铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "931ced31d5310e89b16f464873d41bc0",
+      "name": "广西安好医院有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "广东路188号圣美阳光家园13幢4单元102房；",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "967e1512c63c1b0f38c1e4c356816c3e",
+      "name": "北海天与智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "长沙路102号吾悦华府26幢101号铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0c7d4b14aad03df44762b60b885e79b",
+      "name": "北海市易得康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "海城区",
+      "address": "贵州路122号蜀秀花园D区2幢3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8aa421b894ddb357620288dc8ef90bc",
+      "name": "北海颐和养老服务有限公司合浦支公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "合浦县",
+      "address": "廉州镇平田开发区华发花园5号区第55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7c441b00ad3151911f2c4e4fbebbd4b",
+      "name": "北海市乐龄文化养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "海城区",
+      "address": "云南路171号北海市未成年人保护中心604室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8e84385472aea890b57654c1121cc00",
+      "name": "北海悦长护理有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "深圳路77号香格里拉豪苑2幢106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c26094e867b5aad3b67fb69f5432147c",
+      "name": "广西旅发集团北海健康养老有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "铁山港区",
+      "address": "海城区中街街道广西北海市海城区北部湾中路北、文明里109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4652b2bc3e170c9929cbb41f7d3e2d4",
+      "name": "北海悦长护理有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "海城区",
+      "address": "深圳路77号香格里拉豪苑2幢106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c74bc07c717aee327ef3a7fbd8869440",
+      "name": "北海安康泰养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "海城区北京路桂城大厦A座1402",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9dd6cac7c9a3991127fda86a1f8496a",
+      "name": "广西安好医院有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "海城区",
+      "address": "银海区广东路188号圣美阳光家园13幢4单元102房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc629a7bf975be72ceab715b5eb5f877",
+      "name": "北海市易得康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "海城区贵州路122号蜀秀花园D区2幢3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc9d990005728750bdd90448b104d0f2",
+      "name": "北海市华侨医院社区养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "创新路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6091d4fc38939ff1129e17d71f722d2",
+      "name": "北海市一家依健康产业发展有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "海城区",
+      "address": "深圳路61号一家依海城护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de3dd46c6d4af29c8b713764257e73de",
+      "name": "广西惠仁养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "合浦县",
+      "address": "绕城路137号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef84bd02e7cacf9bdeffdfe466dbddbd",
+      "name": "北海乐善居健康产业有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "海城区",
+      "address": "四川路30号越亚天赐碧园11幢商铺104号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f33fa9d5030162a6bf6aac80ca536a83",
+      "name": "广西康福慢病健康管理有限责任公司北海分公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "铁山港区",
+      "address": "海城区云南路107号景海豪庭9栋0106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f67eea35da7ff98c80215f29a3b69cc7",
+      "name": "北海桂康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "district": "银海区",
+      "address": "云南路晋海御园2幢4号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖南省",
+  "city": "湘潭市",
+  "recordCount": 24,
+  "records": [
+    {
+      "id": "12905925ab547c779db04ce47c4bb1e3",
+      "name": "湘潭市一屋人家政服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "九华街道将军渡社区5栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1514c6ba34dd417c3a38c7dab2dce822",
+      "name": "长沙长护养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "长沙市开福区湖南省体育场全民健身大楼2栋7层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b4b5b94eeeeb03796dc154a03f22ee1",
+      "name": "湖南晨辉怡居养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "雨湖区昭潭街道南岭南路白石古莲城兰亭苑1栋3单元0503001号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31cc8bd2c5d190a1e45f7fe1347cdb15",
+      "name": "湘潭椿熙堂养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "岳塘街道建设南路90号华隆步步高广场二期1901009-1901010号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39e4c4fbc7d932c6124aa643b08e663e",
+      "name": "湘潭福寿康健康养老服务有限公司雨湖佑护理站",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "雨湖区雨湖路260号雨湖大厦福寿康雨湖佑护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "439f6a6031a1b792a5a7e1e1978aba67",
+      "name": "湘潭璞缘养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "万达广场A座27楼27120室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48c9b987515d4a36952a581871148af6",
+      "name": "湖南佳护康养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "城正街街道韶山东路56号鸿发大厦7号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a8488f453398440ca0590f31a96f6f0",
+      "name": "湘潭市俪樱健康管理有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "数据大厦14楼1425",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d752e064f9beae797d49dc69c14c935",
+      "name": "湘潭市荆鹏养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "建设南路6号（友谊广场）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "533d03fa68928c1141b236fb3e98ff90",
+      "name": "湘潭祥祈养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "云塘街道韶山中路89号中荣时代广场9层905、907室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5eac9e369289bee73e91c6eb66a443c0",
+      "name": "湘潭贤芳苑养老服务中心有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "湘潭县",
+      "address": "岳塘区下摄司街道和平东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f3629acde774dba88d2a0fec972dacf",
+      "name": "湘乡市悦福养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "湘乡市",
+      "address": "棋梓镇水府村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79ae7187c0c089373d6710fd7ae967fa",
+      "name": "湘潭市荆鹏养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "建设南路6号（友谊广场）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "842270aa799937b3fddd678ff7807970",
+      "name": "湘潭贤芳苑养老服务中心有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "岳塘区下摄司和平东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85cf188cc035e7e16588403c5bb5e179",
+      "name": "湖南禾康智慧养老产业有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "建设北路54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e5483203923e2cff6bd1909964354fc",
+      "name": "湘潭潇湘恒泽智慧养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "文化街公安局宿舍临街1-6好门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aec199cd05d941936b40ea269b62afe8",
+      "name": "湖南佳护康养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "雨湖区韶山东路56号鸿发大厦7号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bba2da792ff9d0c3b3209432f723791e",
+      "name": "长沙长护福橙养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "长沙市开福区湖南省体育场全民健身大楼2栋7层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "daee350ee605d61ce50b561e076de47d",
+      "name": "湘潭潇湘恒泽智慧养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "雨湖区文化街1-6号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f68575aa230b2660e387c4c54166a4a9",
+      "name": "湘潭福寿康健康养老服务有限公司雨湖佑护理站",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "湘潭县",
+      "address": "雨湖区雨湖路260号雨湖大厦福寿康雨湖佑护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6f20e560026318af635421c976e0b6e",
+      "name": "湘潭市雨湖区锦德老年公寓",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "岳塘区",
+      "address": "雨湖区邹家湾",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9553eb953bf40a0ad36897854eb02b9",
+      "name": "湘乡市勤家养老服务有限公司",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "湘乡市",
+      "address": "毛田镇勤家村原石洞小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f988113625bbb3481efe3df4d94de7b5",
+      "name": "湘潭福寿康健康养老服务有限公司雨湖佑护理站",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "雨湖区",
+      "address": "雨湖路260号雨湖大厦福寿康雨佑护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd535c840da17e5f7d691a74ea45b67a",
+      "name": "韶山市幸福快乐一家亲养老院",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "district": "韶山市",
+      "address": "清溪镇如意村日新组3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

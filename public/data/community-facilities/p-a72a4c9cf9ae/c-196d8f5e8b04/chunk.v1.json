@@ -1,0 +1,2258 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "忻州市",
+  "recordCount": 125,
+  "records": [
+    {
+      "id": "020547df675149a388801a8d333be6ba",
+      "name": "阁街村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇阁街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c4693a064764991992c529f846a8959",
+      "name": "择善村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "静乐县",
+      "address": "择善",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e9d04eb22b44ff62f13af017c3335c7",
+      "name": "康乐社区养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "保德县",
+      "address": "府前大街99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f225fe1ee2e4e6eb09354823e0bfa84",
+      "name": "智村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "晋昌镇智村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11bff9f4992e427c9eabb8631d0fd7ff",
+      "name": "五台县阳白乡上金山村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "阳白乡上金山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11d3509b4a5d4afcafe941eb054f9c6e",
+      "name": "东霍村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "南王乡东霍村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "143d9194e1534846a68c044ebf8e6853",
+      "name": "五台县白家庄镇中庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "白家庄镇中庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "173b1975861d44719ac3e1590661e288",
+      "name": "平东社老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇平东社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d289a67a68c41d68c0c92d5ecf8bc75",
+      "name": "庆鲁村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "静乐县",
+      "address": "庆鲁村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e0c0d2550044ed685a5002ef87db2c9",
+      "name": "五台县东雷乡大王村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "东雷乡大王村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "235408905a06d281e82f6be2b20b579c",
+      "name": "宁武县滨河社区花园路养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "花园路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "237a1111d8984b92993503bfacb113fb",
+      "name": "广惠园社区日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "岢岚县",
+      "address": "广惠园移民新村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26636496122f4fdd8ec7c64648a9d996",
+      "name": "白村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡白村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2936210bcb5d429d9758050d863cf259",
+      "name": "湖村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "南王乡湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a27245ff76c410382ab58d8e17cec85",
+      "name": "金山铺村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "忻府区",
+      "address": "忻口镇金山铺村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b18a1a0ce3746b59f7d54562e7bb996",
+      "name": "三马营村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "宁武东寨镇三马营村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c550b005ab0c6038c31888af50027b2",
+      "name": "山西喜腾贸易有限公司",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "静乐县",
+      "address": "鹅城镇朝阳街84号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c9bb993b7e443ab8b85b089f9d40944",
+      "name": "赵家沟村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "石家庄镇赵家沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d2cd7f67ab443368315c8dcd73d2fda",
+      "name": "上余庄村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "余庄乡上余庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ff5070c5c254116a2652c430cae7016",
+      "name": "西社村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇西社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3159815894ca49d8a238279ccca85bd9",
+      "name": "后营村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "季庄镇后营村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3443079a9a474a638db2883189c05bea",
+      "name": "李家坪日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五寨县",
+      "address": "李家坪乡李家坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35e4c37ce6014b10931ca2445b647b8d",
+      "name": "蒯屯关村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "宁化镇县蒯屯关",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "365d327a9d714b88bca1409cd68e66b9",
+      "name": "刘家园移民村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "惠民路与滨河北大街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36ce7831073b4dde87e6bbc8d29af950",
+      "name": "前营村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "季庄乡前营村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38b83c56bd844e06b95556c5a541e98a",
+      "name": "东寨村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "东寨镇东寨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "392502d87e924388a2f34ade2bb2c9d0",
+      "name": "头马营村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "宁化镇头马营村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39640c0de1f142e19fdd9f74f7c7a999",
+      "name": "店儿上村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "神池县",
+      "address": "龙泉镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3de393f7848f40a9acaeb496eb246fdd",
+      "name": "圪廖村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "迭台寺乡圪廖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e1f8618b5d242dfa28b6db046621289",
+      "name": "盆子水村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "静乐县",
+      "address": "双路镇盆子水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f0f50dea7b4f49306192ce33dda1093",
+      "name": "偏关县聚福苑社区幸福养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "偏关县",
+      "address": "新关镇护宁路马家坡聚福苑社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43f3b692f097cb4d481803cbfd2445ce",
+      "name": "凤凰水乡移民社区养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "滨河南大街凤凰水乡移民社区临街房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45cf37b3c5abac6c1fca82b2ef6a4f20",
+      "name": "五台县净丽家政服务有限公司",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "台城镇泰安街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "477bebbf01564b82a6d93035a85a4f3b",
+      "name": "东力村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "蒋村镇东力村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "487a3d3ebeab412895b7c6c04afa74f6",
+      "name": "河曲县惠通社区居家养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "河曲县",
+      "address": "西口镇惠通社区河曲县昊宇养老服务有限公司",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4979e815c548583117c98c81319e4916",
+      "name": "代县上馆镇滨河社区幸福养老中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "代县",
+      "address": "滨河小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49f44919f8a54b538f2579b6b967054a",
+      "name": "河西村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "阳方口镇河西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b44038c43d7468f90d4ffebfcba6305",
+      "name": "东马坊村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "东马坊乡东马坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c773efd7f70432a9c1f14819d400601",
+      "name": "窑子上村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "神池县",
+      "address": "龙泉镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d2e40b3c7fc40f1b2ef92eaae9b1120",
+      "name": "河曲县幸福社区老年餐厅",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "河曲县",
+      "address": "西口镇幸福社区河曲县好味源餐饮服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d46bec1e55c44c5ba9720fe0aaa8858",
+      "name": "原平市吉祥花园社区幸福养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "原平市",
+      "address": "吉祥花园小区2号楼高层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d5296ed915140b0b73d804f3a682a4f",
+      "name": "宁化镇北屯村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "宁化镇北屯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e6c0541d47fbe64f08af31eed27b1fa",
+      "name": "河曲县滨河社区老年食堂",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "河曲县",
+      "address": "恒苑尚水底商2号家2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "503cf998f23b4e39b5123c64368d1968",
+      "name": "化北屯村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "宁化镇化北屯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52886f65cb16d4b2bacc499cc46ff4b2",
+      "name": "神池县龙泉镇杨家坡村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "神池县",
+      "address": "龙泉镇杨家坡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57cd34a5760a35a343764ccade577c08",
+      "name": "保德县惠民社区老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "保德县",
+      "address": "西城区惠民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "589c09feb9734424a602e2bac4d8ea0e",
+      "name": "西马坊村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "西马坊乡西马坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a5014bcc9df4326ae8a7382fa6981e9",
+      "name": "五台县陈家庄乡胡家庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "陈家庄乡胡家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5accecf606dd4d5a99c05fc9e5c357fc",
+      "name": "桃花洞社区养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "岢岚县",
+      "address": "振西路37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b7351204c81422aa7e36ed62c5d4f25",
+      "name": "枣林镇鹿蹄涧村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "代县",
+      "address": "枣林镇鹿蹄涧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b7dbd92de004ed48f73cfcda8c9dd6e",
+      "name": "北社西老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "北社西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bafae00dd813668f1f8e10f1de2d0a3",
+      "name": "三井镇马仙庄村老年食堂",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "岢岚县",
+      "address": "三井镇马仙庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e16b0fdf0d14d7281b36db863781663",
+      "name": "南门外老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇南门外村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6035ab434d5f42c28d9360ab297dc700",
+      "name": "北庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡北庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60f82f113b111506db48a3c48df7bbd1",
+      "name": "桥西街道怡居苑社区幸福养老工程",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "忻府区",
+      "address": "桥西街怡居苑C区底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61bdc904ce104db2a1f599a1b7151b5c",
+      "name": "南王村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "南王乡南王村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61da22ea046f4e3e890e72f29b6ae8e4",
+      "name": "中霍村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "南王乡中霍村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62e00c3fdced4532a8587f1c068b1dcd",
+      "name": "五台县西米市社区日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "西米市街台中路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64f85de71d81d3e57cb0080704d2e098",
+      "name": "旭来街道龙翔社区幸福养老工程",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "忻府区",
+      "address": "凌云街龙翔小区底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "660c219ed1cf4c009b9b582ae46d0fbf",
+      "name": "二马营村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "东寨镇二马营村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66712e03bfd8681b5ea167bf6fe8a354",
+      "name": "李家沟乡范家塔村老年食堂",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "岢岚县",
+      "address": "李家沟乡范家塔村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67cb2caef662bbf036cd681412657f23",
+      "name": "偏关县东门社区幸福养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "偏关县",
+      "address": "城内普泽街东门社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cfdc2737bd549e89b112303e53f494e",
+      "name": "管家营老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "神山乡管家营村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f0019ffbed64d35ad7e07e865a67deb",
+      "name": "五台县建安镇刘家寨村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "建安镇刘家寨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70317a8734bd4281890349562f610b3f",
+      "name": "横山村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "季庄镇横山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "709cad282ac3466d892ab4190f34057a",
+      "name": "怀道村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "怀道乡怀道村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c2d3fe321dc4f38a8b79aac2fc48616",
+      "name": "繁城镇古家庄",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "繁峙县",
+      "address": "繁城镇古家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c6ee827919d4ec4831318dbe9c2253b",
+      "name": "复兴村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡复兴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f80f758c08f42ffbc1cc4b769d1cd54",
+      "name": "东街村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇东街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "806d3a282e894b79bfa3a2c6410d40ed",
+      "name": "五台县耿镇镇侯城围村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "耿镇镇侯城围村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80a34a8c1a2d20a8e3c8db1461f9f987",
+      "name": "前湾社区老年活动中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "保德县",
+      "address": "东关镇桥西街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80fd37e0ce164c22ab025d00873ef889",
+      "name": "曲峪村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "静乐县",
+      "address": "曲峪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81f3adca5208450389186dcec3fdb61d",
+      "name": "赵家庄老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "河边镇赵家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "842255bd1b664d57abe4fcceef1f4135",
+      "name": "大南庄老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡大南庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85dea1142585414cb3013839854df320",
+      "name": "邱村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "季庄镇邱村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "866c52b7e4384f95854a23a51212e955",
+      "name": "季庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "季庄镇季庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8984d630360c439b9b0250d6824e2114",
+      "name": "廻凤村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡廻凤村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bfa9be618c84e468c9453e8c5416222",
+      "name": "忻州市忻府区心连心智慧康养居家养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "忻府区",
+      "address": "豪景佳苑南门商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8de8d927e162116c84895810bcf1a2a8",
+      "name": "保德县尧坪社区老年服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "保德县",
+      "address": "西城区惠民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e377cab62584ee1ac97e9602bfe3ecf",
+      "name": "下汤头老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡下汤头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f9a3267728e4c9996f9fbec53ac36c9",
+      "name": "川湖屯村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "石家庄镇川湖屯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ffc6276d9994c3097d83b81f715853e",
+      "name": "繁峙县繁城镇泽萌泉村民委员会",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "繁峙县",
+      "address": "繁城镇泽萌泉村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "907a9d1967ed4b40bd0460abb4286b30",
+      "name": "峪口镇沙洼村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "代县",
+      "address": "峪口镇沙洼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "919c0b86f85b461ca246f6287c38577a",
+      "name": "西河头老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "晋昌镇西河头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91eee2f6cd87657263fb7b1a116d154e",
+      "name": "八角镇区域养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "神池县",
+      "address": "八角村中学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9288b4082265426a95d3871a9393ce43",
+      "name": "西城社区养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "岢岚县",
+      "address": "岚漪镇居仁街政法巷01巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93f5d47b1762435c99b7b70b2cf4a919",
+      "name": "黄咀村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡黄咀村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94c73bfb92eb48c69ec2b08322cd5b6e",
+      "name": "中所日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五寨县",
+      "address": "中所村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95890dbbfb374d4aabd2df715e5e6514",
+      "name": "草泉村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "蒋村镇草泉村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "983370f92075449591548d6885a96869",
+      "name": "南街村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇南街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9aa58eaef34d451cbeb35b043bf05ea8",
+      "name": "沙畔村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "河曲县",
+      "address": "西口镇沙畔村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e6824c88113484923e5922ea90959e1",
+      "name": "五台县台城镇西米市托养服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "台城镇西米市街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e841a4efc4b5d67bb8b7d59aa52aca9",
+      "name": "保德县莲花社区养老工程",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "保德县",
+      "address": "康家滩村原小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5753f903cbea95724bc27c2269bdc7d",
+      "name": "开发路社区幸福养老中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "神池县",
+      "address": "龙泉镇开发路龙泉卫生院对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa91b31d792d4a329cf49bf22479e662",
+      "name": "惠民社区日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "刘家园移民村惠民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1a323b60634491da8285f4da5d7f185",
+      "name": "静乐县鼓楼社区养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "静乐县",
+      "address": "鼓楼街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3c6c4ee77544f04bf4283ee850fd059",
+      "name": "咀子村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇咀子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9261706d545433da74fd21eb7549bd3",
+      "name": "闫家庄老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "河边镇闫家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba4bc854113749d2bf3a728f2f9d9b14",
+      "name": "北社东老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇北社东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb14e9b1ab8c42aa8e3a6dd719ae915b",
+      "name": "赵村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "南王乡赵村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be0ddfe7a51440d5b8282f5bed763723",
+      "name": "上汤头老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡上汤头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bede353938234a3393a4ea153ec6ecda",
+      "name": "繁峙县社区居家养老中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "繁峙县",
+      "address": "政府后",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c188b67c902c4a70a96c3908950f5b72",
+      "name": "卫村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "神山乡卫村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c31fc42a55104108843b8fe5c3532012",
+      "name": "杨芳村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "晋昌镇杨芳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c67180be0bc141f2a41ee95723ca8fd3",
+      "name": "城内村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "晋昌镇城内村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6acd6a4a91fd9b3129d5c3e659f44ef",
+      "name": "定襄县受禄乡于家庄愉悦家园养老中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡于家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c79cbc57573b41878df20b5b0bc0ec02",
+      "name": "幸福社区日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "滨河大街中环路幸福家园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca170789007c07963cd0eccf2292f94d",
+      "name": "漫岩村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "静乐县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce3c0b9782ff467582f2325134312ee8",
+      "name": "岚漪镇北道坡社区养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "岢岚县",
+      "address": "北道坡社区院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3d7ac253f46497fbe6db0706c23bf60",
+      "name": "官庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "南王乡官庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3fb285bea5f473fbfbde5b558475d80",
+      "name": "镇安寨老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "神山乡镇安寨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6714afbd2b8441db805c47118d1359e",
+      "name": "新堡村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "石家庄镇新堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e36f21f2ec4d4216842463e7d4e38a95",
+      "name": "阳方村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "阳方口镇阳方村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4a534ec567a4591a742804314ed0dd9",
+      "name": "闫家崖村日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "宁武县",
+      "address": "东寨镇闫家崖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4d755f8f93f4b5b9545d493555ad63e",
+      "name": "北受禄老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "受禄乡北受禄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5db1dfa1e3b42909dbdf3926ee25ef6",
+      "name": "五台县耿镇镇河西村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五台县",
+      "address": "耿镇镇河西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e69170d20f3c4f77825cf2bbb9e3da7b",
+      "name": "凉楼台老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "季庄镇凉楼台村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e98471dfbdec43708ec6ef77b8b36335",
+      "name": "忻州市仁泽健康养老服务中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "忻府区",
+      "address": "云中路晶品广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb70f05f8b4b44e998c16c8b5f48a0a4",
+      "name": "闫徐庄老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "季庄镇闫徐庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "effb7f462484b2690cfe280322ea8d45",
+      "name": "忻州洁美家政服务有限公司",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五寨县",
+      "address": "砚城镇运输街民生小区11号楼一单元301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f67c9cf2a8534c91ad3cdc12f6b0704c",
+      "name": "河一村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "河边镇河一村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8ca4d15e52de3698397982841727d9d",
+      "name": "山西银发康居养老服务有限公司",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "五寨县",
+      "address": "太原市小店区南内环街102号阳光数码港2幢5层5038室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fca4600bddf227339c8a9957fb9ee80a",
+      "name": "岢岚县大涧乡阎家庄村老年食堂",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "岢岚县",
+      "address": "大涧乡阎家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd0d80c8e3af4e4e931700e6ba6053d0",
+      "name": "西街老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "定襄县",
+      "address": "宏道镇西街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fdd37a4025d543e18be294502a2e2411",
+      "name": "温岭村老年人日间照料中心",
+      "province": "山西省",
+      "city": "忻州市",
+      "district": "神池县",
+      "address": "龙泉镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

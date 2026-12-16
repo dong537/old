@@ -1,0 +1,2690 @@
+{
+  "schemaVersion": "1.0",
+  "province": "海南省",
+  "city": "省直辖县级行政区划",
+  "recordCount": 149,
+  "records": [
+    {
+      "id": "0057e59b87bb11e03a2bf6f3bae7b876",
+      "name": "孝邦健康管理有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "昌江黎族自治县",
+      "address": "昌江大 道东侧山海黎巷 S14 栋 01028 号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "022dda9a30614de3875aefb730578059",
+      "name": "金江镇塘北社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "塘北村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "033369eabc454cc899ca2e8eaca071e6",
+      "name": "中兴镇南茂村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "中兴镇南茂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0633de7d1d914cadad87cccdfd7f05ac",
+      "name": "万宁市礼纪镇群坡村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "礼纪镇群坡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07b91d0345354bda8e2cb8824cbb02a3",
+      "name": "万宁市龙滚镇文渊村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "龙滚镇文渊村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "081c204b9a97645fab2e3ffb579a4118",
+      "name": "白沙黎族自治县润颉心理卫生专科医院有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "白沙黎族自治县牙叉镇环城路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08baf388548a8b4d0b24b792c5395043",
+      "name": "澄迈福寿康养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "金江镇华成路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b49d2328b354115a6af7e1cd3b57063",
+      "name": "文城镇沿江社区日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文城镇文东巷14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d412fddbcf25646f3bd072388b8c5a0",
+      "name": "保亭区域性养老服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "保城镇杏林小区正门左手边顺数第 4-6 间临街铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0eaaa90d7767ddda700ea55df5151279",
+      "name": "珠瑞康健康管理咨询有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文城镇文蔚路169号航天现代城24号楼105-106铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "106c7d49e2761988ea08657e777212b8",
+      "name": "海南圣猴生物科技有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "抱由镇椰林阳光公寓滨江里2栋1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "110d0701f192413fa237d3e7bf0e6dc1",
+      "name": "万宁市长丰镇边肚村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "长丰镇边肚村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "132430fe8a594759b542f5cb403d2f30",
+      "name": "万宁市龙滚镇坡罗村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "龙滚镇坡罗村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13bb60f6e05ea29a60779360feb6cb94",
+      "name": "海南中海投物业管理有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "纵一路阳光小区市城投公司二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14167581b939e9e5f2cc7300047d81ad",
+      "name": "海南和煦人力资源管理服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "五指山市",
+      "address": "红旗路富豪大厦201商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14791b40ebfda22b4a25b6ab6e298121",
+      "name": "澄迈阳光长护养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "金江镇金马大道东侧宝信小区6#地块南亚广场1#住宅楼一单元102房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14866e9e8a90431a83796a21757c0f40",
+      "name": "金江镇山口社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "山口责任区原山口小学对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17ece016581f8890bb356201288400e0",
+      "name": "五指山善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "五指山市",
+      "address": "通什镇三月三大道150号（颐园小区）E1幢108房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "181c3a837f41f273ede2d49204d4599a",
+      "name": "海南立晨劳务服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "昌江黎族自治县",
+      "address": "昌江县健民路31栋106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "183c8ce90915424091f2a8201f5d50ce",
+      "name": "文城社区日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文城镇文清大道129号文昌市光荣院新建楼101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18a59a437f2e4e50b913548c2fcb8bd1",
+      "name": "毛感乡日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "毛感乡派出所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a8a1a41938441c7bff4f625fae907ff",
+      "name": "万宁市东澳镇岛光村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "东澳镇岛光村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bb87af37a8fe9d04f570d12c128fbf1",
+      "name": "东方嘉福德健康管理有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "东方市八所镇十字路南海榆西线公路西侧感恩南路88号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d509a94a74f4c9a9bb93670ffa6b4d1",
+      "name": "万宁市山根镇横山村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "山根镇横山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "203bc4ba245822b5ac07b06f983cc7dd",
+      "name": "海南和谐家政服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "海口市美兰区新埠街道三号向海众创空间09室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "206a313e56d546f0a853cb961a2a522b",
+      "name": "白沙黎族自治县牙叉镇营盘村委会老年人日间照料中心)",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "白沙黎族自治县",
+      "address": "牙叉镇营盘村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20ea9ca714cab9998be1a7a9e9d56563",
+      "name": "万宁市旭日社会工作服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇纵一北路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21756603fec540d49046410febd720b4",
+      "name": "万宁市后安镇茶山村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "后安镇茶山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25f87175d27a477b8c8d8e87e23e607f",
+      "name": "万宁尊康养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇南山社区安置一区（33栋）396号二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "269aa5ebed291716f26c7391918a122b",
+      "name": "东方易得康养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇感恩南路100号东方海湾涛昇花园一期C1栋14号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28f9543bd55047b5ba72bce9741759fe",
+      "name": "万宁市和乐镇英文村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "和乐镇英文村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29d989907efef46c49ef525b0071e0b0",
+      "name": "万宁易得康养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇文明北路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a2706e1cfc537f511394beac12ce369",
+      "name": "乐东易得康养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "抱由镇永明桥东侧江南乐居A区1号楼109商铺（1-2）层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a5d6144867ebb47c5f7d4a92f19d72f",
+      "name": "琼中黎苗阿姨康养服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼中黎族苗族自治县",
+      "address": "营根镇水潮巷5号珉华小区2栋2-B3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e994d54fe6b38caa8f9cda0167ab206",
+      "name": "东方市瑞帮智慧养老服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "东方市八所镇港门社区居民委员会1楼(和平西路131号)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f7a2abd27764acaba2851b1420720a2",
+      "name": "老城镇罗驿村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "罗驿村委会罗驿小学旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30e27318a89348a5a724a28b492ff325",
+      "name": "永发镇新吴社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "永发镇永跃社区跃新路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35298c42b6e71a081dcabcbfe69082c0",
+      "name": "海南省康瑞生物科技有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "感恩南路86号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36b05358109f64452b6fb1da0fdc5c69",
+      "name": "乐东善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "九所镇九所村民委员会第十四村民小组九龙大道77号3楼306、307、308、309室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a5562dbf32ac75b79136427ff5c167d",
+      "name": "澄迈安护养老服务有限责任公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "人民医院医养中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c54ee4bb56e4a56aa38543c0fb33a68",
+      "name": "蓬莱镇蓬莱墟日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文清大道129号文昌市光荣院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42049efd7d93463ba0a4ee5b2f2ecb7b",
+      "name": "白沙黎族自治县打安镇狮球居委会老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "白沙黎族自治县",
+      "address": "打安镇狮球居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4550c7023dfe126346c458a16401be4d",
+      "name": "万宁新田福养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇文明北路东侧北幢05号铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47a0227583a04bacb5bf3b331a67d3cd",
+      "name": "万宁市后安镇龙田村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "后安镇龙田村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48ca6e51c78cb1859f9efb794e6be181",
+      "name": "八所镇永安社区养老服务站",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇永安路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49d23f29cd6f93a90ca9919bce4fb5e9",
+      "name": "儋州辰夕养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "儋州市那大镇雨林海公馆营销部雨林海公馆地上商业（含居委会）（栋）1（层）S1018（号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b84b3c86b1e4eb6b23ef8da660ba6f5",
+      "name": "万宁市大茂镇联民村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "大茂镇联民村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c6ba6a84b7c96b9c7e563a095e65190",
+      "name": "澄迈县善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "金江镇文化北路陆通巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e571f5278a2415485d566a34291ccdb",
+      "name": "万宁市后安镇红联村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "后安镇红联村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4fc5cbaa0853a10367c2d226a88a2a5e",
+      "name": "临高善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "临高县",
+      "address": "临城镇新桥南路63号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5601febd5c174868bf085ed83caa4fe8",
+      "name": "琼海市益海社会服务发展中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇登仙岭路一巷1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56f83f22ae364ff58b5b124c18d5852c",
+      "name": "三才镇大园村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "陵水黎族自治县",
+      "address": "陵水县三才镇大园村三才养老院内进30米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57ed779b08e6e4aca424e36848a05392",
+      "name": "琼海市乐惠居健康养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇金海北路219号大V城5楼A3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "582cf19197224cf1b1e522dfd637288c",
+      "name": "桥头社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "桥头镇桥头墟",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bcb8b5ba24c4e91a1d4ae949323258b",
+      "name": "琼海市社区居家养老服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇金海路西五横街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d48d2525ee14c9c9d43852603063e78",
+      "name": "万宁市万城镇北坡村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇北坡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5eab8037aedd8fc894e530540ce16f1d",
+      "name": "海南迈吉缘商贸有限责任公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇常青路兆南山水汇园北区A1综合楼商铺1-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ed55c17ee9744d7be67fd71dac07134",
+      "name": "屯昌县南吕镇三岭村委会老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "屯昌县",
+      "address": "三岭村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62a41c21ca1f84c8eee3ef733088d727",
+      "name": "东方康馨和健康管理有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇东方大道南侧天龙佳园第1幢1-2单元112/212房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6346b0c4a097567a6de2efbff2f2f61f",
+      "name": "南林乡日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "南林乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63b41a593d97c65be4858bd2f498a0ab",
+      "name": "什玲镇日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "什玲镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6599285de0b2463aa614e8501383de64",
+      "name": "红岗社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "文儒镇红岗农场场部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66acf3042a7dc2692f769797f969651a",
+      "name": "屯昌小朱家政服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "屯昌县",
+      "address": "屯城镇商贸二路49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6744ea9597451a5a87015e70608d918f",
+      "name": "文昌福寿康昌阖养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文城镇文华路11号2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67e0db7029234351ad9d91800a1aaf00",
+      "name": "瑞溪镇罗浮社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "罗浮村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6eaa7d8e795d101645c3b71129ec1dab",
+      "name": "小橙长护养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "临高县",
+      "address": "临城镇市政大道西侧临高楼厦花园一期3#楼商铺3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71c7dc3c5776449ed02c79d013470f0b",
+      "name": "白沙优护养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "白沙黎族自治县",
+      "address": "牙叉镇环城路水岸新世纪G28/G29号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7613cb3fd6a96a9a434dd8ffdb3c4840",
+      "name": "琼海璞缘养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇银海路82号新时代大厦9楼905",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78d101f49b09485c90b0b531975f4fad",
+      "name": "万宁市万城镇宾王村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇宾王村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c4a15a36813b006d7ff9718854027d7",
+      "name": "海南省康瑞生物科技有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "昌江黎族自治县",
+      "address": "东方市八所镇感恩南路86号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f1cd5ba802e4e7e8b59fa762fb7235c",
+      "name": "白沙黎族自治县牙叉镇南仲村委会老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "白沙黎族自治县",
+      "address": "牙叉镇南仲村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82bb738d15b341efb2fcb63b7f6ff61e",
+      "name": "潭牛镇潭牛社区日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "潭牛镇潭牛大道48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a068879d29d89d7231fc0f1cba95e53",
+      "name": "海南巨港人力资源有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "屯昌县屯城镇双拥路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a9c82b1db9d4d706951a80923f8df0b",
+      "name": "海南省现代城乡社区公共服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "金江镇忆江南温泉花园小区2栋701",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8deab54c7570d8aecae1a5300e4e77de",
+      "name": "琼海翠源居家养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇双拥路（金泓·云华水岸一期）5幢2单元505房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90b78f15ab77240182ff3bf53d18f94d",
+      "name": "海南托侬养老服务有限公司万宁市分公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇中央坡农场中央坡52号万宁市区域性养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90c8dae8e4a0f4ab896ceae3f6012987",
+      "name": "海南巨港人力资源有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "屯昌县",
+      "address": "屯城镇双拥路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93011b09a35148ea99d6c48dc6df32e9",
+      "name": "文城镇后坑社区日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文城镇后坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9607eb30ca77f6794f38608e646cf1a4",
+      "name": "海南省瑞帮互联网医院有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇十字路南海榆西线公路西侧（ 感恩南路86号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d7c7d817df78e4dc78fc5e335cf4f2f",
+      "name": "海口康姆福德养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "海口市龙华区大同街道海秀大道 33 号瑞宏大厦 B1803",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d8c979c3c284e034babeff9f7648d66",
+      "name": "琼海善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇人民路珠江花园小区王国伟宅501",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9dbd30c16045d1899f26d93df70a345b",
+      "name": "海南家美乐康养产业集团有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "海口市琼山区北官路4号中交怡湖雅苑16栋商铺1-2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e57ac1026b4e3509e1e835dde1a9d3c",
+      "name": "海南筑乐云旅住宿服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "礼纪镇金泰南燕湾小区B5-601室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a16d3ce192d6801bc668e493761d468d",
+      "name": "琼海市爱丽职业培训学校",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇德海路111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1a8b0ddf0f0817e7f7a05a16987245e",
+      "name": "海南乐养养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "昌江黎族自治县",
+      "address": "叉河镇镇区中心叉河养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a490a04c692feabd5715ca079f4bbceb",
+      "name": "海南大嫂家政服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "和平大道20号鹏晖国际大厦17层17A房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5b1ed515ae2b895513c45a4737663f5",
+      "name": "文昌善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文城镇文航路88号文航花园办公楼第八层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5b4002b89347f103099419544f75aab",
+      "name": "临高文蓝乐养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "临高县",
+      "address": "临城镇文明东路西侧122号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6040307bf7b2f8f94ab78aea8aceb57",
+      "name": "昌江善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "昌江黎族自治县",
+      "address": "石碌镇环城东路西侧兴业世纪广场C栋1-2层116号铺位",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a87b3964835dde9cf5cefffcd303a368",
+      "name": "天颐养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "皇宁村皇宁大道28-4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9eae759af1c2bc8760b56a7ed254426",
+      "name": "福建瑞泉护理服务有限公司海南分公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "山口村X266",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aab292068f374bad9b7cfaf9f30636cf",
+      "name": "万宁市礼纪镇红群村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "礼纪镇红群村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab2a523c2948fe03f9b21727c0bfb142",
+      "name": "琼海易得康养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇嘉博路铺仔村段（景成·花半里）芙蓉苑F商铺B-35",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad123fb27f3b487387d13d4ef98fe91e",
+      "name": "万宁市万城镇镇南社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇镇南社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "addc720c320240f1016349fd10cb557f",
+      "name": "六弓乡日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "六弓乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae4b551b0b6f40d8bd104d07b60fd14b",
+      "name": "瑞溪镇番丁社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "番丁村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af7b2540a6ddbaaeeb7176f9da4e32fc",
+      "name": "海南省瑞帮互联网医院有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "金江镇光明路59号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b10430b6335cc1ae790cc98f74b6ad3c",
+      "name": "乐东黎蕴养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "抱由镇永明桥东侧江南乐居A区3号楼106铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b21185fc1c8d476790d06a22b19bd0db",
+      "name": "加乐镇北统村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "北统村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4120a0497eddede3c8dd56be5f4b2c3",
+      "name": "东方颐家人养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇小岭村东门北道60号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4d1324540d0c37a91e2544e77704bf4",
+      "name": "东方善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇解放东路与三环路交叉口东方汇园商3栋123/223号 （两层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4e4fb70b921f1bea8ee8e7185b1f82a",
+      "name": "海南圣猴生物科技有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼中黎族苗族自治县",
+      "address": "琼中县营根镇经适房小区6栋601室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b62d4a2ecbda49e595f22c9baa05be46",
+      "name": "万宁市万城镇联星村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇联星村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7e46b7c19cf4468b42b378141c14bac",
+      "name": "万宁市和乐镇联丰村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "和乐镇联丰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9932f941a80471b8f93f20a1d25ac02",
+      "name": "五指山市河南西社区锦绣花园日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "五指山市",
+      "address": "通什镇通畅路锦绣花园小区物业服务中心楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd8f69d5b0064102b8407757066d9a3b",
+      "name": "五指山市河北西社区教师村日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "五指山市",
+      "address": "教师村小区物业服务中心楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c549a50f42614053bdc8b9fb536fafad",
+      "name": "万宁市龙滚镇上城村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "龙滚镇上城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5a0a5799c34de41ffd24ade08f78eb3",
+      "name": "屯昌县善与养老有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "屯昌县",
+      "address": "屯城镇科技小区居住B区46号第三层301房、302房、303房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c67481fe42eefafdca691e840cd195c8",
+      "name": "海南省享福养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "昌江黎族自治县",
+      "address": "石碌镇昌江大道西侧紫金城公园小区5栋商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c96e5908e4c54d5fbb3f7161ea3df1e8",
+      "name": "黄竹社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "金江镇美亭责任区黄竹村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb1ad0c7cf5d02ca13f232999f2f2b73",
+      "name": "加茂镇日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "加茂镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb639571359399ecc3feffae75853d2c",
+      "name": "琼海全莘家健康管理科技有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "金海路112号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc03fd967d20cd9b79fbd50b5be3ce3b",
+      "name": "东方市瑞帮智慧养老服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇港门社区居民委员会1楼（和平西路131）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc4d55d2ea89ef82dbb49072bfd6531a",
+      "name": "万宁黎锦康年养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇人民西路188号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce0ca2fb8c324234b12b62dfc8d403e3",
+      "name": "万宁市万城镇集庄村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇集庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce74d255c4834d83a509c6c27c4df61e",
+      "name": "万宁市万城镇益民村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇益民村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d40f55bd4aefc8dfdd6221e73483275b",
+      "name": "屯昌县普慈护理机构服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "屯昌县新建二路24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5a87ca9b7971511d7cf7803b0f6a55c",
+      "name": "海南椰嫂康养产业集团有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "海口市美兰区海甸街道和平大道20号鹏晖国际大厦17层17A002房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5d0889f8e48ceee94b9d4174f2f4a19",
+      "name": "琼中善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼中黎族苗族自治县",
+      "address": "营根镇升坡村委会什加码村营乘路128号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5d22149530380e7abe575c34646050c",
+      "name": "琼海全莘家庭服务管理咨询有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "金海路112号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d684a2f6729b69b1c58e6279b72209a9",
+      "name": "保亭康馨和健康管理有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "保亭县保城镇七仙广场西侧万平嘉园ABC栋2层003",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d77462e2cf7d6c178238af7bbf9db1bf",
+      "name": "保亭县社会工作协会",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "保亭县保城镇新星金垦小区保亭县社会组织孵化基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d836114d7606647400fbd6392124fa78",
+      "name": "万宁善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "万城镇南山社区安置二区(11栋)中央北街142号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d85d2a81a13ddf632283bd0177d3c99d",
+      "name": "海口笑忘歌养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "定城镇华尔天商业街1栋4楼（3A）13A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8e505380c394302502fb3ae4bc1015d",
+      "name": "文昌市文岭社区长者服务驿站",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "文城镇文岭社区城新里5号E栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d990599073cf4f7894ee5306f1ee39ff",
+      "name": "文儒镇良田村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "良田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df1098bf8d7b995e2b8a8c1e8dab81bc",
+      "name": "琼中黎族苗族自治县营根镇日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼中黎族苗族自治县",
+      "address": "营根镇什也村派出所对面老年人日间照料中心一楼第一间办公室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1c6f9fc0545441eb1050bd068e9453a",
+      "name": "锦山镇罗豆社区日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "锦山镇罗豆医院南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e48eea4896f137d13b27864a7b072e6b",
+      "name": "琼海枫养居家养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇德海路150号三、四层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4f8b4a17a0ccf88d49acf10d6795d9f",
+      "name": "中屿康复医院有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "海口市美兰区白龙街道白龙南路37号海瀛大厦3楼301-399",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e50dceb3c4424f2a94c02363a58fe429",
+      "name": "昌江县红林老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "昌江黎族自治县",
+      "address": "石碌镇东风路与吉宁路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8b1cae264429ad7fd6ec6e0fb586566",
+      "name": "保亭安颐养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "屯昌县",
+      "address": "保亭黎族苗族自治县保城镇保热公路西侧桃源小区9幢二楼保亭生物科创孵化基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eadd7df1b1b958287c4a203194765f92",
+      "name": "海口康姆福德养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼中黎族苗族自治县",
+      "address": "营根镇玉锦路11号福利中心养老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec78b059c38045139208e9dc272ecba6",
+      "name": "万宁市东澳镇明灯村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "东澳镇明灯村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecd5ba9d481640429ff35e1b4e2c8141",
+      "name": "万宁市龙滚镇河头村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "万宁市",
+      "address": "龙滚镇河头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecd8f6bb26f3e85357e55c00c0c9715a",
+      "name": "海口新领域教育发展有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "海口市龙华区世贸北路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edc70743e9af44cae6731a2689d3f842",
+      "name": "东方福寿康贤阖养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇永安东路北侧136号107铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eeda95391d5f2073f0e53cb7c210b066",
+      "name": "白沙康寿养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "白沙黎族自治县",
+      "address": "牙叉桥北路681号103房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f180df7739d7447e9774e996611d1e73",
+      "name": "瑞溪镇仙儒村老年人日间照料中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "仙儒村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f217f6668d1876a54d188004c7cb9a42",
+      "name": "保亭善与养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "保城镇保热公路西侧桃源小区9幢二楼保亭生物科创孵化基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f750fcde00e5fcb2104ec76eeaca9920",
+      "name": "海南省定安县大米社会工作服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "定城镇华尔天商业街1栋4楼（3A）13A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f78515a658567cba16a98e7e82d0fef9",
+      "name": "文昌德寿天鑫养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "文昌市",
+      "address": "⽂昌市⽂城镇⽂蔚路76号1号楼2 层部分商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f79b9198b68ed1221daa9241d7eb338e",
+      "name": "临高新田福养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "临高县",
+      "address": "临城镇文明东路A48-49号2层201-204室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8b3a7824b0e8c93cb67a7721bec7e91",
+      "name": "乐东康馨和健康管理有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "乐东黎族自治县",
+      "address": "抱由镇乐安路北鑫源商业街6号商住楼13号商铺01-02层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa6baaecddb94360b9af1748acb1d8c5",
+      "name": "新政镇日间照料服务中心",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "保亭黎族苗族自治县",
+      "address": "新政镇林业站旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc0026db6c7bcf9d90a6758f311dc16a",
+      "name": "金江镇六角塘农村幸福院",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "澄迈县",
+      "address": "金江镇六角塘村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fde2c51e46bf403d2978824a340ee8b4",
+      "name": "琼海福寿康申阖养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "琼海市",
+      "address": "嘉积镇兴海中路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe07b28c3bb0103cf8d4ed44ac5b6ac3",
+      "name": "东方市安养养老服务有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "东方市",
+      "address": "八所镇东方大道南侧华府二期综合楼202铺V06",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fef8fbb83e8b1ba63a1c4dc67279dfe7",
+      "name": "定安护工康养产业有限公司",
+      "province": "海南省",
+      "city": "省直辖县级行政区划",
+      "district": "定安县",
+      "address": "定城镇见龙大道608号春阳大酒店一层特色商店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "抚顺市",
+  "recordCount": 21,
+  "records": [
+    {
+      "id": "01d2333f1434138b01bb0b9a03e7c740",
+      "name": "抚顺市望花区朴屯街道海城居家社区养老服务中心",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "望花区",
+      "address": "朴屯街道海城社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "098de42602eefbdc7525be0541a33198",
+      "name": "清原满族自治县居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "清原满族自治县",
+      "address": "清原镇古城子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10add6419f0bde9a4e04d67702684a5d",
+      "name": "抚顺市顺迎物业有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "顺城区临江东路19-3号楼1单元2704号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13657c03561d95724cb11cd0fbeb374f",
+      "name": "抚顺清净月嫂家政服务有限共公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "抚顺县",
+      "address": "顺城区珲春街大公2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15d1ad24616c4c87a067c2b03522734e",
+      "name": "抚顺市新抚区永安台街道金色阳光居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "财富广场B座708室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d603c29e0864f2b945cffb41313209d",
+      "name": "抚顺市顺城区梅河社区奥坚曲吉居家养老服务中心",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "顺城区",
+      "address": "辉南路20-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ef3ea87c92eb4fae1cd7890c8ee4b82",
+      "name": "抚顺云杉养老服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "新抚路28号楼10号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ce2da64ef134035f131edd74ea8930f",
+      "name": "抚顺爱介护养老服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "望花区",
+      "address": "和平路东段52-1号楼B3-1号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5101fd48dbfed122eb7e2be5c7d43464",
+      "name": "抚顺市新抚区千福百寿养老服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "浑河南路16号楼3单元103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "555bb5b462734cfeb7725cfea8b684b5",
+      "name": "抚顺市新抚区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "永安路（原市委浴池）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63787539ef98c145df6ec8627b94f4ed",
+      "name": "抚顺市亿婴月嫂家政服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "望花区",
+      "address": "顺城区裕城路34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ce3623611a706279a31941a784d2a16",
+      "name": "抚顺清净月嫂家政服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "望花区",
+      "address": "顺城区珲春街大公2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f786ca988899dc016233110bf3817c1",
+      "name": "抚顺爱介护养老服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "望花区和平路东段52-1号楼B3-1号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8550b74ad3083b9ff5b5514733f49275",
+      "name": "抚顺兴家企业服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "抚顺县",
+      "address": "新抚区浑河南路（东段）20-2号F2026",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cd5d9480cc8abb188f137a3d873acdf",
+      "name": "抚顺市亿婴月嫂家政服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "顺城区裕城路34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0950a45fcec0a884a97db95d14027c9",
+      "name": "新宾满族自治县仁爱居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新宾满族自治县",
+      "address": "新宾镇和平街肇兴路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d178cb17969fd5c135d5e601e50cc681",
+      "name": "辽宁谦皓物业有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "八道街16-9号楼4单元106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7bd446660b88966e5312d9cf708a92c",
+      "name": "抚顺市光明家政有限责任公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "望花区",
+      "address": "光明街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e330abcbea921f478ef3f64d6732c684",
+      "name": "抚顺云杉养老服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "望花区",
+      "address": "新抚区新抚路28号楼10号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb50887c6d5667a6d91d2c676b9e46e9",
+      "name": "抚顺清净月嫂家政服务有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "新抚区",
+      "address": "顺城区珲春街大公2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa59e26a847ac32bf4fd58360e194191",
+      "name": "抚顺市顺迎物业有限公司",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "district": "望花区",
+      "address": "顺城区临江东路19-3号楼1单元2704",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

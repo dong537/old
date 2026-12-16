@@ -1,0 +1,728 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "柳州市",
+  "recordCount": 40,
+  "records": [
+    {
+      "id": "00922902d90abbb8f0a7a193234e28b4",
+      "name": "柳州市鱼峰区柳开社区老年人日间照料中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "柳石路332号柳开馨苑18栋旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "056afe2ec7779b7620ce5dbd783bad6c",
+      "name": "柳州市鱼峰区龙泉山社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "龙泉路3号天翼九龙尚城7号楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c2ffcdad67dfb56bdaf7c61e727c26e",
+      "name": "我们的家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "雅儒路东四巷17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d0d23c8c247bb247b85f10328263f30",
+      "name": "柳州市中康爱邻里智慧医养服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳南区",
+      "address": "柳江区拉堡镇柳堡路536号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f85d149e69a1ac3b8d6f03513761d20",
+      "name": "柳州市柳北区和兴园社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "跃进路100号之三“和兴园”4-2-6",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c3c8591eae311eb8ecbb42e997015db",
+      "name": "融水苗族自治县社会福利院",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "融水苗族自治县",
+      "address": "秀峰北路82号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d49840368cac50d41a239bb6cbdd759",
+      "name": "柳州市鱼峰区响水社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "柳石路185号桥都小苑3栋1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b6add0322d0a36212fa195ac673d2b1",
+      "name": "广西积善养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳南区",
+      "address": "和平路文化区24栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2dd29de31e0926a923b82bf1d1375376",
+      "name": "柳州市柳北区凤凰社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "鹧鸪江路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30187eb6d3ec1dc3bbac9715913548a3",
+      "name": "前茅社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "环江滨水大道36号碧桂园滨江府7栋102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31e095bb3ff66f3a64cb8e3a593ca7f1",
+      "name": "柳州和易堂中医养生服务有限公司柳江区综合为老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳南区",
+      "address": "柳江区拉堡镇兴柳路129号柳江碧桂园49#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4417ccc60ea834eb8bfb1f8e3d98e2ac",
+      "name": "柳州福寿康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳南区",
+      "address": "柳邕路二区8号之一华柳佳苑2栋1-15",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "554385ca1c52d7588f6d72d9f9bd0dae",
+      "name": "柳州悦长护理有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "白云路9号协和家园新华庭1栋7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5af85137455d944722d1e8e31557b004",
+      "name": "柳州市银龄舍健康养老服务有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "石碑坪镇柳州209国道线大帽桥西进凤山路100米处（原石碑坪镇敬老院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bbfbd43fd4ca54acaad9ce080af9378",
+      "name": "柳州和易堂中医养生服务有限公司柳江区综合为老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "柳江区拉堡镇兴柳路129号柳江碧桂园49#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bd4b1195f690bef8a649e20860b86bd",
+      "name": "柳州市丹诺康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳南区",
+      "address": "航月路9号民鑫聚宝苑1栋51、52号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a29052181e383b7248500ae3a0fe58f",
+      "name": "十里江湾社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "沿江路滨水大道26号十里江湾碧桂园一期9栋商铺2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c32a46121a01d63be6464eb9ba66273",
+      "name": "柳北区白露街道为老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "前锋路30号农投幸福加中仁3-9",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78004dee77fddafcf988466b8e120280",
+      "name": "柳州市鱼峰区德润社区老年活动中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "静园路2号金科天宸1#一、二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "857c61bc90510adfc28ab4957de11e9e",
+      "name": "柳州市鱼峰区洛埠镇居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "洛埠镇振鹤街185号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91747bd7c22ed2551f939b55b95ece20",
+      "name": "东台社区养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "东台路金沙角小区5栋2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9450597fd7588ff1cb43f0d6b826339d",
+      "name": "西雅社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "文兴路5号彰泰红11栋东侧1－2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95aca02f5971225fcfa61017d2ec2781",
+      "name": "福寿康养老服务有限公司柳州分公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "柳南区柳邕路二区8号之一华柳佳苑2栋1-15",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96edd2f4a46f7993b49a1dafb2a55d9a",
+      "name": "广西康福慢病健康管理有限责任公司柳州柳北分公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "雀儿山路6号1栋2单元1-2号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9950565fb048b322dbf5611b7508a8dc",
+      "name": "柳州市柳北区柳星社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "跃进街道白沙路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1dff4420d947f74d0f5088e43a6e5e2",
+      "name": "文博社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "海关路58号文博帅府2栋2单元1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b065ca8b2a306e3a0195ebbeabfcfe61",
+      "name": "雅儒街道为老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "广雅路北一巷3号之一“雅馨家园”广雅新街市二层2-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c535ceda0046d26cf6e73a284b9cfd23",
+      "name": "广西幸福满家数智科技有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "三中路92号政法大院41号公产房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c73a70ef6527ad4c528c863f9f775d64",
+      "name": "柳州悦长护理有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "白云路9号协和家园新华庭1栋7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8dc1c25a7056af58badb8750ba59291",
+      "name": "柳州市桂中心相伴养老服务有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "桂中市场4楼王座社区居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1703af7139623b89f30eb9604f7d0f4",
+      "name": "广西一家依健康产业发展有限公司柳州分公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳南区",
+      "address": "磨滩路98号天鹅湖6栋1-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4070ec9cd5fa89f46a8603864ab5369",
+      "name": "南宁福寿康养老服务有限公司柳州分公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳北区",
+      "address": "柳南区柳邕路二区8号之一华柳佳苑2栋1-15",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d45ace465ebf230db060e4e7e0a55458",
+      "name": "柳州市鱼峰区天湖社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "天山路湖光山舍9栋2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d682e41f8de69df71579bc77708cf1ec",
+      "name": "柳州和易堂中医养生服务有限公司柳江区综合为老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "柳江区拉堡镇兴柳路129号柳江碧桂园49#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5e2bfac04ede25a4d2df32fd094a4df",
+      "name": "柳州天与智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "城中区",
+      "address": "广西柳州市城中区桂中大道89号D1区57栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e610600daddf1287ab8f64c0c5025e87",
+      "name": "广西旅发健康养老有限公司柳州分公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳南区",
+      "address": "航鹰大道1号航顺嘉园1栋1-5、1-6",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1adfb047e8a01d87fc350804a9954c9",
+      "name": "柳州市鱼峰区银柳社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "银桐路100号宜居馨苑4栋1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f88f96fbd9ff83516859439a2b48bc95",
+      "name": "柳州市鱼峰区东化社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "箭盘路36号之9锦园13号楼1层及2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8fee31da9915b5b562f0879e8658ab0",
+      "name": "柳州和易堂中医养生服务有限公司柳江区综合为老服务中心",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "柳江区",
+      "address": "拉堡镇兴柳路129号柳江碧桂园49#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f934c0a3b404fa4257d2386c1aa51f96",
+      "name": "南宁福寿康养老服务有限公司柳州分公司",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": "鱼峰区",
+      "address": "柳南区柳邕路二区8号之一华柳佳苑2栋1-15",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

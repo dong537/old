@@ -1,0 +1,1412 @@
+{
+  "schemaVersion": "1.0",
+  "province": "浙江省",
+  "city": "绍兴市",
+  "recordCount": 78,
+  "records": [
+    {
+      "id": "03b840dcfee83b2f1834801651ae1544",
+      "name": "浙江慧康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "严家潭34幢105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0654ba1a800c10bd3881a7e98e5db0ff",
+      "name": "绍兴市颐倍康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "越城区汇银国贸大厦2幢1902-11室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dc06d264f6e7e58d1fe8072962beac7",
+      "name": "诸暨市燕儿养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "祥云路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e02a29992eb5449761e432fcb157b5f",
+      "name": "绍兴优邦居家养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "塔山街道鉴湖新村4幢B2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f4250c8fe66e14beabd2ae1dc7fe36a",
+      "name": "绍兴上虞易得康护理有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "曹娥街道越秀中路273号4号楼119-1室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11392df0b7e9392e24fb8dedd34e8fc6",
+      "name": "绍兴上虞星极福如海医养服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "曹娥街道江西路1001号余坤广场东塔楼1104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14c86a395375597118c2ad3d944f727f",
+      "name": "宁波茗山家护信息技术有限公司新昌分公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "新昌县",
+      "address": "七星街道金汇广场1单元1102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15b0c6188b5e488dcee0953e860d7e65",
+      "name": "黄泽镇乐龄中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "黄泽镇东直街6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "191aed2d7d862d6ed014372271d44f12",
+      "name": "新昌椿悦养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "新昌县",
+      "address": "新昌七星街道红星美凯龙8幢3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d4d69d67b903334ebf4e84ddb0a6333",
+      "name": "绍兴卫夷养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "安昌街道创意路99号9幢508、523室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f545112909e086f203bab7f4b902c59",
+      "name": "绍兴柯桥泰莱福如海医养服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "华舍街道禹会路700号19幢425室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2293a078824873bfdee6019d07f2b0c8",
+      "name": "浙江安康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "东湖街道居家居家养老中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2543d9f088ac4932b7e904e0dda9a280",
+      "name": "宁波茗山家护信息技术有限公司诸暨分公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "枫桥镇乐龄中心（天竺百树社区旁）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "285e80c47d7f95bc50771441b88041d9",
+      "name": "诸暨市怡乐居家养老服务中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "浣东街道暨东路580号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29d28f76b32cfa1b0f6594ba3d81a71b",
+      "name": "浙江仁本居家服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "越城区稽山街道鲁迅东路577号2号楼301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b3edf906e113dcab939b0d7833f46e7",
+      "name": "绍兴市颐倍康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "人民中路628号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d50833bcddcc4acb6edc954f6d18a36",
+      "name": "绍兴明晨建设项目管理有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "柯桥区柯桥时代广场H幢26层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ec8824dbf87274a9f16ef99f0664583",
+      "name": "浙江唯康为老服务发展中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "胜利西路111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f0865c11f90e635256d6bbb47546b7c",
+      "name": "江苏安康通健康管理服务有限公司诸暨分公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "浣东街道东祥路19号富润 屋大楼406室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f24d25b7d4f99bd2b15e558ae349167",
+      "name": "绍兴福康通养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "柯桥区柯桥街道柯东工业园区耶溪路旁10幢3楼393室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32571e942c83a1bc02ccec6c29098de8",
+      "name": "绍兴优邦居家养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "越城区塔山街道鉴湖新村4幢B2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32dd3e38555009f89a27c1be75668168",
+      "name": "绍兴市绍城城市服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "灵芝街道洋江西路899号7号门4楼01-10室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3300ef4785d75baa7d6ef90276a031f4",
+      "name": "浙江北宸生活服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "夏履镇尚品公寓207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b44de7c774e0948d36d66732134c694",
+      "name": "浙江宏爱助老为老养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "杭州市上城区德胜东路3339号4幢3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "438fa06fe0def16dd993ef272adb2c5a",
+      "name": "绍兴上虞嘉科济禾养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "人民大道中段半山1994办公楼605",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45619d1932a0a5b1b9984e57a60dd714",
+      "name": "绍兴悦华养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "人民中路628号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48a26ee5c1abcc61501f714ea3c2d0d6",
+      "name": "绍兴诸暨天一云季护理服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "浣东街道东旺路212号宇邦大厦15层01室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49622d8c12169e9b6bfe6cbf6afa31cb",
+      "name": "绍兴诸浙天与养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "大唐街道新力帝泊湾18幢000108号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49dba2096d344ff1bf835de0a9ef8a38",
+      "name": "绍兴节气养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "灵芝街道海樾府东区78-105",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e02c0c5b076201bea91328f7a88f1a6",
+      "name": "绍兴上虞福寿康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "曹娥街道惠普广场BC幢C1301-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ecfb4230999ace13742b077a250b901",
+      "name": "嵊州康复护理医院",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "领带园三路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "502c23718464ff824bfd1c5f468efc1c",
+      "name": "绍兴隆泰健康养老有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "浣东街道万达华府B区G号楼318",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "553fab7ad363798f9272a425f1951dd4",
+      "name": "绍兴市上虞区中慈养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "凤山路485号阳光大厦3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55e462c20de57ce76bb09b44dd7b0db0",
+      "name": "悦馨养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "斗门街道南星公寓居家养老中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5df94d499107fc548814e8e68076642d",
+      "name": "绍兴市上虞舜福乐养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "盖北镇丰棉村老村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fac2e338c4354424b9922b234369efd",
+      "name": "新昌县一老一小公共服务管理有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "新昌县",
+      "address": "横街5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "626618104089f5e5ae79c15634d18f73",
+      "name": "诸暨颐和大健康产业管理有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "浣东街道文博路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6310121ef3abd22b33dec6ae089dc091",
+      "name": "嵊州智星福如海医养服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "三江街道领带园二路3号（智创小微企业园）10号楼3层南305室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e7e5a10be6123446dc49b73b752c3ac",
+      "name": "绍兴邻舍家生活服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "三江街道官河南路333号商会大厦402室，406室自北向南第1、第2间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70e5b8dc2c5de56976fc7ba2ed1d7e56",
+      "name": "浙江云天康养产业发展有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "华舍街道和天地商业中心8号楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "757f75e46e25e553c10437069968fd9f",
+      "name": "浙江长护健康养老有限公司绍兴分公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "斗门街道菖蒲街270号4层402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77bd96d190508bf3748d605c435cab1f",
+      "name": "新昌县越安养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "新昌县",
+      "address": "南明街道南明路208号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a77bd9f0c3fa09b190bbf27768bf3d0",
+      "name": "上海朗馨智慧养老服务有限公司诸暨分公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "诸暨市",
+      "address": "暨阳街道滨江花苑1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ca8180da681506374e07aaee7513e5f",
+      "name": "绍兴柯浙天与养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "安昌街道创意路315号A9幢六楼6058室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f06dbc3105572f831c4edb21ffca559",
+      "name": "浙江仁本居家服务有限公司嵊州分公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "三界镇新邻里广场三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80b8f7d51412d282c64d106236a599bb",
+      "name": "长乐乐龄中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "长乐镇剡西社区东街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ad035e5e26bb4e9a080e3ef86b44691",
+      "name": "绍兴柯桥普乐康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "安昌街道创意路99号3幢402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90fb9d8d22513c8ced20046193579668",
+      "name": "绍兴嵊州福寿康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "三江街道领带园二路3号（智创小微企业园）10号楼3层南303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "926b7dfb953baa37958a721189a6a187",
+      "name": "绍兴亿康养老产业发展有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "曹娥街道科技城A地块 3幢1102室-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cf21fb7dc76019268288a6be7dc2153",
+      "name": "浙江宏爱助老为老养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "杭州市上城区德胜东路3339号4幢3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d91fe05b3c6e426cef406b4c45a2d6f",
+      "name": "江苏悦华健康养老集团有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "人民中路628号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9db125600aec7781b701f43b40310e15",
+      "name": "嵊州市康嘉护医养服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "领带园三路3号3幢6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e9d726e1cfc20c6d7c498030b4315bc",
+      "name": "绍兴上虞德沐养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "丰惠镇后山村创业郑园庵6号-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ec17f789a0a68f2733dd2d2f57899aa",
+      "name": "浙江仁本居家服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "稽山街道鲁迅东路577号2幢301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ef569933da26a82bf86eb71979f2d17",
+      "name": "浙江长护健康养老有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "新昌县",
+      "address": "嘉兴市南湖区大桥镇亚太路906号17号楼220—1室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f28084d71fbcc2072f60359cc36106e",
+      "name": "绍兴越城天一云月护理服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "平江路78号秦望路1号(413室)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a28e945cadbb4b6fb1ef200dbbb31c7e",
+      "name": "绍兴柯桥易得康护理有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "华舍街道中海国际商业中心1幢2102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7dd6876adb44fde4f5ccb2f1a071239",
+      "name": "宁波茗山家护信息技术有限公司嵊州分公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "崇仁镇崇仁后沙园路18号(一村居家养老服务中心)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac230c0867251d1d65492993a29ba4a0",
+      "name": "绍兴市益老益小科技服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "三江街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aef6c84ef37827a871080bfec2192539",
+      "name": "绍兴福如海医养服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "阳明北路687号绍兴医疗器械科创园（总部）A幢二楼203室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1a9a49775e0a856cf6ca70deee5d7b2",
+      "name": "绍兴椿熙堂和鸿养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "峰山男路1388号锦晨大厦15B01-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b46157b949796c66387899c4166ec30b",
+      "name": "绍兴嵊州云深护理服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "领带园二路3号(智创小微企业园)7号楼4层8-11室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1fceb9a03fcd92a29b56c1a434e8970",
+      "name": "杭州思锐信息技术股份有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "杭州市西湖区学苑春晓花园12幢506室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2a86b7e658192d01e8b245e141a69b8",
+      "name": "绍兴市上虞区社区服务中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "民大道1007号四楼东首",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4648f9be86e662698ddb39ab7c7c16c",
+      "name": "绍兴普康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "北海街道镜湖人家小区2幢105、205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d62f8e2ae5481c6ec663bdda56518aef",
+      "name": "绍兴柯桥福寿康养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "华舍街道禹会路700号中国轻纺城跨境电商产业园19幢316室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df430b157ec8da6144d76b25451ef40d",
+      "name": "杭州思锐信息技术股份有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "杭州西湖区创美国际",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0b8e1d3bc635d29c0a02cc8409abe9f",
+      "name": "三江街道乐龄中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "兴盛街和芷湘路交叉口西120米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9a284452ece49b896e7f10bab9c9e76",
+      "name": "浙江中服城市服务集团有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "齐贤镇阳嘉龙村迎驾桥社区4幢中纺大厦2楼201-231室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea1e92f01b159ed610582088ead0e014",
+      "name": "绍兴上虞长护卫夷养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "百官街道都悦大厦1220室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec1bc8c04de31b6969ff1d79797ff7aa",
+      "name": "绍兴市越城区向阳社会工作服务中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "北海街道叶家堡公寓26幢9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef0b081ea4d7b4d4fe22ed6ceed22d28",
+      "name": "绍兴节气养老服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "齐贤街道创意大厦19楼1910室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0cad9d28358dad3d8414ada531818b1",
+      "name": "绍兴亿康健康科技有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "上投华城4#商铺袍中北路93号-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8a562bfe8a9b63f7d97027098075904",
+      "name": "杭州优胜养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "柯桥区",
+      "address": "杭州市萧山区衙前镇衙前路321号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9add3d39ef621f550636beb9156f1c6",
+      "name": "嵊州市剡湖街道茗山居家养老服务中心",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "剡湖街道安平东路6号（安平党群服务中心）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb27eb3896cadde71e4dc5e7f59b8f0e",
+      "name": "绍兴市益老益小科技服务有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "越城区",
+      "address": "塔山街道新建南路283号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd431884b6be0432abeeab0e771a9050",
+      "name": "浙江大成养老产业集团有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "嵊州市",
+      "address": "宁波市鄞州区咸祥镇海洋经济孵化园（芦浦村乐家山后）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "gcFaKI2",
+      "name": "绍兴上虞大通养老有限公司",
+      "province": "浙江省",
+      "city": "绍兴市",
+      "district": "上虞区",
+      "address": "百官街道梁江路69号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

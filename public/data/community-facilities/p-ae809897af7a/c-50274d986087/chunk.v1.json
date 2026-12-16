@@ -1,0 +1,728 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "玉林市",
+  "recordCount": 40,
+  "records": [
+    {
+      "id": "08fb7887200a7ad1f927d568f9fff81e",
+      "name": "广西玉林市中阳居家养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "北流镇南园二路0105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ec8b5b11f27db63f8cec9ddf6f869ac",
+      "name": "广西博白县博宁康养服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "广西博白县博白镇富石村新北队035号1-2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16a26cec7b696d61ef0ee913836dc77b",
+      "name": "广西博白县垣慈养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇南城路A10幢31号702号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "259a8a919263f5c74f592a65be38e033",
+      "name": "北流市城北街道社区卫生服务中心",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "城西一路0082号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39dab7025a8d630474e64b589e08fcfe",
+      "name": "广西康悦居家养老有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "二环南路0097号5楼501房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a6eb07176fb3aa9cdf6e2b8e1ca97d0",
+      "name": "广西佳佳陪护理机构服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "福绵区",
+      "address": "广西玉林市玉州区名西巷8号（原：玉林 市名山镇名山村26社）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e34f7b02081ae52464a366676ad960e",
+      "name": "北流市城南街道社区卫生服务中心",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "514f8e81d59ae4042448ddc9bc526ed4",
+      "name": "柳州天与智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "福绵区",
+      "address": "柳州市桂中大道89号D1区57栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bd03bd039631d5398048780453ba12e",
+      "name": "广西美家医养健康服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "福绵区",
+      "address": "南宁市那洪大道17号航港智慧园1号楼三层301号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6162fef581baaaddbee2f3240c6dbe53",
+      "name": "广西颐安护理机构服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "北流镇大兴路二里34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cf36002eed93a1cb724abfe400ee256",
+      "name": "广西玉林市中阳居家养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "玉州区",
+      "address": "中山路南侧中阳大厦1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70458c5f5d29de69ec164fabd41891db",
+      "name": "博白润嘉养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇公园路098号富源花园8幛2单元503房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7163b0a53360cee962e05f0ffc9bbcde",
+      "name": "广西和兴养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "福绵区",
+      "address": "广西玉林市中港路113号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76885127297923f9ecd95af3c97e9ddf",
+      "name": "广西玉林市恒瑞康养服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇锦绣家园七栋1单元401",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8086380fc92c3f89059887b2f3b40a12",
+      "name": "广西康福慢病健康管理有限责任公司博白分公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇人民北路035号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "844fdef8670e105d805b0eb6770d5b48",
+      "name": "玉林鑫城家政有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇南城路A34-020号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85e6504667847b514816cedc924002df",
+      "name": "广西恒天泰养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "玉州区",
+      "address": "广西玉林市玉州区东环里79号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "959049d7c9aebc8b6ced68014d1c349c",
+      "name": "广西元福泽养老服务有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "玉州区",
+      "address": "广西玉林市玉州区富民路112-4号（原址：玉林镇新民村八社陈志驱宅）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cf83429e9159ed4926a048ff9fb92a3",
+      "name": "广西恒天泰养老服务有限公司兴业分公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "兴业县",
+      "address": "石南镇解放路146号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9db5d3948b91451942f8eb3be5756376",
+      "name": "广西安信健康产业公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇城东大道369号三和·幸福里7幢1单元1701号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a35685cb42a7b98948532076c2809c80",
+      "name": "玉林市福绵区福僮融托育服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "福绵区",
+      "address": "福绵镇沙浪村9社（曾鸿颖屋）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4a28f19d7e2cc4bfbdb642f38a02abd",
+      "name": "玉林福天与智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "福绵区",
+      "address": "玉福路122-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a87430aad5561a07e8b44c0618b51062",
+      "name": "博白县天爱康复服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "亚山镇大街072号D2商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8e6f531c968ff524cdcba1861a2267d",
+      "name": "博白海上王医院有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇锦绣东路068号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad131031e7ac4fee46fc49a52b232dc5",
+      "name": "广西博白县晟康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇绿珠城市公园1幢E单元121号商铺01室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5b9f521e4de10918bcec1d4dc6ff26f",
+      "name": "博白县南洲医疗健康管理有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "广西博白县博白镇南洲南路153号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be1ef32e8fa58611f63ebe25a7eee279",
+      "name": "广西博白县恒颐养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇南城路A20-006号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0c0d1fc0bfaf0e0617b6afce8e7ac3d",
+      "name": "广西家嘉和养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇大路山C小区(陈宁房屋)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c57e449472fba2b36b7cc59d872f8a35",
+      "name": "广西仁之道护理机构服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "北流镇丰顺路64号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdeef32a50374c2aa1c8c4672e278551",
+      "name": "玉林鑫城家政有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "福绵区",
+      "address": "博白县博白镇南城路A34-020号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce149b2ab7293241a3b72ddfb6109b40",
+      "name": "博白县博瑞健康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇白州大道配套项目安置区1区新天地售楼斜对面（宋超房屋商铺）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6c299a8f02fcdba4c1cee96bbdb3730",
+      "name": "重庆光大百龄帮康养产业集团有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "陵城街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de5059f1c98cdacc643a5562595eda82",
+      "name": "北流市陵城街道社区卫生服务中心",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "城东一路0084号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dfb75760f6d2fdfdf652a63dadb82196",
+      "name": "博白县真达全龄康养中心",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇城东商住小区4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9695c1f893ce0516411f0a2787b8052",
+      "name": "怡家养老产业运营有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "北流镇城西一路四里39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb7b0be3e74d9dc43794d73527cb6ce7",
+      "name": "广西家嘉养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "北流市",
+      "address": "南宁市青秀区仙葫大道西16号鼎丰国际美食广场A栋2楼A01-04区域",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f009c34c24e03552e0e45a661c933afb",
+      "name": "广西佳佳陪护理机构服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "玉州区",
+      "address": "名西巷8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f234019a6f11ccd490af487bc3670233",
+      "name": "博白县爱佳佳健康科技有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "博白镇博白县城东村横岭四路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f504d42f2fa9db4e8f3b9b45eed66f14",
+      "name": "博白众乐养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "泓和旺角江滨路一期安置区（生鸡桥头往泓和旺角方向50米）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fad071522f3a13e114e04560a91f5a07",
+      "name": "广西博白县颐锦养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "玉林市",
+      "district": "博白县",
+      "address": "径口镇径口街社区兴隆东路英才幼儿园对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

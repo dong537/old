@@ -1,0 +1,1556 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖南省",
+  "city": "岳阳市",
+  "recordCount": 86,
+  "records": [
+    {
+      "id": "03e8c7f513382f8c4d15e538fbd226ec",
+      "name": "岳阳兴岳养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "鹰山社区岳阳兴岳养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04f6cf8cb8eb0fb727dac1b58ae8fec4",
+      "name": "平江长福健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "汉昌街道新城区东兴大道侧金门第酒店10001-05室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "074d7467ca343d10dd8e92929a3f1653",
+      "name": "岳阳福龄养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区五里牌街道佘家垅社区新路口小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ad62564810b429354e4ee4f3c522afb",
+      "name": "岳阳为康养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区金鹗东路2019号万象瑞城1813室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bb0623fc9a2a3cc104311c50e5f83d9",
+      "name": "平江语希养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "汉昌街道新城区谭家垄路北侧盛世中心2号楼116室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0be5a55b90c4ce5e1dc866a68ed53ac6",
+      "name": "汨罗纾扶家养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "归义镇港鑫龙城16栋101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0cda3caa4d4b2da80f7481b6ac910001",
+      "name": "湖南福韵泽养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "归义街道山塘社区黄家垅166号-2室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e0039e42e824ad7a5ac55d6cd47b1c4",
+      "name": "刘山庙社区日间照料中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "南湖游路38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1015d418fd1945ba9e027de158fb63e3",
+      "name": "湖滨社区日间照料中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "湖滨社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "151da57cf145769430508db8588edee5",
+      "name": "湖南善为养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "伍市镇润雅华府一期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15204563babb772c4791210f71599da5",
+      "name": "岳阳市岳阳楼区南湖新区弘福之家社区居家养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "湖滨街道湖滨社区增福桥路139号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17e0cf517a6ed4fe5f01328a397d6007",
+      "name": "岳阳市佳佳好家庭服务管理有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "岳阳经济技术开发区营盘岭路119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "207be639b22543ff9906600381304a83",
+      "name": "汨罗市罗江镇罗江村三助养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "罗江村梁家坪",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21926baff6f4a0d32237c4d4dcfc0151",
+      "name": "岳阳市岳阳楼区南湖新区弘福之家社区居家养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "南湖新区湖滨街道湖滨社区增福桥路139号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2225cb543d884b4dea72106204187d31",
+      "name": "湖南知晚景健康服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "天岳街道山水豪庭32栋107号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "296b25242b4cba79d1f7e167bfd84fe0",
+      "name": "岳阳岳颐养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区奇家岭街道奇家社区一网格004-4-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29D87DF59AE248D6A820DC081A5B7CE2",
+      "name": "华容县章华镇状元街社区农村互助性养老服务站",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "华容县",
+      "address": "章华镇状元街社区老年食堂",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2acda3b86e244c1e9ae4dcf303721c4c",
+      "name": "汨罗市汨罗镇瞭家山社区三助养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "汨罗镇瞭家山社区龙塘大屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "300de496fc50ea42a967c4de4b0a59aa",
+      "name": "岳阳泰乐康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "望岳路街道栖凤亭社区高家组161号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31f7245474ae4d1fcc3a4f166860bd69",
+      "name": "湖南百顺乐养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区奇家岭街道奇家社区一网格004号2楼201-203室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38DE9AF9CEFA4F0FB6889E7AFAE09EAE",
+      "name": "华容县章华镇水乡街社区农村互助性养老服务站",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "华容县",
+      "address": "章华镇水乡街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "393496f1022305a040c8a07ea6a4af94",
+      "name": "岳阳福寿康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "五里牌街道巴陵中路721号深蓝时代金座2201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3db03d04ed894b5999bede6209cfe978",
+      "name": "岳阳市一键帮社区居家养老帮扶服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "经济开发区营盘岭路119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4009bc99fc84989b63d0dcff523ad7cc",
+      "name": "岳阳岳颐养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "岳阳楼区金鹗山街道得胜南路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45607b2d54b748e4b5826800c90f5593",
+      "name": "汨罗市长乐镇长乐社区三助养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "长乐镇长乐社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48DF855BE89F494EB80A0104B336DDE6",
+      "name": "华容县三封寺镇莲花堰村农村互助性养老服务站",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "华容县",
+      "address": "三封寺莲花堰柞树村2组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50fecaeef445734513833de6da7161cc",
+      "name": "汨罗市佑宁养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "归义街道上马社区罗城大道南侧与规划路东侧（大湘农批市场1栋）206室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52387e0bbeb154c47dbc6d78a22abcf4",
+      "name": "岳阳兴岳养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "云溪区",
+      "address": "岳化大道安居园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5493addd347920f3c2181b26803af899",
+      "name": "岳阳为康养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "云溪区",
+      "address": "岳阳楼区金鹗东路219号万象瑞城1813室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55f74a0e42abc5e91c1598fd9bc8ae41",
+      "name": "湘阴县亲邻家政服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "湘阴县",
+      "address": "文星街道高岭社区滨湖花园17栋302室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59D7EFCFBF004879B0973A6ED40550A8",
+      "name": "华容县治河渡镇红光社区老年人助餐服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "华容县",
+      "address": "治河渡镇红光社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6149158eee8d992602ad9e79136be014",
+      "name": "岳阳为康养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "金鹗东路2019号万象瑞城1813室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6157aafcaf3aadfeff5c0c57862459f5",
+      "name": "汨罗市海冬青养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "汨罗市归义街道罗城社区老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "620037b0409f79eb0e5be2909222a2cd",
+      "name": "岳阳市佳佳好家庭服务管理有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区通海路管理处八字住所门居委会05幢101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63cf8aa1e274c8fb3fb98c94973273d5",
+      "name": "岳阳汉方健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区洛王街道洛王社区洛王路60-1号碧桂园·时代城2栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "643a4fd262c149c3acad5f735e096b74",
+      "name": "华容县石伏社区老年活动中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "华容县",
+      "address": "石伏八组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6576e40f329f7ee3b6607321e3fb8d6c",
+      "name": "岳阳为康养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "岳阳楼区金鹗东路219号万象瑞城1813室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "670d30f3165ca5048c2a483eeecd1b47",
+      "name": "岳阳市佑康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "洛王社区泓源花宛小区5栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6efe352b8c7cbafa37e8792e0babb66e",
+      "name": "湖南馨家养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "罗江镇尚义村4组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "718791e602d914606346346bffd746fc",
+      "name": "岳阳市佳佳好家庭服务管理有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "云溪区",
+      "address": "岳阳经济技术开发区营盘岭路119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71c57d8977485c43698d8da4f83ef303",
+      "name": "岳阳汉方健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区洛王街道洛王社区洛王路60-1号碧桂园·时代城2栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78245f084717bed183d49be916ce4ddd",
+      "name": "刘山庙社区居家智慧养老服务中心(公司名岳阳市南湖新区德诚福健康管理有限公司)",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "南湖街道刘山庙社区南湖嘉苑综合楼西单元210",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78ef84bd9919021acaa06ed039b512ed",
+      "name": "岳阳巧管家家政服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "岳阳楼区金凤桥管理处南翔万商建材区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f5c01bf27cbbb8841ad44c0d3feba2e",
+      "name": "岳阳市老街坊养老服务中心有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "巴陵东路(教师新村老年服务中心二楼201号)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "809e21713d94da7731b932306bd753c1",
+      "name": "平江县福满嘉养老服务中心有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "汉昌街道连云路北面连云小区A7栋106号铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80dc8276130aedaa19db119a36477418",
+      "name": "岳阳市一键帮养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "通海路管理处八字门居委会05幢101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8276ef5ce7e3c8b23dd03880766bc951",
+      "name": "汨罗市海冬青养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "屈原南路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8496ecd4ba675ffb461eb7e4dafce12c",
+      "name": "汨罗市金杏养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "川山坪镇万林村东街组（黄泥岭）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84aba2dccc1b2077fd9689e2bde55eb4",
+      "name": "岳阳市一键帮养老服务公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳经济技术开发区营盘岭路119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "857248102efd3334250787156f591498",
+      "name": "岳阳诚康健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "岳阳楼区金鹦山街道青年中路109号109室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "861c6c84329cef412e905f315e383682",
+      "name": "岳阳市馨安里养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "湖滨街道黄沙湾社区湖滨大道59号棠溪人家会所102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94c673cb4cda2bfbdc348b6625b97d2a",
+      "name": "岳阳市一键帮养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "岳阳楼区通海路管理处八字门居委会05幢101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9671064222e9b8250055e523588c0ce6",
+      "name": "平江县孝康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "天岳街道金润湾商业楼101、107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "974c6be45f25a83a48f7b4a48f8ccdbe",
+      "name": "湘阴县微盟家政服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "湘阴县",
+      "address": "文星镇东湖商业中心7栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97c454060f1e4f94a65926c5f178dde8",
+      "name": "汨罗市屈子祠镇双楚村三助养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "双楚村余家桥",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99c8788f046ee820b817d7e507342685",
+      "name": "岳阳元家养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "中心医院新院区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4f14a554a4656deddd0bcf2ea586ff6",
+      "name": "岳阳海元养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "金凤桥管理处恒大绿洲24栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5c3cac6dc767421187683617e460c9d",
+      "name": "平江县诚德居家养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "官塘村犁头湾组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa6c79cc8106aaaeb2c5924c8b04bf0c",
+      "name": "岳阳为康养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳县",
+      "address": "岳阳楼区金鹗东路2019号万象瑞城1813室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac868c30e1f1328e5dba7a570dafba4a",
+      "name": "湖南百顺乐养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "奇家岭街道奇家社区一网格004号2楼201-203室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2d1e2091c4b86a8d8279c814642fd96",
+      "name": "平江县永馨养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "向家镇南街向开大道26号一楼铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b56979f490c25890299d4ba47ee0fa65",
+      "name": "岳阳华仁爱善健康管理有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "枫桥湖街道康岳社区康岳花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bdd47ab991eb3d8d43736b0430acfd84",
+      "name": "岳阳市一键帮养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "云溪区",
+      "address": "岳阳楼区通海路管理处八字门居委会05幢101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bedbdfcbc020516c5d9d41866d96a62c",
+      "name": "岳阳市一键帮养老服务有限责任公司湘阴分公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "湘阴县",
+      "address": "文星街道东茅路 468号东湖社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c093980f58ccdb18f7ce735b786ca185",
+      "name": "岳阳巧管家家政服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区金凤桥管理处南翔万商建材区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c11834ab3d41b2106957d1f73900eb7d",
+      "name": "临湘市乐善社会工作服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "临湘市",
+      "address": "长安街道五尖山森林公园入口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c357b46223674adfa8af98b2ecfd92f6",
+      "name": "双塘村幸福院",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "龙山管理处双塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c44f1f3a173d4ddeb9c8bd7a22e51774",
+      "name": "华容县万庾镇双杨村综合性养老服务中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "华容县",
+      "address": "万庾镇双杨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "caae1eeb250807013a97394acd75cf91",
+      "name": "岳阳市小媳妇家政有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "临湘市",
+      "address": "岳阳楼区花板湖路110小区1栋1单元103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbb278070cfb4a42685af773bfb58016",
+      "name": "岳阳诚康健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "岳阳楼区金鹗山街道青年中路109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbd9a85a582d30bb86c13feef1fa2233",
+      "name": "岳阳巧管家家政服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "岳阳楼区金凤桥管理处南翔万商建材区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbe678e70eadff8cdedd30768611732d",
+      "name": "岳阳市君山区钱粮湖镇朝阳社区百岁之家农村互助式养老活动中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "钱粮湖镇朝阳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0c57432a72a56edc3aef70ae1ff1a43",
+      "name": "岳阳市佳佳好家庭服务管理有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "岳阳经济技术开发区营盘岭路119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0f54d001a220c848c35f3f08f8c4c14",
+      "name": "岳阳祥康中医医院",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "站前路街道办事处铁路社区龙湾巷9-2号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2e8a219242e41af855bbbe285e9336f",
+      "name": "云梦社区日间照料中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "云梦新城8栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d79d1552dd7b1f2496aa28274d7726ae",
+      "name": "岳阳市乐为养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "岳阳经济技术开发区通海路管理处八字门村石油小区1栋102室；岳阳楼区德胜南路176号7栋102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d879d27d60cca66e38aec7a7761f2481",
+      "name": "平江县孝之馨健康服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "天岳街道新城区东兴大道侧悦天城南苑商铺3组团123室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d92d2aca2c62559aa78e79e1d1521458",
+      "name": "岳阳市岳邻社区服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "岳阳楼区",
+      "address": "望岳路街道北环路社区日照中心大楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dcdbfc5b4764aab4f8c16a5e07db0a47",
+      "name": "岳阳晚丰养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "云溪区",
+      "address": "岳阳楼区金凤桥管理处金凤桥南路49号恒大绿洲24栋1507号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e73e6205b2148fc8f31466483e9d2e47",
+      "name": "汨罗市美佳邦养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "归义镇归义社区居委会二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8d4475402ea2671365871b196c73382",
+      "name": "岳阳汉方健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "君山区",
+      "address": "岳阳楼区洛王街道洛王社区洛王路60-1号碧桂园·时代城2栋2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e92ffad28b0369797a1776a6016efe2a",
+      "name": "临湘市智慧健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "临湘市",
+      "address": "城中南路11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f183ff1454e10f08e3146515233bad10",
+      "name": "岳阳市屈原管理区静颐健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "营田镇边山工委希望村29栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6ff1e9d3ffde6046b7eeb34275955e5",
+      "name": "湖南万事吉家政服务有限责任公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "平江县",
+      "address": "电商产业园9楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faee8bbf325fd1c89d616e36aeaed7b0",
+      "name": "汨罗智会养老产业有限公司",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": "汨罗市",
+      "address": "归义镇三小路十三排一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fee0ddf964f14886aede81af4e82949b",
+      "name": "龟山社区日间照料中心",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "district": null,
+      "address": "龟山社区和睦家园居民区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

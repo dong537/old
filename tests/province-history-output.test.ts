@@ -65,6 +65,7 @@ test('history output rejects missing or falsely verified code/address links and 
   absent.history.records[0].associations = [];
   assert.throws(absent.check, /关联不一致/);
   const falseVerified = fixture();
+  falseVerified.chunk.records[0].address = '东莞市企石镇其他地址';
   falseVerified.history.records[0].associations[0] = {
     ...falseVerified.history.records[0].associations[0], status: 'verified', addressMatch: 'match',
   };

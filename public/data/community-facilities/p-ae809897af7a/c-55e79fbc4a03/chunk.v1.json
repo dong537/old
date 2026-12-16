@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "桂林市",
+  "recordCount": 27,
+  "records": [
+    {
+      "id": "00bf2c6d352fd07a49f0383f57ad3930",
+      "name": "桂林鸿源家伴护理有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "象山区",
+      "address": "瓦窑路一巷3号生产工业区40栋门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "097c6e7267418bfd635da41caac6807c",
+      "name": "桂林万福家养老服务公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "兴安县",
+      "address": "城台路77号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "179f19bef2d398b3e315e8bd65dd76ff",
+      "name": "桂林百里香中医诊所有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "临桂区",
+      "address": "临桂镇世纪东路41号奥林匹克花园10号地块3幢1层22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2867259e1028efdf467d8e6e66487bc2",
+      "name": "桂林鸿泰家伴护理有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "叠彩区",
+      "address": "芦笛路52-3号永明花园商住楼1-01、1-02、1-03、1-04号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3033c33eef62828ebb4ba5287dac5bbf",
+      "name": "广西天一智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "兴安县",
+      "address": "临桂区临桂镇西城大道山水凤凰城B区3栋116-117号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3bc5cb74d113a5d7fd3bac19297eefa8",
+      "name": "龙胜县丰盛养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "龙胜各族自治县",
+      "address": "龙胜县龙胜镇桂龙路422号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c52f860ef4da4ecf7663dd6926415d0",
+      "name": "灌阳县凤祥社区服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "灌阳县",
+      "address": "灌阳镇翰林路2号水岸家园小区51栋1-11室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40e508b65e4b989584d4f84cd33f577d",
+      "name": "安然无忧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "叠彩区九华路东巷6号3栋2层204",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45da42450f5bbf164125176a1c01ed7f",
+      "name": "桂林市象山区双福社会服务中心",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "象山区",
+      "address": "平山北路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "484dba91b0c04a317d114fb54ce8249b",
+      "name": "广西洁安物业发展集团有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "七星区毅峰南路9号办公科研大楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b604350c466d0d80e6bc4755e3f12c6",
+      "name": "广西稳众建设项目管理有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "龙胜各族自治县",
+      "address": "南宁市西乡塘区龙腾路80号台湾街·台北中心七层701号办公室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5239b26983ea4724675d08a7f54bf963",
+      "name": "桂林百里香中医诊所有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "临桂区临桂镇世纪东路41号奥林匹克花园10号地块3幢1层22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "539c4bf31803531e7e3deb69a9a35444",
+      "name": "广西乐慈健康产业有限公司桂林分公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "七星区骖鸾路31-1号湘商大厦第7层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "634f4e1eefcc13f18b5b9532b4a441ff",
+      "name": "广西园馨社区服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "兴安县",
+      "address": "北街里湘江苑鑫鑫生鲜超市右边门芯福社区二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73a4ebd16716606f1defd156f16f2a33",
+      "name": "广西天一智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "临桂区临桂镇西城大道山水凤凰城B区3栋116-117号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c265173c402abfba0052de65431d87c",
+      "name": "桂林善乐健康产业有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "信义路58号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "904f295fe2714ee11485f2d41acf9906",
+      "name": "贵州康达颐家养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "龙胜各族自治县",
+      "address": "贵州省遵义市汇川区南宁路贵州亚美装饰有限公司办公楼5层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93ef8bc820a2c39198fcdf4ffbfcc1a3",
+      "name": "广西天一智慧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "临桂区",
+      "address": "临桂镇西城大道山水凤凰城B区3栋116-117号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f762212f1b7ed911db086650d6e4365",
+      "name": "广西洁安物业发展集团有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "临桂区",
+      "address": "七星区毅峰南路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "afa383cf172543d6c22c37ab69ab5f30",
+      "name": "广西一通居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "叠彩区",
+      "address": "南宁市青秀区新民路59号太阳广场A栋1003号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b858de8a1f7890ddc38ee00a61890bc1",
+      "name": "安然无忧养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "叠彩区",
+      "address": "九华路东巷6号3栋2层204",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8d88a4f058e469288aa2ed58a7801de",
+      "name": "桂林福寿康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "七星区环城南一路11号5号楼“和平商业街”第一层02号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5d469a6296090375a4e2e62d4031324",
+      "name": "桂林鸿源家伴护理有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "临桂区",
+      "address": "象山区瓦窑路一巷3号生产工业区40栋门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e076b42adb0d763cc91aae50ff9f3cf4",
+      "name": "桂林市灵康养老服务有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "灵川县",
+      "address": "八里街开发区“新桂苑”小区(地号:GB00725)(第1至4层)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e628b0bbf506ed6883b57b25b6633626",
+      "name": "桂林市临桂区环湖社区养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "临桂区",
+      "address": "奥林匹克花园里约湖岸3栋旁居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f19fb80ade94f1adb92e0b56cdc6f9eb",
+      "name": "广西洁安物业发展集团有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "恭城瑶族自治县",
+      "address": "恭城镇滨江西路畔山居住宅小区1#-104",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa6d70dd32f8127df0eca1a59172e6de",
+      "name": "桂林兹孝养老管理有限公司",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "district": "秀峰区",
+      "address": "甲山路甲山村文化室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "许昌市",
+  "recordCount": 33,
+  "records": [
+    {
+      "id": "063bd617a4f8ad9f682bdc521cc75bb8",
+      "name": "禹州市第三人民医院",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "梁北镇三峰山",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06cd76ec79409d4bf269dfb7bf30a7bc",
+      "name": "许昌多宜方家政服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "南关大街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d1a6136d02925be84717494727330b6",
+      "name": "许昌顺意家政服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "南关村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e3443e91e494f658c65ddb79378236c",
+      "name": "东城区康胜社区老年人日间照料中心",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": null,
+      "address": "康胜街建业桂园小区9号楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fec1e5fe61c28110e721eb8cc66979d",
+      "name": "许昌鑫盛清洁服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "文峰路与建安大道交叉口向西300米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "139a91a57f81d7a54df652ce388b370f",
+      "name": "河南中优管家家政服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "许由路瑞东花园7号楼二单元202",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "266e043c010fc7a85e87adb2a3a41f66",
+      "name": "河南桦泰生活服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "颍川街道金坡汽配城北段鼎源铭城5号楼1001号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28c30665d14b28861f5a6d1ef84e15f2",
+      "name": "河南胖外婆家政服务公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": null,
+      "address": "文峰路2500号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ce5e9973429154a57bd797c03110275",
+      "name": "许昌安信家政服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "文峰路中段路西文化艺术学校院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41a72a5b894c446c4e3489f09582ecba",
+      "name": "禹州市梁北镇卫生院",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "梁北镇郭村牌坊",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "482311d78e1c31109237cf376d9216ee",
+      "name": "许昌东城区欣欣家政服务中心",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": null,
+      "address": "魏都区颍昌大道万荣心脑血管医院南隔壁心连心家政",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48753adb03d137bc15ebafc1aa0d4793",
+      "name": "许昌祥禾健康管理有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "五一路帝豪花园党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5602c0bc4a6c7813c95ef4a5c3bad1d3",
+      "name": "许昌洁当家一站式家庭服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "城乡一体化示范区魏文路与永兴东路交会处西南角芙蓉台小区三号楼二单元101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "632665d55b3569acd377784f52324943",
+      "name": "许昌康伴行健康管理有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "长葛市",
+      "address": "许昌长葛市金桥路街道学苑路与钟繇大道交叉口湾张社区一组181号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65b15f825115b9beca618e9581cae648",
+      "name": "禹州市火龙镇卫生院",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "火龙镇火龙村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a2ab171810a2a7c733aa6ec17e61ac1",
+      "name": "漯河市鑫盛大件运输有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "南四环金阳光停车场院内2楼208、209",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b8f6d59b66c18c424a869999385436a",
+      "name": "河南小团家护养老服务有限公司许昌分公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "建安大道与文峰路交叉口银都国际1幢13层北侧东起第5间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e11c7721d300d5f7045bce1cb1ea40c",
+      "name": "许昌爱儿乐家政服务有限责任公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "南海街康派溪城11号楼102门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "727695d0d615fb616839d5019616dfa0",
+      "name": "禹州市中医院",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "钧官窑路69号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89b9731c920ed5bc6a6db62d6c104add",
+      "name": "许昌东城区欣欣家政服务中心",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "颖昌大道万荣心脑血管医院南隔壁心连心家政",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ce03287514327f2e344a1be686673cc",
+      "name": "许昌市魏都区红墙信息咨询服务中心",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "颖昌大道与冯庄街交叉口西南角财富广场1幢9层901",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d723c3e43ea46cf0cf838cd2c337948",
+      "name": "许昌誉泰养老服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "长葛市",
+      "address": "长兴路街道办事处长兴路街道九街坊中创国际博览城16号楼0002036",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98349fa77d7047bf6a73bbecc8433a96",
+      "name": "许昌外婆到家家政服务有限公司祥和小区分公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "前进路祥和小区20号楼7号车库",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f38aada5075406534b87428fdce4484",
+      "name": "河南胖外婆家政服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "文峰路2500号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2e867c33dbbbb0a261fbeabcefa6c2e",
+      "name": "禹州市第二人民医院",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "滨河路153号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b461d932d6091b58e7007a4e5dcce17b",
+      "name": "许昌爱心家政有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "帝豪路与向阳路交叉口东 120米路北临街房三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8fa376ae755fbd0bbcc44ba21c41e03",
+      "name": "许昌合美物业服务有限责任公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "魏都区",
+      "address": "南关街道34号A栋 1410号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba198e9ebc0029eb044b135fb8b6229e",
+      "name": "许昌东城区欣欣家政服务中心",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": null,
+      "address": "竹林路金石星海湾商铺20-201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd92ac79def34257ab8f2dc003406b6d",
+      "name": "襄城县城关镇北关社区老年人日间照料中心",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "襄城县",
+      "address": "城关镇北关社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c98d104bc9153c67008954ce9792b9b6",
+      "name": "许昌多宜方家政服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": null,
+      "address": "魏都区南关办事处颖昌 大道以南，南关大街以西三鼎丹尼斯 国际商务广场1幢12层B座南排东起第 12间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d146a09c0b61d12217aeb9419337596d",
+      "name": "禹州市鸠山镇中心卫生院",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "address": "鸠山镇赵庄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d75964e866d28bce42df267238e209cb",
+      "name": "许昌康怡居家养老服务有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "长葛市",
+      "address": "和尚桥镇张辽路与泰山路交叉口西南角建业春天里售楼部三楼东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fcffb1b633c185f86976d9bcc210641d",
+      "name": "长葛市佳鑫职业技能培训学校有限公司",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "长葛市",
+      "address": "双岳路东段中创国际博览城16号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

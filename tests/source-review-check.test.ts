@@ -29,14 +29,20 @@ function run(register: unknown, asOf = '2026-11-23', extra: string[] = []) {
   }
 }
 
-test('来源台账真实标记十三组未复核，不冒称未指派或已经核验', () => {
+test('来源台账真实标记十五组未复核，不冒称未指派或已经核验', () => {
   const result = run(original);
   assert.equal(result.status, 2);
   const report = JSON.parse(result.stdout);
-  assert.equal(report.sourceCount, 13);
-  assert.equal(report.pendingCount, 13);
+  assert.equal(report.sourceCount, 15);
+  assert.equal(report.pendingCount, 15);
   assert.equal(report.rows[0].ownerRole, '项目所有者（用户本人）');
   assert.deepEqual(report.rows[0].issues, ['未复核']);
+  const topicBank = original.sources.find((source: { id: string }) => source.id === 'topic-bank');
+  assert.ok(topicBank);
+  assert.equal(topicBank.revisionField, 'snapshotId');
+  assert.equal(topicBank.lastReviewedOn, null);
+  assert.equal(topicBank.reviewedRevision, null);
+  assert.deepEqual(topicBank.evidenceRefs, []);
   assert.ok(result.summary);
   assert.match(result.summary, /不证明逐家机构当前在营/);
   assert.match(result.summary, /2026-11-30/);
@@ -54,7 +60,7 @@ test('实际复核且版本一致时清除该组待办，其他组仍保留', ()
   const result = run(register, '2026-11-24');
   assert.equal(result.status, 2);
   const report = JSON.parse(result.stdout);
-  assert.equal(report.pendingCount, 12);
+  assert.equal(report.pendingCount, original.sources.length - 1);
   assert.deepEqual(report.rows[0].issues, []);
 });
 

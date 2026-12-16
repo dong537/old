@@ -1,0 +1,476 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "钦州市",
+  "recordCount": 26,
+  "records": [
+    {
+      "id": "10dd0f211758ae6001d1739e20aa117c",
+      "name": "钦州市和谐养老服务有限责任公司养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "沙埠镇分界村委钦南区民政福利中心1、2、3、4、5号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1338a91d74a283a07c88355ec621c3ca",
+      "name": "钦州市钦北区家嘉和社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦北区",
+      "address": "北环东路人和大地6栋、13栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1428956637f20fdd5d723fba49bd3ac1",
+      "name": "广西红枫叶德心鸿亭医养服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦北区",
+      "address": "永福东大街6号石油公寓10号、11号、12号、13号、15号、16-1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19b4d6929e1e6b9d38685352a6795c5a",
+      "name": "广西康乃磬家庭护理服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦北区",
+      "address": "子材西大街162号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a722bde67ba58eeda6210d5720cb517",
+      "name": "钦州市钦南区恒宇养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦北区",
+      "address": "向阳街道新兴街51-5、6、7、8、9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "409b5a919fc864593a1cd349ab2db6ec",
+      "name": "广西铕源居家养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "浦北县",
+      "address": "东滨路东方丽园5栋19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "452b4231d8c30ffdebd78d277633d103",
+      "name": "广西钦州伟轩健康养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "新阳中6巷12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4eaa3982ecdba29907e5f24438616b66",
+      "name": "广西铕源居家养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "华源路37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f79c244899406391f37d76838cd01a6",
+      "name": "浦北县江城街道北河社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "浦北县",
+      "address": "江城街道南福街9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "504e7d1ae75dce3a5c3f38c969c42705",
+      "name": "广西润泽康悦物业服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "浦北县",
+      "address": "鲤鱼岭（万荣华府）B区8幢01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "584a2e8b367b385be589b7f78358eeda",
+      "name": "浦北县耕心社会工作服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "浦北县",
+      "address": "六一路38号晨会城市广场12栋302室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a0294eafa0c9752f6cdd4bf077d6b0a",
+      "name": "钦南区恒宇养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "向阳街道新兴街51-5、6、7、8、9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5facb876ae5e6fed7d3daadec439f1e8",
+      "name": "广西安好医院有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "人民医院护理部延续护理办公室；南宁市青秀区青山路18号青秀山庄E2栋一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fdb136f7e609bc5b90389087f6c99bd",
+      "name": "广西铕源居家养老服务有限公司钦州分公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦北区",
+      "address": "钦州湾大道33号德瑞世纪汇广场B座2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d8076c7bc651432a1ad723597e9e34b",
+      "name": "浦北县小江街道环城社区居家养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "浦北县",
+      "address": "小江镇民兴路359号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "936829fd895233798329fc71aba784bb",
+      "name": "花家物业服务有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "浦北县",
+      "address": "南宁市青秀区开泰路180号龙光天曜22号楼七层712号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97a5fc20bc9e54f79876165e130301a3",
+      "name": "广西家嘉养老服务有限公司钦州分公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "灵山县",
+      "address": "三海街道双江三街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9967930c3c6c7054e47343129beacda4",
+      "name": "广西康福慢病健康管理有限责任公司灵山分公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "灵山县",
+      "address": "灵城街道江南路595号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b34ba79c0632bcdc63a6e005b6eb21c4",
+      "name": "广西灵山县向海运河人力资源服务有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "灵山县",
+      "address": "三海街道江南路十里路段363号4-6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5ea5518a0c05da88619a7a634a919a8",
+      "name": "浙江椿熙堂养老服务管理有限公司灵山分公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "灵山县",
+      "address": "三海街道江滨路（体育馆旁老年大学）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0865fa73683e79c36091efe0acd5b5c",
+      "name": "广西铕源居家养老服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "灵山县",
+      "address": "灵城街道华源路37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb24b0d061a543a8b3ec90fca48292ad",
+      "name": "红枫叶德心鸿亭医养服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "钦北区永福东大街6号石油公寓10号、11号、12号、13号、15号、16-1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d422db58a608e980e011acb068c5f844",
+      "name": "广西美家医养健康服务有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "南宁市那洪大道17号航港智慧园1号楼三层301号厂房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9b7c6f468a2413ecb1c883f0b5b864e",
+      "name": "广西花家物业服务有限责任公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "南宁市青秀区开泰路180号龙光天曜22号楼七层712号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ead33aad62c37ec1f2b4ce4236a210f2",
+      "name": "广西莹光健康产业发展有限公司",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "钦南区",
+      "address": "四马路三宣堂巷路39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebd1e56561b1d6b9a0db91973b737883",
+      "name": "灵山县新阳社会工作服务中心",
+      "province": "广西壮族自治区",
+      "city": "钦州市",
+      "district": "灵山县",
+      "address": "灵城街道六峰路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

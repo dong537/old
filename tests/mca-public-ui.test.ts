@@ -84,9 +84,10 @@ test('公开目录区分已采详情和仅列表观察，后者不产生本地�
   assert.match(html, /mca-directory-search/);
   assert.match(html, /<input type="hidden" name="province" value=""/);
   assert.match(html, /<input type="hidden" name="city" value=""/);
-  assert.match(html, /class="mca-directory-layout"/);
-  assert.match(html, /class="directory-filter-panel mca-directory-filter-panel"/);
-  assert.match(html, /class="mca-directory-results-column"/);
+  assert.match(html, /class="mca-directory-layout mca-directory-flow"/);
+  assert.match(html, /<section class="directory-filter-panel mca-directory-filter-panel mca-directory-filter-band" aria-label="机构筛选条件"/);
+  assert.match(html, /class="mca-directory-results-column mca-directory-results-full"/);
+  assert.ok(html.indexOf('aria-label="机构筛选条件"') < html.indexOf('class="mca-directory-results-column mca-directory-results-full"'));
   assert.match(html, /role="group" aria-label="省份筛选"/);
   assert.match(html, /role="group" aria-label="城市筛选"/);
   assert.match(html, /aria-pressed="true" class="directory-filter-choice is-active"/);

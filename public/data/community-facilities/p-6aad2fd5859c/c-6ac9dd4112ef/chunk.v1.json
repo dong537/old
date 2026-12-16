@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江西省",
+  "city": "萍乡市",
+  "recordCount": 4,
+  "records": [
+    {
+      "id": "1015218359550316544",
+      "name": "琴亭镇御景湾社区居家养老日间照料中心",
+      "province": "江西省",
+      "city": "萍乡市",
+      "district": "莲花县",
+      "address": "琴亭镇御景湾社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11e70374b546a8743ed2f3c01ce2bdc6",
+      "name": "萍乡市鑫金宝贝家政服务有限公司",
+      "province": "江西省",
+      "city": "萍乡市",
+      "district": null,
+      "address": "安源区后埠街文昌路69号尚层国际4-302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000052666",
+      "name": "联洪村居家养老服务中心",
+      "province": "江西省",
+      "city": "萍乡市",
+      "district": null,
+      "address": "经开区联洪村莲塘小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df612f05d117769ab7454244ad59acdd",
+      "name": "江西心康源医疗健康科技有限公司",
+      "province": "江西省",
+      "city": "萍乡市",
+      "district": null,
+      "address": "光丰管理处残疾人康复托养就业服务中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

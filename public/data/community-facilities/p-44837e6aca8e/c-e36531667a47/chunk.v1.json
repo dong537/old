@@ -1,0 +1,1268 @@
+{
+  "schemaVersion": "1.0",
+  "province": "宁夏回族自治区",
+  "city": "银川市",
+  "recordCount": 70,
+  "records": [
+    {
+      "id": "006ae987ad15ec8d00e7f159d1f33405",
+      "name": "宁夏智柏健康科技有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "宁夏银川市金凤区高新区中小企业创业园1号厂房1层(自主申报)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "00c8a7a27ef00901dc13b76475793251",
+      "name": "宁夏长护养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "兴庆文体中心C座13楼1309室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06513e2adfc5431a978ff54d8d376cd8",
+      "name": "枣岗子村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "白土岗乡枣岗子村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a17f31300674d108e2ae7750a173064",
+      "name": "郝家桥村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇郝家桥村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e0ec35513281557ca2d4626136a9d87",
+      "name": "中商至善康养服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "宁夏银川市金凤区长城中路街道五里湖畔社区日间照料中心1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f319aeed017288a05bd74253eff44b0",
+      "name": "宁夏颐禾养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "上海西路街道区建小区天润府社区养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fac2950fdec40a1a7a808f7dbc3063c",
+      "name": "陶家圈村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "梧桐树乡陶家圈村三队卫生院旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1908883951d940c599fc82780deec695",
+      "name": "清馨苑社区食堂",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "新昌西路与宜兴巷交叉口往南100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "190dead997d486ae3171162c2ff84a83",
+      "name": "宁夏中房养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "西夏区",
+      "address": "宁夏银川市兴庆区玺云台30号楼025-028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19a6b94bf3430700339473607eff1be7",
+      "name": "灵武市家庭服务协会",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "花雨湖滨商业街动s14-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1fb5ccf826c3402f8b8c71436a8bee26",
+      "name": "泾灵北村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇泾灵北村村部后面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20c11dd2a2a24b2c4a41a8470852b92e",
+      "name": "宁夏美科健康管理有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "瑞银财富中心b座23层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b8e96267f0887c636183d015f4bc456",
+      "name": "宁夏安康通健康管理有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "宁夏银川市金凤区悦海新天地购物广场14号办公楼1207-1208室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32e03a07437847d69c6efa6f9c6b770c",
+      "name": "东塔村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "东塔镇东塔村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ca59abce306ff1dda2a40b7a3c811ca",
+      "name": "中商至善康养服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "宁夏银川市兴庆区丽景北街553号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e49a14f0d9c9062d144822f2fdd3582",
+      "name": "银川银房城市综合服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "宁夏银川市金凤区长城中路五里湖畔小区74号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "417acd8d027d4f5e9ebd727232876017",
+      "name": "沙坝头村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "梧桐树乡沙坝头村村部后面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4486281938edaefbed9ad11428448735",
+      "name": "宁夏智柏健康科技有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "宁夏银川市金风区高新区中小企业创业园1号厂房1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "459b4ec9ce76448d14cfe5505130889d",
+      "name": "宁夏祥顺养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "贺兰县华美街社会组织孵化基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f7559a223e96a2facdc056fb6699d89",
+      "name": "宁夏中房养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "宁夏银川市兴庆区玺云台30号楼025-028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f93b4616e524a208d4472406ceea96f",
+      "name": "紫阳社区老年活动中心",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "福州北街62号紫阳小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51aeea21c9beab79a608083de41e5818",
+      "name": "宁夏中房养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "宁夏银川市兴庆区玺云台30号楼025-028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "588ac203afde46ba845383f5842f4db2",
+      "name": "永清村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇永清村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a2c076d3af549a18e2436083b37c7f4",
+      "name": "杨洪桥老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "梧桐树乡杨洪桥村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b15956c120cf0cdd503236516a7357d",
+      "name": "银川鸿慈养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "永和锦城特色商业街1—4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fea4db3ef4695f44f920f796aa65147",
+      "name": "宁夏福瑞万佳养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "三沙源13区16号楼104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6056eca7c6a2f2611f2278840097d65c",
+      "name": "宁夏佰穗银发养老服务有限责任公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "世和天玺国际中心B座1028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63f001e03691453fad810fdec79dc77e",
+      "name": "李家圈村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "梧桐树乡李家圈村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69b16d050f84c94b7f453fdde977d167",
+      "name": "宁夏孝馨养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "新华西路572号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77004f1377d643a08bfcf3e4604920e4",
+      "name": "沙江村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇沙江村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81a6d734fe034e659e21cb0bdf77a36c",
+      "name": "锦绣苑社区老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8743a06d1b02280c22a4430680bde6ba",
+      "name": "银川银房城市综合服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "长城中路五里湖畔小区74号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8909c029fe1cc1a8653c70004d9f923a",
+      "name": "宁夏逸家养老网络科技有限责任公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "望远镇银子湖水都6区03-S-2#",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c2f6d751e2ad48ae87a1bf71ec541f4",
+      "name": "宁夏中房养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "宁夏银川市兴庆区玺云台30号楼025- 028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f7db12a28a943aaa2497995fb654a2d",
+      "name": "龙徐滩村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "崇兴镇龙徐滩村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90863d03d3ea9e823e810ac0f0ca2fd5",
+      "name": "宁夏小白杨居家养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "宁夏永宁县望远镇国际农机汽车物流园一期A1幢201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "920b26d65f8749a9bdade643be7a91c0",
+      "name": "杜家滩村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "崇兴镇杜家滩村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94e2f72170144c9fb15fb7a432ba784b",
+      "name": "史家豪村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "梧桐树乡史家豪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95adf61811274c94a0bdc481a5a1306a",
+      "name": "新民村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇新民村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98e99423b04449628f06f20817887618",
+      "name": "北滩村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "梧桐树乡北滩村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a01cd861362161d070d8fe0d6a7d8b7",
+      "name": "宁夏众德健康管理有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "宁夏银川市金凤区尹家渠北街与阅文路交叉口处阅海万家D区商业综合体D栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a419c604e69431a7a13ec7f9bde2b00d",
+      "name": "中商至善康养服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "宁夏银川市灵武市利民路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a59c17c8d3e64aa1834c544c59189210",
+      "name": "王家嘴村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇王家嘴村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a69375a4de3e950ad7b785e53f4a82eb",
+      "name": "宁夏智柏健康科技有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "宁夏银川市金凤区高新区中小企业创业园1号厂房1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a778ad59239c9a1cedc5c8f48ad01eb0",
+      "name": "宁夏中房养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "宁夏银川市兴庆区玺云台30号楼025-028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa2a184d0e0846a89d1a4688c5f565de",
+      "name": "杜木桥村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "崇兴镇杜木桥村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad6c11a05786be1a4ab2dad1ed960fcc",
+      "name": "宁夏康耀健康产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "兴庆区鼓楼中心巷26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1d772839b7e4a98989a47525a40dad9",
+      "name": "漫水塘村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇漫水塘村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3f5da1080754287b01271da7373cb53",
+      "name": "泾灵南村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇泾灵南村康庄路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b42488d0f2654c4ebbeb64839c91afd0",
+      "name": "临河村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "临河镇临河村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b63e0abab35e18a6b6feb334dc1fbf96",
+      "name": "吴忠市利通区颐护健康养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "吴忠市利通区金星街道文卫路永昌菜市场三号楼30号营业房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b852b27a1c3893711b4c7e0cf3a30ca7",
+      "name": "灵武市锦祥养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "镇河塔A区15号住宅楼一单元102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2147b78d0e944ebbc11423b9b366834",
+      "name": "新架桥村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "崇兴镇新架桥村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c294a18d3a6d5a16e5e32654be4572a2",
+      "name": "银川江海洋仁德康养中心",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "西夏区",
+      "address": "金波南街与济民路交叉口向东100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3fd4a366bf44d6bb53bf4db5dda3c5a",
+      "name": "宁夏孝文化发展促进会",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "宁夏银川市永宁县望远镇御锦湾33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c51e9820de30a7495dddcd9377d54ce3",
+      "name": "中商至善康养服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "永宁县",
+      "address": "宁夏银川市兴庆区丽景北街553号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb248888ac07d01f01b5396c70922431",
+      "name": "宁夏康耀健康产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "address": "鼓楼中心巷26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf43aa204f68bf35f1ceb1615f96cd65",
+      "name": "宁夏纽臣健康管理有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "西夏区",
+      "address": "兴庆区中兴小区12号楼2号营业房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d02051a90d9a48b5b94784a1279e7ee6",
+      "name": "团结村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "狼南线灵武市郝家桥镇团结村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4bb74e1f50c47609fdd068f15cff354",
+      "name": "中渠村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "崇兴镇中渠村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d63aece66f094b45ad8984493aca79d5",
+      "name": "银啤苑社区食堂",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "福州南街兴旺巷银啤苑小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d81a4ec2c88b4846910344a4df917ef7",
+      "name": "关渠村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "郝家桥镇关渠村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8356a295fa74f8191f8088a53ab0f96",
+      "name": "中北村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "崇兴镇中北村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df0d6aad7d5b483289a6b214e46110ff",
+      "name": "园艺村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "东塔镇园艺村明珠苑C区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e09f1d5089d343219efc61445026ef21",
+      "name": "榆木桥村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "崇兴镇榆木桥村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efcb705cbe78dcf95012ba2a87034c68",
+      "name": "宁夏安康通健康管理有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "宁夏银川市金凤区悦海新天地购物广场14号办公楼1207-1208室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f134c735985a4c35c48859da8dae5043",
+      "name": "宁夏宜身健康咨询有限责任公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "兴庆区尚勇小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4442976c7b446e382c31ec41e04df38",
+      "name": "梧桐树村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "灵武市",
+      "address": "梧桐树乡梧桐树村对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbc61ff1768f4c29f612762f904b18c4",
+      "name": "宁夏佰穗银发养老服务有限责任公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "兴庆区世和天玺国际中心B座1028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff0b93a37e540b842914c4278d8a9332",
+      "name": "福寿康鑫养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "金凤区",
+      "address": "银川国际贸易中心C座808",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

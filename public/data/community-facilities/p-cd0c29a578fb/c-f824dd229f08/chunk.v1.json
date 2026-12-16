@@ -1,0 +1,1394 @@
+{
+  "schemaVersion": "1.0",
+  "province": "新疆维吾尔自治区",
+  "city": "伊犁哈萨克自治州",
+  "recordCount": 77,
+  "records": [
+    {
+      "id": "0008f5a1bb6bb0ab743c71ac23bd1538",
+      "name": "伊犁如康医疗器械有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍尔果斯市",
+      "address": "伊宁市开发区康宁家园一期商铺13-13",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0145d467446726968d5572f52dddab03",
+      "name": "伊犁焕康沅健康产业有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "巩留县",
+      "address": "托乎玉孜日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "037bc98dc1da9ce05fb986152a1c4d16",
+      "name": "特克斯县益启爱社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "address": "特克斯镇新城区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "087b400835b895a48391b59a08f8e94e",
+      "name": "奎屯市启明里社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "启明里社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09280a19c3ff5c4c34a0bccc0fe59188",
+      "name": "二毛社区综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "天津北路二毛社区院内一层二层三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0928d583dbeb970389e617821371cb9a",
+      "name": "特克斯县壹心社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "address": "呼吉尔特蒙古族乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b6233a7ffa9dce869ff2051fb369650",
+      "name": "伊犁焕康沅健康产业有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "东关日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bad378ca179f16e0efe9e5aa7e11992",
+      "name": "伊宁县吉里于孜镇新芽民政服务站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "昭苏县",
+      "address": "新疆伊犁哈萨克自治州伊宁县吉里于孜镇建设路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "152481819caf911cc073f2fa382422a3",
+      "name": "伊犁焕康沅健康产业有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "尼勒克县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b3a2b7a54e462143954230dc1f88eb9",
+      "name": "伊犁旭坛医疗有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "address": "特克斯镇九宫新城经二路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1fa555b7cb9aea012542277a4434fac5",
+      "name": "解放路街道欧尔曼社区综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "飞机场路439号伊水·华府S4#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29dec7d7b7beec7b2132aa7838e7b012",
+      "name": "牛场鑫牛社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "巩留县",
+      "address": "牛场片区党工委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29f2956be413c733e69ddc68839d2bd5",
+      "name": "新疆悦心养老产业投资有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "新疆伊犁哈萨克自治州伊宁市达达木图乡乌拉斯台村7组D-I-7-09一层102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b2807914476870f76c93878ff526dbc",
+      "name": "新源县心园社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "新源镇恰普河路78号1-(1号-3号)门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b2fcffcae828f8b5eaeebde3843481a",
+      "name": "花城里综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "解放西路巴什库勒克小区东南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "305e480369a4ecda99c6b3df080adf3f",
+      "name": "察布查尔锡伯自治县喜利妈妈社会服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "察布查尔锡伯自治县",
+      "address": "新疆伊犁州察布查尔锡伯自治县查鲁盖西街91号负一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32395717bac13389b38a71769a77e32f",
+      "name": "丽园社区综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "军垦路丽园二期15号楼西侧黄楼大院一层二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "339d813e0fd0d567bf62fd889ccc0142",
+      "name": "奎屯市康泰园社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "火车站街道康泰园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "354ef670850b955ff5d87d16ad2cf97c",
+      "name": "昭苏县花园街社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "昭苏县",
+      "address": "夏塔街红玉小区院内24号楼旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35f7c6b081b01031222bdb72f42616f6",
+      "name": "霍城县慈安养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "新疆伊犁哈萨克自治州霍城县水定镇朝阳北路柳树巷子西街006-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ac77c5e94a028f848e07358b56e4c48",
+      "name": "托乎玉孜社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "巩留县",
+      "address": "托乎玉孜社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b35145a1894660223a5deffb5869858",
+      "name": "慈安养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "新疆伊犁哈萨克自治州霍城县水定镇朝阳北路柳树巷子西街006-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "470aec52dbea073bac4bc96ef020be4f",
+      "name": "伊宁市海曼如家家政有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "友好街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c35b41eb252c39d88b6a79bdb8f17ba",
+      "name": "奎屯市穗丰园社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "新疆伊犁州奎屯市别依斯23幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d1dbce39300ca1a58b62b4e5b9fa2de",
+      "name": "伊犁蚂蚁家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "新疆伊犁哈萨克自治州伊宁市经济合作区北京路2568号金茂·新天地综合楼1317室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "516980bf51fb228e110d109299987119",
+      "name": "伊宁市百福星养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "新疆伊犁哈萨克自治州伊宁市伊犁河路怡安家园财信融通担保大厦三楼315室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "580244203b2a64224ba6ddeed9d3e8fe",
+      "name": "霍城县水定镇朝北社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "水定镇幸福路1号东关社区日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e45563c073e6b0c2d0a964d53de548e",
+      "name": "库尔旦社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "巩留县",
+      "address": "库尔旦社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5edccfd5df54550e1fdeeb1a8e56a045",
+      "name": "玛勒巴扎社区综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "先进街一巷123号1-3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6257b56922c161c4fec36a85a626f04e",
+      "name": "伊宁县五道桥社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁县",
+      "address": "新疆伊犁州伊宁县吉里于孜镇五道桥路142号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "672fd189ea85412b9bed71a110068665",
+      "name": "奎屯市喀拉尕什社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "喀拉尕什社区60栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b71b2ccf40f0aa409c1580328375acf",
+      "name": "伊宁县阿孜尕勒社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁县",
+      "address": "新疆伊犁州伊宁县墩麻扎镇墩麻扎大街9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "706f1f30d1cf73da247ecc8403cd27f5",
+      "name": "喀拉苏社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "巩留县",
+      "address": "巩留镇喀拉苏日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "722d0eda7c6d5db115d37a82a22c9bec",
+      "name": "伊犁焕康沅健康产业有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "address": "特克斯镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "780d088d90dd3858bba5adf610eb0e3f",
+      "name": "新源县常悦安隅养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "新疆伊犁新源县新源镇幸福路024号院（由南向北第五间房）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "785e76492a7c28709b4e4894d71a55ef",
+      "name": "霍城县水定镇朝南社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "朝阳南路156号朝阳里居小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "797d0465441f6a183313a5e1313840a1",
+      "name": "霍城县清水河镇瞻德城西日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "新疆伊犁哈萨克自治州霍城县清水河镇瞻德社区南京路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a8b6114bc97d11dcfbec5872ca729a4",
+      "name": "昭苏县解放路社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "昭苏县",
+      "address": "洪纳海街158号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f24d69705e01f7e6b442b80ba083d52",
+      "name": "清枫社区养老服务站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "河北路337号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81b0f63fd3f5148f3dfa602ec56aadbb",
+      "name": "新疆慧康信息咨询服务有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "新疆奎屯市中金广场917 室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "869bf19e95df95e9e847557b1e54f062",
+      "name": "尼勒克县华瑞社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "尼勒克县",
+      "address": "尼勒克镇幸福路7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a973f1c755e379daa59ad8c15b90f02",
+      "name": "霍尔果斯市卡拉苏日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍尔果斯市",
+      "address": "祥瑞嘉苑物业楼第一、二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ea965a42bfc18f8ea5dd2971b80fcc3",
+      "name": "奎屯市乌鲁木齐东路街道办事处民政服务站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "新疆伊犁州奎屯市乌鲁木齐东路街道办事处东绣苑36栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93c1597dc91485a72c4b35e55b2b2a9c",
+      "name": "伊宁市明奎养护院",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "边境经济合作区河北路53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9621231811eaaacae883bf716b393129",
+      "name": "巩留县巧拇指家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "巩留县",
+      "address": "库尔旦社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b27ab447c2b2c0f6436593a2b5092c4",
+      "name": "伊宁县吉河社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁县",
+      "address": "新疆伊犁州伊宁县吉里于孜镇吉河路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c4880e849af376a80de565d17688b66",
+      "name": "飞行社区日间照料站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "巩留县",
+      "address": "城镇飞行社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a17663e72208c401bceebfcebc55fadc",
+      "name": "霍城县鑫晖农家院",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍尔果斯市",
+      "address": "霍城县良繁中心光明路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa34957172d0512c00e7df1406268fb0",
+      "name": "昭苏县墩买里社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "昭苏县",
+      "address": "郁金香路翠珑湾小区院内 43 号楼旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad689eedb9f60c6498afeaa03fb4ecf4",
+      "name": "伊宁市重庆路街道综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "成都南路以西，规划路以北伊水·云景里项目一标段-2#商业",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adc4a19ff801e0f66117be97c208e644",
+      "name": "霍城县愉宁养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "新疆霍城县朝阳北路西六巷12号1栋1楼（1号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae587b8cb10632d190549ddfcba517cd",
+      "name": "伊犁焕康沅健康产业有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "昭苏县",
+      "address": "伊宁市丽园综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aeb2eab1cc1ff7b966a17e0055c091e4",
+      "name": "红桥社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍尔果斯市",
+      "address": "欧陆经典小区入口旁，红桥社区二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b25bd79586114154b660fd76ebe5876b",
+      "name": "阿乐腾肯特日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "阿乐腾肯特社区党建服务中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8ac228ac33717d47738838096141f91",
+      "name": "霍城县水定镇南关社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "伊犁州霍城县水定镇南关社区老年人日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb3b52978d2e4626b2b725294497c42b",
+      "name": "乌鲁木齐西路金波园社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "乌西路街道 金波园社区52栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbc5ba50f3df4c23ae02af66f0284b2a",
+      "name": "尼勒克县旭桁家政服务有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "尼勒克县",
+      "address": "融汇江山小区9号楼204室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be1e4e600ac103ed5fc8164a962dffef",
+      "name": "新源镇西城社区养老服务站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "新源镇三合街76号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c756d48796ec9127b1121ada464a24b1",
+      "name": "新源县东城社区综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "新源镇环城南路135号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c75b989f5d3c8b4bb4a1235a74a88be1",
+      "name": "察布查尔县兰派社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "察布查尔锡伯自治县",
+      "address": "新疆伊犁州察布查尔锡伯自治县查鲁东街39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c82397e896931a626d92894191bdbd24",
+      "name": "伊宁县英塔木镇多浪一社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁县",
+      "address": "新疆伊犁州伊宁县英塔木镇多浪一社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c87a9a7c9cbdc0b93e90ff590acf906c",
+      "name": "新疆春杉康养产业有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "新疆伊犁哈萨克自治州伊宁市西环东路77号东苑家园Ⅱ区3号楼1层103号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ceb250a782f8946b295dec586b999689",
+      "name": "新源镇天山街养老服务站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "新源镇西环路159号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf257fed5a16445a92e7dd47b3ae773a",
+      "name": "伊毛社区综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "伊犁河路88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7ee1d7e7cf665e54b99bb0927d46b3d",
+      "name": "特克斯县乔拉克铁热克镇村级老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "address": "乔拉克铁热克镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8c217b01f02da379c05a1bee2d051b2",
+      "name": "新源县那拉提镇民政服务站",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "阿热勒托别镇敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc9dcf23cbd09bacc3882f17d3ea4a74",
+      "name": "伊宁县阳光社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁县",
+      "address": "新疆伊犁州伊宁县吉里于孜镇阳光社区建设路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0af56fbb96e59af39cea4ff630c98bf",
+      "name": "霍城县慈安养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "新疆伊犁哈萨克自治州霍城县水定镇朝阳北路柳树巷子西街006-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e61a957c28910a0d1c52b50215322ef0",
+      "name": "东城社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "喀尔顿乡东城社区上院二期商业B座2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec50085bf9358de45fc7328b2ff0951d",
+      "name": "伊宁市海曼如家家政有限责任公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "伊宁市友好街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edd576ca93c750c2c1f3866ad1e92353",
+      "name": "霍城县鑫晖农家院",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "良繁中心光明路043号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efb48e20f71ae5df1ed7b261ddab3322",
+      "name": "特克斯县科克铁热克乡村级老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "address": "科克铁热克乡阔克铁热克村三巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f166c031801d4fef9c77a37b18f7f83f",
+      "name": "萨孜勒克社区综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "上海城碧溪湾小区物业旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f53fb3aa2880acc007b87fac72db3307",
+      "name": "霍城御安堂中医诊所",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "address": "水定镇团结北路（天元·政和嘉园）小区D栋101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f862d0c769f5898fe77aeeaa7830d558",
+      "name": "园艺场综合养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "伊宁市",
+      "address": "克伯克于孜乡园艺村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faea3763610996a54fc812b881633e9d",
+      "name": "新源县宏康医院有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "address": "新疆伊犁新源县新源镇幸福路024号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe2dd9b465af40bbb717a992a4814b07",
+      "name": "奎屯市海纳尔社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "奎屯市",
+      "address": "团结路街道海纳尔小区65栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

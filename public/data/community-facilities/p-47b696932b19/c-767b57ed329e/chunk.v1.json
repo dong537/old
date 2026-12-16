@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "1.0",
+  "province": "西藏自治区",
+  "city": "山南市",
+  "recordCount": 14,
+  "records": [
+    {
+      "id": "0085419dd10c187e96affe6504b12603",
+      "name": "桑日县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "桑日县",
+      "address": "岳阳中路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "061b96f9901f9893171a8f6a0f415bf4",
+      "name": "隆子县社会福利院",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "隆子县",
+      "address": "雄哲路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e6b9cd1579f3b718582081d540ceac3",
+      "name": "山南市日间照料中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "乃东区",
+      "address": "泽当大道与泽当支线二交叉口东340米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "394bee2292bc57af81751c0ec4447a39",
+      "name": "浪卡子县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "浪卡子县",
+      "address": "浪卡子镇民政局",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39ebf1c0f0fb4a5f8c731b02801f82ab",
+      "name": "成都高新区民生社会工作服务中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "琼结县",
+      "address": "成都高新区天华二路天府软件园C区10号楼21楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44f74a015f847f5c3bc77fa987f0aea4",
+      "name": "西藏慈恩养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": null,
+      "address": "乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52ffee4e37e72344b159cedce32abdf7",
+      "name": "贡康社区日间照料中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "乃东区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57802672fbe2179a07aaf136aa4b3ec4",
+      "name": "西藏福海青养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "贡嘎县",
+      "address": "乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6143440590c97ebb6b1396ed83611e8d",
+      "name": "拉萨市启梦社会工作服务中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "扎囊县",
+      "address": "拉萨市柳梧新区国际总部城一号楼4楼4020-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "727f9e78b5882f0c76170db8b3059803",
+      "name": "西藏福海青养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "措美县",
+      "address": "乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99911900908aa4572ce5e1462a569ea2",
+      "name": "西藏福海青养老服务有限公司",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": null,
+      "address": "乃东区泽当大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb12b637250bd98f262b666dace0af35",
+      "name": "山南市帕哲养老服务中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "乃东区",
+      "address": "康桑路四号桑珠康桑花园小区商品房2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c982379afdc51c605f6f0b276980ede5",
+      "name": "乃东区日间照料中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "乃东区",
+      "address": "泽当街道泽当大道雅砻阳光向东100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7c1fca22e409ea7aeb7bc5d011ef9ba",
+      "name": "措美县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "district": "措美县",
+      "address": "西藏山南市措美县巴尔林路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

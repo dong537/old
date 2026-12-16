@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "1.0",
+  "datasetId": "community-facilities",
+  "province": "上海市",
+  "city": "上海市",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "014d68377aaa0a5a3e7ea79125635867",
+      "name": "上海君护健康管理有限公司",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "黄浦区",
+      "address": "人民路885号902室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0150d119c054b0a6bc6dee649fbb990e",
+      "name": "上海市长宁区北新泾街道爱馨苑日间照料中心",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "长宁区",
+      "address": "天山西路350弄55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "030b09b4e19d46c39dbcf0273f2f8deb",
+      "name": "上海金山区福乐缘助老服务社",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "金山区",
+      "address": "山阳镇老西路64号101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0355b9cf82f8d939e972bff0a81f9adb",
+      "name": "上海金山区山阳镇爱托家为老服务社",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "金山区",
+      "address": "山阳镇金康东路3788号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "047175dda8144438ac44223b92358af6",
+      "name": "上海惠恩居家养老健康服务中心",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "长宁区",
+      "address": "安化路398-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "063cedad83b056310e41bcd124cc867a",
+      "name": "上海青浦区吉安社会事务服务中心",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "青浦区",
+      "address": "青昆路580号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06f4875af4a671bf1a1e113ffeb6d4b0",
+      "name": "上海馨荷护理站有限公司",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "宝山区",
+      "address": "友谊路1568弄23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0cbdf0df77bb47f9ae3b1f87a152d88a",
+      "name": "上海宝山区顾村为老服务中心",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "宝山区",
+      "address": "泰和西路3499弄118号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e97c0585158ed0b6eb6a5b0391a4d2e",
+      "name": "上海松江区新浜镇翔云社区生活服务中心",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "松江区",
+      "address": "新浜镇新绿路758号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1018242ee3c13593852f3eb7bae5f9c4",
+      "name": "上海北邻社区养老服务有限公司",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "浦东新区",
+      "address": "康威路739号7幢2层202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

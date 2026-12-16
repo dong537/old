@@ -18385,12 +18385,6 @@
       "buildingAreaSquareMeters": null,
       "associations": [
         {
-          "referenceId": "qi-6bc157e26959-32157",
-          "status": "address-unavailable",
-          "creditCodeMatch": "match",
-          "addressMatch": "reference-missing"
-        },
-        {
           "referenceId": "qi-6bc157e26959-32175",
           "status": "verified",
           "creditCodeMatch": "match",

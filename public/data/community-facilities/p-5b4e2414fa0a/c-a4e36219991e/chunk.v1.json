@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "普洱市",
+  "recordCount": 27,
+  "records": [
+    {
+      "id": "0b7c44fa060ca5bbb8f823ed1cd011d2",
+      "name": "西盟六妹青山家政服务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "西盟佤族自治县",
+      "address": "兴盟路426号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791107510284",
+      "name": "景谷县威远镇威远社区日间照料中心",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "景谷傣族彝族自治县",
+      "address": "威远社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1254eba026247d0fd02120b8cdac3c43",
+      "name": "镇沅鸿泰养老服务中心",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "镇沅彝族哈尼族拉祜族自治县",
+      "address": "恩乐镇复兴村委会回复河冷链物流综合园区14栋14-1-11号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14907066525115ac94f1059c330cb582",
+      "name": "云南海智颐养老服务公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "景谷傣族彝族自治县",
+      "address": "森林家园333号3幢3-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17bd0e10396d864db7c1731d7f886dc1",
+      "name": "镇沅彝族哈尼族拉祜族自治县恩乐社会工作服务中心",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "镇沅彝族哈尼族拉祜族自治县",
+      "address": "镇沅县永丰路3 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b6a1fce03af3de842eb1460c6b8b224",
+      "name": "江城婷颐康养有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "江城哈尼族彝族自治县",
+      "address": "勐烈镇东城社区大新路176号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bdbc1be4d2a78738a6ce97bf263261e",
+      "name": "江城暖夕乐享服务管理有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "江城哈尼族彝族自治县",
+      "address": "勐烈镇西城社区民族街14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "207ea18660514b5220b744f486784023",
+      "name": "金淼紧急救援有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "澜沧拉祜族自治县",
+      "address": "拉祜族自治县勐朗镇10-2-6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "237f4ae819df5ebb04837ca0732b31d0",
+      "name": "镇沅县恩乐镇茶王社区综合服务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "镇沅彝族哈尼族拉祜族自治县",
+      "address": "恩乐镇茶王社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e96332055a378bc2aabac31346822ca",
+      "name": "普洱市思茅区铭腾家政服务中心",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "南屏镇菩提箐社5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37a7368649962ed1069e24e4ac033c1f",
+      "name": "云南海智颐养老服务有限公司普洱分公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "思茅街道平原社区居民委员会平原人家45栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39d18a1b664ba1994ba3cf5087279c6f",
+      "name": "宁洱县怡康养老服务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "宁洱哈尼族彝族自治县",
+      "address": "宁洱县宁洱镇天源丽景1栋一单元102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4168b803ed74bc38de84057aebde0723",
+      "name": "普洱禾沐颐养院有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "南屏镇凤凰路社区居民委员会凤凰巷8号律师楼502",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53e760c4360b7ec99d5af2293a02cfe4",
+      "name": "普洱万和医院有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "梅园路46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56d396907e436f7300908dacf35d96cb",
+      "name": "云南海智颐养老服务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "宁洱哈尼族彝族自治县",
+      "address": "宁洱县宁洱建材汽配泊车城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "734a33ea31a8671ddb8a5e4a6b385906",
+      "name": "云尚芳华养老服务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "宁洱哈尼族彝族自治县",
+      "address": "宁洱镇民安村曼肥二社",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c041b7fca0f1719695c4c9203249be0",
+      "name": "镇沅彝族哈尼族拉祜族自治县恩乐镇茶王社区社会工作服务站",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "镇沅彝族哈尼族拉祜族自治县",
+      "address": "恩乐镇茶王中心居民小区25幢1单元1楼门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ef1a4e7abd0d6740f575d8abdf1a479",
+      "name": "云尚芳华养老服务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "江城哈尼族彝族自治县",
+      "address": "勐烈南路43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fa7e6072d5350d6ec41f1b1efbe6b6b",
+      "name": "云南胜孝康养有限责任公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "思茅街道西园路社区居民委员会人民西路2号1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "826b379d3e446b394e226b8bdae9ec40",
+      "name": "宁洱华忠康养服务部",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "宁洱哈尼族彝族自治县",
+      "address": "宁洱镇东城社区新世纪小区E-75号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "829b77aa416ac5dd9bef701d1266959d",
+      "name": "普洱孝馨智慧养老有限责任公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "思茅街道老街社区居民委员会五一路34号一层11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9eb8571eaf1c898aec9be4276359aed7",
+      "name": "茶城养老服务有限责任公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "墨江哈尼族自治县",
+      "address": "联珠镇紫金社区新建路63号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3bd41124d664f0793fe3dfb9bea2950",
+      "name": "西盟盟力劳务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "西盟佤族自治县",
+      "address": "勐卡路35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5c41b83aa8a0a4fc58f605f4dea234a",
+      "name": "普洱茶城养老养生服务有限责任公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "思茅街道振兴大道28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d650c71ffcba9352d31a4dd87c382731",
+      "name": "宁洱大力物业管理有限责任公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "宁洱哈尼族彝族自治县",
+      "address": "宁洱镇团山路59号旁4层401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbd3be5687d6d54be914d023bac93210",
+      "name": "普洱暖依家政服务有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "福源社区12栋1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eda4f7ff59547c03f69e9e94f1b9c143",
+      "name": "普睿康养产业发展有限公司",
+      "province": "云南省",
+      "city": "普洱市",
+      "district": "思茅区",
+      "address": "南屏镇凤凰路社区居民委员会茶园路延长线92号19幢26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

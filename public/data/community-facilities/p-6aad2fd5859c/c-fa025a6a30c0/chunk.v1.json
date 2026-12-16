@@ -1,0 +1,2726 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江西省",
+  "city": "新余市",
+  "recordCount": 151,
+  "records": [
+    {
+      "id": "06318a5700375ca5ba4feee8651c69cd",
+      "name": "新钢办文化社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "团结西路432号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1023985356219904000",
+      "name": "新余市分宜县钤东街道李家巷社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤东街道李家巷社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1023985864625537024",
+      "name": "新余市分宜县钤东街道东湖社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "开物大道276号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1023986873563901952",
+      "name": "新余市分宜县钤西街道分电社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤西街道分电社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1023991097938329600",
+      "name": "新余市分宜县钤西街道泉塘社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤西街道泉塘社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1025005859753082885",
+      "name": "渝水区新钢办桂花社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "园北路与团结西路交叉口北140米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2159b3db5c9ceedefaa9a1e95e0163e8",
+      "name": "新余市分宜县洋江镇辑睦桥村孔家里颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "辑睦桥村颐养之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f69860d45af2a169e07ee9ac176ac13",
+      "name": "新余市分宜县凤阳镇凤阳村田南颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇凤阳村田南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e1e48b01fbb39d8af07846ec4c689d7",
+      "name": "钤山镇石枫村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇石枫村石芬村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "628c03f0b040f618074e0f5892d34c7e",
+      "name": "分宜县双林镇大姜村下屋组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "大姜下屋小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "852bbbf431495344f77b8228a4ebaba0",
+      "name": "新余市分宜县双林镇建设村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "双林镇建设村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88440f4e5a606a6c889902bb02b8b372",
+      "name": "新余市分宜县操场镇上松村星落颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "操场镇上松村星落村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "958e9db32980bb82cc78d76060ae74cf",
+      "name": "新钢办望城社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "惠兴路179号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675588",
+      "name": "新余市分宜县分宜镇水北村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇水北村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675589",
+      "name": "新余市分宜县分宜镇池塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇池塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675591",
+      "name": "新余市分宜县分宜镇水东村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇水东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675594",
+      "name": "新余市分宜县分宜镇角元村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇角元村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675595",
+      "name": "新余市分宜县分宜镇芦塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇芦塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675598",
+      "name": "新余市分宜县分宜镇介桥村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇介桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675601",
+      "name": "新余市分宜县分宜镇下坊村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇下坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675602",
+      "name": "新余市分宜县分宜镇东兴村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇东兴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675603",
+      "name": "新余市分宜县分宜镇洞源村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇洞源村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675634",
+      "name": "新余市分宜县凤阳镇高陂村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇高陂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675637",
+      "name": "新余市分宜县凤阳镇大路边颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇大路边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675638",
+      "name": "新余市分宜县凤阳镇大路边垇背颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇大路边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675642",
+      "name": "新余市分宜县凤阳镇东山村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇东山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675658",
+      "name": "新余市分宜县湖泽镇尚睦村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "湖泽镇尚睦村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675659",
+      "name": "新余市分宜县湖泽镇南溪村南门口颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "湖泽镇南溪村南门口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675660",
+      "name": "新余市分宜县湖泽镇罗沙村白泥堎村小组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "湖泽镇罗沙村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675662",
+      "name": "新余市分宜县湖泽镇汉塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "湖泽镇汉塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675663",
+      "name": "新余市分宜县湖泽镇水川村当头村小组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "湖泽镇水川村当头村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080356675664",
+      "name": "新余市分宜县湖泽镇水川村黄家村小组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "湖泽镇水川村黄家村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080360869893",
+      "name": "新余市分宜县杨桥镇浪里村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇浪里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080360869897",
+      "name": "新余市分宜县杨桥镇水头村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇水头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080360869902",
+      "name": "新余市分宜县杨桥镇庙上村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇庙上村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080360869903",
+      "name": "新余市分宜县杨桥镇洙塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇洙塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080360869905",
+      "name": "新余市分宜县杨桥镇西田村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇西田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984063080360869906",
+      "name": "新余市分宜县杨桥镇新楼村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇新楼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055645",
+      "name": "新余市渝水区下村镇罗家边村委造里颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "罗家边村委造里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055696",
+      "name": "新余市渝水区南安乡东洛下江村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "南安乡东洛村委下江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055834",
+      "name": "新余市渝水区罗坊镇平塘村委四元颐养之家标准点",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "四元村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055837",
+      "name": "罗坊镇水东老楼下颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "罗坊镇水东老楼下村组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055839",
+      "name": "新余市渝水区罗坊镇松林村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "松林村委松林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055849",
+      "name": "新余市渝水区罗坊镇下屋颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055912",
+      "name": "渝水区新钢办公园北村社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "新钢街道公园北村华园小区80栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055913",
+      "name": "渝水区新钢办公园南村社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "惠兴路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055914",
+      "name": "渝水区新钢办铁山社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "新钢街道办铁山社区颐养之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055915",
+      "name": "渝水区新钢办含笑社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "新钢含笑社区1栋1楼活动室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055916",
+      "name": "渝水区路东社区邻里食堂",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "路东小区4栋105店铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055917",
+      "name": "渝水区新钢办苗圃社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "新钢园北路45号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055924",
+      "name": "下村镇马步堎村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "渝水区",
+      "address": "下村镇马步堎村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055961",
+      "name": "新余市分宜县分宜镇大台村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "大台村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055963",
+      "name": "新余市分宜县分宜镇站前村塘家里颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇站前村塘家西村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055969",
+      "name": "新余市分宜县分宜镇横溪村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "横溪村欧西坑组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055972",
+      "name": "新余市分宜县分宜镇新村村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "城南菜市场内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055982",
+      "name": "新余市分宜县操场乡太湖村芳山组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "操场镇太湖村芳山组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055987",
+      "name": "新余市分宜县操场乡凤塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "操场镇凤塘村委龙塘组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055988",
+      "name": "新余市分宜县操场镇井塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "井塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055991",
+      "name": "新余市分宜县操场乡赤土村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "赤土村颐养之家下边房组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055992",
+      "name": "新余市分宜县操场乡石塘村石塘组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "石塘村石塘小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055995",
+      "name": "新余市分宜县操场乡桂村村悉带组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "悉带",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055996",
+      "name": "新余市分宜县操场乡桂村村街仔里组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "桂村村街仔里小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055997",
+      "name": "新余市分宜县操场乡山泗村上楼组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "山泗村上楼天宫第旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000055998",
+      "name": "新余市分宜县操场乡山泗村下楼组颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "山泗村下楼小学旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056011",
+      "name": "新余市分宜县凤阳镇雁塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇雁塘村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056012",
+      "name": "新余市分宜县凤阳镇礼堂村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇礼堂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056017",
+      "name": "新余市分宜县凤阳镇郭家村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇郭家村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056019",
+      "name": "新余市分宜县凤阳镇蕉木村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇蕉木村洋水坑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056020",
+      "name": "新余市分宜县凤阳镇西廊村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇西廊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056021",
+      "name": "新余市分宜县凤阳镇沔村村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇沔村村颐养之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056022",
+      "name": "新余市分宜县凤阳镇沔村村箬坑颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇沔村村箬坑村颐养之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056023",
+      "name": "新余市分宜县凤阳镇上村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇上村村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056025",
+      "name": "新余市分宜县凤阳镇西茶村井头颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇西茶村井头村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056026",
+      "name": "新余市分宜县凤阳镇西茶村花苑颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇西茶村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056027",
+      "name": "新余市分宜县凤阳镇社下村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "凤阳镇社下村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056028",
+      "name": "新余市分宜县凤阳镇白路塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "白路塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056029",
+      "name": "新余市分宜县湖泽镇闹洲村一老一小幸福院",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "闹洲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056042",
+      "name": "新余市分宜县湖泽镇湖泽村大屋颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "湖泽村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056048",
+      "name": "新余市分宜县高岚乡午桥村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "高岚乡午桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056056",
+      "name": "新余市分宜县高岚乡高岚村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "高岚乡高岚村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056062",
+      "name": "新余市分宜县杨桥镇卷山村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇卷山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056063",
+      "name": "江西省新余市分宜县杨桥镇土坎下村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇土坎下村第七小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056077",
+      "name": "新余市分宜县杨桥镇建陂村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "杨桥镇建陂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056080",
+      "name": "新余市分宜县杨桥镇社下村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056085",
+      "name": "新余市分宜县双林镇上麻田村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "双林镇下麻田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056088",
+      "name": "新余市分宜县双林镇集贤村上屋颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "双林镇集贤村上屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056090",
+      "name": "新余市分宜县双林镇白水村新屋颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056092",
+      "name": "新余市分宜县双林镇下院村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056097",
+      "name": "新余市分宜县双林镇宋家颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056100",
+      "name": "新余市分宜县双林镇瓦屋颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056104",
+      "name": "新余市分宜县双林镇中村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "双林镇中村朱山颐养之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056106",
+      "name": "新余市分宜县双林镇双林村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "双林镇双林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056111",
+      "name": "新余市分宜县钤山镇大岗山村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇大岗山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056112",
+      "name": "新余市分宜县钤山镇白芒村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇白芒村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056117",
+      "name": "新余市分宜县钤山镇下田村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇下田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056119",
+      "name": "新余市分宜县钤山镇行山村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇行山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056120",
+      "name": "新余市分宜县钤山镇苑坑村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇苑坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056122",
+      "name": "新余市分宜县钤山镇桥边村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇冶元村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056123",
+      "name": "新余市分宜县钤山镇冶元村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇冶元村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056133",
+      "name": "新余市分宜县钤山镇长埠村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山镇长埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056135",
+      "name": "新余市分宜县洋江镇前江村下塘颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇前江村下塘",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056137",
+      "name": "新余市分宜县洋江镇纽村村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇纽村村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056140",
+      "name": "新余市分宜县洋江镇礼台村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇礼台村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056141",
+      "name": "新余市分宜县洋江镇杨潭村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇杨潭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056142",
+      "name": "新余市分宜县洋江镇洋江集镇颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇洋江社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056144",
+      "name": "新余市分宜县洋江镇车田村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇车田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056146",
+      "name": "新余市分宜县洋江镇山田村石陂颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇山田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056147",
+      "name": "新余市分宜县洋江镇长塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇长塘村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056149",
+      "name": "新余市分宜县洋江镇巷口村周坑下颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "洋江镇巷口村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056150",
+      "name": "分宜县钤东街道矿建社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "矿建社区矿建路与新丰路交叉口西10米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056151",
+      "name": "钤东办天工社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钤山东路388号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056153",
+      "name": "分宜县钤东街道泗水路社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "泗水路社区安仁路43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056154",
+      "name": "分宜县钤东街道二处社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "金塘路永康状元府小区11号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056155",
+      "name": "分宜县政法巷社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "府前路9号悦龙湾A区西门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056156",
+      "name": "分宜县锻压厂社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇清宜路108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056157",
+      "name": "分宜县保健巷社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "钟山西路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056158",
+      "name": "分宜县府前社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "府前路135号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056159",
+      "name": "钤西街道青山社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "站前路2号金华公园一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056160",
+      "name": "钤西办文教巷社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "文教巷社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056264",
+      "name": "新余市分宜县双林镇黄家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056265",
+      "name": "新余市分宜县双林镇青竹槐树下",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056266",
+      "name": "新余市分宜县双林镇姜源村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "双林镇姜源",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056267",
+      "name": "新余市分宜县双林镇建设村张家坊",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056319",
+      "name": "九龙山乡塔前分场罗溪颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "九龙山乡塔前分场罗溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056321",
+      "name": "九龙山乡城上村城上颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "九龙山乡仰江村委仓前村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056323",
+      "name": "九龙山乡后元村后元颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "九龙山乡后元村后元村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056327",
+      "name": "九龙山乡黄田村万家颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "九龙山乡黄田村委陂头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056329",
+      "name": "仰天岗办事处港背村委下枥村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "仰天岗办事处港背村委下枥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056330",
+      "name": "仰天岗办事处港背村委吼塘村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "仰天岗办事处港背村委吼塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056332",
+      "name": "仰天岗办事处港背村委下竹山村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "仰天岗办事处村委下竹山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056333",
+      "name": "仙女湖区萄趣餐饮店",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "仰天岗办事处湖陂管理处新花村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056343",
+      "name": "观巢镇邹家颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "洋潭村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056344",
+      "name": "观巢镇上垱颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "洋潭村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056349",
+      "name": "观巢镇杨家颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "杨家村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056350",
+      "name": "观巢镇布里颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "共青村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056352",
+      "name": "观巢镇南布颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "南布村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056354",
+      "name": "观巢镇京桥村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "京桥村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056355",
+      "name": "观巢镇上沂颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "上沂村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056356",
+      "name": "观巢镇社头颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "社头村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056365",
+      "name": "礼珠颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "河下镇礼珠村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056367",
+      "name": "新余市仙女湖区颐年轩餐饮中心",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "河下镇平川村委颐养之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056370",
+      "name": "新余市仙女湖风景名胜区河下镇洋田村民委员会",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "河下镇洋田村龙目岭",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056372",
+      "name": "新余市仙女湖区益养餐饮店",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "河下镇江口村委河下村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056373",
+      "name": "仙女湖区小卫哥餐饮店",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "河下镇礼泉村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000056374",
+      "name": "仙女湖区乡韵餐饮店",
+      "province": "江西省",
+      "city": "新余市",
+      "district": null,
+      "address": "河下镇划江村委赖家村（晓康诊所旁边）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a92ed24d2c69bf97de981c5f4a547963",
+      "name": "分宜县杨桥镇顾村村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "坡里村小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf3975963436fe35a4782c9da97aab28",
+      "name": "分宜县钤东街道开物社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "中亚一村6栋109",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0b1ada1243a4a818f773544e6d04625",
+      "name": "分宜镇万溪村村民委员会",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c905ada5a2c885808bfef1506ddfd10c",
+      "name": "分宜县钤东街道办事处天工社区颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "天工南大道260号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e93464114817c244f2ef0eea05225d17",
+      "name": "分宜县分宜镇收村村大屋组",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "分宜镇收村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2146acdae24eac8feae5209ebc29267",
+      "name": "新余市分宜县双林镇秆坑村颐养之家",
+      "province": "江西省",
+      "city": "新余市",
+      "district": "分宜县",
+      "address": "双林镇秆坑村塘西组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "滨州市",
+  "recordCount": 33,
+  "records": [
+    {
+      "id": "11184596e04c7835bb9a56d3c79ddb03",
+      "name": "惠民县春晖家政服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道南环东路北侧碧桂园小区大门沿街西第二户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13e122ab61cd88f88ae129c3dc4c1861",
+      "name": "惠民县廷惠家政有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道文安路北侧90号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16ba6ee49eb0a79f20128d1e67519fee",
+      "name": "惠民县孙武社区鲁惠姐居家养老服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "文安路309号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a7eefb03ba211ecaeb3f3a5831bd4b3",
+      "name": "滨州市沾化区滨海镇老年福利服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "沾化区",
+      "address": "滨海镇政府驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f3c027280d2b49819eaebade99ce51b",
+      "name": "滨州市百寿松智能居家养老有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道御龙国际8号楼106号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31aa4e25ba9a299b230cbb0f128ad05f",
+      "name": "滨州众源人力资源咨询服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "阳信县",
+      "address": "信城街道阳城六路567-8号119室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38947d46d1d4ca34ed483773e727cc46",
+      "name": "惠民县惠民大姐家政服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "文安路152号(新华书店北侧路东）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c964f8a388d2230c553c018bd37f0b6",
+      "name": "惠民县孙武街道知心大姐家政店",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道武定府路金仓苑小区西门向北50米沿街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "432215c907654c72884b073343bba04a",
+      "name": "惠民县天修家政服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "皂户李镇大济路与滨石路交叉口往西100米路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4612598a62d72dcca5026614702bac02",
+      "name": "滨州九颐养老服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "阳信县",
+      "address": "人民医院对过",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47bd3b44f7d55755465f6b060a59f8d4",
+      "name": "惠民县暖馨家政服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道南环路与闫北路交叉口50米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c037669dd63ac89ecd1c3d4d631ee87",
+      "name": "山东敬人养老服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "阳信县",
+      "address": "流坡坞镇老镇政府向南 2里交警三中队后邻",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "507fdf346356ad990131d7f1ac175cfd",
+      "name": "惠民县胡集镇莉姐家政服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "胡集镇夏桥村0112号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5728bc986e28a1cd28e012a9b396f620",
+      "name": "滨州众诺怡养家政有限责任公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道工业路86号地毯厂宿舍沿街房16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5be11b303ba311ecaeb3f3a5831bd4b3",
+      "name": "滨州市沾化区下河乡老年福利服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "沾化区",
+      "address": "下河乡政府驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64a688df47038e0b513ff75e0ec2aeca",
+      "name": "惠民县孙武街道静尔美家政服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道环城东路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cebe5415315df71fb4971a900b2adaf",
+      "name": "山东鲁宁养老服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道工业路以东，大济路以北温泉六佳商业S1#楼103铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d94e295bd19595abb0173dc4ba78a90",
+      "name": "山东省阳信县春晖物业管理有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "阳信县",
+      "address": "阳城五路927号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "833c4f1d0b80ddd95f94a03b43d46306",
+      "name": "惠民县孙武街道王敏家政服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "城环城南路三立酒店南门西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "854be0fd224c559accc87af0511e798c",
+      "name": "山东三慈健康管理有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "阳信县",
+      "address": "河流镇阳城八路以南300米,河东一路以西101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90a07b704f5e11edb6a271c9f8d61e85",
+      "name": "山东怡佳养老服务有限公司临池分公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "邹平市",
+      "address": "临池镇大临池村186号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7877CDE7E0503C0A10077544",
+      "name": "阳信县古街社区养老服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "阳信县",
+      "address": "原阳信县质监局院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7878CDE7E0503C0A10077544",
+      "name": "阳信县园亭社区居家养老服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "阳信县",
+      "address": "原武装部院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E81C9CDE7E0503C0A10077544",
+      "name": "古城社区仁爱居家养老服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9BFACDE7E0503C0A10077544",
+      "name": "惠民县夕阳红老年公寓",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "故园南路东首",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9c275a64907892b64b7ce76442e4bb1",
+      "name": "惠民县胡集镇好姐妹家政服务店",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "胡集镇陈集村滨惠锦苑4号楼二单元701车库门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1b79c04778257a80fb39830743a47d8",
+      "name": "惠民县家门口日间照料中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道国泰御水街S15—1—22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5418f26734ce6f582329b28d28d7c91",
+      "name": "惠民县洪远保洁家政服务店",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "南环西路与南门大街交叉口西140米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c96f18303ba011ecaeb3f3a5831bd4b3",
+      "name": "滨州市沾化区黄升镇老年福利服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "沾化区",
+      "address": "黄升镇政府驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e385c470504a11edb5d955ab9a44deec",
+      "name": "爱乐之家老年人养护服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "邹平市",
+      "address": "青阳镇新立村配电室往北200米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eba690103b8a11ec951fd1525e48fb79",
+      "name": "邹平市台子阳光佳苑老年公寓",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "邹平市",
+      "address": "台子镇敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f352dcf2d2455973b391d2ef01a918fd",
+      "name": "滨州市海燕家政服务有限公司",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "滨城区市西街道长江一路阳光西路泰山名郡东门沿街109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe84f299c6f6e5efc94011ad1c06bbb6",
+      "name": "惠民县孙武镇阳光大姐家政服务中心",
+      "province": "山东省",
+      "city": "滨州市",
+      "district": "惠民县",
+      "address": "孙武街道办事处闫北路世纪景园前沿街（小区西门南10米）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

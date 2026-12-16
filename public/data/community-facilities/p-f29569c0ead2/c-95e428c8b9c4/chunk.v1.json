@@ -1,0 +1,728 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "漯河市",
+  "recordCount": 40,
+  "records": [
+    {
+      "id": "0077ae966086486d4451e0aa7ebd1b5a",
+      "name": "漯河智慧云养老服务有限公司临颍分公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "临颍县",
+      "address": "颍川大道与新城路交叉口向西路北四季花都A 区南门东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06629da374e6f05985fff1b88cafc4ee",
+      "name": "郑州菲快通讯有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "郾城区",
+      "address": "沙北街道河滨社区谢庄村50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13c0ba334196077611d76916a4fb3133",
+      "name": "漯河市康养投生活服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "源汇区",
+      "address": "城区嵩山西支路与嫩江路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1766adaa331b043757c13016b5bc2fbf",
+      "name": "漯河市康养投生活服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "郾城区",
+      "address": "嵩山西支路与嫩江路交叉口建业壹号城邦四期33号楼105商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1992446b16017df87fd395a90d1c644e",
+      "name": "召陵区天桥街道铁工房社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "人民路与京广街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c3e730f333a5ed31d0d9813611adfdd",
+      "name": "召陵区翟庄街道王裴村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "人民路王裴村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26a733ae03398ac78650bb907b8d56c7",
+      "name": "召陵区漓江路社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "双汇路烟厂花园东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "287e09bf8346f4bdd62b840b5f1cab07",
+      "name": "召陵漯河智慧云养老服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "经济技术开发区后谢乡曹店村向西100米路北门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29937e5a732e9d1b18bac7e3e6505da3",
+      "name": "召陵区翟庄街道范庄村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "燕山北路范庄燕林苑小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29df2eb49bcc995811252f19ac5b4f6e",
+      "name": "漯河佳秀佳康养有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "源汇区马路街367号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b14222fe2c03284fbfccaa229f87130",
+      "name": "召陵区翟庄街道梨园村周日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "庐山路梨园周村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c812e490893ce56368ff8f4e31836eb",
+      "name": "小橙长护养老服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "郾城区沙北街道黄河路与崂山路交叉口坤恒金色华府1#楼1幢103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d575ac78cafce2b358aa8768388ea63",
+      "name": "漯河修源正康青雅健康管理有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "郾城区",
+      "address": "辽河路与崂山路交叉口北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2db5d5e3befa177f796c446e16cf7b17",
+      "name": "召陵区翟庄街道龙塘村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "渭河路龙塘村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34ffe87fb3bbc994c495ae0b0a33dd02",
+      "name": "漯河市康养投生活服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "城区嵩山西支路与嫩江路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "378680fbb8dd562dc047d90d2d8e625f",
+      "name": "马路街街道综合养老服务中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": null,
+      "address": "源汇区马路街367号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ba3c0473a8c34f1550d7ce720e4ab06",
+      "name": "漯河市馨福宁医疗健康有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "太行山路与淞江路交叉口向北50米路东103号门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43ba184f5e325dae43b7786ce0f2e230",
+      "name": "召陵区翟庄街道东方社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "银鸽大道与滨河东路交叉口西160米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55c0a6980cf1d6a783f3a173a9845c26",
+      "name": "漯河市幸福沙澧社区服务中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "郾城区",
+      "address": "黄山路阳光世纪苑一期13号楼东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a536abd93c1c210a6a8bc88ac82fe8c",
+      "name": "漯河市馨福宁医疗健康有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "郾城区",
+      "address": "太行山路与凇江路交叉口向北50米路东103号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f5f636168684d52b165419e08174fb1",
+      "name": "舞阳县文峰乡李泰社区养老服务中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "舞阳县",
+      "address": "文峰乡李楼村村室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fd92f6a18131cf4ddf06f8168b9f697",
+      "name": "召陵区翟庄街道翟庄村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "坤泰养老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83ba71f2a32203022eb7d934e7a3ef85",
+      "name": "召陵区天桥街道万庄村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "万庄前街中段万庄村委会院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8553f5f248414ed4aff03ad1cc06c7c5",
+      "name": "舞阳县舞泉镇兴舞社区综合养老服务中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "舞阳县",
+      "address": "舞泉镇西蔡村东城花园经济适用房小区门口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8821b07df2ee9c8d2910e5583d54f25c",
+      "name": "小橙长护养老服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": null,
+      "address": "郾城区沙北街道黄河路与崂山路交叉口坤恒金色华府1#楼1幢103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89d9d40d52713e246c3f88131da1d738",
+      "name": "召陵区翟庄街道冯庄村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "翟庄街道冯庄村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d10b60d8484540c0836f15c048ca3f6",
+      "name": "召陵区翟庄街道柳庄村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "翟庄街道柳庄村康馨养老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e426a5fe5119054d89d65668db10cde",
+      "name": "漯河市鑫康养老服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "郾城区",
+      "address": "天山路与淮河路交叉口向北50米路东30号院内102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9847fbab3a5c0cfbd85f2149466fdc9e",
+      "name": "郑州康利来文化传播有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "临颍县",
+      "address": "巨陵镇巨陵村90号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4a857fa487054a9263b8a41ff15bb8a",
+      "name": "召陵区天桥街道铁新村社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "人民路与尚武街交叉口南50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a797a7d69c8f744b3ac5f861b0d8532b",
+      "name": "召陵区翟庄街道大河村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "翟庄街道大河村委会对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbcc073a8c9e91d0fa07615ccf8af223",
+      "name": "召陵区翟庄街道纺织社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "漓江路路北62号院纺织路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2e485ef724252b69412b499b5d35ba3",
+      "name": "小橙长护养老服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "郾城区",
+      "address": "沙北街道黄河路与崂山路交叉口坤恒金色华府1#楼1幢103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c481a439b94c4db592a39df86029be7a",
+      "name": "舞阳县北关社区养老服务中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "舞阳县",
+      "address": "舞泉镇市场路中段水利局家属院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbaba017bbd152d32759fd2d5e036984",
+      "name": "漯河市康养投生活服务有限公司",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": null,
+      "address": "城区嵩山西支路与嫩江路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e218ec7c7a4316a263c61f582523544a",
+      "name": "召陵区翟庄街道洼张村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "渭河路锦泰家园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5fab83b607e5c8122d5bfb61e0edcf6",
+      "name": "召陵区翟庄街道英杨村日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "燕山北路与淞江路交叉口东南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9e6402b23b473f18d15f19b4a9be11c",
+      "name": "召陵区天桥街道滨河路社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "人民东路3515家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f565189d57db421bc790c6b0f58f7fd2",
+      "name": "召陵区翟庄街道燕山社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "燕山北路与栾河路交叉口向南50米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd52686fd320dfcea58b7818c736e8d9",
+      "name": "召陵区天桥街道万祥街社区日间照料中心",
+      "province": "河南省",
+      "city": "漯河市",
+      "district": "召陵区",
+      "address": "万祥街与京广街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

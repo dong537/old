@@ -1,0 +1,1142 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "合肥市",
+  "recordCount": 63,
+  "records": [
+    {
+      "id": "0099078f6c997068f24c210a596b2abf",
+      "name": "合肥庐州管家家政服务集团有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "庐阳区四里河路88号明发商业广场C2区商344室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "02890062759fd1649271a7f527f50555",
+      "name": "庐阳区逍遥津街道社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "寿春路寿春五巷197号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0953e7f290f441a5b901555260781218",
+      "name": "下塘镇南圩社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "南圩嘉园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09ccf21c1cf7ec2b799c0ae3a502d1da",
+      "name": "蜀山区井岗镇社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "蜀山区",
+      "address": "怀宁北路99号为民服务中心西塔楼1—6层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b4536ccd3eea241fb13a17f070bfd75",
+      "name": "庐阳区三孝口街道社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "长江中路300号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ccb82ee5ddfdf483e06b5f6175754a1",
+      "name": "琥珀街道奥林花园社区卫生服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "蜀山区",
+      "address": "清溪路与肥西路交叉口国轩苑东区105.106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14a750d8775f456a831cae60884207da",
+      "name": "长丰县下塘镇朝晖社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "下塘镇朝晖社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16cb9765f3140498fbd47d9c3856f23c",
+      "name": "安徽省社家老年服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "铜陵路1号中天左岸西组团二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "182808299ec84dddaae1c21b22c06bdb",
+      "name": "下塘镇安费塘社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "下塘镇安费塘社区顾前组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1be986181b4ed2efb7aa4de1fda744db",
+      "name": "东顾山街道晨光社区养老综合服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "庐城镇晨光社区滨河家园小区社区用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "216b119c2b661c36f2771927b54f106b",
+      "name": "合肥市乐友健康产业管理有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "蜀山区长江西路8号琥珀山庄下沉式广场 149-151号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23b7f07fe9a450461e5d95a389331f58",
+      "name": "肥西经开区乐平社区嵌入式养老服务综合体",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "肥西县",
+      "address": "肥西经开区乐平社区蓬莱御府B区15栋店铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24412df9ee993c8fdf680acf25940ad0",
+      "name": "上派镇珍珠社区嵌入式养老服务综合体",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "肥西县",
+      "address": "上派镇青年北路与上派路交口未来城S2店铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24e95ce7e1d8432b8291c2b59e6917e4",
+      "name": "庐阳区大杨镇社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "四里河路和防汛路交口中铁品园28号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "267d30b635751c7787d936f60a427e45",
+      "name": "合肥九久夕阳红新海护理院有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "新站区新海大道与文忠路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26dc924dac8348978f658ae87505e7d3",
+      "name": "冶父山镇养老服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "冶父山镇魏岗养老院1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2766bb0913b34706387e0a31f56919ed",
+      "name": "合肥大蜜蜂餐饮管理有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "肥西县经济开发区派河大道和玉兰大道交口东北180米盛万食品产业园第13幢厂房5层502号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27946136837f44408fe4c3bcfc7fb00f",
+      "name": "乐桥养老服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "乐桥镇老院社区乐桥养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "307d8532f0880f99ddfcb97436a579e9",
+      "name": "安徽康鸿养老服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "和平路绿苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f5a1437a242cfb923f50cc00c2f439",
+      "name": "合肥九久夕阳红新海护理院有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "新站区新海大道与文忠路交口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41931395d1f75076bd3a18a5d6685a42",
+      "name": "苏家河社区养老服务综合体",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "合铜路与龙池路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43e6ae35674bf00d3a52a83d83a0a8cd",
+      "name": "庐阳区亳州路街道社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "亳州路92号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52289b7c427b30be5283c122a4df3f5b",
+      "name": "高刘街道沛西村村民委员会居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "经济技术开发区高刘街道沛西村光明村民组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52b04687aba8f497964cb42f67d704ef",
+      "name": "江苏福寿康养老服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "蜀山区花峰路1201号跨境电商产业园三期3栋GF区4层长河经济城H6768号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "589432c452417edc4d3a2adc410e641e",
+      "name": "安徽福倍护养老服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "合瓦路95号纪元阳光地带",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61dc0f8e521d180308d0164a5d564fbc",
+      "name": "合肥福寿康养老服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "蜀山区稻香村街道望江西路69号印象西湖花园公建区西组团1-402",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "628da0cd9513416359abb422fa7da5ac",
+      "name": "合肥福寿康养老服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "肥西县",
+      "address": "蜀山区稻香村街道望江西路69号印象西湖花园公建区西组团1-402",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "635029d5ccfe5eb668316b2d651cf3a3",
+      "name": "安徽省社家老年服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "瑶海区铜陵路1号中天左岸西组团二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67a3918f9ba24b848f5c367bc8111142",
+      "name": "下塘镇埠里社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "埠里社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f9eb742775a4a17cef366411df0dbbd",
+      "name": "巢湖市彩虹社会工作服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "巢湖市官圩路88号（庐江县阳光壹号院S1）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fc61649c2185f7e7fca813c6e1f96fc",
+      "name": "康力元医疗科技有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "包河区烟墩街道四川路868号云谷创新园A2栋4层402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70578094d0ebed80f1d42e68c2e4ae2d",
+      "name": "江苏安康通健康管理服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "瑶海区和平路街道安拖家园复建楼s2栋4座安康通综合为老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7801c95d06b10cbfc891b3d95369aad7",
+      "name": "合肥市庐阳区社彩社会工作服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "红星路54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b6d67fbef1330387f3c4b40430f77ed",
+      "name": "国控创智健康科技产业有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "经济技术开发区宝塔路与芙蓉路交叉口西南角商业综合楼4楼401室402室403室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d38348832c100c86049b47e56bfb23b",
+      "name": "江苏福寿康养老服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "南京市秦淮区瑞金北村57幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8618e81a4f3a0a5cf09b6dac27e337b8",
+      "name": "安徽靓妈家庭服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "包河区常青街道宿松路928号青年创新创业园703室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "870905b4226a43d3adfff9e114cc6bfc",
+      "name": "下塘镇赵店社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "下塘镇赵店社区上刘组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b3c4037fb0a80543a9fd21e589d6503",
+      "name": "安徽乐庭健康养老产业有限责任公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "经济技术开发区宝塔路与芙蓉路交叉口西南角商业综合楼4楼405室406室407室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ed88eab3ccd8c729a6b80dcbdf7fe66",
+      "name": "安徽凯统园餐饮管理服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "经济技术开发区紫蓬路112号合肥建文商贸有限公司2幢201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f73ecf118fa1445b9c0a69b3dd5ffb6",
+      "name": "庐阳区四里河街道社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "固镇路113号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93cd503fa0773fbd63e84d5b73c571fe",
+      "name": "安徽靓妈家庭服务有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "包河区宿松路928号包河区青年创新创业园703室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93ff890f4b44c52ab38c2b138259f253",
+      "name": "庐阳区林店街道社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "永幸河路与丽水路交口西南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "958fb3a8b755bd0c3267d6c70f613157",
+      "name": "合肥经济技术开发区德颐顺老年服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "经开区宝塔路与芙蓉路交叉口西南角商业综合楼4楼404室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "973834e559628a4f4de5f387eb2f5de7",
+      "name": "安徽省社家老年服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "肥西县",
+      "address": "瑶海区铜陵路1号中天左岸西组团二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f761bac9718495e5931b0cf30b6c615",
+      "name": "南京孝德智能科技有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "南京市江北新区盘城街道盘城新居52幢一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a03fbebf9f755e49d3c53988aab8d704",
+      "name": "安徽省社家老年服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "文化广场二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8300024ec20576c0825c9581e0a7a82",
+      "name": "蜀山区南七街道社区卫生服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "蜀山区",
+      "address": "丁香家园1期2幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b27187436cbc42f9b8da81b87f6357aa",
+      "name": "双凤经开区金宁社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "双凤经开区金海悦城小区商业街内街111、112、113门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7cfd62e7b2f440948343a1523f89287",
+      "name": "合肥庐州管家家政服务集团有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "蜀山区",
+      "address": "庐阳区四里河路88号明发商业广场C2区商344室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c139a453ef2733d275b71d70ab9bdf05",
+      "name": "康力元医疗科技有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "瑶海区",
+      "address": "蜀山区财智中心A座1602",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2940feca4f841ba95910f9f01cb62b0",
+      "name": "中庙街道龙周村居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "巢湖市",
+      "address": "中庙街道滨湖大道北水厂大院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2de849d8868b4b7f0183ea324a0ccee",
+      "name": "合肥乐庭优养健康科技有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "宝塔路与芙蓉路交叉口西南角商业综合楼四楼405室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c63ccb6dff67585964b911861393a246",
+      "name": "上派镇爱和家居家养老服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "肥西县",
+      "address": "上派镇仙霞路与金寨路交口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8c4688db3dc96c1330091c939a39c44",
+      "name": "合肥市民欣社会工作服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "肥西县",
+      "address": "上派镇翡翠路与三河路交叉口西南国际车城诚挚大厦B座13层-办公13-17室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf1bdee8ec811b03b0164b6086d2b049",
+      "name": "安徽万爱健康产业发展有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "临泉路广大克拉广场918",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0fb02126567e38b18f0489437fe1c4d",
+      "name": "合肥九久夕阳红新海护理院有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐阳区",
+      "address": "新站区新海大道与文忠路交口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd4ccb4e113a2ad9cb126e9df75e06bb",
+      "name": "合肥大蜜蜂餐饮管理有限公司",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "肥西县经济开发区派河大道和玉兰大道交口东北180米盛万食品产业园第13幢厂房5层502号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd99c1b813f3402c9bb94874ac97d211",
+      "name": "下塘镇陶湖社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "下塘镇陶湖社区合水路边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df0c155d442e4fa3576a3bea1f557e4d",
+      "name": "合肥市包河区佰家伴居家养老服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": null,
+      "address": "包河区内蒙路与沈阳路交口东南角龙谷园C座1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1b76dd9b3b40ab54bfab910bda73e16",
+      "name": "合肥瑶海静安养亲护养院",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "蜀山区",
+      "address": "瑶海区静安新城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3e0ceaac2f943fbb25d26731dd48505",
+      "name": "下塘镇青州社区居家养老服务站",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "青州社区老年大学内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f79643723869f3a58b0c9997a69ff810",
+      "name": "张庙社区幸福院",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "长丰县",
+      "address": "岗集镇张庙社区辰阳府小区门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fea8c718d79dc78ec6954c034eed7bec",
+      "name": "移湖街道磙桥社区养老综合服务中心",
+      "province": "安徽省",
+      "city": "合肥市",
+      "district": "庐江县",
+      "address": "移湖街道磙桥家园三期S5栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

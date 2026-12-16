@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "朔州市",
+  "recordCount": 11,
+  "records": [
+    {
+      "id": "0ecbf1ac8662587255cb67643c3d79bd",
+      "name": "南邢家河社区综合养老服务中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "朔城区",
+      "address": "南邢家河村委会对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a1f0e2cc29d21f3996d1804871514e8",
+      "name": "右玉县官屯社区幸福养老中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "右玉县",
+      "address": "安居小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c1304086aea85f5a20fc7f5255393fa",
+      "name": "朔城区振兴中心社区养老中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "朔城区",
+      "address": "神电街道办事处振兴东街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34ed9feb2f8c48cf9ab8dad711f26536",
+      "name": "怀仁市云西街道幸福老年之家服务中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "怀仁市",
+      "address": "仁人北路家家利超市旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e461cca327444edaa1af0d9aa27f203",
+      "name": "朔州市朔城区北邢家河社区养老服务中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "朔城区",
+      "address": "北邢家河村三区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82c7b5b9dea046afbf600cdbe7dcf98c",
+      "name": "山阴县农牧场居家养老服务中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "山阴县",
+      "address": "薛00乡农牧场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a576084e019afd0989c99064d2049ee4",
+      "name": "山阴县河阳新村社区居家养老服务中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "山阴县",
+      "address": "河阳新村社区玉马小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abbe58228e5cc0eedcb695f22ad94d7b",
+      "name": "北坪社区幸福养老中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "平鲁区",
+      "address": "善学小区思学街18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8412e4b8a4e8cd90a4c7d13e2c64a51",
+      "name": "朔城区友谊街中心社区养老中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "朔城区",
+      "address": "振武街友谊小区1-8商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de34878759ad7edf919825e527f1909a",
+      "name": "迎宾路中心社区养老幸福工程",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "朔城区",
+      "address": "南城街道迎宾路中心社区养老幸福工程",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9ecf72d37cb05b0b4185f05b524f3d7",
+      "name": "应县金芙蓉老年康养中心",
+      "province": "山西省",
+      "city": "朔州市",
+      "district": "应县",
+      "address": "东关社区惠泽园养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

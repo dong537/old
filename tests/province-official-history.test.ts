@@ -2,24 +2,38 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { findProvinceOfficialHistoryAssociations, findProvinceOfficialHistoryGroupAssociations, isProvinceOfficialHistoryCatalog, loadProvinceOfficialHistory } from '../lib/province-history';
 import { provinceOfficialHistory } from '../lib/province-public';
+import type { ProvinceHistoryAssociation } from '../lib/province-history-types';
+
+const retainedAliasAssociation: ProvinceHistoryAssociation = {
+  referenceId: 'qi-6bc157e26959-32157',
+  status: 'address-unavailable',
+  creditCodeMatch: 'match',
+  addressMatch: 'reference-missing',
+};
 
 test('official history is versioned, source-bound, and preserves published zero values', () => {
   assert.ok(isProvinceOfficialHistoryCatalog(provinceOfficialHistory));
-  const matches = findProvinceOfficialHistoryAssociations(provinceOfficialHistory, 'qi-6bc157e26959-32157');
+  const matches = findProvinceOfficialHistoryAssociations(provinceOfficialHistory, 'qi-6bc157e26959-32175');
   assert.equal(matches.length, 1);
   assert.equal(matches[0].record.recordId, 'gd-src-000673');
   assert.equal(matches[0].record.vacantBeds, 0);
   assert.equal(matches[0].record.totalBeds, 50);
-  assert.equal(matches[0].association.status, 'address-unavailable');
+  assert.equal(matches[0].association.status, 'verified');
   assert.deepEqual(findProvinceOfficialHistoryAssociations(provinceOfficialHistory, 'missing'), []);
 });
 
 test('official history group prefers a canonical association over its retained merged alias', () => {
+  const historical = provinceOfficialHistory.records.find(item => item.recordId === 'gd-src-000673');
+  assert.ok(historical);
+  const catalog = { ...provinceOfficialHistory, records: [{
+    ...historical,
+    associations: [...historical.associations, retainedAliasAssociation],
+  }] };
   const sources = [
     { referenceId: 'qi-6bc157e26959-32157', sourceRow: 32157, creditCode: '12441900457229665F', beds: null, mergedAlias: true },
     { referenceId: 'qi-6bc157e26959-32175', sourceRow: 32175, creditCode: '12441900457229665F', beds: 50, mergedAlias: false },
   ];
-  const matches = findProvinceOfficialHistoryGroupAssociations(provinceOfficialHistory, sources);
+  const matches = findProvinceOfficialHistoryGroupAssociations(catalog, sources);
   assert.equal(matches.length, 1);
   assert.equal(matches[0].referenceId, 'qi-6bc157e26959-32175');
   assert.equal(matches[0].sourceRow, 32175);
@@ -33,7 +47,7 @@ test('official history can resolve an explicit merged alias without assigning th
   assert.ok(historical);
   const catalog = { ...provinceOfficialHistory, records: [{
     ...historical,
-    associations: historical.associations.filter(item => item.referenceId === 'qi-6bc157e26959-32157'),
+    associations: [retainedAliasAssociation],
   }] };
   const matches = findProvinceOfficialHistoryGroupAssociations(catalog, [
     { referenceId: 'qi-6bc157e26959-32157', sourceRow: 32157, creditCode: '12441900457229665F', beds: null, mergedAlias: true },

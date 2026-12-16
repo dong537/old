@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "信阳市",
+  "recordCount": 10,
+  "records": [
+    {
+      "id": "08cdde0b033f4732a0a637604992c461",
+      "name": "商城县恩慈服务有限公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": "商城县",
+      "address": "城关镇黄柏山路中原银行隔壁201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3124310ca0c1b9405379a7c6fbbbec07",
+      "name": "信阳夕阳红养老服务有限公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": "淮滨县",
+      "address": "顺河街道顺河社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d6565dca7b579418bbd2f0b4521aa88",
+      "name": "河南三阳养老服务有限公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": null,
+      "address": "新三路与新三十二大街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43da32b563cb941519f323f9627e4d8f",
+      "name": "惟安养老服务产业有限公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": "淮滨县",
+      "address": "滨湖街道办事处梓树社区安置点第二排第一层西101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ec8c7fed566697a5b53c853786c78ca",
+      "name": "信阳新程社区服务有限公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": null,
+      "address": "羊山办事处和谐佳苑20号楼1006室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d39eb00f1db8d6dea3f645bfdfba0ca",
+      "name": "信阳夕阳红养老服务公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": null,
+      "address": "恒大名都南门商城104号店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6ecd4b38e2f41248f4994569cba1521",
+      "name": "光山县晏河乡付店村三留守服务中心",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": "光山县",
+      "address": "晏河乡付店村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd416ea659fd47f0af0e7b2ad4ddb40a",
+      "name": "商城县阿庆嫂家政服务有限公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": "商城县",
+      "address": "鲇鱼山街道办事处人民医院外东卫巷11号二楼。",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e359a4e03ad5308996fed10a2c9d7072",
+      "name": "信阳夕阳红养老服务有限公司",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": "商城县",
+      "address": "西大畈玉泉小区4单元101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7856e7c3d3ef5bd503d0fd4dbaa9a14",
+      "name": "新县美好邻里中心",
+      "province": "河南省",
+      "city": "信阳市",
+      "district": "新县",
+      "address": "新集街道潢河北路与京九路北路交叉口南88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

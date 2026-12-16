@@ -1,0 +1,818 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "梅州市",
+  "recordCount": 45,
+  "records": [
+    {
+      "id": "04f30b1b9c9200bd911dcbea1b36c799",
+      "name": "梅州市盛霖健康产业发展有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅江区",
+      "address": "三角镇义乌小商品批发城A204-A207",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "076bf098d13e028b573b710ba7455bf2",
+      "name": "梅州市梵晟医疗服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅江区",
+      "address": "三角镇客都大道33号9#-9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ed0385ff3719fbef90e87361aa9e6d2",
+      "name": "梅州乐家家健康养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "安流镇南天市场32号（原社保所）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17d39df1eb8b91575c5c0a118ba7715d",
+      "name": "梅州市护家达健康产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "水寨镇水寨大道453号101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21c450e00713a07e7ad27c147c5c44fd",
+      "name": "梅州市梅江区福寿康梅养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅江区",
+      "address": "江南新苑路54-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27fc00042f386866a25ddac627ffb530",
+      "name": "梅州三有居家服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "平远县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d95548e37dfe1e905b79aed8e99d08d",
+      "name": "上门护养老服务产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "平远县",
+      "address": "大柘镇岭下河东路5-20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "319785230292484423",
+      "name": "蕉岭县悦安综合养老服务中心",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "蕉岭县",
+      "address": "蕉城镇城南社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33274ecaf9561e3ce82bcb0fc37d7dcc",
+      "name": "梅州市安馨居养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "人民大道中322号102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3702e36f841976938afe058d101ee30d",
+      "name": "五华县府前健康养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "水寨镇东方街财兴路98号东方教育大厦4楼南边1-4卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38d09786aa784dcfc22bc6ae8de06f6e",
+      "name": "五华县乐龄养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "水寨镇工业四路敏捷悦府南门9栋9卡店铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "391078577849762267",
+      "name": "兴宁市贴心居家养老服务中心",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "福兴街道办事处毅德城1号交易广场23栋2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39d5c1d7f5946e00406996dc396d1a93",
+      "name": "梅州市乐和养老护理管理有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "丰顺县",
+      "address": "汤坑镇金丰村平南路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "427b7efe802c6083863dfd45c793e01d",
+      "name": "锦圣养老有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "平远县",
+      "address": "大柘镇柘东路204号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4bd09f916cceeb5983b337c3fa04caac",
+      "name": "梅州市乐养养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "大埔县",
+      "address": "环城大道239-8号冠珍楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "502cd9133da1445810c14cebb1a27be5",
+      "name": "梅州市乐居健康养老产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "华城镇前和大街49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50c90ab84d945da4b5645eb4bf1367ee",
+      "name": "兴宁市百灵医疗投资有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "兴南大道毅德城二号交易广场27栋2号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5216d6a2982fe5e3a1ea831bbf7abf1d",
+      "name": "梅州市心颐养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "华城镇华城大道501号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61802dfd4d1c3dfcfff125950e33290c",
+      "name": "五华县佳家圆家政服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "水寨镇工业一路102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6264e8005a9405a56784ca3c71698f7c",
+      "name": "梅州市家和养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅县区",
+      "address": "宪梓南路联盛商超A区四楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6722c518bdd907661332c3af1894af55",
+      "name": "上门护健康产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅江区",
+      "address": "火车站东侧义乌小商品批发中心A栋七层20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a19ea23c0c1ad8e9d563cb00cc2b8ea",
+      "name": "梅州锦圣健康护理科技有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "蕉岭县",
+      "address": "蕉城镇朝阳路160号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fa7d9f7ffdf55b0b0157f78d140fd5e",
+      "name": "梅州市护达康健康产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "碧桂园浅山五街11-13卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71f205b607af58ec2ea1a726fdc98e74",
+      "name": "梅州市医和康养产业发展有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅县区",
+      "address": "梅江区江南办梅江二路82号首层2号、3号店第二层203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "792421e6bd742af1ca919c9d9702ae98",
+      "name": "广东联安祥瑞健康养老产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅江区",
+      "address": "三角镇吉祥路保利公园壹号A区A12-06、A12-07商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d7ed77d4b30ffadce62620b7dc60c36",
+      "name": "上门护健康养老有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "蕉岭县",
+      "address": "蕉城镇城南文体街13栋-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97ce0b2b2fad8cafd13e94a171e0204b",
+      "name": "上门护养老管理有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅县区",
+      "address": "公园北路世纪金郡55号店铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0aa5be166894a4ab00be7104670e371",
+      "name": "五华县有福家政有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "水寨镇工业大道旁五华碧桂园凤凰城凤馨苑商业街57号楼商铺2006号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5d582cee531619e2e0a80ba2bed220e",
+      "name": "广东联安祥瑞健康养老产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅县区",
+      "address": "梅江区三角镇吉祥路保利公园壹号A区A12-06、A12-07商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6032ac57379327ff3feb5ba6986af76",
+      "name": "梅州市五华县新阖养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "华一路207号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa86383eca5ce62ac8f0c3bf7d74b7cb",
+      "name": "梅州志旭健康管理有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "蕉岭县",
+      "address": "长潭镇汇珑湾东门办公室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac15fd40f566a02addd2a6b92650c1f6",
+      "name": "舒心港湾康养有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅县区",
+      "address": "宪梓南路合兴山水名都A2#楼23号复式店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac44d9544cfd83b78e0112dac803376f",
+      "name": "暖阳上门养老服务产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "丰顺县",
+      "address": "罗湖路B1号首层店铺2-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9982041a701613b23dff2b8c4b79110",
+      "name": "梅州市颐护养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "蕉岭县",
+      "address": "蕉城镇逢甲大道宝利园商住楼12号楼店铺117号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1b7fdb6f5d574f9f19934ffa2e81527",
+      "name": "平远县利民社会工作服务中心",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "平远县",
+      "address": "大柘镇柘东路306号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "caa03ad55a5c332fccb1dc869b02f684",
+      "name": "广东中权养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "河东镇黄湖村环村路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc609880758f5eb67ab846998a997db1",
+      "name": "梅州市盛霖健康产业发展有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅县区",
+      "address": "梅江区三角镇义乌小商品批发城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ccca260fd4712895ada702b90cb2693e",
+      "name": "广东益田养老产业服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "梅江区城北镇黄留村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d20730fc2c7f2b2d3685bc77c6f2a952",
+      "name": "梅州市安速健康产业有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "福兴街道新联村人民居9号（南环大道）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3ac5490802f339f5315f18dac783f68",
+      "name": "梅州市长健人力资源服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "五华县",
+      "address": "水寨镇工业大道五华县创业孵化园4楼405室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8d724edc3c029c1d5b383d7bf72b2ce",
+      "name": "梅州市创翼企业管理有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "梅江区",
+      "address": "三角镇金燕大道39号三乡村委综合楼四楼A1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6d183c1c77c230a635fd3a58c21a4ce",
+      "name": "梅州市创翼企业管理有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "梅江区三角镇金燕大道39号三乡村委综合楼四楼A1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1d7118adc8924dd9fa3b17813e49ca1",
+      "name": "梅州市医和康养产业发展有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "梅江区江南办梅江二路82号首层2号、3号店第二层203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f98c4671079585bf30397b7f7fafc169",
+      "name": "梅州市老马智慧居家养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "兴宁市",
+      "address": "兴南大道北兴宝花园门店210号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb8321b883a3e7935c4f960c852cee88",
+      "name": "梅州市暖煦养老服务有限公司",
+      "province": "广东省",
+      "city": "梅州市",
+      "district": "平远县",
+      "address": "大柘镇柘东路423号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "甘孜藏族自治州",
+  "recordCount": 35,
+  "records": [
+    {
+      "id": "0f46e07b37014d4482f5490bd172bac9",
+      "name": "章古社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "炉霍县",
+      "address": "/ 甘孜藏族自治州 / 炉霍县 / 新都镇 / 章谷社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13c5379a309c49da9821eab3d7952aaf",
+      "name": "望果社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "炉霍县",
+      "address": "/ 甘孜藏族自治州 / 炉霍县 / 新都镇 / 望果社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c44593cd80342a8831e4762259be297",
+      "name": "色达县甲学镇农村日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "色达县",
+      "address": "甲学镇切柯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f03720a132b2dc1045a7feec6d4852d",
+      "name": "泸定县红色薪火社会工作服务中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "泸定县",
+      "address": "甘孜州泸定县泸桥镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21d539465483271124bcbb369af78c28",
+      "name": "金珠镇养老服务综合体",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "稻城县",
+      "address": "贡巴路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33927d8ad24c474dbf061ceb07e243ef",
+      "name": "光明社区养老服务综合体",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "色达县",
+      "address": "光明社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3888431ccd56414d9a326821e61d5310",
+      "name": "色达县翁达镇农村日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "色达县",
+      "address": "翁达镇翁达村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a031e3467ed1028aa5232dc1f77fea7",
+      "name": "甘孜藏族自治州益众社会工作服务中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "康定市",
+      "address": "雅拉乡头道桥村变电所旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3cc856b37386d2bac74064216b9a0c6e",
+      "name": "道孚县神驹社会工作服务中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "道孚县",
+      "address": "解放西街16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4add95b9baec40fbb4026a04629a0bbf",
+      "name": "哈衣乡日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "理塘县",
+      "address": "泽曲村336号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53d800bba70243b0b8da1d96dcbd9dd2",
+      "name": "炉霍县虾拉沱镇虾拉沱村日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "炉霍县",
+      "address": "虾拉沱",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58aeeb36a4f047daa7bd402b651d9c6e",
+      "name": "团结社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "色达县",
+      "address": "团结社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "631ed7ab29ab4c7b8407cc09d80d1421",
+      "name": "藏坝日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "理塘县",
+      "address": "藏坝乡大信乃村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "72f6ca13a8724b5bb97a90cd6474ea6d",
+      "name": "城市日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "稻城县",
+      "address": "贡巴路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dbb6b48cddf8225a986eca1ab8fed3e",
+      "name": "白玉县盖玉镇社区养老服务综合体",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "白玉县",
+      "address": "盖玉镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f7cf4eef0ad4f679c1c0dfa6c3807f5",
+      "name": "石渠县尼呷镇一社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "石渠县",
+      "address": "环城路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d98714809e56c5a825302531c208a24",
+      "name": "甘孜州康定市群英家政服务有限公司",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "康定市",
+      "address": "炉城街道东大街198号溜溜城CA栋4单元5层5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9439f2bfab457244b514418707913f56",
+      "name": "康定市益众社会工作服务中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "康定市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96182abf4db841649bb33b2901ec2639",
+      "name": "城市日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "理塘县",
+      "address": "格聂西路28-40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ac7447f45224938a073c0223a3e3d7b",
+      "name": "石渠县色须日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "石渠县",
+      "address": "新民一村1组1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ea1088db471439d9a9dbe5712b967fe",
+      "name": "九龙县烟袋镇祥和社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "九龙县",
+      "address": "烟袋镇祥和社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa24e73d02b748bb93660cbf7eb4440b",
+      "name": "光明社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "色达县",
+      "address": "光明社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b55e4f4bf51e4d6f94e8ccad1cc69d41",
+      "name": "得荣县因都二村日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "得荣县",
+      "address": "日雨镇因都二村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b64e6c0a7f6c4896bd09fd53692ccc59",
+      "name": "石渠县尼呷镇养老服务综合站",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "石渠县",
+      "address": "尼呷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1a125869d0360267c0d916ba030c5d9",
+      "name": "巴塘县措拉敬老院",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "巴塘县",
+      "address": "措拉镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c74ac21efd534fc49803c3d49814e4da",
+      "name": "德格县马尼干戈日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "德格县",
+      "address": "马尼干戈镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbfd6198fc1a49b8b3bac61db7f2134e",
+      "name": "石渠县尼呷镇二社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "石渠县",
+      "address": "环城路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5d582a15cee498d95b857363c0f2b5a",
+      "name": "德格县燃姑乡左巴通村日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "德格县",
+      "address": "燃姑乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6f09c6af48bf9d4ebcf80a33a1bdf5d",
+      "name": "德西贡巴社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "稻城县",
+      "address": "贡巴路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0417312b0444cd1a2a48f2455b4cd72",
+      "name": "德格县更庆镇日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "德格县",
+      "address": "更庆镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2b7ae5c31fd117edd6d1fcbcfd608bb",
+      "name": "德西贡巴老幼综合服务中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "稻城县",
+      "address": "贡巴路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef54e1ab3d3ca4e1a596b9bf1154747e",
+      "name": "四川益行善康科技有限公司",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "甘孜县",
+      "address": "成都市龙泉驿区大面街道新建路118号20栋13楼1315号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6ea31a576eb44809a5d8ccfa06d18e4",
+      "name": "石渠县洛须日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "石渠县",
+      "address": "洛须镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9f536c9162f45069771ae1210b6e467",
+      "name": "九龙县呷尔镇狮子山社区日间照料中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "九龙县",
+      "address": "呷尔镇狮子山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fcf5abc3740a61c02823432f364f3766",
+      "name": "甘孜藏族自治州益众社会工作服务中心",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "district": "色达县",
+      "address": "康定市雅拉乡头道桥村变电所旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

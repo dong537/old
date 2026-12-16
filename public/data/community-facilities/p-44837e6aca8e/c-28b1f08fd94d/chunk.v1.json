@@ -1,0 +1,512 @@
+{
+  "schemaVersion": "1.0",
+  "province": "宁夏回族自治区",
+  "city": "吴忠市",
+  "recordCount": 28,
+  "records": [
+    {
+      "id": "00f2557448f24e25a641146bdadb79cc",
+      "name": "下马关镇上垣村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "同心县",
+      "address": "下马关镇上垣村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03e4cdafa532a5a83c56ecd5cc966a30",
+      "name": "中商至善康养服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "青铜峡市唐源街1号第七中学东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f7a2b53b8bee4b18514c2a00b53eaf2",
+      "name": "携手同行志愿者联合会",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "青铜峡市",
+      "address": "峡口镇携手同行志愿者联合会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1173d2b07527c08c1af13f1acb61d2f0",
+      "name": "吴忠市红寺堡区安民养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "红寺堡区",
+      "address": "人民街与罗山路交汇处向西100米东方社区院内02号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1635ca9f713d2c889374074ff55779e3",
+      "name": "郭家桥乡医养康养综合养老服务中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "郭家桥乡中心学校东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18bfd6b943442d379b53225462dd6242",
+      "name": "花马池镇综合养老服务中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "盐池县",
+      "address": "长城村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e4c08758af943c0af99d61f39286502",
+      "name": "惠安堡镇惠安社区日间照料中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "盐池县",
+      "address": "宁夏吴忠市盐池县惠安堡镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29ff1bb7ffe6c0eb596134ed0e88c317",
+      "name": "宁夏清阳数据信息有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "罗湖商业广场罗湖公寓530",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3305b3e1df5bbd804d23a97ca510b520",
+      "name": "宁夏智柏健康科技有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "青铜峡市",
+      "address": "银川市金凤区高新区中小企业创业园1号厂房1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36ba519bf8dbb6c2184ffd2ccbe62f5e",
+      "name": "宁夏康耀健康产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "银川市兴庆区鼓楼中心巷26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d8c346f17487f4f218a7089d1af4842",
+      "name": "宁夏颐瑞养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "宁夏吴忠市利通区明珠路北侧利宁街东侧书香苑四号楼105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "449d7a9c6b6f4ef888b17627f3d22bef",
+      "name": "高沙窝镇综合养老服务中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "盐池县",
+      "address": "高沙窝镇金沙西街107-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a365b6704b8db0ee62f1c0876171fef",
+      "name": "吴忠市红寺堡区罗山社会工作服务中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "红寺堡区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b3495c85aa74191935f7a3a4ad97725",
+      "name": "大水坑镇马坊村互助养老院",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "盐池县",
+      "address": "大水坑镇马坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65329435e7826abed71f8491dd8376aa",
+      "name": "吴忠市吴咖信息科技有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "文卫南街374号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c88f302ee10c8ce0fe1c20e89da0769",
+      "name": "吴忠颐嘉餐饮服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "利通北街709号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91f85d62f6a80dd61ad13fdf9e5e2d22",
+      "name": "青铜峡市古峡社会工作服务中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "青铜峡市",
+      "address": "裕民街道唐源社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a14a921b96764a7c449c4475ee38c8ec",
+      "name": "全龄合创服务有限责任公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "青铜峡市",
+      "address": "汉坝东街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1bd9616ed0dd9c8454e239997cde000",
+      "name": "宁夏天时洁保洁服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "青铜峡市永庆北路81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1f523bfbe958fba06b62a6972b28988",
+      "name": "宁夏宜身健康咨询有限责任公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "银川市尚勇小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac22a521089a3e9f3724a7a98c15a4f9",
+      "name": "吴忠市利通区智慧养老服务中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "胜利镇新华社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad67a7afd414dfde4121656a4aecaa49",
+      "name": "宁夏中房养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "宁夏银川市兴庆区玺云台30号楼025-028室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1bc87672276adf806d420e2873fe499",
+      "name": "宁夏融乐养老服务有限责任公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "金沙商业城10号营业房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb310cb317be5346cb17decff0309aaf",
+      "name": "吴忠市利通区颐护健康养老产业发展有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "金星街道文卫路永昌菜市场3号楼30号商业房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc377164799e601e3b7677b494783bc4",
+      "name": "吴忠市颐嘉祥老年公寓",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "滨河大道东侧，大古铁路以北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7e1e512110b933f696beaee8c1aff80",
+      "name": "宁夏万福苑养老服务有限公司",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "青铜峡市",
+      "address": "邵刚镇连湖农场场部233号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8dc4c8ea8d04c1cbdc8da771154e907",
+      "name": "青山乡旺四滩村老饭桌",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "盐池县",
+      "address": "青山乡旺四滩村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d90c8e4bc283dc61245d6e60af0bf889",
+      "name": "胜利镇综合养老服务中心",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "district": "利通区",
+      "address": "胜利镇新华社区塑配小区北侧、原土地局小二楼西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

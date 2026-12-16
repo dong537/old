@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "东莞市",
+  "recordCount": 66,
+  "records": [
+    {
+      "id": "06327f00fb3f19797f5f90573a2fca4c",
+      "name": "南城街道",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道元岭新村北四巷1号101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07f31db0c40f9e014f5ab71423a6779b",
+      "name": "黄江镇综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道莞太路新基路段133号榕树下体验广场E栋/东莞市黄江镇长龙长福街38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c8cd4dee055cdba899998a99a51d184",
+      "name": "麻涌镇柏瑞康健康管理有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "深圳市龙岗区坂田街道岗头社区天安云谷产业园期（02-08地块）11栋2401-02",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e99f5f1dc38749d247d3921de88b5b2",
+      "name": "横沥镇居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "横沥镇隔坑金龙东一巷十号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f8e4e238fe6baec150d2c7e0137e6f7",
+      "name": "南城街道禧福养老服务产业有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城胜和广场C栋1301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fee746ccb65d9974544ccfd4e0a59cf",
+      "name": "大朗居家养老服务中心(柏瑞康健康管理有限公司)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "深圳市龙岗区坂田街道岗头社区天安云谷产业园二期(02-08地块)11栋2401-02",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11d9131e4242bffafbe48e175df686fd",
+      "name": "南城街道居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道澳南二马路二街四巷3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1676bf39210d33da8d1bfd2479937d0e",
+      "name": "寮步镇居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "寮步镇下岭贝村基业中路11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16b7a074e5ecb5f60dfacb0f1cc27f66",
+      "name": "莞城街道(禧福养老服务产业有限公司)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城胜和广场C栋1301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b8f70f9b9342f13439f80c78fce968d",
+      "name": "大岭山镇综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "大岭山镇新兴路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f911c861613d4a16e613086774dad73",
+      "name": "东城街道居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道东城南路东城段5号1栋2楼东城居家养老长者健康驿站（旗峰汇保龄球馆旁）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20c01685e0c20c84d0290a4eacd80215",
+      "name": "石碣镇居家养老服务中心(东莞市展能社会工作服务中心运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道东城中路莞城段626号达鑫创富大厦103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27ee0bbb61afe9d9ae338f72b511d150",
+      "name": "高埗镇",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "高埗镇低涌村低涌街苏屋市场107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ef76b861ae929a037eaac1d495154c9",
+      "name": "樟木头镇综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "樟木头镇金河社区居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f315f7a1a282e2fc3d75a03c8788280",
+      "name": "南城街道东莞市柏林家庭服务有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道西平宏伟东四路明致商务中心四楼B405号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f573ac63f16d25009ebfea062fe89a5",
+      "name": "大朗镇居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "大朗镇蔡边村政通路245号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "375455986497880108",
+      "name": "东莞市鹏星工作服务社驻石龙镇中山西社区综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "石龙镇百花北路20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e2dc7db668d71cb189459592609f3b6",
+      "name": "东莞市沙田镇居家养老服务中心(江苏安康通健康管理服务有限公司)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "沙田镇新民路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3eabc887c264679124ffa63f34babd2c",
+      "name": "企石镇居家养老服务中心(东莞市汇益社会服务发展中心运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道立新新源路1号海德城市花园6栋1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "471ce32f9024401444c06d18cb877df2",
+      "name": "道滘镇居家养老服务中心(东莞市正阳社会工作服务中心运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "道滘镇小河创新路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4fe311dfa3060c3cf1431081515e45ba",
+      "name": "清溪镇街(东莞市汇益社会服务咨询有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道新源路1号海德琥珀台6栋1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5222a1ba469b464ff90efdd7fc1ef43b",
+      "name": "石龙镇红棉长者服务中心(东莞市粤龙九如康养产业投资有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "石龙镇绿化东路48号红棉长者服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a44adbf3e33671e24bd541d28a092c2",
+      "name": "莞城街道(东莞市汇益社会服务咨询有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道新源路1号海德琥珀台6栋1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b7a55f5336ea9cd05d9332eee35ab59",
+      "name": "东莞市石碣镇居家养老服务中心(东莞市福康养老服务有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道澳南二马路二街四巷3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c13a93c507981746bc7017bf997d14b",
+      "name": "常平镇居家养老服务站",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "常平镇下墟村10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f9928bf971220d8eb1215f7bfc2a62e",
+      "name": "望牛墩镇居家养老服务中心(东莞市汇益社会服务咨询有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道新源路1号海德琥珀台6栋1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62483d5ef1d868a6ad24e3142f93f308",
+      "name": "万江街道滘联社区养老服务站",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "万江街道滘联社区李屋路29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6bdfc2432c7915f4c447f83ecd85964f",
+      "name": "谢岗镇黎村居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "谢岗镇黎村头圩路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e64c9c69e383b8bda76ba53d4c012dc",
+      "name": "高埗镇居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道莞太路新基路段133号榕树下体验广场E栋/东莞市高埗镇低涌村低涌街108号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f05f6fc0aa88a7a1e6eddcec02933c0",
+      "name": "松山湖管委会小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道东城南路东城段1号1栋1101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f334726d0b82a9775bafa8bfca13925",
+      "name": "莞城街道",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道元岭新村北四巷1号101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7051e47fa3652a1935b8bf65df84ffbe",
+      "name": "南城街道广东厚德辅助器具有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道宏图路105号3栋222室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "725f7c7e136e31772d51c9de79db8034",
+      "name": "莞城街道综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道北隅光明路与珊洲路交叉口东40米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73d0aef1cce868f7ff1f096a16c4639f",
+      "name": "常平镇居家养老服务站",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道科创路398号3栋1单元205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7419f0ee6f7eaefc70e0fb41e970d494",
+      "name": "石排镇居家养老服务中心(柏瑞康健康管理有限公司)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "石排社区综合服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "765dcf4f98caea5188de711a08030b48",
+      "name": "东莞市南城街道综合养老服务中心(东莞市正阳社会工作服务中心运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道鸿福路102号 汇成大厦二楼/莞城街道澳南二马路二街四巷三号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81ae72b98d48b6f840fe31fddd509846",
+      "name": "南城街道东莞市一心养老服务有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道天宝路5号之一2号楼412室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85196e71ff39a85f6a384db5f6293903",
+      "name": "石龙镇红棉长者服务中心(东莞市粤龙九如康养产业投资有限公司)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "绿化东路48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a0e49687fbd82f54eca1a254c0e123e",
+      "name": "南城街道东莞小溪照护服务有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道滨河路28号1103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c7b1ad14dbac42a6b616db55e7fd4af",
+      "name": "石碣镇",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道莞太路南城段133号7栋201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f26ed36c135a33d256b159754196cdd",
+      "name": "厚街镇宝塘社区养老服务站(东莞市同德社会工作服务中心运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "厚街镇宝塘社区培贤路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f3d08f9ef321991278eb5e4c27e679c",
+      "name": "中堂镇吴家涌村养老服务站(柏瑞康健康管理有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "中堂镇吴家涌文明实践站一楼中堂居家养老服务办公室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a055f5c318b7e0ef1580c197c61b838b",
+      "name": "虎门镇居家养老服务站【柏瑞康健康管理有限公司】",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "深圳市龙岗区坂田街道岗头社区天安云谷产业园二期(02-08地块)11栋2401-02",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a26693e0c95f458848018f61027d0561",
+      "name": "东莞市东城街道梨川社区综合服务中心(小橙长护养老服务有限公司)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道东城南路东城段1号1栋1101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a69490f0db9358be5cd96dedab0e1dcc",
+      "name": "凤岗镇居家养老服务中心(东莞市汇益社会服务咨询有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道新源路1号海德琥珀台6栋1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aaffc837a2e436b6a98b6405d5f39433",
+      "name": "石碣镇居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "石碣镇敬老院办公大楼四楼社工室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad4c45baa812e1f9b60f19f5d99996dd",
+      "name": "桥头镇大洲社区综合养老服务中心(东莞市汇益社会服务咨询有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道新源路1号海德琥珀台6栋1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b025e51fa02126ba8b2cc18033d9edf9",
+      "name": "黄江镇",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "黄江镇长龙长福街38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b14e8fd26233f80a8c28b588e0821e2a",
+      "name": "长安镇上沙社区老年人活动中心(东莞市同德社会工作服务中心机构运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "长安镇中山北路39号之一上沙社区综合服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c98877c4d7a7e5bdc9b993a12e88dbde",
+      "name": "横沥老有居老年服务有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "横沥镇隔坑金龙东一巷8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9cbdbcb3dc522f825705d451641dae8",
+      "name": "塘厦镇居家养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "塘厦镇新城路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ccfc006e0ddbf1065f996283d0db0082",
+      "name": "南城街道壹保养老服务产业有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道宏北路18号2812室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d04b48876844896cc6486e1e0500d4af",
+      "name": "道滘镇综合养老服务中心(东莞市福康养老服务有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道澳南二马路二街四巷3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d655c9f2d31b56a1d1495ba831ea7256",
+      "name": "万江街道综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "万江街道滘联路19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d79b2709a842d43fe9580c471b0ff1fa",
+      "name": "石碣镇",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "石碣镇敬老院办公大楼四楼社工室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7b9b3d08919fc6dd3fa704def654bb5",
+      "name": "东坑镇角社村老人活动中心(东莞市汇益社会服务咨询有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东坑镇角祥路78号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d94f3f73d27454e77f5e72948ce3aba9",
+      "name": "莞城街道(东莞市汇益社会服务发展中心运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道新源路1号海德琥珀台6栋1303室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd3cf4d1ce396e2c23d705748bdfa4f2",
+      "name": "东莞市石碣镇综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "石碣镇永兴西路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e34b43009fba79d0d1b6f3195187098b",
+      "name": "中堂镇",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "南城街道元岭新村北四巷1号101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e69d3352ca399a669aa680878b9a7cff",
+      "name": "东城街道",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道东城中路东城段408号1036室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7a68f2defe6dc1d4fe8665ba614e47a",
+      "name": "南城街道小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "东城街道东城南路东城段1号1栋1101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7cdb58250582efd135604f0675862c9",
+      "name": "中堂镇综合养老服务中心(东莞康年养老产业发展有限公司运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "中堂镇中麻路中堂段75号中堂敬老院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f56b86c976628e674e5e92941ecdef85",
+      "name": "石碣镇居家养老服务项目",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道澳南二马路二街四巷3号，东莞市正阳社会工作服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8b97a9b7424a906114681e4792163b8",
+      "name": "中堂镇中堂村养老服务站(东莞市启信公益慈善服务中心运营)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道兴塘合和街15号306-308室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb4a074c6be623b139e7a1379466057e",
+      "name": "樟木头圩镇社区综合养老服务中心(广东省乐福康养产业发展有限公司)",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "莞城街道天宝路五号4号楼323室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff37e840a59f211a9e0db0c6092ec69b",
+      "name": "茶山镇综合养老服务中心",
+      "province": "广东省",
+      "city": "东莞市",
+      "district": null,
+      "address": "茶山镇健康路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1466 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "惠州市",
+  "recordCount": 81,
+  "records": [
+    {
+      "id": "0371d1f7d3fed389fced70e26f0236e6",
+      "name": "福寿康养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "麦地华厦花园E-E1栋114号福寿康护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "060719c17b69cc9ca901bdf17744cce3",
+      "name": "惠州市瑞颐盛年养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "惠城区桥东东江新城旭日二路9号丽景新天花园8号楼1层16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c35951ff32c77a1a27193963ff4912b",
+      "name": "惠州市椿萱家园养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠州大亚湾澳头中兴北路368号金湾花园1栋10-b、11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c76d1e9de0720bed87bcb0b6e8ddaac",
+      "name": "惠州市孝善缘养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠州大亚湾澳头新澳大道54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12e0249ff7a36614e6e77c5f1934700f",
+      "name": "惠州市老有计养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠城区金山道205号金泓华庭1-2号楼205号（1）号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13294b7adb2520f62134c3b8086ee59f",
+      "name": "惠州市瑞颐盛年养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠城区桥东东江新城旭日二路9号丽景新天花园8号楼1层16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1384467594121f36fbe8dfd1e0f91ca3",
+      "name": "惠州市栢林家庭服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "小金口街道办事处157号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "144cf26ccbcf79112a66b5dd0d81baf1",
+      "name": "小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "河南岸麦地南2路10号金田苑B栋1层02号商场、03号商场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15a760d5cf34ca22f92911565515a714",
+      "name": "惠州市椿萱家园养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "惠州大亚湾澳头中兴北路368号金湾花园1栋10-b、11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17dfadaabfff19f2c7303d065d6fe22d",
+      "name": "小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "河南岸麦地南2路10号金田苑B栋1层02号商场、03号商场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17f1bdfd368169d26c4a5234e2d7d02b",
+      "name": "惠州市华桥家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "惠城区龙丰街道龙西街政盈商务大厦17A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "185f5405742478223addedff58f2f974",
+      "name": "广东惠健养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "罗阳街道城东区曙光路68号江山美苑 C5A栋1层15A商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "198d2798d706ff0dc1b81186fab3c217",
+      "name": "惠州市老有计养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "金山道205号金泓华庭1-2 号楼205号（1）号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19adc82703783abad3fc0c14a6bbccb7",
+      "name": "惠州市顺缘养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "江北16号小区双子星国际商务大厦B座0806号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c1b2a16920d8e1a104bef47c5c2e1c9",
+      "name": "小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "河南岸麦地南2路10号金田苑B栋1层02号商场、03号商场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "205ffa0bf87981c66f98651335a155f4",
+      "name": "惠州市绿色未来社区服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠城区仲恺高新区仲恺大道(惠环段)452号创瀚大厦303",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2458d1b7d25cb014aecfd4a2d2b1f004",
+      "name": "惠州市杏福苑养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "长宁镇福田片区东政一巷（一楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "264789c15ce4154a1a0de861a3bc33ce",
+      "name": "惠东县普康润泽养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "平山街道黄排社区云田村平新大道640号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2979357532434e22bda28813655973d0",
+      "name": "惠东县稔山镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "稔山镇象棋广场旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3384270c015d38188bc243de6461ec28",
+      "name": "惠州市杏健居家养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠城区江北三新北路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "346bd51ddad8f7b7cdb3a1362566e3c6",
+      "name": "惠州市惠护安养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "江北云山西路4号德威大厦7楼06号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35929bf8145b94d07429f3c7f7595ea9",
+      "name": "惠州市妙妙家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "下埔大道7号紫荆大厦二层204、216、218号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731969",
+      "name": "平山街道综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "平山街道青云社区文化广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731970",
+      "name": "大岭街道综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "大岭街道惠东大道2496号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731981",
+      "name": "白花镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "白花镇社区居委会桃子岭",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731982",
+      "name": "梁化镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "梁化镇环联村仲竹窝",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731983",
+      "name": "黄埠镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "黄埠镇七里亭地段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731984",
+      "name": "多祝镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "多祝镇新桥路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731985",
+      "name": "安墩镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "平山街道新平大道青云社区旱坑仔地段嘉旺花园21栋夹层207",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "382116724859731986",
+      "name": "宝口镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "宝口镇大围村大围村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "463874b74807a20f5b9e3b5b3d7a2901",
+      "name": "惠州市健儿家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "东平东晖苑D栋5号商场第二，三间商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48419fc69e4255c85539cf1c9358f8e3",
+      "name": "惠州市惠康堂健康管理有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠州大亚湾西区大亚湾大道222号华景雅苑13号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f9260ca5947b17aef112e47a6766275",
+      "name": "广东省悦康长护康养有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "下角丰山路1号富铭苑1号楼1层02号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "501c5d6f074e7193b9c582bca80b3b2c",
+      "name": "博罗小橙福康养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "罗阳街道塱头村塘背岭（土名）（寨头创享大厦第五层588号1号房）（住宅）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54fbfd42ddd935eea6ddb80321a52d82",
+      "name": "惠州市杏健居家养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "惠城区江北三新北路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55be779f217519022c2f9f4c840c3216",
+      "name": "惠州市杏健颐康养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "罗阳街道望头村塘背岭（土名）寨头创享大厦第五层506F房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5890a7ccdc0918daf5fcfa6720645444",
+      "name": "惠州市普康晚香养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "金石一路9号腾盛大厦A座第7层02、03号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65afe18ccdfd46319319d2001b2f0c05",
+      "name": "白盆珠镇综合养老服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "平山街道新平大道青云社区旱坑仔地段嘉旺花园21栋夹层207",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67ed4d91393702a344d7b9421004f377",
+      "name": "惠州市华桥家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "惠城区龙丰街道龙西街政盈商务大厦17A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b40d6ed25041b9155fcb675a797f170",
+      "name": "依心养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "东湖西路238号和庆商务大厦B栋一层107商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f3ce6ecbfd489927331fbccfa7b4b3a",
+      "name": "惠州市龙门福寿康嘉阖养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "龙城街道办青溪星晖南湾花园附属楼3F1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74043e54591cead9d614347cf3ed5830",
+      "name": "惠州市安馨乐养老护理管理有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "石湾镇中岗村叶屋村小组沙湖丁金叶华府9栋1层17、18商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78f9c3e43b722def4336f483f56fab23",
+      "name": "惠佑康养产业发展有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "共联路23号深业高榜山1号花园一期第3栋和第4栋社区健康服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79db6828fc23642fc897b57d66a61b1a",
+      "name": "小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "河南岸麦地南2路10号金田苑B栋1层02号商场、03号商场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d2ecab6f6344e8faf0dd7e1057782d2",
+      "name": "惠州悦华养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "麦兴路13号博美堂大厦第九楼903单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e33de50b23535d98d516578b3e4873e",
+      "name": "惠州市惠之好照护服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "东湖西路238号和庆花园A栋2-H号公寓",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83abd5ea64d2f388773cfd6aad29bf25",
+      "name": "惠佑康养产业发展有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠城区共联路23号深业高榜山1号花园一期第3栋和第4栋社区健康服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8570310e7010b8ed68136f7c8b15fde4",
+      "name": "惠州龙天与智慧养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "龙城街道水西木屋村50号乡村青年创业基地1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a0d8aba2a32406611fc3dfe58843b23",
+      "name": "博罗县生养健康产业管理有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "罗阳街道浪头村委会第一村民小组浦芦芙地段和谐家园H、I、J、K栋17号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ae726ccad3aa0d3205403ed37c88b8d",
+      "name": "惠州市孝善缘养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠州大亚湾澳头新澳大道54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c0ca4b68c5eefe1d1e233576b6334f9",
+      "name": "惠州市杏健居家养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "江北三新北路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f5b515f05e415c3dcf95a874f1f1f88",
+      "name": "龙门齐壹家家政服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "龙城街道办事处西林路119号之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9289e5974972f69a7c288e042a3d49b3",
+      "name": "惠州市芳芳家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "水口街道办事处龙湖东四路10号南贸花园三期02栋1层04号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a20b435a8f6c191aabd1777b33589415",
+      "name": "小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "河南岸麦地南2路10号金田苑B栋1层02号商场、03号商场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a913b2b7b19114235224c73254ae1b57",
+      "name": "惠州市杏健居家养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "惠城区江北三新北路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abb7794487e048f704d29cd880c630d8",
+      "name": "小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "河南岸麦地南2路10号金田苑B栋1层02号商场、03号商场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "afd71ef89897c9a23e338b2c95b113f5",
+      "name": "惠州市瑞颐盛年养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "桥东东江新城旭日二路9号丽景新天花园8号楼1层16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b35db94e1a4c8472f75b95a9358e48d5",
+      "name": "惠州市杏健居家养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "惠城区江北三新北路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b78aef7ea1aff1ad37fbd81a221624b5",
+      "name": "惠州市大亚湾放飞梦想文化传媒有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠州大亚湾西区上杨桂花路3号亲水湾1栋2层07、08号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7950bebf0c44649881f3950a68c07cb",
+      "name": "惠州市孝善缘养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "惠州大亚湾澳头新澳大道54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bec8d31612084f42540525db0484781a",
+      "name": "惠州市孝善缘养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "惠州大亚湾澳头新澳大道54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfdfa26793cd001c7b7db636692d431b",
+      "name": "惠州市惠东福寿康贤阖养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "平山泰园商住城园方花园二期10.13号楼一层福寿康惠东护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c69ad3c5eb46ed25770ed6a9bbbd965c",
+      "name": "惠州市智体康复中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "河南岸白泥路10号2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c726f9f5a9f1a467bbcdc98f89472afd",
+      "name": "惠州市乐康居家养老服务有限责任公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "惠州大亚湾澳头新澳大道54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca1559dca7b0d1e18cac1c13d0e89859",
+      "name": "惠州大亚湾区惠众社会工作服务中心",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "大亚湾区澳头街道水塘面路96号隔壁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0fa7c0e69d6d256f2b9d381e28943fb",
+      "name": "惠州市德顺康养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "江北街道伟豪领御世家8单元1层03房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d76be91b8f4dea91f52ac005977e63d8",
+      "name": "惠州卫士综合服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "龙城街道环城东路162号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7ebf008bd375e75e5bbf8e622c16e92",
+      "name": "惠州惠康智慧养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "淡水街道雅居乐花园一期四组团19幢B1层01-06号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d963e6f4266736c815ed57cf2cd27b29",
+      "name": "博罗养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "罗阳街道博都花园A3栋1301号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dae34c564514e79356401659165ec475",
+      "name": "同思乐家政服务部",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "西林路181号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de05542cef4b058e9e5e39ed3feb5824",
+      "name": "惠州仲恺高新区福寿鑫康养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠州仲恺惠环段恒裕世纪广场7号楼2单元21层17-18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "defa8c5ee225fdd1d90b87fec7cab644",
+      "name": "惠州拓普家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "东湖西路53号达利商务中心2层、 4层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e13743a07c6d32b9fd14e2fce7689f7a",
+      "name": "惠州市惠粤家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "平山泰园工业城狮子潭侧边地段瑞龙湾花园（2、3号楼）1层02号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2bd9409b51404b0ea16bb17f275fbe7",
+      "name": "艾善堂居家养老产业有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "龙城街道迎宾路美华都城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5fa2fccb0a26ec1e58e097145b7e6ac",
+      "name": "惠州悦清养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠东县",
+      "address": "平山街道青云社区金龙大道路口新平大道663号（富翔商务楼）502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7b6f51505bca8fb0b152b4379163000",
+      "name": "惠州安康通健康管理服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "下角共建路8号江南丽水湾4-5栋4栋1层01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee25ee0913bcff785250431330387ee5",
+      "name": "惠州市华桥家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": null,
+      "address": "惠城区龙丰街道龙西街政盈商务大厦17A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f11d93d18c92c707b9dac429c407496c",
+      "name": "惠州惠阳福寿康申阖养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠阳区",
+      "address": "惠阳淡水财富大厦4层03-04号福寿康惠阳护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1b612d550d8ef06b612025e4a0096bc",
+      "name": "惠州碧康养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "博罗县",
+      "address": "惠阳区永湖镇老围下村田屋小组110号村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8c623ef54c3316e83b6e26e6bcd8dc6",
+      "name": "小橙长护养老服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "龙门县",
+      "address": "河南岸麦地南2路10号金田苑B栋1层02号商场、03号商场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faf0c9265ae00c6263b75fd3eee61869",
+      "name": "惠州市华桥家政服务有限公司",
+      "province": "广东省",
+      "city": "惠州市",
+      "district": "惠城区",
+      "address": "龙丰街道龙西街政盈商务大厦17A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

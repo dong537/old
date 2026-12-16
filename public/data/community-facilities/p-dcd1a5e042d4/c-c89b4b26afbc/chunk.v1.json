@@ -1,0 +1,548 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖南省",
+  "city": "张家界市",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "0133b8df7c6d1a035a3552b6bacf80a4",
+      "name": "湖南慈利辉普养老服务中心有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳街道良种场零阳东路162号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05f711bb674f7fb734f7c4e9eb64eab7",
+      "name": "张家界榕树家欣业家园中医养生有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "永定区",
+      "address": "崇文办事处思善桥居委会欣业家园小区欣安阁101-102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09df5b115b955c5b1b80ff1facf51d97",
+      "name": "慈利县康杜源健康服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳街道鲤鱼桥社区居委会2组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f784db12297c3eda1dd69ee039cb4d8",
+      "name": "桑植县郦鑫社区服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "桑植县",
+      "address": "澧源镇何家坪社区桑植股室一起售楼部101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19ef449ea4482b81b4f84cbd8ed24ce4",
+      "name": "桑植县康寿养老服务中心",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "桑植县",
+      "address": "澧源镇文昌街社区和平东路桑植梅尼广场1期项目3栋507",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45a6cb33f233c40b5aaed1eead238b76",
+      "name": "张家界康慈医养养老服务有限公司杉木桥镇大市村服务点",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "杉木桥大市村4组服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5207de678300203c3fd04de8d20f494a",
+      "name": "张家界市金炜养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳街道白沙井居委会城南路111-171号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a01a13cd584754c9b3ebe5bb721172e",
+      "name": "慈利县梅子护理中心",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳镇白宫城社区中南名门七栋2404",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ec7cb2dfdb532e13f947a98ddc4135c",
+      "name": "张家界市武陵源区长金化妆品店",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "武陵源区",
+      "address": "军地坪街道吴家峪居委会武陵路天子街二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6143027f93dd38bad25617852332fba9",
+      "name": "张家界市御康堂上门健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "武陵源区",
+      "address": "军地坪街道吴家峪居委会白鹭路102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "621a45e2efaf7688f2d979ead20b6938",
+      "name": "慈利县小当家家政服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "慈利碧桂园14栋111",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65b5d56ce47f93d9f5d73f718ad2d9bc",
+      "name": "张家界韶华家政服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳镇阳光幸福湾8栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f1b41e46852582f0ecd4bea5f6ecf11",
+      "name": "张家界景盛家政服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳街道城南东路31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f35b3332ab1ac75277fad605f68cac6",
+      "name": "慈利县福宁轩养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "2.慈利县零阳街道鲤鱼桥社区零阳东路君威豪苑1幢1174号01室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "844baa208ffb35f7b6f37613da367afe",
+      "name": "慈利盛康养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳街道零阳中路032号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96e8fc9795865ff881b573305f5ac5ec",
+      "name": "张家界市永定区阳光社会工作服务中心",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "永定区",
+      "address": "枫香岗街道枫香岗社区九组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "995590805ee9dda8a47cd5f14f8e47fd",
+      "name": "张家界安养颐养院有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "武陵源区",
+      "address": "索溪峪街道迎宾路社区岩门2街北侧索溪美景B2栋3-301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f5875bcccb12424dce42c8af4862b9f",
+      "name": "张家界依美肤母婴护理有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳中路199号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae44fcc744df7974687af6e76cdee9d1",
+      "name": "慈利县卓悦养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "江垭镇四坡村村委会办公楼第一层102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aee7a1581c7d161e0d45ec34cb94f60c",
+      "name": "张家界祥顺养老服务有限责任公司桑植分公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "桑植县",
+      "address": "澧江公馆2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1e4a9ea54e744c9c673b491331b3f06",
+      "name": "慈利县澧水家政服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "金慈街道茶庵村4组（村部办公楼101）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b295f73bcef8580423bccc833b0160a9",
+      "name": "张家界美家家政服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "永定区",
+      "address": "西溪坪广茂园AB15栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b807c0150703cf82f7b9e9333d0da1f4",
+      "name": "桑植县蒙需颐康护理服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "桑植县",
+      "address": "东站旁边大众医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b814d8501b31920c163624049cf77172",
+      "name": "张家界市小闰社区服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "永定区",
+      "address": "西溪坪街道丽景天下2期9栋1S09门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0694ea11fae5f14eb464c7ed5c02cc0",
+      "name": "张家界安颐养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "永定区",
+      "address": "西溪坪街道东岳新外滩5栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1dec5bf3293607dc94bbbf201098ccd",
+      "name": "康新慈娇养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "杉木桥镇大市村4组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de7ffd29c695fccfc215bc030bab1fd8",
+      "name": "张家界孝馨养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "永定区",
+      "address": "西溪坪街道胡家河社区永定大道南侧（德皇新城）F栋801",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df7cd281a5b0dd4303d811f1bf90b51e",
+      "name": "慈利县托管院",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "金慈街道枫垭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e581055096b9f204141bb5b3a62047e5",
+      "name": "张家界安馨养老服务有限责任公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳街道鲤鱼桥居委会101-801号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5345cc01ef0aa6b7c6fcb2b0ec863c8",
+      "name": "慈利县淑涛杰安养老服务有限公司",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "慈利县",
+      "address": "零阳街道紫霞环城南路紫阳小筑7栋132号01室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

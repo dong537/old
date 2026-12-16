@@ -1,0 +1,404 @@
+{
+  "schemaVersion": "1.0",
+  "province": "新疆维吾尔自治区",
+  "city": "阿克苏地区",
+  "recordCount": 22,
+  "records": [
+    {
+      "id": "013e729f6e6b40608402495d2df8e92d",
+      "name": "库车市新城街道友谊社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "新城街道友谊社区（棉麻公司右边）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0db21a22d1e7266d97a7d7f2b1f48591",
+      "name": "库车市城南街道禧源社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "禧源社区右边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f153292940842ab8d34522507fc959a",
+      "name": "库车市萨克萨克街道惠民新居社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "黄河路2372号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1166053f16654ffd95b654c4d8b61466",
+      "name": "温宿镇民生社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "温宿县",
+      "address": "温宿镇文化路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "161d3ff81d814dbe9beafade3fab7629",
+      "name": "库车市城南街道新华社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "新华社区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "247734fcfe519b96f8c083e3f7ade834",
+      "name": "库车市城南街道禧源社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "禧源社区天山中路244号（综合养老服务中心）一楼102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25115afe4b1d4860a6979ee4aba6eafc",
+      "name": "库车市东城街道福阳社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "福阳社区天山路186号附1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ae4129aeeed7f2fdca6b568843049f9",
+      "name": "库车市城南街道荷花苑社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "丽都酒店右侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41dabd1bb4684210a4d54cb0ea285ec3",
+      "name": "温宿镇明园社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "温宿县",
+      "address": "温宿镇仓前路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4fc3d5c823624238bde506319e4ea2a7",
+      "name": "温宿镇民生社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "温宿县",
+      "address": "温宿镇民生路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571e762f4eaa01ab8ee5a6526a715c64",
+      "name": "库车市热斯坦街道安乐宫社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "安乐宫社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581ca128f33e4883aa7ebac4ea0411da",
+      "name": "凤溪社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "温宿县",
+      "address": "温宿镇新城街150号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e5e975e7e274b6488dd6e41356a0b3e",
+      "name": "龙泉社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "温宿县",
+      "address": "温宿镇托峰路145号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66c877c04b9de1e48970ed2d5b325c46",
+      "name": "阿瓦提镇文明社区老年人日间照料中心(乌鲁木齐市沙依巴克区爱心公社社会工作服务中心)",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "阿瓦提县",
+      "address": "新疆乌鲁木齐市沙依巴克区西泉街218号1楼101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "725af1c96da1859cd0d09d55ec697a42",
+      "name": "库车市城南街道五一路社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "五一路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76dfd4ec4fa0464985d528b49ba9c7cc",
+      "name": "库车市城南街道天河社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "香林华府小区东门右侧（南湖摩天轮对面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f2d49448722429ab3b07afab18bf891",
+      "name": "温宿镇新泉社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "温宿县",
+      "address": "温宿镇托峰路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "913c06198e23474eab3c5e97bd6c8d59",
+      "name": "库车市热斯坦街道阳光社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "阳光小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abf9951cdc3a67af3d9c6f7920978edb",
+      "name": "阿克苏市巴格其社区澜岸花园日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "阿克苏市",
+      "address": "英巴扎街道巴格其社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb0fc2088e578e0bc97c176aa2e85e18",
+      "name": "库车市城南街道喀拉玉吉买社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "城南街道院子",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cee340c9fce2468b8894de86983b8cc5",
+      "name": "阿克苏市南城街道托万克巴扎巴格社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "阿克苏市",
+      "address": "南城街道托万克巴扎巴格社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d17e21300c8e41bab7c28b66acd2ff22",
+      "name": "库车市热斯坦街道热斯坦社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "阿克苏地区",
+      "district": "库车市",
+      "address": "4组5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

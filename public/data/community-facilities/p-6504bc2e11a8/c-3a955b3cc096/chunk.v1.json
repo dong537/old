@@ -1,0 +1,854 @@
+{
+  "schemaVersion": "1.0",
+  "province": "吉林省",
+  "city": "长春市",
+  "recordCount": 47,
+  "records": [
+    {
+      "id": "03abb1e42ac5d1b829ad93cfd6c6ab30",
+      "name": "长春市世善世行老年人养护服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "正阳街万晟丽水香堤7栋612室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05e24107f6f0d22d2fb72701310b8939",
+      "name": "吉林省康顺家政服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "金色华尔兹二栋三单元305室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06d83355a6578c811e05d5dbd36a76c9",
+      "name": "吉林省康汇科技集团有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "高新开发区超越大街与创意路交汇处长春中关村创新中心15层1505号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08bfa804ed775b3a230b9196d1f941aa",
+      "name": "德惠市建设街道嵌入式社区居家养老服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "德惠市",
+      "address": "振兴街与龙凤路交汇松柏小区B座1号楼7号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a37f0a98896a01a0d68ad97c1fca69b",
+      "name": "长春市南关区仁大医养中心有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "南关区华昌街2143号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10b08d66a515a4f4551987ff01bf22bb",
+      "name": "榆树正阳康养服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "榆树市",
+      "address": "正阳街道向阳路城南街国信榆南7号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1352c08be94ea0512dbbbb21dd5adbfe",
+      "name": "锦坤康护护理服务有限责任公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "春城大街513厂小区独栋楼(原锅炉房)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17e5d67cfaea96b51378d74beb0928e1",
+      "name": "吉林中信三公里社群服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "普阳街15号五环高尔夫家园独立小三楼102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f25726904b4f81bf47025dafde870c6",
+      "name": "长春市一二三四九养老便民服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "北湖科技开发区中海龙玺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f6060b25376c1f28bcae7199b03f9c2",
+      "name": "长春市爱德养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "腾飞大路北侧君地天城（一期）25幢2单元907号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22242d19874f341540c3426a21c42111",
+      "name": "长春市一二三四九养老便民服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "汽车经济开发区万科.西宸之光",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "224dd192a5157f320777ec4d913e6b60",
+      "name": "迎宾街道吉林省中浰智慧养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "西环城路与润德路交汇润民大成小区B1栋207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23223bed7ddad6550a360acc233496c5",
+      "name": "长春市关爱养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "北湖科技开发区中海尚学府3期CG15-112号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "319c102db2abd50c47cb0bc35af7a178",
+      "name": "小橙长护养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "南关区",
+      "address": "卫星路与东岭街交汇处卫星路公务员住宅小区7号楼101门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32fb6d0abab7b89a55004dfd56072af9",
+      "name": "吉林可欣万家陪护陪诊服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "朝阳区百脑汇科技大厦",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3bad12ec5636f14fd515e51124d4b87f",
+      "name": "吉林省金蜜蜂健康管理服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "基隆中街600号珍珠湖住宅北区11栋105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46a1760de5154a0852c39a56a2c14f32",
+      "name": "吉林省羲和康养服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "西安花园13栋门市羲和灸舍",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4977405e937e94427a113e232fae3cab",
+      "name": "长春市精诚居家养老服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "硅谷大街526号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b58c4cc3fa01c54bdb030bcf58bef03",
+      "name": "长春市爱德养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "长春国际影都A-12块二期6栋2单元1704室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c8a94e859e9a939992fb6c115f2c938",
+      "name": "吉林省福瑞祥养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "升阳街西安花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ff76fcba6ad4fb9fe8cd95abddb9062",
+      "name": "长春市新生活居家养老服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "汽车开发区正阳街4205号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5832108246d5a7c683380d0d969bc387",
+      "name": "德惠市胜利街道嵌入式社区居家养老服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "德惠市",
+      "address": "惠新小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "633dac4d06876c2500377a467aff7fbc",
+      "name": "长春市南关区仁大医养中心有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "榆树市",
+      "address": "南关区华昌街2143号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7235a35f2e3eb1577a238cb79c722f90",
+      "name": "锦坤康护护理服务有限责任公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "高新技术产业开发区电台街611号宜家7080小区10幢1117号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b2ee241af725a37a28c6f3a73468fb2",
+      "name": "吉林省悦霖居家政服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "青石路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90e9294cfaa1e0572a6a7782d6922ecc",
+      "name": "长春市希昂养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "高新开发区华光街与荷园路交汇安联国际1245号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "923e3d24f2694f428e45eb5d5bf65713",
+      "name": "长春市康年养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "朝阳区工业经济开发区超达路9138号A栋201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95ec8c12f312effa408871ff07d0d18a",
+      "name": "吉林省康德泰养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "金祥·奥邻郡绿园区同心街道双丰东路2277号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e23f6fc79ce7c90f38e6afa5462900b",
+      "name": "长春市新生活居家养老服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "上海路道台府6号楼515室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6870a33cb5dab2089e37180dac84d21",
+      "name": "小橙长护养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "铁西街道龙泉社区2楼202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7bfe21256a32be8e09c89cac5a6c031",
+      "name": "吉林省羲和康养服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "保利春天里禹成药房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae4a971a0570a071380df16e1f35580f",
+      "name": "吉林吉享添年养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "南关区",
+      "address": "东岭南街5-9号军转小区5号楼西单元一至二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0dd47c2e9752dc272922b879f7c617c",
+      "name": "吉林省万龄养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "青年路与丙九路交汇万龙青东银河城S4栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2a94d25ab907b69c703d4ff1136bb5b",
+      "name": "吉林省悦霖居家政服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "长春汽开经济开发区富民大街中铁城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b77088f39cba463918dce970cc6fdc7a",
+      "name": "康修堂康养服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "汽开区自主大路601号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c30ab8c0f9e3d3b3a58388d80749ff05",
+      "name": "长春市南关区仁大医养中心有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "南关区华昌街道2143号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3e2068de0550fb5436857d9034f2463",
+      "name": "长春市海智居家养老服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "宽城区凯悦小区11栋2单元1703室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca63df872de5bf4a824a996deedd32fd",
+      "name": "长春市世善世行老年人养护服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "高新开发区乙五路以南，超强街以东、甲二路以北天茂庄园-温莎园-5.1期E68号楼103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2a54e7d6d657b72992cfcb72491ba5c",
+      "name": "长春市智慧乐聆居家养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "绿园区",
+      "address": "万福街58号万福小区1栋301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4e25b6639c2a2e59126a2998f2c0cdd",
+      "name": "吉林省沛泽养老产业投资咨询有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "双阳区",
+      "address": "绿园区普阳街29-1号卫生局宿舍1栋115号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d560ea0b68b69e09ac8c3fb7afc68427",
+      "name": "国中康健健康管理有限公司曙光养老服务分公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "南关区",
+      "address": "通化路543号一楼02门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9643ec41f491f9fd0009d9826d44107",
+      "name": "长春市精诚居家养老服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "硅谷大街526号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0f20b0480f7d6afb378da18a770dad3",
+      "name": "朝阳区祥和保健服务中心",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "朝阳区",
+      "address": "育民北路阜育大街清华园区三期14栋2单元104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea2641ac57b565581760ab1febb5105b",
+      "name": "榆树市迎旭养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "榆树市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecf6c8b7d8f23d6b28c6652d9a038955",
+      "name": "长春市双阳区泰和若石家政服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": "双阳区",
+      "address": "岭尚经典3号楼108门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f408c7fa95f0221336e1f811d0402f23",
+      "name": "锦坤康护护理服务有限责任公司汽开",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "汽开区18街区276栋21门101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff1d5ff6096e0aee89a37e3af4d44abd",
+      "name": "小橙长护养老服务有限公司",
+      "province": "吉林省",
+      "city": "长春市",
+      "district": null,
+      "address": "长春汽车经济技术开发区富民大街中铁城A3地块11#楼1302号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

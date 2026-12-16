@@ -1,0 +1,6344 @@
+{
+  "schemaVersion": "1.0",
+  "province": "陕西省",
+  "city": "西安市",
+  "recordCount": 352,
+  "records": [
+    {
+      "id": "00ae0f7b691f4887a48ad5956db46c50",
+      "name": "娄敬路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "连丰新村鸿泰A区中伍巷1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "00d7aa1874fa2a0481573a51d8e30353",
+      "name": "西咸新区沣西新城梧桐苑社区养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "沣西新城大王街道梧桐村（梧北）老办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "00fd8ab5703613beaa38c50a099b1925",
+      "name": "卧龙社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "兴庆御苑小区7号楼（1层2层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "01241704d027a452633b28bfdf2d1112",
+      "name": "紫薇风尚社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "未央路149号紫薇风尚小区西区15栋1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "02cb80c793d141619dc739bf6e761d3d",
+      "name": "西安和意社区老年人日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "西安高新区紫薇田园都市J区29号楼7102号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "031e0331ad83463c9d870926a6e52adb",
+      "name": "向阳社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "华清东路11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03c4c605a5cee65a99a6b0dc9ccdf8b6",
+      "name": "长安区东街社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道高阳三路200号芳华小区2号楼3单元201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "042009e7788b41169fa06ea29716e778",
+      "name": "雁塔区等驾坡街办康宁社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "公园南路69号国风世家小区A区2-1-2,B区1-1-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "051aa2b754454f6fa57ccac939479911",
+      "name": "开通巷社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "西号巷8A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "062af04f785c4e858f150bfa472195d4",
+      "name": "泾渭苑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "泾渭苑二区38号楼东 五星居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06cd181534f042209a61e708f1ba86e7",
+      "name": "西航花园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "西航花园B区15栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "077E57654A40427E80F5AD3D6716EE70",
+      "name": "荣城名苑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "明光路瑞景华庭小区商铺二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0780d1b3cbf7487ef257e7dbaf984b22",
+      "name": "雁塔区曲江街道曲江香都社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "曲江街道曲江香都社区天地源曲江香都A区23号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0813d45786934a8ab3ff47979142096b",
+      "name": "新广路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "辛家庙新广路社区康乐园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0850c370b825c351586907af09a97731",
+      "name": "陕西省西安市未央区大明宫街道华远君城社区居民委员会",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "大明宫街道太元路266号华远君城小区12号楼3单元205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09128b27e14daa46e92faf3d20795748",
+      "name": "西安市鄠邑区丰京社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "崇立领秀城1号楼中户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b552fb4423fb4fc5fd0692325bc9066",
+      "name": "莲花池社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "二曲街道北大门十字东北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b905832edab45e39c7cc91fea6759ee",
+      "name": "灞桥区黄邓社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "黄邓社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0becd58947684e41a36c0b259eb5c612",
+      "name": "长安区居安路第二社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道樱花二路199号茅坡新城16号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ceabbadebdcbe8d4cdfdc7d0d46542c",
+      "name": "马召镇金盆村幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "马召镇金盆村老村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e55f50c96820a5687204966f0979196",
+      "name": "长安区茅坡社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道书香路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ec144dbb1f94d94a0490381d2ef9da1",
+      "name": "文北一社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "文艺路街道办文北一社区文艺北路84号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f1fe9ce5e0442bda3500d8443ebfadb",
+      "name": "北院门街办贡院门社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "东梆子市街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fe265220fca494b96c52b96a68e353f",
+      "name": "西安重型机械研究所社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "辛家庙街道重光路61号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10a43b27ccf44600bc6a7dd2dad3e519",
+      "name": "雁塔区大雁塔街办大雁塔社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "慈恩西路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10cccfe3702e4d67bc1c13111ceafb0a",
+      "name": "南沙社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "太乙路街道办南沙社区交大商场街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11596f1191c74ee68a7d2d0e2fe12689",
+      "name": "灞桥区延河社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "纺南路一号延河西区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11a1f9890fc045a0a3c1e2a98bd9718c",
+      "name": "枫叶惠仁社区新理城养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "科技七路金泰新理城14号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11a80dc4e65248deadbdcc7c2ef1569e",
+      "name": "电建社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "长乐西路街道电建社区长乐西路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1267931df66c4100950a57eec5878a7e",
+      "name": "西安市阎良区凤凰路街道办荆航社区恒康日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "航空城大道101九州怡景湾19号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1434da61dcdf4727b6c66677dcf78b56",
+      "name": "纸坊南村社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "环城北路西段365号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1516a17455037ac7afd2019e23ee3866",
+      "name": "长安区悦美社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道樱花二路39号悦美小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15c64effb48f4d10aa53068a9fc84b67",
+      "name": "北张社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "公园北路百禾家园小区248号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "160cf6623a06444e92d62d3cc75a126c",
+      "name": "长安区鲁家湾社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街办学府大街与府东一路交叉口鲁家湾小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17968c80095948eb9242f2b21e2d031a",
+      "name": "雨金街办西关村农村幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "临潼区",
+      "address": "雨金街道西关村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17c1c6e58ae94ef5824f4cdddbf60325",
+      "name": "西安市鄠邑区西街社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "电力局西关村2街9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18f6cd3cba3c4adeba62706221a4961e",
+      "name": "向荣社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "自强路向荣社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c36b721c4f74c169efe3ff6effb87f2",
+      "name": "工农社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "昆明路天竹元谷B座7层706",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e1014529cea441a8c9711ba031faaf2",
+      "name": "帽珥冢社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "谭家街道永信路与经九路交汇处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e618e2d768a75036e0f6d98ff09fa26",
+      "name": "西安市阎良区航空二路社区荣华欢乐颂养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "蓝天二路与航空四路十字西南角臻萃府营销中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e7be77cfca94bdd9f624208082801c3",
+      "name": "安仁坊社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "长乐西路长乐苑小区6号楼对面小平层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f58becadc4145529bfc8a4c3eab0ed3",
+      "name": "长安区居安路第一社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道挚信樱花园小区南门24号楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f65e272ffa9822f493e1730397109c0",
+      "name": "未央宫街道安盛花苑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "安盛花苑F座3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f7671f864f1069bb3271cae72fea543",
+      "name": "西安市阎良区新华路街道倚天社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "前进东路13号圣邦豪庭小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1fab3305efc8419287e92abdec405b11",
+      "name": "雁塔区大雁塔街办交大财经社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "翠华路137号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "204abfc4661544378b2da85115dee1ab",
+      "name": "爱民社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "韩森寨",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2067f826828d89257372c3ef5a7f9ac7",
+      "name": "雁塔区曲江街道依云社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "曲江街道公田六路与春临三路交汇处向南300米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "206be3e67094472e83f91da8103e2757",
+      "name": "青西社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "青西社区8号楼居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "210b6f2e2c7d4c5b85b2d3d57f9b4961",
+      "name": "新园社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "火炬路新园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21ce8521ec5446d69e0b657acaa943b6",
+      "name": "枫林绿洲社区小丫居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "科技四路2号枫林绿洲所C区5号商业楼10101、10102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2247a0c3d68844f188eeb8039d3d69eb",
+      "name": "枣园街办杨家围墙社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "汉城壹号A区410号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22c36076c82742b490f22e4f09b48846",
+      "name": "白庙社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "张家村街道白庙路甲字6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "236da078a16a432c90dae9aa424bc3a0",
+      "name": "东新街社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "木材小区南一排4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24ea019c44b64db0b146b98b1274fff4",
+      "name": "草阳社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "劳动南路210号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26735bf2a0f207c3b73c6953944e36a8",
+      "name": "碧玺华庭社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城六路83号橡树六号小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26cefdbf4c3b40e39b1ec9ed7ecde584",
+      "name": "中堡子社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "汉城南路中堡子村北路宏府鹍翔九天公建配套用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27bdab068064d870e7f5169d9e7ca293",
+      "name": "陕西时代巾帼家政服务有限公司",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "钓台街道统一西路643号沣西吾悦广场秦潮里北楼1F",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27f619084df59ea63e54448ea813f95b",
+      "name": "雁塔区杜城街道万科高新华府社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "万科高新华府小区32号楼30202",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28d6bdda95bf4e2abcd038cd0eca3460",
+      "name": "西筑社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "长缨西路长盈华府3号楼1014室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2abe6b37a661468193397809c12c9d4e",
+      "name": "黄东社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "友谊西路236号华豪丽晶小区1-0513",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b2f9694aea74570b44e560e0920a456",
+      "name": "雁塔区长延堡街道汇铭社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "东兴巷中建群星汇底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b82146b5e87421ebc4bc6d599407941",
+      "name": "余下银宁社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "余下宁西林业局院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e5212b06f314aae83f0959e686de588",
+      "name": "西安国际港务区兰家社区老年人日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "新筑新城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e94a516063d4169959197372bdb19b1",
+      "name": "雁塔区大雁塔街办翠华南路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "翠华路107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fa81351211246e2a79e0c224b3b8b2f",
+      "name": "甘河堡村幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "甘河堡村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31a4c83ea7bf4414b11c21370f9e8c5f",
+      "name": "尚平社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "四浩庄19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31ac1075003a4c55b635771ea8b1eb70",
+      "name": "火西社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "丰禾路太奥广场丰和坊北区四号楼二单元一层二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f2b9da048e4445a6e4330683841ca4",
+      "name": "李家堡社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "十里铺街道米秦北路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33194c81796dbc5d4eb425703491efde",
+      "name": "鄠邑区草堂社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "南关十字南西一街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "338f5c22cbe56e49eb6e70b5f9dcdfc2",
+      "name": "菁华社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城五路中登家园一号楼一单元G层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33a002041bf64bf0a7c50e09fb055064",
+      "name": "雁塔区等驾坡街办建工路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "巧克力公寓b座103室二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33d58755b0af575f1810588f156386ee",
+      "name": "黄家坡社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "浐灞生态区韩森东路1699号黄家坡小区1101商铺1、2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3547226805614e4bbff8b20ed73dc638",
+      "name": "红西村社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "永新路17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35f85c473db245a2ad559a96ef5c0210",
+      "name": "中心社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "余下兴惠路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "360d65bcb5d646f7910033405a207422",
+      "name": "余下电厂社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "余下电影院十字向西500米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "362c9822a1124e90b730d03a667c51cd",
+      "name": "长安区香溪路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "学府大街368号万景荔知湾小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37b60895e8dc46e493df2b291bbd2d6f",
+      "name": "牡丹庄园社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "唐延路北段28号牡丹庄园社区一楼、二楼、三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37f3ad1f64c04b988b301f5b24594d6d",
+      "name": "康乐社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "康乐路106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38b9c89877a246fea5739a5e3f22943e",
+      "name": "大兴东路社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "大白杨南路7号大兴景苑五号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "392DC9477CB8495CBA003A37EA919CA6",
+      "name": "李下壕社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "永全路保亿公元印小区12号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "393168468f244b31bc82423f96c215dd",
+      "name": "庆安社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "丰镐二路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3953db1beb555258b254ba3f23119050",
+      "name": "雁塔区曲江街道金辉公园里社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "曲江新区曲江池东路以西航天大道以北大华公园世家6幢1单元1层103号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a43e1a0571449658667ff440e6b7446",
+      "name": "建科大社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "雁塔路中段13号建科大南院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a7b4b0c824145cb940745b2f40451a4",
+      "name": "佳美花园社区佳美园日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "沣西新城佳美花园物业楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a98ddcb2443457b943503b9fbbb48dc",
+      "name": "航飞社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "凤凰南路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c81878273124ddb91f8a0cefae9776b",
+      "name": "惠祥社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "西安高新区锦业路锦业公寓１．２号楼（裙房１－１０１室）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e0f375cea964a17bc348f898883258b",
+      "name": "法士特社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "大庆路881号3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "433cb7a9d48143c595a0d7e639213ed0",
+      "name": "三府湾社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "三府湾天润佳苑南区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4375d9c31ab0a6adbe12bfab562139ed",
+      "name": "西安市未央区大明宫泰和居社区居民委员会",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "御井路2099号泰和居小区便民服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43c9daebe0b7468bba368dad01853790",
+      "name": "红缨社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "大学东路48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43ec8ce5ffb941b4b361c26afe778d24",
+      "name": "天琴湾小区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "西安高新区西太路天琴湾小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44a4023212a943718db6ee3afd3aa2fa",
+      "name": "西咸新区沣西新城反哺堂社区养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "沣西新城钓台街道天福和园B区综合服务一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44e0fb16980b4990b15729db5b87d78c",
+      "name": "中山社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "东一路53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "451ea7ed50aa428cbf77a69642c12c7e",
+      "name": "韩南社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "爱民路 40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4526747dffe097aa462c1cffc9089ce1",
+      "name": "雁塔区雁塔路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "乐游路60号陕西科技大院家属区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46c72c55eb9a6a2ae012f4fbaa10a61e",
+      "name": "雁塔区漳浒街办宏府社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "睦家路宏府麒麟山小区东门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "480160782a5b4ffd98693292e402ee83",
+      "name": "汤泉社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "蓝田县",
+      "address": "汤峪镇洪塘路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a0b0f02bf8771635b4e5cc4cbd221b1",
+      "name": "枣园崇智路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "枣园街道万科金色悦郡37号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a963d0c1a3d4370841db8be5dc20352",
+      "name": "唐都社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "席王路8号东城豪庭17号楼一二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4be6a59c03bb6ba70b83b97b6e65478c",
+      "name": "西安印象社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "徐家湾街道西安印象社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c54e300c2394e8ab20b72469cc0fdbc",
+      "name": "大兴西路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "大兴西路117号西铁小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ce0eba8dd224fd192b70efd86bb59f8",
+      "name": "黄雁社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "友谊西路167号天金大厦2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d0d2e0de3944666b8dc3d4dc2949f5d",
+      "name": "阳光社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "自强东路1102号天然大厦10楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d4f5f1497a51c1d0c1218f62a4287be",
+      "name": "常青社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城六路万华园上观苑北门4#10101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e62132316b431cd54ac12df6e0d2245",
+      "name": "雁塔区杜城街办金地西沣公元二期社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "金地西沣公元二期社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e801ec9dbeb3a0a22fe47b84458d84b",
+      "name": "周至县大寨子村互助幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "富仁镇大寨子村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ea776e04e7942f49ab9b2b5bbfa0e17",
+      "name": "坳子村幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "坳子村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ede26b3e7b2b5ef83698a07ec62d10b",
+      "name": "西安市临潼区徐杨惠莉日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "临潼区",
+      "address": "徐杨街道办北十字北200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f2d52160ff24a17bf602b2ee8a299de",
+      "name": "长安区首帕张堡社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道韦曲北街新兴熙园售楼部三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5015f3d873c147759ed3b691d91cd68d",
+      "name": "西北一路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "西北一路西北一社区7号院西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5032d9cb7d1a4148847676278836eb2e",
+      "name": "生产村社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "八府庄园14号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50355a6f423d5cbc8e50381d29594b32",
+      "name": "龙湖曼蒂苑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "永顺路455号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50f7579004ae43feab076f2fbf54ba0a",
+      "name": "康源隆基日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "坐落于西安市西二环南段土门 西城摩尔中心二层，总面积1600m，",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "519313fee93787502707e8fa0096429f",
+      "name": "新东社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "幸福中路115号幸福花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51e15f26d0f2486e85487e72e7904fe9",
+      "name": "西安市莲湖区冶金康泰日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "枣园街道枣园西路40号楼101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5263a0a1ba81497d9b6ca2f2c5694ff7",
+      "name": "阎良区航空二路社区乐龄之家日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "航空基地元和聚宝苑小区15号楼东单元商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52778569BA784DB59A08F54E199A8D1F",
+      "name": "凤凰城社区",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "笃信路碧桂园凤凰城华府商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52964daa248f839ccf7a23e3950e461b",
+      "name": "渭水欣居社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "草滩七路渭水欣居小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5402f20f96ff5d2c24b88d05612e8ead",
+      "name": "雁塔区漳浒寨街办金域牟嘉社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "鱼化寨街道大寨路金域牟嘉小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "558c626caa8ca6ca527cd46715cf7741",
+      "name": "陕西启航久泰养老服务有限公司",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "沣东新城斗门街道启航佳境八号楼一单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "563a21df9ca245ed849ef7d33e03ebc8",
+      "name": "西光社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "公园北路91号西光健身中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "566530c73f62412b88d4a5bcf9a597c1",
+      "name": "钟楼社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "钟楼小区三、四号楼之间（附三号楼）一楼整层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571a5709a0d0205c630c5a90f36ef4f4",
+      "name": "雁塔区长延堡街道昌明东路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "长安南路473号东八里小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "583161b53f8148a180677c1bc801b3b7",
+      "name": "金鹿社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "崇皇街道泾环北路1729号金鹿尚居社区服务楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5873027b223b43ae9d450bf90e8b1073",
+      "name": "西宋村幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "西宋村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58d5ec5a1c796f460dd48364024fbda1",
+      "name": "壹号院社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "华清西路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "599975ba45934729a953db0faf8c2582",
+      "name": "雁塔区等驾坡街办秦川社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "长鸣公路九号秦川社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59d84844307147d5a6f697cc28428cf0",
+      "name": "长安区杜永社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道常祥街杜永社区一区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5CB2BC1C60A54EAE8B5CFA1BDD5115D5",
+      "name": "大白杨东社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "梨园路汉城湖畔小区办商铺二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a56c93cf9404f33ba5b06a76674d6d6",
+      "name": "咸宁社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "韩森寨街道咸宁社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5be019640e6f4b1880eb476b5fd58df2",
+      "name": "西安市灞桥区熙和颐嘉日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "席王街道普华澜园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5caa6ad64d0840fc8e60171cb1c6b2d4",
+      "name": "广场社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "西一路菜市场7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5eaf8143747bd154172e5b5dab329468",
+      "name": "安城社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "未央路与凤城二路西南角凯鑫大厦9楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f1b44970ddf25fcb09f438d3e7526eb",
+      "name": "西关唐延社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "群贤道九号商铺二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fbd2299f3db4008a15f2b71b0ea9f20",
+      "name": "雁北社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "建西街6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fd5ffbf4bb690735248ec5036617383",
+      "name": "西安市莲湖区臻园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "昆明路2019号融创臻园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60EBC3C030314CE194CFA3EC8F4C4E45",
+      "name": "李上壕社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "永全路保亿公元印小区12号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60a8258eb8f2aaec0c8dab3b2cf6368b",
+      "name": "长延堡街道恒丰社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "长延堡街道东巷2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "620cf3a34e7f4263a8a951b73de20a4e",
+      "name": "大土门开远社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "桃园街道开远半岛3号楼3楼301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6262a79b1d0b49a1bb79d2ef1488456f",
+      "name": "青年路街办青年路第二社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "青年路街道109号院1号楼1单元西户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "639dfffa6c754165f8fe38dccda7bb99",
+      "name": "斜口社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "临潼区",
+      "address": "凤凰大道与芷阳三路交汇处西南方向100米骊山下的院子院内及中海阅骊山院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64e63f02efec4c3d9e83ba09869e5af9",
+      "name": "十里铺社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "十里铺街道米家崖廉住房小区A段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "652a0946db5f4c66b386ba0367f3d0d9",
+      "name": "东风坊社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "豫民里小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65cf039b236c4dd6b418d192ec25d3f9",
+      "name": "东仓门社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "东仓门社区东仓巷6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6710f2c0077f4f66aea5dfec7996df1f",
+      "name": "周至县楼观新镇社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "楼观新镇社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "677eec350a05439b98c5b93453d1e46c",
+      "name": "华荣精密社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "枣园东路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6815dcf3efb84959b4510b77f2d62bc1",
+      "name": "万寿社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "韩森寨街道万寿社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a9ba5d9522e48b9a62322c10506105b",
+      "name": "远东东社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "团结南路2-13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c0b469c4832446a820c385e3ad7f5e0",
+      "name": "骏景社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "东站路38号骏景园二期物业二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c117bbd390940239380fa6fa9ba3379",
+      "name": "画展街社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "东环庭苑1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d1a826d4789a6236ca688e4a73a382f",
+      "name": "西安市阎良区凤凰路街道延凤社区恒康养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "延凤路华美璟苑小区小二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6db5ab7a6f404e98b1a0253d73f6a447",
+      "name": "陕西金色逸园养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "雁塔区建工路66号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6dd8a52c3c7f3237606d01851f9d029c",
+      "name": "长安区翰林社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道翰林社区中海长安府项目二期B区16号楼首层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fed697d6f81493097f7f23bdd4d149a",
+      "name": "太白社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "张家村街道太白北路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7017b11091d7f63309695d76428c643f",
+      "name": "陕西九久养老服务有限公司",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "浐灞生态区长乐东路18号棕榈湾所住商铺1号楼10209号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "705c25f0bafe4ae3b2fbe1221b6e2b70",
+      "name": "汉阳社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "泾渭一路22号1幢1单元一二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70b5742420ef444bbdb7f3071f3167ae",
+      "name": "福邸铭门社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "韩森寨东路166号福邸铭门社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7309eb9021ee4312a55b489731f09ddc",
+      "name": "万象湾社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "柳新路1000号万象湾小区二期底商4-20105",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "753768bce548409aa38adf3ca7e892d0",
+      "name": "富仁镇永流村农村幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "富仁镇永流村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "757a27ba67b95ad8a29f9b20db62e30e",
+      "name": "西安经发养老服务有限责任公司",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "临潼区北增路与秦王一路交叉口西北方向259米左右",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78fa1ff4deb5e283d3a450ab6c4e0795",
+      "name": "西安市阎良区振兴街道人民西路社区恒康养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "振兴街道人民西路社区中飞海林国际小区11号楼4层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79778413e8464dabb4a18ab101728986",
+      "name": "小寨路街道吉祥社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "吉祥路171号区政府家属院2号楼西侧小二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7F2F716F5EBD44209130D13E15ED1309",
+      "name": "玄武新城社区",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "太和路79号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ad04e7b5a6d2c7be90d428580188cd8",
+      "name": "雁塔区曲江街道岳家寨社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "未央区太华北路甲字88号锦园君逸6幢2单元3层20306室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b5fe71e0d0b2f6121c789cc0f0d7502",
+      "name": "雁塔区漳浒寨街办紫薇西棠社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "北岳路与富源三路交叉口正东方向367米电话",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d39e438f5f37110952f89a50598df35",
+      "name": "漕渠路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "浐灞国际港新合街道绿地璀璨天城A6号楼二单元二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d4691ca3aff4b25a6a8e8c9278a0edc",
+      "name": "莲一社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "莲湖路16号，西安市莲湖区莲湖路6号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d698625985a45c6992e42ce571f0d82",
+      "name": "高科花园社区枫叶整合照护日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "丈八街办高新四路新纪元公园西门对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7db7cfada0664740984cab44b66dee16",
+      "name": "西安市莲湖区北院门学习巷社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "西大街桥梓口金桥公寓1楼北109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dfcbc7b32604f8d99409d9c1b7556d8",
+      "name": "长安区靖宁路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道春风南岸小区南门30106号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e179df0fb0448e0ed9df914ed4f4fb3",
+      "name": "香樟园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "经济开发区凤城一路19号凤城一号小区内院商业楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e82b63231824c0fa959e20d4c75a00b",
+      "name": "莲四社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "莲湖路297号莲湖居东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e8ca1f16fed0bc871c17c5fe90de60f",
+      "name": "雁塔区杜城街办融创宸院社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "西部大道2886号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ec11ed341eb3c5636e51f837797729d",
+      "name": "长安区新华街社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道文化街4号兽医站小区西侧1号2号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ef7609f3b424573b35ba02d1620e307",
+      "name": "陕西重型机器厂社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "辛家庙街道东元路226号陕重社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f78715e10034e828ef79edb3af5836c",
+      "name": "蒋家湾社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "805734ecbfa747a1a3f5521fd1a62f6d",
+      "name": "西勘社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "体育馆东路西勘家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80c5418378ce4057a9e9eb7822ac2d90",
+      "name": "陕西金色逸园养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "雁塔区建工路66号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80d1eb9557f6dd734081331972a49994",
+      "name": "二曲街道城西社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "二曲镇石桥路辛庄十字北200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8103061db8e044a88eb8ed8d8d0149e7",
+      "name": "长安区北街第二社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜北街47号盛世长安小区6号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81496a619f2d0b3ab3cc7471ce1bfa64",
+      "name": "雁塔区漳浒寨街办铭城社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "大寨路与阿房路交叉口东北220米电话",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81843925dce75ad05773ef9077b89ca2",
+      "name": "长延堡街道星城映月社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "东仪路277号荣安芙蓉印月小区4号路1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81ee1611b69732221207d9706ceb95a5",
+      "name": "明新社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "雅荷花园中环大厦A座3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "836a96d7e47b4a20ab4bcc358d6b1aa0",
+      "name": "长安区皇子坡社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "航天西路558号皇子坡社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8394f7167a7579717ddd7c2b074dec2e",
+      "name": "西安海蓝家政服务有限公司",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "浐灞国际港华南城五金机电E1区一街三栋五楼西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83b35db79e1740e0b7fef893111a5060",
+      "name": "秦孟街社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "米秦路秦孟街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84cf347ec7c8413d9c3afe6113a1e896",
+      "name": "经九路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "轻工业设计研究院 金水路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84ea5ac0c5823c01946ac757b68641eb",
+      "name": "周至县终南镇新村社区食堂",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "终南镇新村九组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "850517b361b548478061b39be87bb4c8",
+      "name": "祭台社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "太乙路街道办事处祭台社区青龙路1369号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "857C8EAA1CFF46F6B3C464324921E564",
+      "name": "枣园安居社区",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "未央宫街道文景路枣园安居小区西区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85b6960eaf694382a933f8671d0fa921",
+      "name": "雁塔区电子城街办唐园社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "电子正街69号唐园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "865856281eb348079be81161cd1d822a",
+      "name": "联合社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "二府庄路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87357212286248a8a52fcd7054c6f289",
+      "name": "纺医社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "纺东街165号纺医小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88329b09ac318f9e71c6cd8c2b2a3baa",
+      "name": "西安市阎良区凤凰路街道办凤东社区恒康日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "政府家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88b90610822fe083bfd1160e73900d1d",
+      "name": "永安社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "大兴东路29号御笔华庭7号楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8933aaedb70f4c12ad59fb8b352d5ecb",
+      "name": "西安市莲湖区劳动二坊社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "劳动路66号院北楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a48ac15c7b04a5cbf71af29f569d17d",
+      "name": "北院门街办红埠街社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "红埠街33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8aa731c1835871d6937ad621e133e190",
+      "name": "西安市鄠邑区人民路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "徐家河村北一街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8beddc7097904339917ff41497988094",
+      "name": "高新区东滩社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "丈八西路东滩社区北区99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d3646a18657547d36fe68aacb1fd3f7",
+      "name": "风景御园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城七路风景御园小区12号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d94cb6fbc74442fb2b0b110e276d262",
+      "name": "新兴社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "康家村123号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8dbcb3d068d941b1a62836f88080ed9d",
+      "name": "火箭军社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "洪庆街道同心路2号西家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8dee40330d974583a86f4025a7e05877",
+      "name": "乐一社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "乐居场正街60号A1区2号楼206室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f18f34c10a24a0599b7ae19b6efb2bb",
+      "name": "朱北社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "振兴路朱雀北区社区北区12号楼旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "904ba2d206fa90aa1814eab5e9e20fb3",
+      "name": "周至县九峰镇南千户村社区食堂",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "九峰镇南千户村南华街附75号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91392c1cc1a20b3c3182c16b079790b7",
+      "name": "雁塔区小寨路街道丁白路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "吉祥路66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91e7c457b6c44cef80aa272ce1d7778c",
+      "name": "学府街社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "西沣路195号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92fe92e5d0d64deea07fdfd14fcf54b5",
+      "name": "恒大帝景社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "恒大帝景14-1-101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9372361a206508d6d700ee4fa91e01da",
+      "name": "杏园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "大兴东路18号大兴九臻东区7号楼2层商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "937e80cc2cb349b0a74b88b27e5b8b79",
+      "name": "阎良区新华路街道办福美社区福美日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "倚天路9号福源四季风景二期7号楼东侧三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94bdddbc663e4bc0b984a11d6d9ecfea",
+      "name": "华山分厂社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "兴华路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95d96e733fed5ec1314cfd61f2e5d9b3",
+      "name": "春和社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城五路雅荷春天小区南门东侧2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9708569ee42fbeb107724ff2a9c59751",
+      "name": "西安市阎良区凤凰路街道凤凰街社区恒康养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "延凤西路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9755dcbf92434691abb192cc58e5d952",
+      "name": "陈家寨社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "汉城南路96号金辉优步花园1栋101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "980972555bd54c97a8c2afe4a62fa69a",
+      "name": "兴庆南路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "交大街中段常春藤花园东区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99e1353269474083afd8e939c1ba9619",
+      "name": "长安区西崔家庄社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "西崔家庄社区1号楼2单元1楼东北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a430e05759187a4ca70866ec03321d6",
+      "name": "西安市阎良区新华路街道倚天社区恒康养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "圣邦豪庭小区独栋（原售楼部）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b47e7956e424d18b65d7262da36dcaf",
+      "name": "长安区书苑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道万科燕园南门13号楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bf0c33c0537447cbb36ccefe3144e25",
+      "name": "珠江新城社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "御井路1606号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d7525193bc542662e1965052ffc5644",
+      "name": "雁塔区漳浒寨街办中航华府社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "大寨路中航华府小区5号楼电话",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f4dcb6b5c9c422d9ad2c5ba6024a0e9",
+      "name": "东元西路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "东元西路42号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DB2DEEB818234D6EA6201B520ACA7972",
+      "name": "凤城路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "未央路136-1号艾斯广场16楼1601室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a068b8e3b75c44608c864c738ff107c3",
+      "name": "建南社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "柏树林街道办建南社区信义巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1ea0ae238954b2e9829a853ebf1aade",
+      "name": "西咸新区沣西新城荣华欢乐颂社区养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "沣西新城高桥街道丰京苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2675bf494b947db8051483bdcbdec78",
+      "name": "雁塔区小寨路街办红专南路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "红专南路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a27265bfb14069a7ead081fa7838cec7",
+      "name": "雁塔区长延堡街道东仪社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "长延堡街道东仪路9号东仪小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2e040105b454dbf938553153b9e8321",
+      "name": "人民路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "人民路车站东路南排5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4e4d6616eb247988ea5f883bc19abf9",
+      "name": "北院门街办桥梓口社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "唐人街小区C座一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a50c1344f67642dda30fa0a0632db7aa",
+      "name": "陕西省西安市莲湖区环城西路街道西仪养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "劳动北路161号西仪101小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6f8cfa13d78406190b5ee9d871ea178",
+      "name": "兴隆园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "张家堡街道未央路151号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a76be1f4a0a81778a3a0d3a57e4c1c57",
+      "name": "雁塔区曲江街道金辉世界城云峰社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "未央区太华北路甲字88号锦园君逸6幢2单元3层20306室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7f81db53cd345bfbb6e2a394d4c0992",
+      "name": "建材社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "建材小区6号楼东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8a276f3e5f843ddac8a1885c5391fa7",
+      "name": "西安市阎良区新华路街道科苑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "科苑小区主干道中段居委会3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa5b2743ff664899886af4fc3dbcb91b",
+      "name": "长安区东街社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道东长安街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab9054cc656e4a3d9d0b1695c03897e4",
+      "name": "韩北社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "爱民路19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abf52843d77e4414870e1d2fe85a422b",
+      "name": "荣华欢乐颂居家养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "西安是高陵区泾渭街道泾渭路18号车城花园物业二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac3b242f945d85fe7a365bff4d487fbc",
+      "name": "凤凰佳苑居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "临潼区",
+      "address": "凤凰大道芷阳五路中海闲庭院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac8e2dfdebfa449abc19346fc6e4c774",
+      "name": "供电局社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "环城东路电业新村南门内50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad9d50d0b45f4157a8672419488dbbb2",
+      "name": "青一社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "西安莲湖区青年路立新街4号2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae78434fdc36f56c9ebb9d572c95aac9",
+      "name": "西安市阎良区北屯街道办社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "北屯街道办箭王村奉镇组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae984719ab464e84b42bc33c7c83fc23",
+      "name": "环东社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "伍道什字82号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aea04951cb8c44efa39b26781cdfe143",
+      "name": "朝阳社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "小丰村西一巷24号独院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af5fe53b32cc45d0942150771dd53efb",
+      "name": "朝阳社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "朝阳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b09d62396a93462980788d1908ce2692",
+      "name": "二曲街道城西社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "二曲街道石桥路辛庄十字往北300米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0ab5ed3db02c363f88ed697f53f8e3b",
+      "name": "上善社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "枫林九溪",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0c208804264459c8d8472739803571b",
+      "name": "同飞社区五福日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "新华路街道同飞社区东区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0e6f957322499af0c4cdf232c82d4ce",
+      "name": "雁塔区长延堡街办天鹅堡社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "雁展路463号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b106054d0a35498f934193edf476c265",
+      "name": "三九社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "明光路72号旭景兴园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b192e78945d23165a9e7abd5869ac879",
+      "name": "长安区东街社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街办建业二路155号海亮熙悦S2号楼二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2d8cc7dbdef0d25b9d54e2221bc9b21",
+      "name": "阎良区先洁助老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "胜利街1号4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2f71c9164d3c95ac9c84ef75701a0c2",
+      "name": "长安区春风社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道神州二路588号金旅南星台小区1号楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b32bd462dab8beeee7b145cbcdcc8c4e",
+      "name": "元鼎社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "汉城街道元鼎路阿基米德小区1号楼3单元（301、302、304）室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b382d510df3c4cdd9a3c8e21e898b74a",
+      "name": "仪表厂社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "余下镇电影院十字向西500米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5bcabcb7ff8875c16a00e6be306aa36",
+      "name": "省直机关三爻社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "长安南路省直机关三爻E区物业楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b767669539fe49939217eac30b1060f5",
+      "name": "枣园街办红光社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "红光路40号西钢东一区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b80e0445b2625d51718be540a5ee7bc8",
+      "name": "雁塔区长延堡街道紫郡长安社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "朱雀大街南段6号紫郡长安院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b825b903a2294ced84eb39ac1667cf6b",
+      "name": "昆仑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "万寿中路昆仑16街坊",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8473bb9a7d24a90aa6d7dda8996a9e9",
+      "name": "雁塔区大雁塔街办西勘社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "西勘小区34号楼后小平房107室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8909848395f4120b93eb70a589f59f9",
+      "name": "航建社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "自强路街道自强东路733号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bab937ac8cd94ac6a471d5449c8d187a",
+      "name": "唐都花园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "枣园东路2号唐都花园一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb5476bb33ac4737bc72965094a14ee1",
+      "name": "六棉社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "纺织城街道纺元街109号光明小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbd6ff21421045f29a91c5a8e9a98b20",
+      "name": "龙首东南社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "未央路1-3号（北关）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc83d0acab534d7386f104914e5e8b94",
+      "name": "长安区郭杜街道书香路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道樱花一路万科城二期8号楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc9afa22a8b140c1a73aa340415aba20",
+      "name": "向阳路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "蓝田县",
+      "address": "新城路37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bcf9c5e53b6b444d97899de3f403fd8f",
+      "name": "余下惠北社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "余下十街坊内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be75d451e260497c81d695ec1768c3ce",
+      "name": "西安市鄠邑区祖庵社区乐康养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "祖庵街道办事处东200米路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bec07f2f7ac74eeda993fb98ef3b958b",
+      "name": "鹿祥社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "馨苑春天东门B-3号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf68d4c1463d4390bf25950edf4c1abc",
+      "name": "鸿雁社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "含光北路19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c020bfd37db61937c67b485a55109fd8",
+      "name": "西安市阎良区凤凰路街道荆塬社区恒康养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "宾广路1号航城佳苑23号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c074d68804a2e7df2d701bc1524b1978",
+      "name": "雁塔区长延堡街道长丰园社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "长延堡街道长丰园小区二期2号楼北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c09f984ca5454f50b0d295724c2badd7",
+      "name": "尤家社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "张家堡街道凤城四路四号中登城市花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2d57b282a5a43bcba1b00273f608a02",
+      "name": "长安区清凉山社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "西部大道209号清凉山居小区31号楼3单元一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c321c6291423e57d926fa76cefbdc2a9",
+      "name": "城市锦上社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "经开区凤城一路城市锦上小区一层商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3396bf68fad48ed8e49aa0d1d2dd168",
+      "name": "新桃园村社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "沣惠路与大寨路西北角华创福源酒店1、2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c35a0fc6a2eb48689ee530d8b24e8afe",
+      "name": "唐韵社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "长缨东路159号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3642dcab6c44d008252b75c136c102e",
+      "name": "车站社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "百柳路向北100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c418f9c1f0a998bc9750a1c0855de348",
+      "name": "白桦林居社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城九路白桦林居东商铺38幢3单元30202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4255dbbd65a4509951096970d8c6eb0",
+      "name": "土门坊社区梧桐苑日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "沣镐西路7号庆安宾馆院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c46c0ebae0bf47ba87f18762f0a98ca4",
+      "name": "EE康城社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城八路8号EE康城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4cc650eecf44028967836898146ad05",
+      "name": "丰灵路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "灵沼街道柳林村北正街69号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4d12d1b85234092977cdd981a3f91ed",
+      "name": "青门社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "永兴路天赐苑18号物业楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4e9373366934f0c6c8b5f485adfe97b",
+      "name": "马泘沱社区居家养老",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "锦宏路汉湖丽都1号楼门面房4层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5184ab9bac64a6f8b58fee91e5d1d82",
+      "name": "红旗社区五福日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "新华路街道红旗社区东门北平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c649ec0e7fa7332b7c5b3d86054947aa",
+      "name": "西安普和康宁康养管理有限公司",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "沣东新城三桥街道和平村和平党群服务中心西侧综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c65119ee95fb4de3aae287ed5a056ee9",
+      "name": "长安区长乐社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道广场南路21号摩卡思想家小区1-2-201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c67a0cae236b154f7148ce8cc9c1161f",
+      "name": "西咸新区沣东新城启航社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "未央区三桥后卫寨启航佳苑A区11号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c774f95bc0b24940947d74bf943a0c75",
+      "name": "西安市阎良区皇冠社区先洁养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "阎良区人民西路221号皇冠花园小区C1-10108 C2-10101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c789d111f72d49553d8505265b53a7a3",
+      "name": "凤鸣贞观社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "贞观路269号凤鸣华府小区内社区二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8238e2807704361a3103db39c5ba667",
+      "name": "西安市鄠邑区人民路社区天颐之家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "人民路春雷十字30米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c88ec6a19a7b4065ad023e03df0c45dd",
+      "name": "泾福苑社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "姬家街办泾福苑社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c91e4664c7164ae7befbdafe172351b1",
+      "name": "宫园壹号社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "北关街道福殿路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca62dd5462fd417289c6c17b6db75b30",
+      "name": "西安市阎良区凤凰路街道办前进中路社区恒康日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "公园街103号线铁路道北小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca96facddbce4f98915e696579b6531d",
+      "name": "道口社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "泾渭街道长庆东路当代惠尔满堂悦东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb73a76d3444bcb0b00bfc2c3b391e6b",
+      "name": "金光门社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "桃园路街道西二环99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbf9e42e182590591f0db7dd1a849262",
+      "name": "西安市阎良区新华路街道人民东路社区时光里养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "龙鼎天墅小区2号楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce1d74c554a34215abf7c2d0731d8bf6",
+      "name": "雁塔区曲江街办缪家寨社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "缪家寨社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce67230fab72427882ca4cfdabc0db3c",
+      "name": "陕汽社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "华清东路136号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cef9f8e6f0c70d4edc59bf9216f78d8f",
+      "name": "雁塔区曲江街道龙邸社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "曲江街道南三环3699号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1761048ffe642b5b5bd63a706733a41",
+      "name": "元驾村平寨幸福院",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "鄠邑区",
+      "address": "元驾平寨村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1f19c9803d242baa6989bf3011674e0",
+      "name": "五一社区睦邻共享日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "环城西路一中北路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d369ecf2cf9047b8aa3d27639478c942",
+      "name": "新城社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "蓝田县",
+      "address": "蓝田新城小区商业街1号楼下",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3dbb97d0454426dbe9bbd6945cb442b",
+      "name": "长安区北街社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "子午街道西街51号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4346939a7d34999848b4ae53ca6422c",
+      "name": "桃园二坊社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "丰登路北口西瓷小区院内一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4866cfb3e517d5a7fa95cbe28bf6276",
+      "name": "雁塔区杜城街办书香林苑社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "杜城街道书香林苑小区八号楼一楼门洞",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d58c6a8fdfb647e4903ad20fb948a67f",
+      "name": "桃园路街办延光社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "航空工业管理局333号陕航家属院内小2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d61946bb26ea48e2aedcaa2794edad91",
+      "name": "长安区锦湖街社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "郭杜街道子午大道中段锦湖街绿地城888号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7531c8c24db0ec28436e28f219fceac",
+      "name": "周至县楼观社区乐善日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "周至县",
+      "address": "楼观镇省村八队路口1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d79a596e6619c35a4cc271180f349bd7",
+      "name": "漳浒街道世纪颐园社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "漳浒寨街道新西蓝一期三号楼301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7ed0658ea3945f7874f6ffd23738a90",
+      "name": "水文一社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "水文巷7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d90599a08a2e4ea2a04ea093685acbcd",
+      "name": "汇林华城社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "太华路丹凤阁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9e790c9af0cb0dda9aac9a3088050bb",
+      "name": "高新区鱼跃社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": null,
+      "address": "鱼化寨街道科技西路招商臻观府1号楼北侧底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "daf7cd41f5254de99871b805ea4bdb2e",
+      "name": "曹家巷社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "曹家巷3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dceb281ad1604bd8938fd4f5cb46d03b",
+      "name": "长安区申店渡社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道智慧新城三期西区24号楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd6558a0161b4cd18fbd2ede379542a0",
+      "name": "西大社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "西大新村院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de53eef1637542b8be69cc058a378d94",
+      "name": "文南社区服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "文艺路街道办文艺南路82号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de70acdd9357d054bc687c46b2541330",
+      "name": "振业社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "浐灞生态区广安路800号振业泊公馆西门二楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de81239b4e474a1db117674cbd1c0262",
+      "name": "长安区蒋家社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "蒋张路青城北区10号楼门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df2ed170f2b34c84b733ba2a1f501ca5",
+      "name": "环南路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "文艺路街道办环南路社区安西街100号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e07b200e0c7c4de192cca5c74065ba22",
+      "name": "兴盛社区益谦智信养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "皇城东路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0de72be6c3fc1e9f4d4a6095744cc7f",
+      "name": "光荣社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "碑林区",
+      "address": "雁塔寺街5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e38375ba38d2779762cb899fb9abf495",
+      "name": "谭家街道阳光十里社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "谭家街道阳光十里社区居家养老一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3bf17494b6f4affb8bd5d8184ed0fb5",
+      "name": "益民坊社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "丰镐西路296号利君南苑小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5f7abd7f517432292d35175e507eec4",
+      "name": "迎春社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "西梆子市街46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e67976f0f9534f2b930a452f8c5b9f1c",
+      "name": "雁塔区大雁塔街办青龙社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "南二环东段192号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e749cf3bd0bf7023a7cad064368b09f8",
+      "name": "秦陵科技社区养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "临潼区",
+      "address": "陕鼓科技园小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e78e6bb04b1c479cafd74de01c8f2615",
+      "name": "浐灞新城社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "水香路浐灞新城四期6号楼1单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea71cce4d76f481d98dbf8c648759e86",
+      "name": "东尚社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "长乐中路街道东尚社区景观路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb0052c90d22ca36e19ac02670e483c7",
+      "name": "蔡家社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "凤城北路中段蔡家社区世融嘉境4号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb1248660a072ceda22690371190faf5",
+      "name": "雁塔区曲江街道华府名城社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "公园南路369号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec0a7eb386ba4e4fb615e5175f12f90b",
+      "name": "莲湖土门融侨城社区荣华欢乐颂养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "大寨路6号莱安逸辉16楼2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed00de92552a1d44e423c997c0ff7ab4",
+      "name": "文景西区社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "明光路128号文景西区小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee48b13ad8f040f0929d2bf876895737",
+      "name": "长缨东路社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "长缨东路99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee4eb5f12e5445bfa352dd8a2421defc",
+      "name": "城区社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "高陵区",
+      "address": "草市街266号（城关医院西门对面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eeb8c950a0e740d59975e6393965e065",
+      "name": "陕西九参堂医院有限公司三棉社区养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "address": "纺织城街道纺正街1993号 臻园阳光14号楼底商201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef423876329e4490a228d4990c4dfaff",
+      "name": "曹家堡社区日间照料中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "大庆路西段881号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f01ead7289db3d2aca7d0e04056201a8",
+      "name": "西安市阎良区先洁居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "青松路紫月山庄2栋6楼602",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0ae62c210c48bc49dd773b423dedce5",
+      "name": "西安市阎良区德瑞润天养老服务中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f16248604a620912ff7fe0816b13999c",
+      "name": "刘南社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "辛家庙街道矿山路2155号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f20afd140f2102ae13eaa21380d7c0f1",
+      "name": "远东西社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "莲湖区",
+      "address": "西安莲湖区大庆路863号西控301大院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f211090b5e38510467c5ddbe37e70de8",
+      "name": "悦府社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "汇新路188号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2502416885604a7e0f72bd045ecb31f",
+      "name": "长安区广场北路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道上塔坡悦熙府东区11号楼裙楼30101号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2c73acd9088675599f24ac6f68e3cbe",
+      "name": "西安市阎良区凤凰路街道迎宾社区恒康养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "阎良区",
+      "address": "人民小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f368675abdf94c63ab7367b83ace8bf3",
+      "name": "广安社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "广安路21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f44489967c6a0b3958ecf5d6866e45fc",
+      "name": "雁塔区曲江街道翔悦路社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "雁塔区",
+      "address": "高新区锦业一路29号龙旗科技园G栋2层214室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f60bf5418dc448ca942a3864121001fc",
+      "name": "新城区长乐西街道半截巷社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "半截巷103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f66e2aeb4cab46428012decf76549809",
+      "name": "西电设社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "金花北路20号院电力设计院家属院1号楼1单元1层101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6acef648f3eac550ca69f7ad1ba7848",
+      "name": "金域华府社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "未央区",
+      "address": "进德路万科金域华府1期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f86d13fa45b740f6862065e3d1be52c4",
+      "name": "尚朴社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "北长巷8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa8e4a604e02472394ce0b010ed636ad",
+      "name": "长安区智慧城社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "长安韦曲子午大道169号(智慧城小区东门口）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbfe74db7b4d4de5b6922dd941b837de",
+      "name": "红星社区居家养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "新城区",
+      "address": "北新街88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd35bb045c69400884a4e27acc02b3ee",
+      "name": "长安区表厂社区养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "韦曲街道局连村甲字1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fdc3586646904aacb4b0c713359e6a57",
+      "name": "长安区北街社区祥瑞养老服务站",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "address": "子午街道北豆角村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

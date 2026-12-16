@@ -1,0 +1,476 @@
+{
+  "schemaVersion": "1.0",
+  "province": "吉林省",
+  "city": "辽源市",
+  "recordCount": 26,
+  "records": [
+    {
+      "id": "0ce9e4963aeb4155b3044f5f90035d94",
+      "name": "龙山区玉圭园居家和社区养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "龙山区",
+      "address": "玉圭园御水丹堤B10a号楼139-207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d17ad28e3da4822895909fd7ab1fcb9",
+      "name": "辽源市弘扬养老服务有限公司三部",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "西安区",
+      "address": "盛世花园三期38号楼对面独立二层楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16f9f41b86b0a4c226dc6a1b655e5db0",
+      "name": "福镇街道福民社区综合嵌入式社区居家养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "龙山区",
+      "address": "博纳雅居小区17号楼101-105门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "206562eb572f4b68aad492524fa52e5a",
+      "name": "东辽县安恕镇李趟村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "安恕镇李趟村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2664a800ed114c548da8c25daa45b6b8",
+      "name": "东辽县泉太镇三树村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "泉太镇三树村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e892af694d711feadca7b0a2e98ba2d",
+      "name": "辽源市高新区居家和社区养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": null,
+      "address": "龙山区兴源小区二期社区卫生用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "492e779d00cf4002a090b19fe38422f6",
+      "name": "东山街道社区养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "西安区",
+      "address": "红城新居8号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "628aef9da487b610aa34c7155f29b28a",
+      "name": "北京禾睦嘉园健康养老有限公司辽源分公司",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "西安区",
+      "address": "龙山区东吉街111门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b571cb0d181464da4bb47450544acae",
+      "name": "东辽县云顶镇西元村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "云顶镇西园村四组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "809d9e52f0fb40629537fa109d93419b",
+      "name": "东辽县足民乡高粱村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "足民乡高粱村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8aac06a1f80f48c483cbac74ab0d348d",
+      "name": "东辽县白泉镇德忠村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "白泉镇德忠村五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96472eab4e47e64ccaa552ce0d6e341f",
+      "name": "辽源市龙山区添福家政",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "龙山区",
+      "address": "明珠花园15号楼422",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a59db6231d24f3a81dcee4bb4da8435",
+      "name": "东辽县渭津镇福民村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "渭津镇福民村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a96bb5bfe40a46c1b0834710e18d4617",
+      "name": "东辽县白泉镇树安村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "白泉镇树安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aac5fce6b02b4d9196b24a9b25988ce2",
+      "name": "东辽县云顶镇东沟村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "云顶镇东沟村四组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abab8a6d00ed4e948e869610fa140028",
+      "name": "东辽县金州乡福善村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "福善村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac2105f7e5e549a0ae5e6ca5472cfc96",
+      "name": "太安街道居家养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "西安区",
+      "address": "泰安社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba00f464908c47c3a22870ce9e0e64ff",
+      "name": "东辽县足民乡金星村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "足民乡金星村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd278a20bc814ef192aed3c341067fd9",
+      "name": "东辽县足民乡解放村养老服务大院",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "足民乡解放村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7d11b5035554677a8ff8c26172c3fef",
+      "name": "辽源市弘扬养老服务有限公司",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "西安区",
+      "address": "富国新村E36号楼101-106门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8f3a88cb5e341eba499e478b6930b18",
+      "name": "安石镇朝阳村邻里互助养老中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "安石镇朝阳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd31f58af23c410a88a99f9c44104b5b",
+      "name": "凌镇邻里互助养老中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "凌云乡凌镇村一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1867420f8414a868896089b140c9a23",
+      "name": "辽源市弘扬养老服务有限公司分公司",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "西安区",
+      "address": "富国新村D区6号楼101-109门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4f8bbe6cfd04818a665e1b131cfd13f",
+      "name": "仙城街道社区养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "西安区",
+      "address": "仙城街道南侧小二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e810f732f5584169a8bf074fefd4b30b",
+      "name": "龙山区璞瑱园居家和社区养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "龙山区",
+      "address": "福镇街道御景豪庭18号楼110-113室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eba8f1c05f49bf7d787c41daf31e18d6",
+      "name": "东辽县东顺街道新城社区综合嵌入式居家养老服务中心",
+      "province": "吉林省",
+      "city": "辽源市",
+      "district": "东辽县",
+      "address": "晨风华府A新城社区办公楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

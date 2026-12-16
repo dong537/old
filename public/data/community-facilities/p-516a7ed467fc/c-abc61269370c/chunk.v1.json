@@ -1,0 +1,944 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "广元市",
+  "recordCount": 52,
+  "records": [
+    {
+      "id": "064ec6d2e0e041a8b9e6411ed220f27f",
+      "name": "普安镇卧龙社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "普安镇卧龙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06589f138a5829746ab27c90ee405982",
+      "name": "苍溪顺心养老服务有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "陵江镇嘉陵路西段棚户片区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08330f91f56b4d60a3623d5a9b5b4dff",
+      "name": "青川县建峰镇建峰村日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "建峰镇建峰村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ff7a9f35a39fccb0562de91f71923fb",
+      "name": "四川智老汇养老服务有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "利州区万缘街道万达广场(西区)1号写字楼12-6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24ad428671ccb688b4f1f0058b4f3e7d",
+      "name": "青川县承祥物业管理有限责任公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "乔庄镇环山路17号(万众二期4号)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "310e35b2485d49049d806e1341c75f67",
+      "name": "青川县三锅镇东阳村日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "三锅镇东阳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "318ed86396154ea9acb730c89f4135fc",
+      "name": "旺苍县天星镇云峰村老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "旺苍县",
+      "address": "天星镇云峰村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3331f37631e6119f1c746c3b29d2c568",
+      "name": "青川县妇幼保健院",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "乔庄镇民生路38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37dd72034ad24e5098a49038f2b807ac",
+      "name": "朝天区李家镇卫星村日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "朝天区",
+      "address": "李家镇望远山社区3组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41d74c89bd51e0e09e61027581abb567",
+      "name": "四川恒愉养老服务有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "百利镇八庙场223号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "526e6f8fbd924d5c985536eca74669b7",
+      "name": "青川县姚渡镇姚家渡社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "姚渡镇幸福街46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "547ef4066a4942dc830a1bbf12df16bf",
+      "name": "青川县凉水镇场镇社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "凉水镇凉水井社区市场街6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55d98d7f573eebfeeab4b7cddd1c8ccd",
+      "name": "四川悦康盛养老服务有限责任公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "陵江镇幸福路美好广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d7fdd5053c8f102471c7e22b01c98dc",
+      "name": "苍溪同信康瑞康养服务有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "陵江镇兴贤街12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d912f73275442feae45024e1b6944c0",
+      "name": "剑门关镇雄关社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "剑门关镇雄关大道二段186号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63c80b37d7d89473689b6e2f4cb76851",
+      "name": "青川县木鱼镇文武社区日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "木鱼镇曙光小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6442e7e4d51d4765baa2f3047821fb33",
+      "name": "普安镇光荣村老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "普安镇光荣村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65a1b81762bef0040d8f82cf826be271",
+      "name": "苍溪县颐禾安养老服务有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "麻岭社区四组吴家大院德馨公寓二栋一楼左边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6657cf3315201d51e146eb6c99f13519",
+      "name": "苍溪福临通养老服务有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "陵江镇解放路兴贤街12号（县人民医院（老院）C区内科楼2-5楼））",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68d5aa35f6a24e7cb83afe940d44cd58",
+      "name": "青川县竹园镇银沙社区日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "竹园镇银沙社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ac9dfc46b6e93d6e4e0079780b5e6ae",
+      "name": "广元市安欣欣养老服务有限责任公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "昭化区",
+      "address": "元坝镇益昌路36号附1号到附6号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e7a8dbcb1ff48279ea1a18cc7f18733",
+      "name": "龙源镇江石村老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "龙源镇江石村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70578c81c6494c91b2f5c7c5464ed9fd",
+      "name": "青川县骑马乡里坪老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "骑马乡里坪村土地坪",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76be30a6c0664e41a17ebba23d308927",
+      "name": "青川县茶坝乡炉场社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "茶坝乡炉场社区悦来组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85821275d3484af8949be95716a22b3c",
+      "name": "青川县沙洲镇白龙湖社区老年日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "沙州镇白龙湖社区滨湖街26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b5ab370cc87670e74d166e3d7660625",
+      "name": "四川幸福健康管理有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "利州区东坝办事处万源新区滨河路南侧万达广场（西区）金街西二2-129号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a0d93ee6034435b95aec815db4868f0",
+      "name": "旺苍县五权镇五郎庙社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "旺苍县",
+      "address": "五权镇五郎庙社区学府街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e6eb16849908215bd522cbeda4d072a",
+      "name": "广元市昭化区颐兴养老护理中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "昭化区",
+      "address": "卫子镇府顺街金凤苑35号二楼、负二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a03b01a85a414a25807553894c5da895",
+      "name": "旺苍县九龙镇白龙社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "旺苍县",
+      "address": "公住房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4b72d3fbc6346e2a02754f1aec0fc45",
+      "name": "青川县竹园镇马鹿镇桃源社区日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "/ 广元市 / 青川县 / 竹园镇 / 桃源社区四组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5819af3a62947548c15ec1a457c6679",
+      "name": "青川县沙洲镇白水关社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "白水关社区营福路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aac204cd0ecbdb4026eacd515e4f10d9",
+      "name": "慈舒康康养服务有限责任公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "利州区东坝街道苴国路御锦湾1栋2-2附2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b411cde1580429113614b8aa5cc7b680",
+      "name": "广元市朝天区朝阳社会工作服务中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "朝天区",
+      "address": "明月新城三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b523251cc22f4cebbc4d57be368f0cc2",
+      "name": "龙源镇梨垭村老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "江石乡梨垭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b734f0039f4744cd922858d3421c9f66",
+      "name": "普安镇小玲珑社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "普安镇公安巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba435cc22724870cc3ba5cff7dcf481d",
+      "name": "月山乡烟峰社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "月山乡烟峰社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "baaf9f30ec5bbfd4454129ee18ca2b4a",
+      "name": "剑阁县广爱社会工作服务中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "下寺镇大仓坝167号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbc3ba12ec33489ab5b35deba0b54520",
+      "name": "普安镇鼓楼社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "普安镇鼓楼社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c34a6f4a7ea94884942ae70487139180",
+      "name": "朝天区曾家镇李家村日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "朝天区",
+      "address": "曾家镇李家村一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3628c86fd1f4dd1b311644eeea775c8",
+      "name": "广元市星光物业服务有限责任公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "朝天区",
+      "address": "利州区上西办事处则天路（原土地综合开发公司办公楼）1幢2层1、2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3af09ba98bbea30bc5ae48c438ffd2c",
+      "name": "乐悠悠文化艺术有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "朝天区",
+      "address": "利州区文化路586号一楼1-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6efb2fea1bc431f9b658f264f49a7be",
+      "name": "旺苍县双汇镇两汇寺社区老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "旺苍县",
+      "address": "双汇镇两汇寺社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0254816f29c6d6e63c88ffe8db2c1f9",
+      "name": "青川县青溪镇中心卫生院",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "青溪镇鹿城路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5b7c08bd3404f1fbb6ecafaa01a2e6e",
+      "name": "青川县建峰镇白家社区日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "建峰镇白家社区四组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5cacc2a377d4d81a3a72df520d4d8cf",
+      "name": "朝天区中子镇为老服务中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "朝天区",
+      "address": "中子镇中子铺社区中曾路55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6a2b62c60203f9bfc59aa8b6794d789",
+      "name": "苍溪县龙山镇钰泰老年服务中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "苍溪县",
+      "address": "龙山镇迎宾路439附8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6f5bc210090f192c53473b9ad520ddd",
+      "name": "广元市昭化区益寿养老服务有限公司",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "昭化区",
+      "address": "元坝镇杏花村五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec563b262aa34e12987d3aae650e3c40",
+      "name": "青川县青溪镇东瓯社区老年日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "青溪镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec9581af657e419b893ee10b4890cce7",
+      "name": "旺苍县嘉川镇石桥村老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "旺苍县",
+      "address": "嘉川镇石桥村一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee9b2b1acebd4fe18a8e87dfa075b247",
+      "name": "普安镇银山村老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "剑阁县",
+      "address": "普安镇银山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f766d366fb714b489be0cc9fd233d018",
+      "name": "青川县三锅镇民兴村日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "三锅镇民兴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc455dbf9d634bb4835c1191b21300aa",
+      "name": "青川县骑马乡新民老年人日间照料中心",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "青川县",
+      "address": "骑马乡新民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

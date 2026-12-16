@@ -1,0 +1,710 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "运城市",
+  "recordCount": 39,
+  "records": [
+    {
+      "id": "0c08e47ed39368a9ed374120729cd263",
+      "name": "河津市福益养老服务有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "河津市",
+      "address": "清涧街道叠翠社区居委会一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13b7df399c832db2ce64c2f20e405559",
+      "name": "三门峡安福养老服务有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "平陆县",
+      "address": "天鹅湾风情小镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15469533627b4b65b690bd699dd1f5b2",
+      "name": "万荣县福乐惠康养院",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "万荣县",
+      "address": "新建北路农民街飞云社区大院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c7e121d26ca4736434d3ae5b7e2d41f",
+      "name": "永济市热电厂社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "永济市",
+      "address": "热电厂社区管理楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "239579e49a537027da80dcdeeb32dd08",
+      "name": "夏县坤源智慧养老服务有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "夏县",
+      "address": "瑶峰镇火神庙路70-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25862a18b21627b598eacafc18ef49ba",
+      "name": "河津市泽英社会工作服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "河津市",
+      "address": "城区街道办事处麟岛居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2dc24367a39d40d78cd397c9b07d3da3",
+      "name": "平陆县小慧社会工作服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "平陆县",
+      "address": "圣人大街西15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35fb432400c26333e5843baa9dd20322",
+      "name": "河津延坤中医院",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "河津市",
+      "address": "新耿北街原新耿大厦斜对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46c1965fc23327e5dab01bfa28245409",
+      "name": "运城市盐湖区忠诚敬老公寓",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "盐湖区",
+      "address": "八一西街184号2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53268a6d2b097295088703d32e01dc1b",
+      "name": "夏县城南社区养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "夏县",
+      "address": "瑶峰镇步行街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58496e627c244c5983095af3a5b37bce",
+      "name": "垣曲县北城社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "垣曲县",
+      "address": "滨河东路北段（向阳敬老院院内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a3f1c43b76f1e668b37c0850c2fa989",
+      "name": "东城社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "绛县",
+      "address": "原路村小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d2b428eac854124cee9c21a363befe5",
+      "name": "闻喜县东镇路北社区康乐养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "闻喜县",
+      "address": "东镇西沟小区9号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7277c2c7197484e60d180d2fdc85dc1c",
+      "name": "运城市盐湖区德孝苑养老院",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "盐湖区",
+      "address": "空港新区舜帝街29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dd536bcdb8d5c68ddf25ad8982da869",
+      "name": "运城市红马甲一方家政服务有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "河津市",
+      "address": "盐湖区中银南路申仕兰庭1层9号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88e950805a879b3b32dc1f33e7b9d5cf",
+      "name": "山西爱之桥家政服务有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "河津市",
+      "address": "城区街道延平街祥和苑2单元1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8fa36985726725f3286fcf484b50bacd",
+      "name": "府前社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "垣曲县",
+      "address": "广场巷府前社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93ccac91805dc3ba4e7e610eccc7e49a",
+      "name": "运城市盐湖区禧康华荣养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "盐湖区",
+      "address": "潞村街运铁佳苑8-11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "963fd4e60c1d4862974c8fc35417579b",
+      "name": "垣曲县东峰山社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "垣曲县",
+      "address": "东峰山大楼区43栋旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97ef43a5ebf3fe396d8f0a0c77d076c9",
+      "name": "垣曲县南城社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "垣曲县",
+      "address": "南城社区居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c14075a6b4a4d57013d15d27c63fb31",
+      "name": "永济市府西社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "永济市",
+      "address": "永济城北街道办事处党群服务中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cb5baa826487229718e3cd0c018381d",
+      "name": "永济市逸养养老中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "永济市",
+      "address": "柳园北路城北学府社区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f6724e3a41dd733b71ed9ca3ff69c2f",
+      "name": "运城市巴玛佳养老服务有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "闻喜县",
+      "address": "世纪新城1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a72cf8178d2cad64eae6fe36bdb9bc19",
+      "name": "临猗县渠南社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "临猗县",
+      "address": "府西街580号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "acb224ab131688793adc316f827a0dd6",
+      "name": "运城市便民养老服务中心(芮城县寿圣社区居家养老服务中心)",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "芮城县",
+      "address": "金茂城西门对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1283658fca047e685f5d9ac10aba40d",
+      "name": "稷山县大佛社区融创养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "稷山县",
+      "address": "大佛社区居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b397371f48580346e301f3e1e6ab011a",
+      "name": "永济市城东社区孝爱居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "永济市",
+      "address": "银杏东街97-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c190324f00e1c1042f39a64a8d29ee15",
+      "name": "山西孝为先养护院有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "夏县",
+      "address": "盐湖区河东东街以南南周中路以东红旗东街以北水岸华庭东区1幢1单元24层2401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1601fc3a84038afa53f077778c068ef",
+      "name": "运城市便民养老服务中心(芮城县祥和社区居家养老服务中心)",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "芮城县",
+      "address": "舍利西街039号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd70cf1ea1c3b1654908486b8812d71d",
+      "name": "新绛县中城社区龙泉居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "新绛县",
+      "address": "桥北路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e42df8dd35ccbbd3291526825034d74c",
+      "name": "平陆凯炎康复医院",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "平陆县",
+      "address": "河阳路民族商业街A区1号楼1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e70e694c3ab59ea940839943c8e8d255",
+      "name": "河津市乐春草养老有限责任公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "河津市",
+      "address": "柴家镇下牛村西南100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9b4316f67ab1025c584085b05dd81b4",
+      "name": "临猗县葫芦岛社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "临猗县",
+      "address": "府西街1246号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb88a1be7d0d2799247fe11791f4c17e",
+      "name": "平陆县苡康养老院有限公司",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "平陆县",
+      "address": "圣人大街15号人民医院家属楼7号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f02511bc4b1c483a9c09e1542fd18928",
+      "name": "平陆县北城居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "平陆县",
+      "address": "太阳路北端武装部对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0d644ab201dbd0a78f387fde6528c5b",
+      "name": "临猗县城市社区卫生服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "临猗县",
+      "address": "城西大街奥运花园内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0dc4de6b8d70afe668e237a396dfc8f",
+      "name": "永济市电机社区融创居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "永济市",
+      "address": "城西街道电机厂生活区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f161c3fbeb74bc5b4edda5135d144ef7",
+      "name": "临猗县郇阳社区居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "临猗县",
+      "address": "郇阳西街158号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f42cd388e3b64aa4a4af6324d920b206",
+      "name": "新绛县龙湖社区国裕居家养老服务中心",
+      "province": "山西省",
+      "city": "运城市",
+      "district": "新绛县",
+      "address": "龙湖社区龙湖金港小区北c10商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

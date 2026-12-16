@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "丹东市",
+  "recordCount": 5,
+  "records": [
+    {
+      "id": "24c8bfc1eff049cd880b5742f0dbc441",
+      "name": "丹东市振兴区花园街道红日居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "丹东市",
+      "district": "振兴区",
+      "address": "花园东路8-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b3c447d9419996043e9c30984fad72c",
+      "name": "凤城市康馨家圆智慧居家养老服务中心",
+      "province": "辽宁省",
+      "city": "丹东市",
+      "district": "凤城市",
+      "address": "凤北路17-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e42aae1889b4aa19f018bdc33136965",
+      "name": "大东街道居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "丹东市",
+      "district": "东港市",
+      "address": "大东街道办事处育才社区站前街46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1c2ac12036c44b594b879f93ae142cc",
+      "name": "丹东市振兴区浪头镇孝德居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "丹东市",
+      "district": "振兴区",
+      "address": "国门湾世纪佳园B区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0a91ffca739411cb98db1f795d58006",
+      "name": "丹东市元宝区广济街道乐宸居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "丹东市",
+      "district": "元宝区",
+      "address": "八道东路37-1503",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

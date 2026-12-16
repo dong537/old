@@ -1,0 +1,602 @@
+{
+  "schemaVersion": "1.0",
+  "province": "海南省",
+  "city": "三亚市",
+  "recordCount": 33,
+  "records": [
+    {
+      "id": "1b1821dff60ed6d2be0aa074fdca52fc",
+      "name": "海南瑞鹿康健康管理咨询有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "吉阳区凤凰路与迎住宾路交叉路口中环广场1号楼3A22房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b88305416a97414b8c8878146b14a16",
+      "name": "立才社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "崖州区",
+      "address": "立才社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4df1f936967db487f923b95d043f06f4",
+      "name": "海南金鑫人力资源管理有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "天涯区妙林村委会东辽二小组62号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ff6c600f3ce9a206989ed7c3e184be9",
+      "name": "海南华沁康养护服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50fd1b02264920000483753d5594b55f",
+      "name": "三亚康馨和养老服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "崖州区",
+      "address": "吉阳区荔枝沟路三亚恒大御府项目二期1＃办公楼11D房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "546ac582819d27d19730cc74754535fd",
+      "name": "小橙长护养老服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "吉阳区风凰路和迎宾路交界口南航三亚总部基地综合楼2301.2302.2303.2328",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5548c83db1322c75e765abd451e65c05",
+      "name": "马脚村老年人日间照料中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "崖州区",
+      "address": "马脚村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b1da0a723aa4599a386b5aa698f53da",
+      "name": "中圆护理养老集团有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "振华路82号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c61b86b3fd15cfb606f80baf8041122",
+      "name": "三亚长护玖安健康产业有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "吉阳区迎宾路179号迎宾壹号801-013号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e87a635353be145dd3ccd7d1494f6d1",
+      "name": "吉阳区东岸社区老年人日间照料中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "吉阳区东岸安置区三期西门右侧商铺（宜之客侧）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "613889cac31bd16284cc99e90b34de4a",
+      "name": "海南圣巴厘康复疗养有限公司海南圣巴厘医院",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "海南圣巴厘医院康复疗养有限公司海南圣巴厘医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64802ed7717a0a6de0b999e03bb99fad",
+      "name": "海南瑞鹿康健康管理咨询有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "中铁置业广场501室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69955d33af434bfcadd66fa37d4cbf97",
+      "name": "海棠区林旺北老年人日间照料中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "林旺北安置区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f8638bc55a2e51516129d9d44252ee1",
+      "name": "尊康医养服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "崖州区",
+      "address": "吉阳区中信南航大厦2413",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "760a007989a144288b46f69fa2ca736c",
+      "name": "海棠区南田居老年人日间照料中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "机械厂内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "768e2ea7b3fda6d13f683f9ee08b450f",
+      "name": "凤凰索克康养产业有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "天涯区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77172633137bc97ad5491020874fcf8f",
+      "name": "三亚市天涯区三亚湾综合养老服务中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "天涯区保利栖麓18地块1楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89269e1d4f5953773a8fe07b1584afaa",
+      "name": "小橙长护养老服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "天涯区",
+      "address": "吉阳区凤凰路和迎宾路交界口南航三亚总部基地综合楼2301.2302.2303.2328房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "910068cd04e33c822081cf43b5b25a97",
+      "name": "爱译信健康管理咨询有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "吉阳区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92c1a2cf11ec7fd9effeb3e43f920845",
+      "name": "小橙长护养老服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "吉阳区凤凰路和迎宾路交界口南航三亚总部基地综合楼2301.2302.2303.2328房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93c984a24b294dfea3d1c07a1d086e7b",
+      "name": "海棠区藤林二期老年人日间照料中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "藤林二期安置区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e7661786b32bd69b5caabeebfeac441",
+      "name": "海南金鑫人力资源管理有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "天涯区",
+      "address": "妙林村委会东辽二小组62号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a25f33028affe22800eb3bf09ea95186",
+      "name": "三亚崖州区众帮社会工作服务中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "天涯区",
+      "address": "崖州区城西村委会西关2队27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adeada88a1b9c1fd3cbb1032f8b806f4",
+      "name": "三亚立才湘君府饭店",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "崖州区",
+      "address": "育才生态区育才大道73号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8fe25b2afbaa1592c6b16e89c3a3720",
+      "name": "三亚乐年养老服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "天涯区南新农场十一队凤凰华庭小区3号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd3bb9cd3a227783e757a4a5b28e1ece",
+      "name": "三亚栖鹏健康管理服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "天涯区抱坡新城片区保利栖麓安居房项目BP02--18地块184#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1db518544f9e916ea771d3ec502553d",
+      "name": "三亚启来家政服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "迎宾路380号卓达巴哈马热带雨林季风苑9栋1单元102房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7100d67823faf73dd688912b6301037",
+      "name": "海南圣亚阳光康养管理有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "天涯区南岛农场海英队35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db649acf79ecc7e948f341e36d705c69",
+      "name": "尊康医养服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "中信南航大厦2412-2413",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc2fb472bbd24fcca891f02a61830503",
+      "name": "尊康医养服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "吉阳区中信南航大厦2412--2413，2404号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "def2f65c03e3634de428831456ea3fc0",
+      "name": "海南瑞鹿康健康管理咨询有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "天涯区",
+      "address": "中环广场1栋3A22室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e17f7478011741118984cd785b150522",
+      "name": "海棠区青田老年人日间照料中心",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "海棠区",
+      "address": "青田安置区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2dabf4d1d2148b8b379ba3a82ed042c",
+      "name": "小橙长护养老服务有限公司",
+      "province": "海南省",
+      "city": "三亚市",
+      "district": "吉阳区",
+      "address": "凤凰路和迎宾路交界口南航三亚总部基地综合楼2301.2302.2303.2328房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

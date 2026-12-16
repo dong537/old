@@ -84,7 +84,7 @@ test('real snapshots expose 31 regions, 13 with official rows and 18 pending', (
   assert.equal(coverage.officialRegionCount, 13);
   assert.equal(coverage.pendingRegionCount, 18);
   assert.equal(coverage.officialRowCount, 8500);
-  assert.equal(coverage.referenceRowCount, 41955);
+  assert.equal(coverage.referenceRowCount, 41891);
 
   const markup = renderToStaticMarkup(React.createElement(OfficialCoverageView, { coverage }));
   assert.match(markup, /31.*13.*8,500/);

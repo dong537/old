@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "安庆市",
+  "recordCount": 74,
+  "records": [
+    {
+      "id": "0845abb670d4a1eb4177cddb66264469",
+      "name": "太湖县爱帮社工服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "太湖县",
+      "address": "陈凤路101号晋阳花园一号楼老年综合服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bdc66274ec2c86d135a03a768e9e3ec",
+      "name": "安庆市高乐家政服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "宣家花园四十号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ca61df41e7fe4d484855bae0ac97559",
+      "name": "安庆市宜瑞养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "菱湖街道纺织南路80号华茂1958项目C区7幢十七层3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ea36c6b34b416e2caa4f83d69229dd9",
+      "name": "安庆市万众和养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "大观区沿江西路89号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ea6ec0a56ea4c438a2e1ffc496c1af7",
+      "name": "桐城市龙腾街道蒋山村养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "龙腾街道蒋山村毛庄组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13b28417a7a83b289125bc8a78cebb08",
+      "name": "安庆洁福慧养养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "大观区菱湖街道大观区湖心中路汇峰广场办公楼1103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15854f93b5c949c5826e605de44e71cf",
+      "name": "龙狮桥乡雨润社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "格林镇Ｂ区13－15幢间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a9b202b9fd4972df601856cc13b4c19",
+      "name": "安庆市和美养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "龙眠山路芭茅巷社居委二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "209b81fb0bcdf4afcb5f7714cea7bd31",
+      "name": "太湖县暖阳家护养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "太湖县",
+      "address": "晋熙镇105国道16幢01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22abf5c4bb5406ec8db30d7e55fa3fb7",
+      "name": "安庆市大观区黄家养老护理中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "皖河农场开发区G347国道出口400米处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25a6f9f9bfc89f8fde7843d9116c258b",
+      "name": "安庆市爱群社会工作事务所",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "孝肃路220号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2656d93cb04f137436943e64e4e0b3cf",
+      "name": "安庆市汇峰家政服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "大观区菱湖街道湖心中路23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "272743837b89185ebada0a9053abdbe8",
+      "name": "岳西县皖嫂家政服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "岳西县",
+      "address": "天堂镇城西社区虎形弄103号二楼201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a7a8d0cd8a7b91a4241e37d7b0acd50",
+      "name": "安庆洁福慧养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "大观区菱湖街道大观区湖心中路汇峰广场办公楼1103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2aad63c8179a06b6648812177b986338",
+      "name": "安庆市万众和养老有限服务公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "大观区沿江西路89号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32613ef84202600052552832601219d3",
+      "name": "安庆市汇峰家政服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "菱湖街道湖心中路23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35adec4ec1d0d0ba6af91ceaabdda5b0",
+      "name": "潜山乐康护理站有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "潜山市",
+      "address": "梅城镇财富广场D2幢1层1-38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41dafe24e4ea46e0b9e026c0d007bc7d",
+      "name": "孝肃路街道双井社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "系马桩7栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42e2b83ac50d42eb9e5d85218110994b",
+      "name": "新河路街道曙光社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "吾悦华府二期11号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4487252e24d8d0a2ba78f8ff2d7a3c23",
+      "name": "安庆洁福慧养养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "菱湖街道大观区湖心中路汇峰广场办公楼1103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53c710059adee98dfc0af31f5d1a9713",
+      "name": "桐城市伴君康护理有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "文昌街道同康路山水龙城5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54860b839f764a62a73a5ac7542b6860",
+      "name": "安庆市罗冲社区居家养老服务站(安庆经开区菱北办事处居家养老服务中心)",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "新渡路与民生路交叉口罗冲3.9小区（迎宾北苑门口处）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55410dd791fdd74c746474c044f896d0",
+      "name": "安庆市宜瑞养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "大观区菱湖街道纺织南路80号华茂1958项目C区7幢17十七层3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58b4029851ec5e88c241c6c74c217ae0",
+      "name": "安庆市迎江区怡康养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "杭派滟澜香堤30栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6501181f085d4f34ba4be389451ba3e5",
+      "name": "宜城路街道南水回族社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "大南门13#楼二、三层办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "661dcb9bc1034935854cdf9eda332619",
+      "name": "太慈镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "望江县",
+      "address": "太慈镇桃岭村方塘队",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "689deaf74c1dce189602a85a26f28a6c",
+      "name": "安庆市晟康养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "经济开发区菱北街道南铭商业城商务楼七层A07室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a08759531cc4f65aa268ea948842970",
+      "name": "桐城市龙腾街道钱庄社区养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "经济技术开发区同祥路24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6da4c8997c2f3fe4b06f7831f804aa7e",
+      "name": "大观区十里铺乡居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "十里铺乡袁江村13栋101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ea2a630f189ec2538fa17f20315830a",
+      "name": "安庆乐福养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "宜秀区月形路99号祥和北苑活动会所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7166a0f64f82085b094b77d16c449a3b",
+      "name": "安庆市迎江区桂玲养老服务部",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "谐水湾二期9栋7-8号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "761a9d15fc256284c2e5823431b68096",
+      "name": "安庆市和美养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "龙眠山路芭茅巷社居委二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "791ebd0ffff9b60b6b955cd76c433549",
+      "name": "安庆乐福养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "宜秀区月形路99号祥和北苑活动会所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b4b6dd9ba284fdfa9ac900c882d4af0",
+      "name": "双岭村农村幸福院",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "怀宁县",
+      "address": "凉亭乡双岭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c352f8efb384c31bcb00d80a528ee12",
+      "name": "城西乡养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "太湖县",
+      "address": "城西乡树林村大岭组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81c6c992c07eb46d47f0367c799278c8",
+      "name": "安庆市高乐家政服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "宣家花园40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86b1e7c7982b1690d3c43fc38d4a5d17",
+      "name": "安徽省康顺养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "大观区",
+      "address": "迎江区新河路街道新城吾悦广场金街S9-B幢3113室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8701bf6a2c4305ad86bc3f3584fc6c4c",
+      "name": "新河路街道渡江社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "澜庭阳光花园2栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a935db5c88fb885ca882d8fc4322f85",
+      "name": "安庆市汇峰家政服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "大观区菱湖街道湖心中路23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b00af68c60b416a91d76b93ef2df8a2",
+      "name": "柳坪乡养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "宿松县",
+      "address": "柳坪乡长溪山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ca5b15a16b364d3413a17e272102ca1",
+      "name": "宿松县宏阳居家养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "宿松县",
+      "address": "皖安庆市宿松县松兹街道龙井社会钱家山花园57号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e99034da9d25908c654ea9eb8950f0d",
+      "name": "安庆市宜瑞养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "大观区菱湖街道纺织南路80号华茂1958项目C区7幢十七层3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93862c6d983a482ca34b652ebc23d058",
+      "name": "桐城市龙腾街道大王社区养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "龙腾街道大王小区兴元路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93d1980e705f4b75853d1a89f595f5cf",
+      "name": "三桥镇社塘岭村居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "怀宁县",
+      "address": "三桥镇社塘岭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9540e6bac1a74a1ebc00759bb67a81ca",
+      "name": "宜城路街道钱牌楼社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "人民路新光电影院隔壁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97cfc78f5c77399d86d86cfe714633ac",
+      "name": "望江县春晖苑社会工作服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "望江县",
+      "address": "雷阳街道鹤庄村8号（翠岭工业园)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99ea877e1e97df560f1327597252b23a",
+      "name": "江苏安康通健康管理服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "太湖县",
+      "address": "法华路福利彩票发行管理站201-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9aff6a90ebae41979e1a0ccb931deb89",
+      "name": "华中路街道光荣社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "和顺盛晟阳光家园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c030557aa2c4cd88f143bcd5c1558f1",
+      "name": "安庆市高乐家政服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "宣家花园四十号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac6d5ebbf69335ca35a20e0b5509bc39",
+      "name": "潜山市阳光社会工作服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "潜山市",
+      "address": "梅城镇凤凰路48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "add5a567c24144aba6ceb5e9109adb87",
+      "name": "龙狮桥乡新建社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "绿地小区四期A区1号楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae97a2eaf31e433a867972f060276940",
+      "name": "桐城市黄甲镇养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "黄甲镇葛湾村齐老屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b27ebd9d9c4387bbe0a3e847b33e54ef",
+      "name": "望江县幸福里社会工作服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "望江县",
+      "address": "经济开发区华阳大道521号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b332453bf56f4663abedbc844116ff59",
+      "name": "安庆市盛塘社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "石化菱北新村菱新路1号（石化一小西）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7c95e7b92f742b3a967bcaf244268f4",
+      "name": "安庆市乌岭社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "民生路新津路交叉口迎宾北苑39栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b97749731cb460f73a6822df211c231b",
+      "name": "桐城市青草镇松陶村幸福院",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "青草镇松陶村民委员会院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd29402c4dadf81b2f6d7d9ea40a05c3",
+      "name": "滨江街道宜景社区居家养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "大发宜景城4期17栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0e410d6170ed4f7a27c47a593c52c36",
+      "name": "大桥街道砂桥社区养老综合服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "宜秀区",
+      "address": "大桥街道砂桥社区还建小区S4号楼一楼、31号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc56745576fa4bfb9f7b1468b9fbda8d",
+      "name": "桐城市嬉子湖镇养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "嬉子湖镇珠檀村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2e89e34eb6df23266aaabaa6bf37938",
+      "name": "望江县安康养老服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "望江县",
+      "address": "维也纳小区养老用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4dfa41858ec32be8aaa24e9f340bef0",
+      "name": "怀宁县独秀护理机构服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "怀宁县",
+      "address": "高河镇联合街87号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5ec021cb0aa45968553d6047e3174b9",
+      "name": "桐城市龙腾街道涧桥村养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "龙腾街道涧桥村周塘组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da9d81a101b795e167990cb5923bf0f9",
+      "name": "桐城市康轩养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "龙眠街道快乐家园1#115-1#116",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5880f009dc778739d49c4a6d44bae0c",
+      "name": "桐城市文昌街道三里社区嵌入式养老服务机构",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "龙眠西路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6360edd1986b8b639d7a3a097180809",
+      "name": "安庆文源老年活动中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "宜秀区",
+      "address": "大龙山镇山水文苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e70cbec7c4c108b0fdead41cf6ff4f5a",
+      "name": "安庆市晟康养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "经济开发区菱北街道南铭商业城商务楼七层A07室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e96cbc32c41b4645b18862b7b78b9416",
+      "name": "桐城市龙腾街道桃园社区养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "龙腾街道东一路与北三路交口西北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebaf326da863ec1fae02e05850a90c93",
+      "name": "安庆市晟康养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "经济开发区菱北街道南铭商业城商务楼七层A07室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eebc49b4013f4bf1967dc19aa304169f",
+      "name": "桐城市龙腾街道兴元社区养老服务站",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "龙池路3-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0c149e65401f3737a4798f42a093970",
+      "name": "安徽省康顺养老服务有限公司",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "新河路街道新城吾悦广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f402f532c4e23594917f93b6f62ed072",
+      "name": "安庆博仁社区生活服务中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": null,
+      "address": "菱建小区B区5#楼一层11室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f47be0d5814a4dfdb635ec975c42b303",
+      "name": "雷池乡养老服务指导中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "望江县",
+      "address": "雷池乡雷港集镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f748bf4a7e2d77aae9a7238597d913b7",
+      "name": "安庆市乐邻社会工作发展中心",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "迎江区",
+      "address": "孝肃路220号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ffaeda52c790077f463ecf9147e1920e",
+      "name": "桐城市唐湾镇蒋潭村幸福院",
+      "province": "安徽省",
+      "city": "安庆市",
+      "district": "桐城市",
+      "address": "唐湾镇蒋潭村叶屋组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

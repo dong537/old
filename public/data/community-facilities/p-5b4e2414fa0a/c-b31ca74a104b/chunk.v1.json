@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "楚雄彝族自治州",
+  "recordCount": 74,
+  "records": [
+    {
+      "id": "0febf898683142c028b6933c6d291758",
+      "name": "永仁桓艺养老护理管理服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "永仁县",
+      "address": "民族文化大街海烨花园小区B幢16号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10a7511c0c29e58e06bb80517ea6d032",
+      "name": "健泰陪护服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "鹿城街道雄宝路新云华酒店商业广场5-3商铺二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791199784961",
+      "name": "楚雄州元谋县江边乡龙街村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "元谋县",
+      "address": "楚雄州元谋县江边乡龙街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979268",
+      "name": "楚雄州武定县猫街镇七排村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县猫街镇七排村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979269",
+      "name": "楚雄州武定县狮山镇东岳社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "狮山镇东岳社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979270",
+      "name": "楚雄州武定县狮山镇中马社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县狮山镇中马社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979271",
+      "name": "楚雄州武定县狮山镇南街社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县狮山镇南街社",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979272",
+      "name": "楚雄州武定县猫街镇猫街村居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县猫街镇猫街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979273",
+      "name": "楚雄州武定县万德镇自乌村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县万德镇自乌村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979274",
+      "name": "武定县狮山镇北街社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "狮山路北段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979275",
+      "name": "楚雄州武定县己衣镇罗能村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县己衣镇罗能村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979276",
+      "name": "武定县插甸乡乐茂河社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "乐茂河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979277",
+      "name": "武定县己衣镇己衣村委会农村互助站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "己衣村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979278",
+      "name": "武定县高桥镇西菊拉村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "沙山线",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979279",
+      "name": "武定县高桥镇海子村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979280",
+      "name": "楚雄州武定县猫街镇汤郎村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县猫街镇汤郎村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979281",
+      "name": "武定县插甸镇哪吐村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "哪吐村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791203979282",
+      "name": "楚雄州武定县己衣镇更德村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县己衣镇更德村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791208173570",
+      "name": "武定县狮山镇西门社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791208173571",
+      "name": "武定县插甸镇老木坝社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "老木坝村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791208173572",
+      "name": "楚雄州武定县狮山镇香水社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县狮山镇狮山大道东延长线136号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791208173573",
+      "name": "楚雄州武定县狮山镇旧城社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791208173574",
+      "name": "楚雄州武定县己衣乡板桥村居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县己衣乡板桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791208173575",
+      "name": "楚雄州武定县狮山镇永宁村居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "狮山镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978791208173576",
+      "name": "楚雄州武定县插甸乡插甸村居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "楚雄州武定县插甸乡插甸村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17afd3eb1a8b82fa14c6e903031ab77b",
+      "name": "姚安县云居养老产业发展有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "姚安县",
+      "address": "栋川镇宏城金色俊园三幢S107号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "210ac7df51eda265e1afc83b4deb0482",
+      "name": "楚雄聚恩健康管理有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "瑞东路999号盛世舒苑小区天保商业街5-14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4264174a8ae43d7b2183e5d7f347847d",
+      "name": "楚雄林缘家政服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "姚安县",
+      "address": "栖霞路妇幼保健院旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "498ab3e7baed46b29ca1c3aaf7c0979c",
+      "name": "元谋县江边乡龙街村委会农村养老互助服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "元谋县",
+      "address": "江边乡龙街村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a210cd89893d201da32e14e9ecd211c",
+      "name": "盛康园养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "狮山镇西门社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a32f1d338a10a2aaaead9d243b4b0df",
+      "name": "楚雄慈乐居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "东瓜街道高新区零工市场大楼一楼3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ab0983f4deb8687cff8633f12393be7",
+      "name": "楚雄滇喜养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "双柏县",
+      "address": "民政局办公楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c113280831ac5b293cbcb3a15711999",
+      "name": "楚雄禄丰市康源居家养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "禄丰市",
+      "address": "中村乡221号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58c1abf65ae8012f41f3e8882473164c",
+      "name": "永仁九安养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "永仁县",
+      "address": "永定镇碧水仁庭小区1幢一层1-6号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d67416d8f4d4b51b8ef02f169623085",
+      "name": "武定县插甸镇水城村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "水城村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6836a031fa31dd410862ef4a49743bae",
+      "name": "楚雄勤宸优家家政服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "茶花大道王家小区1-104号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a9b713dba314f17c9613361f297f5a7",
+      "name": "武定文鑫养老健康产业发展有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "狮山镇东岳社区居民委员会白龙路一楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cd236f9f66e4824892c4bdfa4fa0a58",
+      "name": "武定县东坡乡东坡村委会农村互助站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "东坡乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71eaa375efda5fdb8eca14209b90d379",
+      "name": "楚雄良木家政服务有限责任公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "鹿城东路197号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "72f6b87db1dd109136857500ec459dc7",
+      "name": "大姚舒悦家政服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "大姚县",
+      "address": "西街25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c67b8171ffb29712357363c80ab32cc",
+      "name": "姚安县明珠家政保洁服务部",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "姚安县",
+      "address": "栋川镇三联村105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83ba25346eebbd8bb62d53a7b3379949",
+      "name": "楚雄润康养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "东瓜街道花香社区张邓安置小区105号401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9de44648694286d33a8e5fe8fbe6021d",
+      "name": "楚雄林缘家政服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "高新区永安路北侧彝人古镇水岸商街C59-4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "JJ-532329-0001",
+      "name": "武定县发窝乡发窝社区居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "发窝街14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a545c97802f2438a90b52c45950c2160",
+      "name": "武定县白路镇小井村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a56d9e5030c42b73cfdac54b6c9a841a",
+      "name": "楚雄彝孝康养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "永盛花园小区56幢3单元502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac65d5e8bfb44a8294e6e490411707a9",
+      "name": "武定县万德镇万德村委会农村互助站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0c326acd76a32ebd689e8354442425c",
+      "name": "双柏县妥甸卫生院",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "双柏县",
+      "address": "城兴贸路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2aac6dee88132751bcbf8482e576ff0",
+      "name": "牟定安伴社康养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "牟定县",
+      "address": "平屯社区居民委员会共和路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b45526d64fef14c6798789f0bc8c40ad",
+      "name": "楚雄长云康养服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "鹿城街道河前社区白龙雅苑小区9幢1单元402室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b46b6b17e9bf6324440b397bca254390",
+      "name": "大姚舒逸养老护理管理服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "大姚县",
+      "address": "金碧镇金龙路社区居委会南后街14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b83f08a393dc254ff8c5a6eedcdf3b5d",
+      "name": "大姚九安养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "大姚县",
+      "address": "金碧镇小康苑A-5-A-8号商铺-",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba6da49ac4ae616007c0106aeb9e1958",
+      "name": "云南福如海养老服务有限公司武定分公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "狮山镇狮山街道鲍家村29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba78d6622f37b4cf291d672e3e7e429b",
+      "name": "南华阳光社会工作服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "南华县",
+      "address": "龙川镇龙山路109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfb8131e47a5cd189a07172fe458b986",
+      "name": "楚雄幸序智养科技管理有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "鹿城西路285号中央郦城商铺1-7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c16bdbdfcdfa5eeca78d31bea91d30ea",
+      "name": "时光银发智慧养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "鹿城街道珑曦苑C幢7室1-4层门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c17ff030891c7c3648e8acf24797e04c",
+      "name": "南华朝阳社会服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "南华县",
+      "address": "楚雄州南华县龙川镇西云社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7c3cb3dc78741f789108ac808a26ad0",
+      "name": "武定县环州乡千则古村委会农村互助站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "环州街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7da6c4cfad49e246e90d12a716c1a3c",
+      "name": "双柏妥甸照护服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "双柏县",
+      "address": "妥甸镇西城社区居民委员会曙光路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6d617ba626ecea5d6bef0198954c877",
+      "name": "楚雄滇喜养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "南华县",
+      "address": "龙坪北路政务中心一楼01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d771f972121a53df3b2cdae3c7498782",
+      "name": "安护通健康管理有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "阳光大道325号瑞特商业中心三号楼2009室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db5bab8d7077203889e76339e32614db",
+      "name": "牟定县邻聚里社会工作服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "牟定县",
+      "address": "共和镇南大街302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de14f33fa5ff4471ba5ad22017b57000",
+      "name": "武定县高桥镇唐家村村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "高桥镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dede38512e07f07a6f1d1378bde06842",
+      "name": "志勤养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "牟定县",
+      "address": "共和镇万寿路东园综合区21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1313ecf685f438091a0724a823ab0f2",
+      "name": "武定县狮山镇姚铭村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "狮山镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e52660481471d11e7d209823e2d0b72c",
+      "name": "楚雄爱欣家政服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "鹿城街道办事处东兴社区居民委员会气象路57号8层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5ff4b5a4ff7d6cd91683981c8c8c4a4",
+      "name": "双柏拯熙社会服务中心",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "双柏县",
+      "address": "妥甸镇东城社区兴贸路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eec81ad1fd994c6b46cf429ab7ef238d",
+      "name": "健泰陪护服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "大姚县",
+      "address": "楚雄市雄宝路新云华酒店5-3商铺二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3414d96775f46a29eca37b3e58eba53",
+      "name": "武定县猫街镇仓房村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4a22f8a1b9c4f5bbcaefd4db16610e6",
+      "name": "武定县鸡街子村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "武定县",
+      "address": "田心街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5b837c0961a291e5d03040ddbe4090e",
+      "name": "楚雄孝馨智慧养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "东盛东路彝人古镇德江城四期的85幢3室2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faa26b43fc084ebbabe860b3abe4d6b2",
+      "name": "楚雄云姨之家服务管理有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "高新区丰盛路井家小区A组团9号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc1c22b6ff8d0f6763adc8b2801c233b",
+      "name": "元谋幸福如初养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "元谋县",
+      "address": "元马镇龙泉社区居民委员会远达温泉康养城云境10栋1单元一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff0be4b0fcb0d621325cf3fac13f8bb6",
+      "name": "楚雄二月花养老服务有限公司",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "district": "楚雄市",
+      "address": "东瓜街道彝人古镇D49栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

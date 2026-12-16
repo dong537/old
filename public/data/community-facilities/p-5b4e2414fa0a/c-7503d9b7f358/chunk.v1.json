@@ -1,0 +1,3860 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "昆明市",
+  "recordCount": 214,
+  "records": [
+    {
+      "id": "0146b8df30bc8a5902e6758ff644dc82",
+      "name": "昆明丹诺晟康养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "联盟街道办王旗营社区万宏嘉园7幢7S109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0250207e5447be283e75a7caf722b99a",
+      "name": "昆明善品兆福家政服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "易润中心2栋3层4号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "032426a35737f80ede1d5591bf3e9e0f",
+      "name": "昆明福寿康养老服务有限公司东川分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "白云街金水南园1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04c28949022c3cf8e7cee4e096fe06da",
+      "name": "昆明文信养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "经开区龙辉路丹槿园31栋-7号商铺幸福食堂",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04cf87627c73fce28dbf71fd80314cfb",
+      "name": "禄劝县团街镇高家村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "团街镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0667584b13d614058075810e322126ad",
+      "name": "马鹿塘乡通龙村委会互助养老服务站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "马鹿塘乡撒大线",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "089ed62a67925e1deb1fb4aaee1215a3",
+      "name": "云南璟宏养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "金碧路26号大德大厦",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "094a0073cab8ad0b01f21798a90476b2",
+      "name": "云南幸福管家家政服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "前卫街道办事处海埂路蓝光昆仑中心1003-1室(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c8fc7b4500e201d31fda0ff3fc8d070",
+      "name": "云南宏超盛养老服务有限公司五华分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "护国街道文庙社区大绿水河1组团6幢4单元1层101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e027f02b084f8654f3a6c9f7fed9430",
+      "name": "昆明圣安同养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "天宇广场D栋5-D38商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790683885581",
+      "name": "昆明市官渡区金马街道建工社区居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "金马街道汇合紫光园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790696468483",
+      "name": "昆明市官渡区金马街道幸福邻里社区居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "金马街道幸福邻里小区15幢1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790767771651",
+      "name": "昆明市禄劝县九龙镇居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "九龙镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790767771652",
+      "name": "昆明市禄劝县马鹿塘乡老木德村互助养老服务站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "老木德段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790767771654",
+      "name": "昆明市禄劝县撒营盘镇高安村农村互助养老服务站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "高安段北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790767771655",
+      "name": "昆明市禄劝县马鹿塘乡马鹿村居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "撒大线",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790767771658",
+      "name": "昆明市禄劝县马鹿塘乡赊角村农村互助养老服务站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "赊角段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117978790771965953",
+      "name": "禄劝县屏山街道六江社区六角屯养老互助站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "禄大路东30米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12b76251fc0ab8f24d786e65b0fdff8b",
+      "name": "昆明福寿康养老服务有限公司经开分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "中国(云南)自由贸易试验区昆明片区经开区昆船花园13栋13-7号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1345bd7933bd1a78f84245b7a5e4271e",
+      "name": "昆明福寿康养老服务有限公司五华区银河明珠分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "红锦路银河明珠1-10号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "141471d906d95fce84ab38a2e4af8187",
+      "name": "云南康益健康管理有限公司盘龙分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "联盟街道金星社区金星小区156幢2单元101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14a17a8cd017435101a9c50a3050dce5",
+      "name": "禄劝县皎平渡镇居家养老中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "皎平渡镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1626399318518998684999519706",
+      "name": "昆明易得康养老服务有限公司宜良分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "宜良县",
+      "address": "匡远裕国花园3-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1626743445000639998017825845",
+      "name": "昆明福寿康养老服务有限公司呈贡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "米兰园C栋商铺1层109室(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1626749528545461251908052962",
+      "name": "云南丹诺康健康服务有限公司呈贡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "上海东盟商务大厦2号楼17层1719室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1627457916326670654133597475",
+      "name": "昆明福寿康养老服务有限公司宜良分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "宜良县",
+      "address": "新华社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1627894777685328977328429345",
+      "name": "昆明福寿康养老服务有限公司西山区兴隆分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "兴苑路兴隆小区2期1幢B-4号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1631500103795705794327278558",
+      "name": "昆明福寿康养老服务有限公司晋宁分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "晋宁区",
+      "address": "中和路蓝色经典兴苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1634692876438460765116427403",
+      "name": "昆明易得康养老服务有限公司呈贡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "置信银河广场B座1708号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1640915511440604314882621265",
+      "name": "昆明易得康养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "前兴路银德香榭丽园1期2幢3号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1641701838194919356413667763",
+      "name": "云南爱泽瑞康养服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "环城南西路675号汕头大厦B座1205",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1645d8cba53f48cdb06cf61b52214eb9",
+      "name": "昆明易得康养老服务有限公司嵩明分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "嵩明县",
+      "address": "嵩阳街道东北街村委会阳先公路旁（滨河苑）20幢7号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a95936a1add46bb9baf797237bdca41",
+      "name": "昆明福寿康养老服务有限公司嵩明分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "嵩明县",
+      "address": "嵩阳街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b38a54172f1beb493838c069d5f9fe1",
+      "name": "云南嘉宁康养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "金碧街道办事处弥勒寺新村华海新境界商务大厦A幢2502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e2ad24af75b32314a1e4a644bed669c",
+      "name": "昆明邓姐家政服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "寻甸回族彝族自治县",
+      "address": "寻甸县仁德街道东发社区居委会青龙路76号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f289d0235fc6cd09ea618371ef78628",
+      "name": "昆明居美悦家政服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "富民县",
+      "address": "永定街道办事处城北社区黎阳时代二栋3008",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f9ec6778078cd9ecb067ae5ca45ac69",
+      "name": "昆明乐颐天养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "日新路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20b0f8edbc28bb0beeb99871139c6b9b",
+      "name": "九九祥居家养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "寻甸回族彝族自治县",
+      "address": "仁德街道道院村委会青云路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21b91a639a345f72b0428dae1a69e322",
+      "name": "云南家法家政服务有限责任公司盘龙区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "鼓楼街道办事处北京路619号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "221fe2e3a890d221ae8cbcd399a35107",
+      "name": "昆明易得康养老服务有限公司寻甸分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "寻甸回族彝族自治县",
+      "address": "寻甸县仁德街道龙泉路凤梧佳苑15栋1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24c84362c64a71bb44a3510548803f49",
+      "name": "云南尚壹大健康管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "高原明珠五金机电城M1栋9楼901室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "256b19502c103c13e2db37d3a2713bb0",
+      "name": "云南悦龄社养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "福海街道阳光社区阳光花园昊苑95-96号商铺(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25cbbadb62a4aa2c6f54a64900044df6",
+      "name": "云南幸福如初养老服务有限公司盘龙区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "天怡峰景花园小区（商品房2栋1楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28ddb4db058cf280e383677d885252cf",
+      "name": "云南泰元养老服务有限公司五华区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "俊发龙泉俊园馨苑1栋2410室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "291481cc56d25e157cf5e939cbc79f44",
+      "name": "云南甲子养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "棕树营街道云昌路云投中心B2栋24楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2acd64195a211e4ac08063583b9f7d63",
+      "name": "云南润享养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "丰宁街道办事处 黄土坡社区馨悦尚居小区3栋3-2附1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c4a31f141fd7ecc93badb295dd7c059",
+      "name": "昆明璞缘养老服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "太和街道办事处吴井路32号百富琪商业广场15层A1512号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e23bc92882522899189386ce7506de8",
+      "name": "昆明联绘健康管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "关上街道关岭路9号融城春晓6栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f0ad96f380787a29d053ae80e520261",
+      "name": "长护康养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "金方街道办事处昆钢凌波三期9栋1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f41d198b53df9f66a18cbf7e28b4cb4",
+      "name": "昆明岁悦养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "莲华街道万彩城市花园16幢16层1616号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f7102b786a493769eb82014c76f6410",
+      "name": "昆明易得康养老服务有限公司石林分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "石林彝族自治县",
+      "address": "鹿阜街道办事处水岸星城公寓楼22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fb7a1139974486b2e62248681552344",
+      "name": "云南善泽养老服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "太和街道办事处和平路社区居委会百富琪商业广场21-22层a2121号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3000b4218dac424e119300b7dc434d99",
+      "name": "禄劝孝安居家养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "屏山街道公园尚居22栋5号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "303906a0eb4f9688d8a896b1802617f6",
+      "name": "云南安享家家政管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "乌龙街道办事处七彩云南第一城1栋2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "306f18d1bc2ce3a4ef7124640dd37ad5",
+      "name": "云南桔康居家养老服务有限责任公司盘龙区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金辰街道云波社区云南映象主题文化小区城市公园广场（J地块）1幢22层2206号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30ac80fda4247ae5f6681904101ba587",
+      "name": "云南杨越养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "金方街道办事处昆钢水景湾2幢6号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "338cf2d494b0285679ca42adaf612c7b",
+      "name": "昆明五华鸿渐云坞养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "护国街道办事处青年路鸿城广场11层28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "346c67ce3f11be1a82e84beeb4c23a60",
+      "name": "云南健式健康管理有限公司滇池度假区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "滇池度假区滇池湖岸花园蒙塔溪9栋2单元102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3678c60046506341cffc834b17e1d7aa",
+      "name": "云南天使宝贝人力资源管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "金碧路308号富祥商场3层303号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3697385444c4c5a1e99709345c89df8d",
+      "name": "禄劝县屏山街道发明村农村养老互助站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "屏山街道发明村委会官庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3723eeb1362729dba98da140a156099d",
+      "name": "昆明晴空养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "福海街道福海社区滇池路与福景路交叉口昆锐商务中心13层D-1305",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "380e49379a0964c5575f9f7e69d93297",
+      "name": "昆明景然养老服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "官渡街道办事处季官社区广福路银海樱花语A1地块E幢6层609号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b242f0e04df7171a4ec4ae0c5f7db33",
+      "name": "沃医溯康养老服务有限公司五华创意馨园小区护理站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "创意馨园小区泰晤士大道27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b5f155fa7ac291840359466b20e903a",
+      "name": "禄劝芮峰商务服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "屏山街道办事处北一片区3排3幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b6a0ff34b29f001d3fa28569f4b70e3",
+      "name": "昆明易得康养老服务有限公司东川分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "团结路60号玉泰尚城一期8幢3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c6633e0349f9be0622c97d3cecef1d5",
+      "name": "昆明优护家耀兴华颐养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "中国（云南）自由贸易试验区昆明片区经开区阿拉街道办事处石坝社区耀兴枫丹白露二期8栋三层、四层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d60b4025473c9b3acf1b64a13e93569",
+      "name": "云南丹诺康健康服务有限公司五华分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "创意英国剑桥图书馆1幢泰晤士大道2-3号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3dea99bf396dc69782ecba5e11fd122f",
+      "name": "禄劝县团街镇龙海村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "团大段与龙治段交叉口东60米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42f6fedbb866f80360f808ef607d05fc",
+      "name": "昆明易得康养老服务有限公司禄劝分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "盛世家园小区商铺6栋105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "432454bd3fb3b16fa3e37573d4b55b3f",
+      "name": "昆明恩通养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "马街街道办事处积善社区居委会经典商务大厦B座3单元1楼B10号(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4382ad1362bc94663cdd2ab5118584d9",
+      "name": "昆明璞缘养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "万达广场(昆明西山店)2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "438e2b9003a78340f8388d451240ebc7",
+      "name": "云南先施康养产业发展有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "普吉路495号附1号云南理想药品配送中心(云南理想仓储)2号仓库6层602-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48708e67f478c39f48b8902bfc7a046c",
+      "name": "天使宝贝健康产业集团有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "金碧路363号时代广场(盘龙路)(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4974982042fd52656a4b13ee75f5755f",
+      "name": "云南先施康养产业发展有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "滇池路392号福海银鹏商厦3#楼13层1305号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49e1d54cd28f88445d6200b13ce71ab4",
+      "name": "昆明二月花养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "兴隆小区二期|第1幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a1511b41adc1ad3d8fe8d4ee9c2d70f",
+      "name": "昆明宕渠医疗服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "洛龙街道白龙潭俊园-淏园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ef30eb2b1b627cec4776fa851300d5b",
+      "name": "撒营盘镇综合养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f4510e48702196fadc9f626d3ed4af5",
+      "name": "云南长护通智慧养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "新发小区顺宁里",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "513d74b716331c5f28eca2a7c3419355",
+      "name": "昆明宜佳护理服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "彩云北路众和东苑155栋2611号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "518f49974684df94567760a616e6d745",
+      "name": "云南宏安养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金辰市场监管所金刀营居委会金泉小区二期8栋1单元202室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51a8c61e1d0d124900ab640eaecccd04",
+      "name": "云南桔康居家养老服务有限责任公司西山区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "永昌街道办永和里社区采莲路10号永和里-3号(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51b634ff73f0cb195a16472c9142dc66",
+      "name": "云南一心医养服务有限公司昆明西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "永昌街道海埂路123号东侧商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52faeb8675fcca29a99288d0daa29968",
+      "name": "云南慧福康养老服务产业有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "万华路193号俊尚峰8栋2607号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "532fa07b9f848b8fd71cade3e01c1709",
+      "name": "昆明福寿康养老服务有限公司石林分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "石林彝族自治县",
+      "address": "鹿阜街道办事处东城区中心公建区1幢10-16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54612ee1ca478fbede09e891bf6a85f4",
+      "name": "禄劝县翠华镇大松园村农村养老互助站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "翠华镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55ff1744225b8a73daee5354e09977d7",
+      "name": "云南先施养老管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "联盟街道办事处北京路广场金色年华B座B12A03号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56bc86685fe76a4f573fd8131481eed0",
+      "name": "昆明康乃馨康养有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "连然街道办事处富安街5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57bc6940e9000ade36be25bd85fbd3e5",
+      "name": "云南长护通智慧养老服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "关上街道宝海路馨逸雅筑小区2号楼1单元1层S2-7号-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5802f50a6f9f28eee3a0528f270e4aef",
+      "name": "昆明市东川区一心社会工作服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "白云街金水人家南园3幢2单元201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5808c722c787da2ee18f017c63c3869f",
+      "name": "云南紫风铃养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "环城南路618号好悦天地B1-054",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58802c2990115359c3c56ad896aff25f",
+      "name": "禄劝县中屏镇法格村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "中屏镇法格段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59d74a237a0281dca24ddb6d420e36f2",
+      "name": "昆明长顺养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "古铜路铜都市场A组2-47号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a6b60e8269835c733644806fbe4bd5c",
+      "name": "福美佳大健康管理有限公司前福路分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "前福路广福小区2区(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a7ac5e1c245d308a95b323c0b42afdc",
+      "name": "云南丹诺康健康服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "前卫街道银德香榭丽园一期43栋14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ad40f01fbe7b39c46b1c6e596b050a8",
+      "name": "嵩明九州养老有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "嵩明县",
+      "address": "嵩阳街道办事处嵩阳社区居民委员会小山脚村999号附一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d2682e3762f7d56378744fba2078323",
+      "name": "一心社会",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "金水人家南园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e379984c541154d5a01c74487c65a7f",
+      "name": "昆明易得康养老服务有限公司安宁分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "连然街道办事处东湖新苑一层7-1-12号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e710f1972abb931cd7f5ef159ead427",
+      "name": "晚景春养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "金碧街道滇池路2号方舟大厦902",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "618ad4b0aab2c1bf409b697323491bc0",
+      "name": "云南先施康养产业发展有限公司普吉分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "普吉街道上悦天地璀璨星城项目33号地块(云归苑)3号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "619f7ca00c85a9895c295680f179d756",
+      "name": "云南先施健康科技有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "吴井路183号百富琪商业广场A1座0725-01-号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6396155937c8f27ba3d7eaa64cf19e71",
+      "name": "安宁丹诺得馨养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "金方街道办事处昆钢建设街附89幢1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64db2fdad87b97842b7a5f82c4e10fe4",
+      "name": "云南桔康居家养老服务有限责任公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "中国（云南）自由贸易试验区昆明片区官渡区矣六街道办事处映华社区居委会广福路8868号双城际商务中心3栋21楼2108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67a8120ec3781837a6a172ed8b625d47",
+      "name": "昆明易得康养老服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "国（云南）自由贸易试验区昆明",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67d28c04523957060dd102e0024558e1",
+      "name": "寻甸悦来悦好家政服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "寻甸回族彝族自治县",
+      "address": "仁德街道龙泉路龙泉小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67db7813d82220f57ee97da6abda2eac",
+      "name": "云南泰元养老服务有限公司盘龙分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金辰街道北京路和北辰大道旁欣都龙城2幢A单元5层3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67fb5a6c7d372b8089ec016163a28456",
+      "name": "昆明五华区爱永延养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "红云街道办事处霖雨社区江东小康城16幢2单元 701号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68779393bc7628c3d589ea1c84343306",
+      "name": "昆明羽琛居家养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "铜都街道办事处团结路52号金色秋园小区10幢非住宅7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "696fb16e058d086e3ae03b6eca44492f",
+      "name": "禄劝福寿康养老服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "秀屏路110号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69bb810c867f35f84aee884e69430f9e",
+      "name": "云南金贝康养服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金实小区宏实园11幢1单元401号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c7b04332bd8134682e8b8667d291914",
+      "name": "云南长护通智慧养老服务有限公司盘龙分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金沙小区今夏苑1号铺14号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6efd06a9b15f4bc73e565d94b637e784",
+      "name": "昆明岁悦养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "永昌街道滇池康桥四-B期22-3幢4层商铺3S-28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7070850228f9322235fc90558bad9b15",
+      "name": "禄劝县茂山镇老年活动中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "茂山镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70f6596ed722fbdaa0daffa7a7a9193e",
+      "name": "益健佳健康管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "星都国际总部基地60栋9层903室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71d38625917924359b3aa985ffefc083",
+      "name": "昆明孝馨智慧养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "银发经济产业园区喻梦园8号楼105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "723de98ff70ed70a4ca2dd364bb28032",
+      "name": "云南桔康居家养老服务有限责任公司昆明经开分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "中国（云南）自由贸易试验区昆明片区经开区阿拉街道办顺通社区鼎盛轮胎汽配总部区3幢2单元7楼701室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "737171ff36f5007019a9cadeb5772403",
+      "name": "角家营社区居委会居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "角家营小学东北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "747a0b9296a4a94d8ce8f817fe408c0b",
+      "name": "康普惠养老服务管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "矣六街道办事处云秀康园2-1-37幢2单元-1-2层102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "779fd8adaa1b35b217a86bb88b877dad",
+      "name": "昆明巩固商贸有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "阿旺镇向阳社区集镇二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a14233bcde240e4fecbb72eca9b5220",
+      "name": "昆明福寿康养老服务有限公司官渡广福分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "世纪城A段1-22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ce073cf5ff20bed691cdbc741dcb280",
+      "name": "云南一心堂医养服务有限公司昆明呈贡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "乌龙区1号地块天润康园商业S2幢5、6、7号商铺二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7da6987e25cd61d8024d04cff359bd5c",
+      "name": "安宁市紫瑞养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "安宁连然街道堂川社区凤城春色A310",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fb2051f4818e75eaccb3c00c7448ea9",
+      "name": "云南诚惠陪护服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "拓东街道办事处环城东路拓东郡(紫樾铭宸)3栋106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fefbad0838b1aa141c488be19ee5600",
+      "name": "昆明易得康养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "鼓楼街道办事处北京路788号昆明融通中心8层806室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8036524ba945c759cc2a35fd37da5d72",
+      "name": "齐鑫康养产业发展有限公司马洒营分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "永昌街道马洒营西区13栋旁(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "808e2c3e761633bdbc55fd9afe1e8ad8",
+      "name": "云南璟宏养老服务有限公司安宁分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "金方街道湖西社区昆钢湖西海岸13-24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "812e0c1ac0fab43382bbe346a3690161",
+      "name": "云南一心医养服务有限公司昆明官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "官渡街道世纪城社区世纪城G段1-08/1-09号二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82791e46a2325ca5bad4aa63b515a37d",
+      "name": "云龙乡综合养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "云龙乡卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82e29a2d6a265ded6f32404f088c9524",
+      "name": "云南善泽健康养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金辰街道办事处江东花城C座6单元1002号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8393c91df314759d4f20d280a163005f",
+      "name": "禄劝勤德养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "大学生创业园区4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "847412d95f3943fca8d433fed4972c30",
+      "name": "昆明福寿康养老服务有限公司富民分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "富民县",
+      "address": "永定街道办事处环城南路水岸时代俊园商铺10-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "856551cdb55f05e64509c0fa29abe868",
+      "name": "陪护通健康产业集团有限公司官渡区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "中国(云南)自由贸易试验区昆明片区官渡区矣六街道办事处广卫片区云秀康园2-1-41幢3层308室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "868ea60c53d2080a060843dcde2a355c",
+      "name": "云南中昌企业管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "棕树营街道办事处土堆村碧鸡名城C地块10幢4102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87eb90b29e1013450f311ef214733432",
+      "name": "昆明舒绎养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "金方街道建设南路昆钢湖西海岸12幢8号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88bace20220fcc7b2f163079c23bad20",
+      "name": "云南诚惠陪护服务有限公司官渡区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "中国（云南）自由贸易试验区昆明片区官渡区吴井街道办事处尚雅苑小区3栋106、107号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "893e29fd4074d5c3d2df16eab504b4a7",
+      "name": "云南璟宏养老服务有限公司五华分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "龙泉路与二环北路交叉口万彩城市花园（A4地块）14栋17层1726室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "898176fd47b95193951b6ce380d8b62c",
+      "name": "云南宜众家政服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "宜良县",
+      "address": "土桥和谐家园小区S8栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d89b2169e3e354a365221476cd1647b",
+      "name": "云南康益健康管理有限公司公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "前卫街道海盛路金盾花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ef654580c239b2d7d09ae4f32ce1685",
+      "name": "云南健诺健康管理有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "洛龙街道办事处祥安街80号呈贡新都昌商业广场1幢10层1001号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "919ba51f4af2030d2e39731d9d68032a",
+      "name": "云南善泽健康养老服务有限公司五华分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "大观街道办事处环城西路139号3楼304室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "951db7b411be5964f0e2efb9b2bff844",
+      "name": "昆明福寿康养老服务有限公司阳宗海分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "汤池街道汤池社区万福路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9675cb1fca86bbf12dc5d2c1111fdaa7",
+      "name": "昆明易得康养老服务有限公司经开分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "中国（云南）自由贸易试验区昆明片区经开区出口加工区盛鸿物流有限公司A栋综合楼A101C",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96a8e691db6df8f0452cad387eb5b086",
+      "name": "昆明易得康养老服务有限公司晋宁分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "晋宁区",
+      "address": "昆阳街道东凤路199号东兴花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a2ce7b0eec638ab4276d425663dac13",
+      "name": "禄劝舒鑫养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "屏山街道办事处南祥巷10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a3aa01248e8ab788695747d4474d4ce",
+      "name": "云南乐新养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "吴井路266号天城园林居二期10幢1层51号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a94861f33a723ea5620469373a494ff",
+      "name": "昆明暖方养老有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "昆明盘龙区东华街道席子营霖岚国际广场A2304",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b418737940b99341217a53d15373ab1",
+      "name": "云南柏福居养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "吴井街道升阳街华润悦府2期7栋一层商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bcfd5259184d034076f84c67a582d33",
+      "name": "昆明善品兆福家政服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "西苑街道梁苑巷三江世纪综合市场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e2c962467ff3e5c5cde0ac03eb99e2e",
+      "name": "识途文化科技有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "石林彝族自治县",
+      "address": "兴林路上海新天地16-4银发港",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fd8d8aa7bccfea2bec3dd69fa7b48de",
+      "name": "云南璟宏养老服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "太和街道办事处百富琪A座1911号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a09d0faf78f5b1426587073c7fa39430",
+      "name": "昆明上和园养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "连然街道办事处金方路社区居委会中梁博翠苑1号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4177eac82f13d23402bbeeb83775194",
+      "name": "云南宏超盛养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "永昌小区永学巷36号2单元102号(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4367d9d0fde45173f99b24f1126601e",
+      "name": "金辰街道映象社区居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金辰街道云南映象碧溪园云彩南区9-10栋裙楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a470d0ccb6f364b64ca272a5835da398",
+      "name": "安宁市仁宏家政服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "连然街道柳树花园c区2幢10001号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5f9abe4fd50bc1535809936dca6b622",
+      "name": "云南幸福如初养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "环城南路985号双龙商场二期三楼67,68.69号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a63b24b3bcea88c7a1eb165fe09734d8",
+      "name": "云南圣爱康养服务有限公司昆明盘龙分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "龙泉街道办事处金江小区10号地块独商4幢1-3层商铺10-20室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6597b2a6e8e2d2b6ea7858691def4a0",
+      "name": "云南健诺健康管理有限责任公司安宁分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "金方街道办事处望湖社区昆钢蓝天城小区A区1幢6号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a70c2be698f06dcc946008bb596cfaf4",
+      "name": "云南璟宏养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "白云路与穿金路交叉口金尚俊园C幢23层2302室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "acb77080e92834521562250e52372212",
+      "name": "昆明善品兆福家政服务有限公司五华分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "莲华街道龙泉路万彩城16栋25楼2502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aff179d4ce1b229ac341c8ae6401f510",
+      "name": "昆明景然养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "新园路87号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b07c8a178d2b69adc982b64cecf36867",
+      "name": "云南宏超盛养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "金马街道办事处金马社区居委会金马路16号3幢3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2511f61162f9fc4ba1c3cd386f1c1cb",
+      "name": "昆明福寿康养老服务有限公司寻甸分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "寻甸回族彝族自治县",
+      "address": "青云路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6416d921923959a5eb87e6b91494df2",
+      "name": "崇德街道综合养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "崇德街道角家营社区(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7ebf4f64d659e71fed70e8e0d78e9f8",
+      "name": "云南长护通智慧养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "泛亚科技新区绿地香树花城(D地块）4号楼云南能投缘达大厦709号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b836c59553e43700044693bd75743352",
+      "name": "陪护通健康产业集团有限公司呈贡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "洛龙街道办事处大成商务中心B幢907室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b886268a7d1f7da7bd66d80f37d9f156",
+      "name": "云南桔康居家养老服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "红云街道办事处霖雨社区霖雨路美璟欣城小区D1幢1704室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9e3330a1d783264d0fa07ed367f1b49",
+      "name": "康馨家政有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "嵩明县",
+      "address": "嵩阳街道滨河苑D区11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb584118028b3f052207ec6a46981af1",
+      "name": "云南家百悦养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "兴屯小区一区159-162号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfc778be0adeeb1ce01f5f84df151bb5",
+      "name": "昆明洁惠物业服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "寻甸回族彝族自治县",
+      "address": "仁德街道月华路南磷小区表-2-102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c583613afd6b83b82d22af1918208ea1",
+      "name": "云南幸福如初养老服务有限公司西山区分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "兴苑路1098号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8c3d7dbc644ee4377616b9eaf447701",
+      "name": "云南拾润康养服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "太和街道办事处塘双路91号二楼办公区A区201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c98a0544d35bf9efa199b246f6cc57a4",
+      "name": "云南悦禾养老服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "红云街道办事处霖雨社区国福现代城玉兰苑3栋1308室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9ae1ada2d7994b8b3cb1d8a90f7b42f",
+      "name": "昆明盛升家庭服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "铜都街道办事处京铜社区居委会鑫龙源小区28幢9号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbc1fb714ae7b6e7e4fe1b7489cb0d08",
+      "name": "寻甸银龄康居家养老服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "寻甸回族彝族自治县",
+      "address": "仁德街道龙泉路凤梧佳苑41-11号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbea5ed3eb63b1bde8d65dd5c8ab55eb",
+      "name": "昆明乐颐天养老服务有限公司盘龙分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "东华街道办事处席子营社区居委会席子营1期11幢104号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce6ea1a87a1bf1b8b32da93c92585daa",
+      "name": "云南康益健康管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "虹山北路10号附 1号底层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfe2f55b570b64386d023f991e199713",
+      "name": "云南滇喜养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "马街街道办事处张峰社区居委会名悦花园·悦峰苑(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d04dbed9013debd30d9180c5f10307d9",
+      "name": "云南一心堂医养服务有限公司盘龙分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "龙泉街道龙沣路金江小区3号地块S栋1-2层5号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0e5cabbdece955fe17a3fc28f88d8ef",
+      "name": "昆明景然养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "马街街道人民西路昌源中路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d146b7a63dd9fab76ce1d4918002f6f4",
+      "name": "云南暖阳商务服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "屏山街道办事处旧县社区居民委员会24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d26efb5925a1bc0f1b08794d499cec27",
+      "name": "禄劝县中屏镇安东康村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "兴中街与团中线交叉口正西方向1054米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4d9ec7468bd397507703d38429b4d03",
+      "name": "安宁市银安居家养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "连然街道百花社区永安老街4栋1F06",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d705021c4914eab80d3951d125c96a76",
+      "name": "云南诚与大健康管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "银海领域小区10幢1层商铺8室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d855068fba5ba3bee7ea5f97a25032bd",
+      "name": "禄劝安馨养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "公园尚居1-S-8商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8da4136361e001fb778f3ef11c7c102",
+      "name": "爱延养老服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "联盟街道办事处北京路广场金色年华B0604、B0605号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d96f60bc4a68cc9d7636605aacdf877e",
+      "name": "昆明福寿康养老服务有限公司安宁分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "安宁市",
+      "address": "连然街道华西小区1栋4号商店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9dbd304d572df0404872f1a5ff96d86",
+      "name": "昆明福寿康养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "联盟街道桃园大厦10楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbdd24c57df4cd5af42ceaebf6fa56f4",
+      "name": "张家哑口老年活动中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "则黑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc696155715f9ada61195d21b2e9aa09",
+      "name": "昆明福寿康养老服务有限公司盘龙区金星分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金星路66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd2def2789654141bf501d1a9fa2c90a",
+      "name": "中村村委会农村互助养老服务站",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "乌东德镇中村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dfa8fba3eaa2bc34df3822cf87b3e328",
+      "name": "昆明乐颐天养老服务有限公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "日新中路润城·第一大道(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0b4b2f6f0903248033ce67952de1ced",
+      "name": "如初康养产业发展有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "太和街道办事处拓东路45号世博大厦30楼3010室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e380aae1b46c0677bdbe7d5576b604dc",
+      "name": "云南康益健康管理有限公司东川分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "铜都街道凯通路79号石羊防洪沟边1幢2单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5048b3e80b4a4988f29dad8c78ef291",
+      "name": "云南泰元养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "太和街道办事处吴井路兴杰现代城A座1501号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e697ba007d8e2a42671079b0bb6f0f72",
+      "name": "麦瑞康康养服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "红云街道办事处红锦路荷塘月色小区36号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eabae5986137ac13e027bd0f847eb199",
+      "name": "昆明善品兆福家政服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "吴井街道办事处春城路17号1幢2单元401号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb266f793f43173a0ce2fba684a17ea7",
+      "name": "云南家法家政服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "苏家塘村云立方小区3-5幢15层1502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb4dd0e3d934d050bd9d67deba5890cc",
+      "name": "昆明易得康养老服务有限公司阳宗海分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "汤池街道汤池社区东街4号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecce5215c897478ac173017d712a071e",
+      "name": "昆明景然养老服务有限公司五华分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "环城西路21号6栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eecae2ea3eb7ca8dc6b0d73bb8dd9a8f",
+      "name": "禄劝善至养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "禄劝县屏山镇咪油村7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f15f37d08ffa32e524f68f69b36bad3d",
+      "name": "禄劝掌鸠河城乡服务管理有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "英子龙小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f16ff4deb3490e69d06db07fc4ad107d",
+      "name": "九九祥居家养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "呈贡区",
+      "address": "星博湾B幢商铺1-14",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2b21f41c9012a1193f1581d187009a0",
+      "name": "禄劝县崇德街道办事处地多老年活动中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "屏山镇崇德街道办事处地多村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3a2adcefae4aa141410943e6aaea460",
+      "name": "云南宏安养老服务有限公司官渡分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "金马街道办事处十里社区东旭骏城16AC幢1-2层102号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4532d718fa0fa5270639ba777929419",
+      "name": "昆明易得康养老服务有限公司富民分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "富民县",
+      "address": "永定街道富安花园一期第二部分4栋1层4-09号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5316e8a87637c619d22c8a87f0a73f4",
+      "name": "云南曦君医护养老服务有限责任公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "阳光A版17层C座2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f54fc8c51eaa1bd88bf68badea32228a",
+      "name": "昆明云磐养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "联盟街道办事处金江路社区居委会白云路548号丹联大厦B座17层17-B10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f606f8090f7ee8fa6cf2935230d79000",
+      "name": "昆明丹诺得逸养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": null,
+      "address": "经开区船舶新村B22幢6单元1层101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f60a0cd6c54bac383465c5e01b31eca9",
+      "name": "昆明易得康养老服务有限公司五华学府路分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "五华区",
+      "address": "学府路757号A幢2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6e76140c7f7dce51d5c1df407e3c743",
+      "name": "云南宏超盛养老服务有限公司盘龙分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "盘龙区",
+      "address": "金辰街道北京路和北辰大道旁欣都龙城4幢23层08号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f75d70e1f0c04530ae5cf3243ef021fe",
+      "name": "禄劝县九龙镇教务营村委会居家养老服务中心",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "九龙镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fccd496ac80fdfd2ecbf29289853e82d",
+      "name": "云南丹诺康健康服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "官渡区",
+      "address": "关兴路288号万裕商务国际大厦5层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe00a5c8aa707f626d1021805773f872",
+      "name": "云南丹诺康健康服务有限公司东川分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "东川区",
+      "address": "法它西路271号附2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fef36577518c6109ef860c41d3f5d271",
+      "name": "云南曦君医护养老服务有限责任公司西山分公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "西山区",
+      "address": "丽苑路梁源小区6组团7栋3单元101室(其他)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fefcddd79e61f2f4ed01607cb0fe3a07",
+      "name": "禄劝颐安养老服务有限公司",
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "address": "屏山街道办事处咪油社区15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

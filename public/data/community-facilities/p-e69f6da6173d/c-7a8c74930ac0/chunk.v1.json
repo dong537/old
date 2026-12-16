@@ -1,0 +1,4544 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河北省",
+  "city": "承德市",
+  "recordCount": 252,
+  "records": [
+    {
+      "id": "00f334d85e654e319368e5f8ade11f54",
+      "name": "果山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "果山社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "02591276f85f4058985bc914d82923b8",
+      "name": "天保社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "天保二期天保社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03b9f5d6293383ac3d32914f5115c5f5",
+      "name": "牌楼乡区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "牌楼乡卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05e3b588a2354ba0a6f5c756ec4b0cb6",
+      "name": "潘家沟街道居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "万华C区13号楼后二层小楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "067127a6af514fb4ae0f9ef44131800a",
+      "name": "秀水街道居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "万和城社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "077f1e9095cb4c3ea2be4aee1d291fa0",
+      "name": "丰宁满族自治县安怀康养服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "大阁镇南辛营村樱桃沟人才家园中心广场平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07a0f523bd014e32860b83fe43586232",
+      "name": "润园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "和润新城畅园小区A4底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0919f0dcedaa42e783a226a55ba5288b",
+      "name": "万树园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "山庄东路万树园小区14号楼西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b08a812ea5cbba9b08820234ba65462",
+      "name": "围场满族蒙古族自治县董姐护理服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇凤凰北路83号县医院外科楼三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1371b2932ecf47a3917454140109eeb9",
+      "name": "围场满族蒙古族自治县锥峰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "安泰花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "149123081ccd2a76cac9fa8b340c9a15",
+      "name": "承德杰德护理服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇凤凰北路83号县医院外科楼三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "175bf7d7b86846c2b179f9b3d9f8eb14",
+      "name": "小城子社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "大屯镇小城子社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "179701ddee4641b0bdc842cec787792f",
+      "name": "梦享城社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "丰宁县经济开发区梦享城小区二期底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1846d23949c546ab83f2fe43cd5215bb",
+      "name": "马市街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "双柳小区4号楼东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18534a093c66409399523286d92c6e38",
+      "name": "中街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "中街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18e8c8047a8546a791bfc64a4b850171",
+      "name": "世纪城社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "世纪城五期13号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a2ad0216f794924b7f345625ef9bee1",
+      "name": "围场满族蒙古族自治县伊逊社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "木兰家园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b23c96b4cf5451dbaa195f70895e314",
+      "name": "安定里社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "碧峰一区13号楼对面综合楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c0b5549539e4c89b8b73992a9bb2b9a",
+      "name": "西城社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "玉宇明珠小区院内西城社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c38c04c3a1e42febd1aa8dd7f6e9f19",
+      "name": "围场满族蒙古族自治县木兰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "渔阳花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e031d104c794dcb83ae7024e8265ee3",
+      "name": "围场满族蒙古族自治县丽水社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇丽水湾小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e8912efa89a4787ab54d9b05df72515",
+      "name": "凤山古楼社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "凤山镇古楼社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21daacb77b2a50549d63c418f12b09f9",
+      "name": "城南社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "双桥区上板城镇上板城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21efd7edc8ad4e688af03eb22edbda45",
+      "name": "南社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "西坎时代新城社区东门北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22becb4153a5abd30ac3c9d89d8cf290",
+      "name": "承德旭日家庭服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "下板城镇承栗路西侧山水御园1幢商业07号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "231d2fbc8ed14ae88fcc6002a2dacdbc",
+      "name": "云山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "富华新天地6单元213",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2854bf13240c5e0f890dbf91058ed82b",
+      "name": "承德瑞和康养有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安洲街道景怡小区二期11号楼自西向东09号商业",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29b031e6dec97bf9f4ae971408de40c4",
+      "name": "特困人员集中供养中心杨树岭分中心杨树岭镇区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "杨树岭镇三座店社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c9e6eab48277b24ce59dc222a3144aa",
+      "name": "承德鑫诺家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "锦绣华庭小区1号楼1号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e03223521bd86225cdc46d2b52ac03c",
+      "name": "牛圈子沟社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "金牛山庄1号楼1单元口旁底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e6593f234ae431d8131ce288cc4523a",
+      "name": "龙玺御园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "龙玺御园小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f2ccbe58e80494482cbea8b9f808b87",
+      "name": "福溪帝苑社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "福溪帝苑社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f6b629c64e54ad2b0992c2f8695df4b",
+      "name": "后窑社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "御龙翰府小区营销中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3153218d372647769ea07c9c8e9c676f",
+      "name": "未来社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "万福家园小区1号楼2单元3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31d6c538e9564c70afe08ab2688dde02",
+      "name": "药王庙社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道建设南街114-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31deb761b83bb536b88a82e227c4ec24",
+      "name": "承德市泰颐寰宇养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "双桥区飞机场嘉和广场商业B2022",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "328eef66ae10487f95397edb79fba232",
+      "name": "围场满族蒙古族自治县凤凰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇阳光帝景小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33b0e90a338fba2af3a6e949db598075",
+      "name": "承德青柠檬商贸有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "新华路翠桥街道向阳小区3号楼108车间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33bf50d2db8de379e6f3b625444160dc",
+      "name": "锤峰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "君盛花园小区4号楼101.103.106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3615f552be374f0aa0604a75eb4cbbae",
+      "name": "双桥社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "榆洲新城14号楼对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3631d2d1d282ba4d5721aa61434a82f9",
+      "name": "平泉市颐珩养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "华墅庄园南区N33#楼3门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "363d55752a51491595690582a860f61f",
+      "name": "西社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "西社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "364ddaa33dbc0b6413a2c2a1c38653c4",
+      "name": "承德市悦年华养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "兴隆镇咋口峪村8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "389bda9b6429269802b7965442d46349",
+      "name": "承德医康养老服务有限责任公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "小东沟环翠山庄宾馆101、201、301、401",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3926d3cd11a94ff3bfd1d71c4517c652",
+      "name": "畅园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "和润新城畅园小区A4底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3977614d63df4e2f998b075fd88477f4",
+      "name": "振兴社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道建设南街199-30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39c025bf047d4610bad44ded00111e09",
+      "name": "锦绣城社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "锦绣城社区居委会御道1段121铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a3692b4e3ef40e587289655ff6b404f",
+      "name": "竹林寺社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "竹林寺小区6-2楼下平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a611553709f4417831b7bdeea2f4833",
+      "name": "缸窑沟社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "宽城满族自治县",
+      "address": "缸窑沟社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a9d9bd3a920464e84cba73e0c91b10b",
+      "name": "石门社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "石门社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3abcccd346d6426aa833902d9491824a",
+      "name": "鞍匠屯社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "鞍匠屯社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b2ab8b60c664d068c87cb422de2f15d",
+      "name": "平安社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "平安社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b74fed9713f44a78e3e05a21c41c6fd",
+      "name": "南土门社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "隆湾帝园7号商业",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3debabec59144822b12ed3c922211a8b",
+      "name": "文庙社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "小榛子沟房产局家属楼院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4285a068b6024aa6b5286d0b4242f651",
+      "name": "滨河社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "阳光四季城海棠苑内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42daece7af9ed0243bf0d1db1d85b7de",
+      "name": "承德市陈宏护理经纪服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "双桥区下营房塞纳澜湾居住小区9幢-1层-105铺商业-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4337f38ff99744208bf7442d1d57587d",
+      "name": "绥远社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "兴泉路169号香泉左岸小区综合楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46387abe940f440dac2dc915d61cf9ee",
+      "name": "公园里社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "公园里社区A1号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "468e74586654a48092630dc10b15aa50",
+      "name": "兴隆县安睦养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "左岸蓝阁A3，2单元底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46a8737d8beb4fcfb941d2825afbdaf3",
+      "name": "兰苑社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "凤凰御都1号楼106底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4796528c8ef07f7157193839d9b9c182",
+      "name": "承德鑫晟文化传播有限责任公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "承德双桥区南园村桃沟紫塞桃园小区A2#楼-102办公",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47dfc0ad85454c448ddabaab28fbf941",
+      "name": "东园林社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "东园林社区居委会2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "481955f73abca4cbdf5f7becc453a596",
+      "name": "承德智姆家服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "行宫社区居民委员会二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49785e94ae26477a931f4c2738c85481",
+      "name": "南瓦房社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "南瓦房社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c862f5f992af3c2773bd99a57b320a0",
+      "name": "特困人员集中供养中心平泉分中心平泉镇区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "平泉镇红花沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4df3fe26949b4adaa8ffe6f5a266ffce",
+      "name": "水泉沟社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "头道沟家园二期西一号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5198620741de461f97468ba1aa71dbdb",
+      "name": "创业社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "服务站3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51c73d5e8f724cdb99bf613d826e135f",
+      "name": "花石社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "新丰路街道御龙庄园2号楼3号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "522b53e594bce804e8d34819700626ce",
+      "name": "承德鑫晟文化传播有限责任公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "状元府11号楼1单元101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52b8fb6e51084e32a7b6373673bd95ed",
+      "name": "文笔峰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "宽城满族自治县",
+      "address": "宽城镇民族街822号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53216a38d38c4957bd3b83430bc7ae71",
+      "name": "东城社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "金地花园小区会所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53d1cd2d45da48b6b3f8a888b0aa368b",
+      "name": "站北街道区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "珠源北路站北社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53eae6f5bb424f4fbf03b1caa980c37a",
+      "name": "滦江社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "滦江社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "540618520aa348abadd641d270fdbfc6",
+      "name": "北大街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "北大街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "547d9db0a9814312b2457d3e889a05f6",
+      "name": "汇水湾社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "汇水湾A区45号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55c03a9d58a64388b89cb2e49bdaf1c5",
+      "name": "宝鼎社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "宝鼎二期入口直行200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55e2979880aa4554b78ab3f013474314",
+      "name": "承德阿兰家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "大阁镇新丰路109号2号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56a905a7bf3551a145c0f43ee2bcc7c8",
+      "name": "城北社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "双桥区上板城镇上板城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "576c9d0583f0448a92cf532705e98f72",
+      "name": "虹桥社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "府前花园20号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "578514de12b84a53992fa7503236a1ec",
+      "name": "桥东街道居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "世纪城6期s3底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5887c8761e6547c3b9a56a0d44af959a",
+      "name": "桥西社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "桥西社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58a3680066d14bbe8674b7217c201e6a",
+      "name": "杨村社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "杨村社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59941a4a980841038c083a1b5c559752",
+      "name": "佳园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "佳园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59db9b7aa615428d82ac15647fccdf13",
+      "name": "盛世社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "盛世新城15号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a1082714bea434b9e5aa99a749b43d3",
+      "name": "滦电社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "滦电社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b09bec74d8c496abeafeceb6d48ac2c",
+      "name": "头道牌楼街道居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "二牌楼小区8号楼对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5badd270f0ea43ada001baaa380c12a8",
+      "name": "行宫社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "行宫社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c7f7755de574afdba259e28a8d22f31",
+      "name": "南山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "天都嘉成一期5号楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5dc8a2a5b4b043d9869e37d937685bdc",
+      "name": "桥东社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "龙骧东苑底商S6-126",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5de049c0f73478f9e521b7559b003e07",
+      "name": "承德佳运养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "平泉镇101国道西侧南幢11号商业楼二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f11d23a05fa49859b7d02c53fb9a674",
+      "name": "付家沟社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "富家花园7号楼前二层粉楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f3f950b0dd943f39e3c3217878e28bf",
+      "name": "新城社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "御龙湾小区3号楼物业旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fb4c03aade94a7a8987e02406e24228",
+      "name": "新丰路街道区域养老服务中心西山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "新丰北路125号西山居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61224c42d90e454e99bf725dc97b443d",
+      "name": "荣华社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "四合阳光城1-3-2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61d77b5a6f60462bad6a77c84380cfa6",
+      "name": "天鸿社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "新丰路街道金圣元23栋售楼处2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6327c36fe758f9735f753b88a7fdaf89",
+      "name": "承德福曦家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇凤凰南路70号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "635faa21619e18f3be8c4ae03c32dd7e",
+      "name": "承德市陈宏护理经纪服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "下营房塞纳澜湾居住小区9幢-1层-105铺商业-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64ce7def01e543a29bcf2e82c981a2bb",
+      "name": "家园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "华阳府小区一号楼底商家园社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6674f47c36c34ff18f314b613fc8009b",
+      "name": "银领社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "翠桥路东银星丽苑院内底商3-213",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "672fe1c5d8eb4e76adb80a8aa7fa9870",
+      "name": "西关社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "兴隆镇西大街235号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68ed7fd89bba66412a4d6d9dd1b158d1",
+      "name": "承德金敏家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇凤凰南路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "691729e4ba8290ccf1bf7cc6dc9d7df1",
+      "name": "围场满族蒙古族自治县四合永镇康乐养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "四合永镇营子村五组永合路51号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "691cc36621b641e89f0879d1bb5076ff",
+      "name": "中道社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "中道居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a0bf69e914b261db815144b083fc9d2",
+      "name": "丰宁满族自治县静静家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "大阁镇新丰路138号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a3edad853264cd0be92cf67e92c3397",
+      "name": "老街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "老街社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c17539f657143f089ca6db3211e22e7",
+      "name": "平泉镇红山咀村互助幸福院",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "红山咀",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e6945b4c9b5496182acead3d669c016",
+      "name": "桥东社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "盛世名邸小区5号楼底商陆远物业旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e97ebb6a6a149c1a5f9b9289dde227f",
+      "name": "丽水社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "普乐路兴盛丽水二期H9栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7314a68b1e104551bf963d715dcd5186",
+      "name": "光明社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "下板城金地书香园小区综合楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "746c5b36080a5075fc277f2e0f20283b",
+      "name": "围场满族蒙古族自治县朝阳地镇卫生院",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "朝阳地镇朝阳地村7组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "761b880952004d3d961ffa3665f2238b",
+      "name": "新园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "长安小区16号楼后",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7646702c7b564aabb0dafb3a3b1edbd2",
+      "name": "金星社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "金世纪B区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7768082853d74072832a960f598204a9",
+      "name": "河西社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "宽城满族自治县",
+      "address": "宽城镇富力湾小区6号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "796995ac4b40c46f59937be45716ad70",
+      "name": "承德培鑫养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "半截塔镇北沟村南山根10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79df6700be1c495983658de1720f660d",
+      "name": "滨河社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "滨河社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ae8cb0f008d40e3be7d3a6d78be1fce",
+      "name": "大贵口村互助幸福院",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "偏桥子镇大贵口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80ece5ece5670066057a00f71eaa89f0",
+      "name": "承德百帮单位后勤服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "平泉镇101国道西侧欢乐谷商业配套大门南段11室二层201号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81a4221bbadef46ac383fe910ca427a3",
+      "name": "特困人员集中供养中心黄土梁子分中心黄土梁子镇区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "黄土梁子镇黄土梁子社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8206674c9ea64fb29326895d36bf91b9",
+      "name": "围场满族蒙古族自治县围场镇迎宾社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇伊水嘉园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "822bf69c486944b7a6881751d163c6af",
+      "name": "窝瓜园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "韭菜沟0号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83fef5635a3a45a482c91ecd7850d2c9",
+      "name": "兴平社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "迎宾小区B6号楼负一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84b79eb0351b4581afc73f00db153913",
+      "name": "阳桥社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "偏桥子镇政府院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "850ca0f016bc4fa6801f8a730f4cfc64",
+      "name": "双峰寺社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "秀水花园底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85c3814e2b104960818e7ef1b2d1e1c4",
+      "name": "新兴社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "新兴社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8623893378144591865bbdef483e9e6b",
+      "name": "平泉镇红花沟村互助幸福院",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "平泉镇红花沟村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8696da65d88efcb5cdc7c83329388f44",
+      "name": "承德丽君管家家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道富卿苑二期商业108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86993660aa964b078b9024a9a129b046",
+      "name": "东风社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "东风社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86fac546e597457c8d14541664e543fa",
+      "name": "佟王府社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "宏达B区13号楼旁佟王府社区二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86fc6e87a582478280a82b40b07f8f00",
+      "name": "北园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "北园社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87e2e6f8dda3b287c3a543efaa5a6a5a",
+      "name": "鑫秀家政服务承德有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场镇木兰北路427号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b4704ae76414cedba73817ca3d34dba",
+      "name": "御祥园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "御祥园社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bb88af43257c604ac30d082e22eaac0",
+      "name": "兴隆县千睿职业培训学校有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "莽原路集荣丽景商业街11、14、15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ca7e3accf2d430ea57c53fdb95233c3",
+      "name": "馨和社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "馨和社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cf00d26cbbfd89fe92bad150c45bcd4",
+      "name": "滦平镇如意家园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "滦平镇如意家园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cfe61aac570495595ad5344040d839c",
+      "name": "围场满族蒙古族自治县围场镇通祥社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "丽景公寓",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ec8904880b342dd89da4c726304e294",
+      "name": "中央西社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "环城路144号老商务局楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f7c97d5fa96126d4ea4b567660b7954",
+      "name": "御道口镇区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场县御道口镇御道口村2组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "906d571581ff4bf8a8dbeb8e2d24f750",
+      "name": "滨河社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "中央悦城底商1-20",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "917a158729ed4bd0ad20a4e98b37af54",
+      "name": "铂悦山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "铂悦山4期顺和府33号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "953710b3c75d4b18bb79498501cd8022",
+      "name": "东园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "东园社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "954f04a02aad4f0a940af9a0773476ca",
+      "name": "九龙社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "新丰路109号九龙居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "974291a52fa84c39afd2f11ac493e4c4",
+      "name": "围场满族蒙古族自治县四合永镇营子社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场县四合永镇营子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97592395708649d5a8225826e1a88046",
+      "name": "铁道北社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "兴隆路铁道北社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9856c35f0f8f44e9a438374634f618f8",
+      "name": "中央东社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "兴隆镇前进街141号燕隆秀水小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99dd5680f0ca80a8648a1e72139c7b25",
+      "name": "承德暖心家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "道虎沟乡双峰社区2组051号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a412d2c3570415da4609e2a6ecfc654",
+      "name": "枫林绿洲社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "枫林绿洲居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a9f65459dcc1945cddf8b3a8ed6f8dd",
+      "name": "特困人员集中供养中心道虎沟分中心道虎沟乡区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "道虎沟乡大河北村北杖子",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b61390b076c37505e0b5d5d1e8c16a0",
+      "name": "平泉馨颜养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "卧龙镇杏树园子村华北物流中心D33幢1单元06号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ba43deebcfc418f909c5f44ebf84781",
+      "name": "华泽社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "和顺家园B区华泽社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c9d7771da3062278686fabb5745618d",
+      "name": "承德恒护家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "承德县刘杖子乡孟家庄村2组35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d31562f87e74e2296b0e3ffefcebf7d",
+      "name": "碧园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "碧峰家园2期3号楼旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e03ee7946dd298d4a306dac9e633fa0",
+      "name": "平泉百洁家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "平泉镇兴平中路玉玉明珠广场小区商M(11)号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e25cc9d3f974ac6b448a39993f4e2e9",
+      "name": "北街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "宽城满族自治县",
+      "address": "宽城镇育才路54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9eac01c125ce944212ab099d14f316c6",
+      "name": "兴化社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道老土产家属楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EA2F665CF5E447C780D34E785657E5C2",
+      "name": "台头山镇台头山社区互助幸福院",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "台头山镇台头山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1ec22a3a48a47b1a1560b7ca0091f99",
+      "name": "山庄社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "柴场胡同山庄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a20f5b589f55092b5ed4f1193de19eb5",
+      "name": "隆化县暖阳养老服务管理有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道民政局底商205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2edf5971d0c4a7b84931bff3f698b91",
+      "name": "东区南社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "东区大街8组25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3067997e56c48428997fe5b9a174ce3",
+      "name": "荣信社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "荣信社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4aecd8ea1e0e46ea92e0945921397db",
+      "name": "围场满族蒙古族自治县龙头山镇福泽家政服务部",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "龙头山镇小锥子山村3组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5bb9b0747b74113b967fd70f98862d7",
+      "name": "华墅社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "华墅庄园南区N34号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5d0d3fdb254430a8180c8c74bb59c9f",
+      "name": "西大街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "工商行胡同二层楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6625647d582ef55d8314c74dee7aac8",
+      "name": "特困人员集中供养中心南五十家子分中心南五十家子镇区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "南五十家子镇南五十家子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a745886d9d49401b8be91d6b8ee75f6d",
+      "name": "存瑞社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "尚城国际15号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7cbdb29672178a49847a50c2d44c32d",
+      "name": "兴隆县半壁山五保供养服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "青松岭镇董家店村朝阳沟36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7e8ac443997af8212740b9c0a444ceb",
+      "name": "丰宁满族自治县福康老年人养护服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "将军营镇将军营村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac4ed9a86ccb4499a4a97034ec39be30",
+      "name": "胜利社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "胜利社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad73f8ce09231f0133441d8626898944",
+      "name": "安纯沟门镇潼康社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "安纯沟门镇安纯沟门村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "afdd7f08bd3e49ea8f778a0c690b8418",
+      "name": "鑫城社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "鑫城小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b06e3b836f6f444a96dc0e550f3de9ab",
+      "name": "祥源社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "祥源社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b07d6d35f97d4c79a58823a7c9c3bd44",
+      "name": "新建路社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "新建路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1d3383a7bf84deb90248ebbc6f997e1",
+      "name": "兴隆镇街道区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "东区大街融创朗园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b20fe6c3a6f3415ead0e46c50cc0b10c",
+      "name": "桃山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "胜利街46号桃山居委委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b231b887b8045717f6ba1856a7321db7",
+      "name": "兴安社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道石灰窑沟272号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2c63f5a02fc4c4983576da08e2e14f5",
+      "name": "梨花社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "阳光四季城银杏苑10号楼对面二层楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b33787a175fd4ae2bd479b52f2ae2f22",
+      "name": "鑫顺社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "泰丰时代家园3号楼底商 鑫顺社区日间照料服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b506fc9d333d4f9ea8dc1b9e102574de",
+      "name": "迎宾路社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "迎宾路冀东花园6号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b621354f58354641bd11448f01d5fc36",
+      "name": "永安街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "白云家园院内1号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b99e77c5f5dd400fa28bf2273ccb2571",
+      "name": "中街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "宽城满族自治县",
+      "address": "宽城镇民族街485号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9bca4004c7f459d94cc6bc19b21476c",
+      "name": "滨河社区养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "长瑞锦城10号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9ff46c2efd34b0498b7169dcd732595",
+      "name": "迎宾社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "未来城8号地4号楼101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba6c2b4cd311fa27d98cd07a8f6c86e5",
+      "name": "惠帮恒泽康养服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安洲街道苔山路民政局底商282号二楼201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "baf25734a9eec2fbb909e1fb35ab2dbd",
+      "name": "丰宁满族自治清音老年人养护服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "大阁镇庆丰街4号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "baf6b9788558462d9f4d7ad124dd0b5d",
+      "name": "皇姑屯社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道苔山路211号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb568605081641730d6709fe7d606991",
+      "name": "康宸洁养家政服务有限责任公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "新丰路89号住宅楼3-401户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc54b53e0f3f4c7d8a805079e67a101a",
+      "name": "普宁寺社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "普宁小区11号楼1单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be7777a05c72eec42ed2871a7a6b0410",
+      "name": "丰宁满族自治县越羽泽居民服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "丰宁县大阁镇养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c160a67b2c294207bed44101021712a9",
+      "name": "老居宅社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "中居宅路南小区21、22号楼前平方",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1dbd68c260940ce8fca7e1a0d7c1ace",
+      "name": "隆达社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "大阁镇庆丰街4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c507cb373ed3b78212864e98b16b6eab",
+      "name": "新拨镇区域养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "新拨镇新拨村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6e0c385e0804d31bf9e8e51e46f1d72",
+      "name": "欢乐江山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "欢乐江山社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c71477884ad6308035565cc37872cbe6",
+      "name": "围场满族蒙古族自治县爱馨无忧家政服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "围场县围场镇金龙潭街11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c96f8a15c15e4acc91afee4a7834f75e",
+      "name": "忠义庙社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "富华二期8号楼西侧底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9b7b65cd5744829a3ad4fa3c89bec13",
+      "name": "中华路街道居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "大老虎沟沟口乐达园小区三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca064df9c29e47849ac20c5473de26fd",
+      "name": "中泰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "中泰自然城社区综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca23702d946b4d8c9c20bf2e1b61f12d",
+      "name": "兴煤社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "营子大街灯光球场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca37f36bedfa4c1ca83197fc5e9052f7",
+      "name": "双安社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "吉祥胡同6号双安社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca48a8d9046f4d08ba185c1015c77d49",
+      "name": "石洞子沟街道居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "天山小区9号楼后",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca8a9c5d82ee424186fd8de23e8b9fc5",
+      "name": "龙山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "卧龙镇御龙山庄底商58号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "caef257a89d74e38914a0c660a2fc72a",
+      "name": "凤凰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "凤凰社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb39545219b24c9a8739b3cd0bcb63c1",
+      "name": "塔沟社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "新泰家园14号楼后底商101、103",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb855cb443634e2a864cb04f4ae846f5",
+      "name": "帝贤社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "帝贤社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc0aa232277f401ab8ee725fc6109b12",
+      "name": "会龙山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "碧麓家园6-7号楼之间车库",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd7b3b8876824c79adce87859ac1ea6d",
+      "name": "桥东社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "桥东社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdacc04ab20a4fcd8b335601815db02b",
+      "name": "北安社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道铁路西大街143-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce261bcefb89402f8afa9cd884b0fef4",
+      "name": "双新社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "天宇嘉园东门底商双新社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce296e718633dbd6842570ef5604324e",
+      "name": "承德净美养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "滦河镇滦河电厂南侧14号地块承德市好涤洗涤服务有限公司新建中央智能云洗项目201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf8bd547002716fdf2a215227fb4315e",
+      "name": "承德净美养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "双滦区滦河镇滦河电厂南侧14号地块",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d14e61b1f16148c9a1b50afdb425cb72",
+      "name": "安州社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "铁路西大街110号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1912429f2804f9683e65a3e9e593700",
+      "name": "马圈社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "马圈社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d352142688104d238a1ae179d00786d8",
+      "name": "苔山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道兴州路大东街46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d441de31ee904ec395d1d3e160d3b7fe",
+      "name": "东街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "东街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5274a6f09ba4902958e70dda6e55962",
+      "name": "西大街街道居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "碧峰家园三区1号楼旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d648f06157824b12a972e15088d08b80",
+      "name": "陕西营社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "佟王府小区9号楼4单元107、于家沟8号楼6单元112、陕西营小区2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d74204721f6f6e6278ebaab7d811a4dd",
+      "name": "承德市泰颐寰宇养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "双桥区飞机场嘉和广场商业B2022",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8b6c1f35ec64a48b0ccbe6bd9e25dbf",
+      "name": "水泉社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "兴平南路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9939cabfd5447edb63cbdab8f8531ba",
+      "name": "温家沟社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "温家沟盛和园小区5号楼北侧二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da8befce8f9f4fc79c1a7c4e7042a577",
+      "name": "下二道河子社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "丽景华庭二期3号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dec6c7964ca945ff9e3733239d708d05",
+      "name": "北社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "铜兴大街24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dee0c0d1b0f94dc392ac53662f84df08",
+      "name": "铜矿社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "铜矿社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0ac36c0bf2341e39c01d255b7c8cc32",
+      "name": "华园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "华北物流二期4号底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e349d147b28748de8625eb06062c171d",
+      "name": "荣顺社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "隆化县",
+      "address": "安州街道苔山路246号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4c787a10d894701b119affc816feef9",
+      "name": "围场满族蒙古族自治县金龙社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "金子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5bf67559765c5e78cc054f4869ad62e",
+      "name": "宽城满族自治县栢龄康养服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "宽城满族自治县",
+      "address": "滨河园底商7-8单元3-4层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7df9dfa1605446f875fc92a1d90afc8",
+      "name": "府佑社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "府佑社区府佑新城16号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9adee370f9fdd2256874fd9758549be",
+      "name": "承德体创动力健康管理服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "平泉镇华墅庄园一期33号楼1门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea2f1e22c69a4dc2bece978d1168eca8",
+      "name": "新华路街道办事处居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "皇宫小区7号楼底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb5f717f026de106e5cf249a4d18c071",
+      "name": "围场满族蒙古族自治县沐星养老服务有限责任公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "围场满族蒙古族自治县",
+      "address": "孟栾小区3号楼301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebb79da1d4214cb79814805223f87744",
+      "name": "头道牌楼社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "双兴家园院内底商",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed6b97a835dc4c27a024e1a4644ffc30",
+      "name": "桥西社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "鹰手营子矿区",
+      "address": "桥西社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edac35f622b74e339b43867baaf3118e",
+      "name": "开发区社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "兴开街98号集荣丽景小区商业楼三层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edea4d69d0e14521ad4d401b4f1630db",
+      "name": "东关社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "兴隆镇天瑞城3期8号楼商业3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee23ca0900a8d64f5df353c871ab79c5",
+      "name": "承德圣帆养老服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "桥东街道世纪城6期（德泽府）S3底商世纪城社区日间照料服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0d020f18e8e497c83c5cdc1760a2338",
+      "name": "元宝山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "元宝山大街麻纺厂市场内150米元宝山居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1e11bdd2eda96a93c74e575db7de982",
+      "name": "大屯镇窑沟门社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "大屯镇窑沟门社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2ee5b1201244d43976735fa714a3a44",
+      "name": "黑山社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "黑山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f359a09000cc44d5a8028a9f8bc3b677",
+      "name": "祥宁社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "平泉市",
+      "address": "滨河世家物业楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3994b693f1a4e768ca1ea8c6175bff4",
+      "name": "凤凰社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "凤凰金庭16号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5d579ba4ac74f0eaabb7356f210617c",
+      "name": "福园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "福园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f676ab77f5a2f7598d61a58807ebef6f",
+      "name": "承德市陈宏护理经纪服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "双桥区下营房塞纳澜湾居住小区9幢-1层-105铺商业-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f68af8d6fd2d43389f65b74c5532848f",
+      "name": "永安社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "丰宁满族自治县",
+      "address": "东街109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7834419da454e699e5dfc5bcd786a39",
+      "name": "三角地社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "水泉沟镇潘家沟口洗车对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f82ce6923ecf4f49b5f3de23c68de7b4",
+      "name": "金色阳光社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "中诚名郡小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f96edac3f430bd7155a3f845c529adc5",
+      "name": "承德钧安养老服务产业有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "兴隆县",
+      "address": "兴隆镇大东区村（邱光明宅）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9b18871a3bf4a33a83ddcc71e2dc344",
+      "name": "怡园社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "怡园社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb002ac6a51d43f1898041fb0a1d2204",
+      "name": "中兴路社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "新华路街道中兴路社区4-2车棚",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb217edcaa8e4bdcaab2fa11d152cda4",
+      "name": "05鑫港社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "滦平县",
+      "address": "05鑫港",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbb97adf384e40f78b67234f266e7ed6",
+      "name": "金秀社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "粮油胡同步行50米金秀社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbc260c2628644f9b1c13e84561920d3",
+      "name": "中心街社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "承德县",
+      "address": "下板城镇板城大街新合作广场1栋044号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fcb506773f9c12ef26eeb76c241b4440",
+      "name": "承德智姆家服务有限公司",
+      "province": "河北省",
+      "city": "承德市",
+      "district": null,
+      "address": "行宫社区居民委员会二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe035cb9eba042c99db21d8b838724e6",
+      "name": "大石庙镇社区居家养老服务中心",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双桥区",
+      "address": "碧桂园p3、p5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff8a5e9c66dc46a394b738b5ce5c284f",
+      "name": "输送机社区日间照料服务站",
+      "province": "河北省",
+      "city": "承德市",
+      "district": "双滦区",
+      "address": "输送机社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

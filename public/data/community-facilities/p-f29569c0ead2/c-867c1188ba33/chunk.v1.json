@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "南阳市",
+  "recordCount": 111,
+  "records": [
+    {
+      "id": "010c88480f77695955b4d0540cca83d0",
+      "name": "南阳市逸安居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "卧龙区",
+      "address": "梅溪街道新华西路30号五交化大厦8楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06bf5787462e6d08725219b1ea964be1",
+      "name": "合润乐养养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": null,
+      "address": "宛城区新华路270号如家快捷酒店9层一901",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06ef1de53f8a44e2ad5067c2cb6272d0",
+      "name": "车站街道兴运社区日间照料中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "卧龙区",
+      "address": "建设路85号宛城区运输车队院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a22fba255e8b943ee8ccf89f166ad45",
+      "name": "南阳市卧龙区豫强晟健康咨询有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "汉冶街道办事处光武社区光武大道中段帝苑锦城13幢1单元1902室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a350bb88a79db2fd647b9cd41cba0ea",
+      "name": "唐河县景安养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "马振抚镇郝庄村王庄新村6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b72076385784a3fe70a7a0c80bbb6ed",
+      "name": "河南省颐家亲养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "西门外北街74号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "108fe85cea105fba3b106e7894184304",
+      "name": "镇平县乐美养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "镇平县",
+      "address": "镇平县涅阳街道中山街西段段佳源御府2幢2-0-106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1099c4a79645eb09db8c38120ff2ff9c",
+      "name": "唐河县利隆养老服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "龙潭镇高营村高营106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11af3a2f78002c6a2326d105bccc3f55",
+      "name": "唐河县颐宁家政服务店",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "迎宾大道与唐新路口西400米(唐问县农产品交易市场第6栋11号房)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15389a33d1a2fec237beb481ac23140c",
+      "name": "唐河县洁健养老服务店",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道凯璟国际小区3幢3单元1304号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16311ee89d1d5b4176d0aef7d5ee8bbd",
+      "name": "方城县安颐健康养老中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "小史店镇金融大道东段1006号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1783a69f2a3673b0007c2b7334520778",
+      "name": "仟泰健康养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": null,
+      "address": "宛城区仲景街道建设路 529号宇信凯旋城1幢2层208室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "185c9b4102c2206e78c930daa9bc3ee1",
+      "name": "唐河县慈佑居家养老服务有限责任公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "上屯镇上屯村2组456号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1921d07ed4f022529108d222089bb251",
+      "name": "桐柏县乐银养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "桐柏县",
+      "address": "埠江镇新苑小区2101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "192b0795726619042915b628052d06fc",
+      "name": "南阳市润淇养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "仲景街道独山大道宛城区政府家属院8号楼201室（安居新村）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19fe5bfa302acd065c737ca3da5c6d17",
+      "name": "桐柏县豫强晟综合服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "桐柏县",
+      "address": "淮源镇淮源村淮源大道71号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ba8a39277a03fa48953d4f4661b73c0",
+      "name": "唐河县锦和康家政服务部",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道新华北路西侧常花园社区三里庄189号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d9b0db6496652f38a74db5c908787db",
+      "name": "方城县优护养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "凤瑞街道花亭路与龙城路交叉口向西50米路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f45d15746b8c57d5ae0c6866936140d",
+      "name": "方城县兰慧家政服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "凤瑞街道农贸路101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2011775bc689cb4847f4c6ddf5b6ac4a",
+      "name": "唐河县福宁居家政服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "桐寨铺镇本街312国道交叉口北150米78号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2187f42357bf032c62ce64d0837e316b",
+      "name": "唐河县唐业居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "毕店镇毕店街粮管所北100米308号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24237b900becf05fe36561e98a7a31bb",
+      "name": "南阳锦攸宁养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": null,
+      "address": "卧龙区蒲山镇黄渠河村大刘庄5组141号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "261ff86034af6b243f84fc8b7be0c594",
+      "name": "唐河县旺暖养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "公主路102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2705080289e0c3548ef95fae60dd1479",
+      "name": "南阳市润淇养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": null,
+      "address": "宛城区仲景街道独山大道宛城区政府家属院8号楼201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c06ee79e9d8c578fe4e6c2c1fc7fd9e",
+      "name": "唐河县桐河乡邱庄村幸福院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "桐河乡邱庄村辛福院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f092d0e04b5de0c85523bf3de2c22c2",
+      "name": "唐河县福泽家政服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "源潭镇源中街401号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f93cfa09c32cc6da8d15ea1e7b37a68",
+      "name": "唐河县大河屯镇家福居家养老服务站",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "大河屯镇邢李庄村邢庄",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ffb866d802c0afdb87760ed910241bf",
+      "name": "南阳高投康养产业有限公司油田社区分公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": null,
+      "address": "百里奚街道油田南阳社区中州西路796号79幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f33fea959c6e3444c3eb701110cc41",
+      "name": "南阳市颐安养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "东关街道办事处玄妙观社区建设中路736号南阳市宛城区人民武装部住宅楼2幢2单元202",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33130b2b6a65cfca7f598dc413f585e9",
+      "name": "南阳市煜宁养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "万家园华鑫苑21号楼3单元102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34ae63516c03831f4a2571d716305398",
+      "name": "南阳我爱我妻家政服务有限责任公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "赊店镇建设北路社旗供水南200米路西8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "356032886c095cc6c4590e2ae3ff5dc2",
+      "name": "南阳仁泽健康养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "桐柏县",
+      "address": "清淮街道淮北社区东大地小区市场路34号2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3579e566dcec43246dfe0e3e430c1aa7",
+      "name": "唐河县欢顺养老店",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "昝岗乡菜岗村菜岗村部二楼1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35c22768aafe8beac3904316a0673db3",
+      "name": "方城县小包庄社区服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "柳河镇柳河村滨河路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b7e1c2ce0a1c7aec17dc63926d7edae",
+      "name": "内乡县盛和康养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "内乡县",
+      "address": "城关镇西郊一路南郦都大道10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ca6ed12f1f8aed468ac976522fa3c3c",
+      "name": "南阳暖邻坊养老发展有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "赊店镇福兴街与香山中路交叉口南60米168号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40d0b43c6b4c8314a41334d1566c79e2",
+      "name": "南阳市大尊物业服务有限公司乐享家政服务分公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "郑州路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41f956086d7e970714f6e6fe849ce419",
+      "name": "南阳市乐帮居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "汉城街道文化路中段北侧1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41fcfaa667b0b03b273464513a912318",
+      "name": "唐河县郭滩镇杨店村幸福院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "郭滩镇杨店村陈楼7组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4372d139f74d4f3fdbf10d8c83f236a4",
+      "name": "唐河县有所依家政服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "郭滩镇潞庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45a5acade734a54516042127a3980200",
+      "name": "方城县承福社区服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "释之街道民权街老政府院内68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4694c27e625d451ce4850893ad2adf6a",
+      "name": "河南孝馨居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "新华街道滨河路与解放路交汇处向阳荷花广场第1幢1楼003号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4771359e093c2877cca4729ad493bea9",
+      "name": "南召县知馨家政服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "南召县",
+      "address": "云阳镇云东学校西隔壁58号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a0d569c3a8be32d19d11d233c506501",
+      "name": "河南省祥瑞万家医养服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "中兴路与汉城路交叉口西北角向西52米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a954539a1f13d80b6eb279248925a75",
+      "name": "唐河县金怡家家政服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道新春路868号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ccb1bab90d23fa968e6065b7b8292b5",
+      "name": "南阳市乐善居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "卧龙区",
+      "address": "车站街道八一路翡翠苑商业街102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "523a82cf2799464a631314e23d6b360e",
+      "name": "唐河县桐河乡申老家村幸福院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "桐河乡申老家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52edc9fcd5735e46c7bf0bf221a48f20",
+      "name": "新野县康凌健康养老中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "王集镇王集街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "549284bacfa9046c31ec32c6c5744682",
+      "name": "新野县微微家政服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "上港乡白河大桥西头南边2组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55aef5a04ca436a2058680bf72c6f002",
+      "name": "桐柏县悦家家政服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "桐柏县",
+      "address": "清淮街道新华街西段西杨社区门面房311号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5886887c3beffe4f86874156c87c05bb",
+      "name": "方城县恒韵康养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "赵河镇贺家庄村开发路39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59744454921cfb501e481f4412a1fa1f",
+      "name": "南阳大康居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "仲景街道牛王庙社区福门甲邸西192A室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "682de28d1dda27caef1d4bf5db36ffcf",
+      "name": "南阳市家净源家政服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "北京大道东段中盟科技园5号楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a6303bcccf83b7452b96cf85745cc80",
+      "name": "南阳佳禾社区服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "杨集镇七峰大道西侧、龙珠路北侧亚龙国际商博城47号楼132商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d0f64422ddd65956fbbc4bd5bd40189",
+      "name": "南阳市普惠养老服务指导中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "卧龙区光武街道光武西路百里奚新城小区华盛辖区万商街口向北50米路西9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6df870b633eb4d86b810ff049ea059ea",
+      "name": "唐河县临港街道冯岗社区日间照料中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "临港街道冯岗社区15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f556cc1c0e0d5cc4c18fd6d2671369c",
+      "name": "社旗县卓护养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "赊店镇西门外街南电业小区1号楼门面两间第五第六间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "709b22aff8038ebaf2a642764fe4e099",
+      "name": "南召县云东悦居家政中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "南召县",
+      "address": "云阳镇云钢厂云东小学东隔壁院内102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71aa2edf639a4295b7c41373e38cff62",
+      "name": "社旗县综合养老服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "郝寨镇李乐庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "735a444fed4734706bf448d6a9426e1f",
+      "name": "唐河县静康养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "城郊乡桐柏村七组195号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a431da0f39cf4f9919398155a941106",
+      "name": "河南优玛乐养养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "卧龙区",
+      "address": "卧龙岗街道中港路中达路向南50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c53d195b62aa3fc8de14ee3b3c638e7",
+      "name": "南阳安元康养有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道新华社区秦晋花园B区西门口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dfdb7e5e8161345c2b728ad99a9642f",
+      "name": "南阳市至诚居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "卧龙区七里园乡大庄村中东组10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f8f86d7af67258ede38c1da7638c86f",
+      "name": "南阳市舒康养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "东关街道魏公桥 北寨根85号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fb0946dc166f00c73c29b77dfe828e6",
+      "name": "方城县银铧社区服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "博望镇南环路银华社区66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84351e5acbad326ef71bf3abcbfec482",
+      "name": "新野县舒年居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "汉华街道办事处汉华路西段北侧99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a886c365ad7418d3939a9b24f970bb5",
+      "name": "唐河县和善养老服务店",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道凯景国际3号楼3单元1004号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90fd837c52362c870f8706b82666501b",
+      "name": "南阳市卧龙区众骅健康养老管理有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "卧龙区",
+      "address": "卧龙岗街道中港路桃园社区港岛玫瑰园12#与16#楼之间10号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "914e8386f74cc564e70f270e0315528f",
+      "name": "南阳市和悦家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "溧河乡胡寨村一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9150da0cf53295daf8cf5f6fc424020a",
+      "name": "南阳市榕和养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "卧龙区",
+      "address": "七一街道工业路与卧龙路交叉口兴达卧龙苑1幢6楼601F室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92c2d447c63628e738d5617980ceb45d",
+      "name": "唐河县孝亲居家养老服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "东王集乡安店村罗庄14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94b91a0bca4f8a1a12ce0823af12e67e",
+      "name": "唐河县佳恩居家养老产业中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "湖阳镇周庵村白庄95号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9839d7bbd81fb7284e9f975fb268e701",
+      "name": "唐河县菁怡养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道办事处凯璟国际商住小区5幢2单元1201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99e882bd1b5b347d2f3ceea537489790",
+      "name": "唐河县博俊粮食产业发展农家院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗州街道澄源北路65号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1717da8132655774d77b0edc50bce63",
+      "name": "众骅医健健康科技有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "仲景街道孔明大道汉景苑2幢商业楼1楼东户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3e91e42e1dd1c1e06c97555d2ae5505",
+      "name": "南阳市普惠养老服务指导中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "镇平县",
+      "address": "卧龙区光武街道光武西路百里奚新城小区华盛辖区万商街口向北50米路西9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a513fbc6b32557f591df173d1574316b",
+      "name": "河南省颐家亲养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "新华街道新华东路与解放路三杰公寓209",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a71f8cc360e9a599b05cae30fbc33c57",
+      "name": "唐河县知勤坊居家养老服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "知勤坊居家养老服务中心(个体工商户)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a781c51d5fc613005ab5f2f06051acd0",
+      "name": "南阳星火健康养生有限责任公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "淅川县",
+      "address": "浙川县金河镇金源社区移民文化苑梦里故乡(马蹬)1-3号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b255771f9adbce48a91c7bd06ad70292",
+      "name": "唐河县桐河乡桐一村幸福院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "桐河乡桐一村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5aada0a49eeb6a8a2d4f59b077d7078",
+      "name": "唐河县莱邦尼家政服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "滨河街道都市花园西门口北50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5d487c3e3e6b2df498567d02379eafc",
+      "name": "南阳郑阳养老服务有限责任公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "永和苑B区16栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b69dad920163dc0c5cca335a1dc29df1",
+      "name": "新野县盛安居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "城区三国大道与三里河路北交叉口西北角1号楼2单元1层106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbdf4ffea48ade4c594713669e2dcad3",
+      "name": "河南抡才人力资源有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "汉冶街道办事处8号院二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bce22dd0c0e88fc40624be2fc16c11cf",
+      "name": "南阳市乐献居家养老有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道友兰大道与澄源路交叉口向北492号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be83f0622dc8815027742857dec5cba2",
+      "name": "南阳市乐帮家政服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "光武路与独山大道交叉口向西1000米帝苑锦城十号楼门面房107",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf74ac4d9386e476bdc4755ce1d718ff",
+      "name": "唐河县柏龄居家养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道大唐中央18幢1单元-101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0194d8bb845607931a0421d0203e01c",
+      "name": "唐河县芝生养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道新安社区唐城锦苑5幢2单元401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0d60e41839dedbe185179cb74ddb26f",
+      "name": "南阳市榕和养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "东关办事处建设中路158号5幢1单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0ebd2e5d8c0744ca04498a7aaed10a8",
+      "name": "唐河县恒鑫家政服务部",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "张店镇张店村3组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c528e165614940ba6f99fd16b8902986",
+      "name": "桐柏县山水乐居养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "桐柏县",
+      "address": "体育花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c91e206bb608b97dcb0edeb7a82920dc",
+      "name": "仟泰健康养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "仲景街道建设路529号宇信凯旋城1幢2层208室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca5b08c865e4900c18e3f6ab67516325",
+      "name": "合润乐养养老服务有限公司宛城分公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "新华街道宛城区中州东路隆升苑1幢2楼203室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d448286224e747068c069768b89a7251",
+      "name": "桐柏县禧乐养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "桐柏县",
+      "address": "淮北街道盘古大道与太白路交叉口汇通商贸城9号楼147号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d79c7416d9095e3ff240d0f54467616f",
+      "name": "唐河县福佑养老服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "苍台镇园艺场14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d93dab7659a7847d9d71f8498d10a7c4",
+      "name": "唐河县润慈居家养老服务中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "唐河县文峰街道郭庄村委文峰路与友兰大道交叉口东南角11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da49c8cc5f8fed76c7f56522298a9b61",
+      "name": "南阳悦家健康管理有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "南召县",
+      "address": "城郊乡滨河路盛世江南北门面房三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da8329f0aacf0996d448c83ea87253fd",
+      "name": "南阳爱妻家政服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "方城县",
+      "address": "人民北头四季花城西门南5米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dcb0b78514b758d75dbfd7bb87de147d",
+      "name": "新野县康盛医养服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "汉华街道办事处103省道蔡庄村民委员会对面新野县人民医院康养院区101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1e34edf73be10c2af0540402aef7483",
+      "name": "社旗县好贴心家政有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "赵河街道仿真花产业园9栋207",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e245f4e2c8315439cb47437cfd1233e1",
+      "name": "南阳大管家信息科技有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "宛城区",
+      "address": "汉治街道办事处净土庵社区居委会天山路永泰二号小区9幢3单元502室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e625417a492b7903cbd9bbde98ebe1e4",
+      "name": "唐河县弘安养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "兴唐街道中珠阳光湾畔A6幢1单元1203号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e69c9a24d3d1306233414a5b3f711edb",
+      "name": "唐河县洪瑞家政服务店",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "泗洲街道解放路广电局 1147号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0139dff38367eec9bb00ef828d65e89",
+      "name": "社旗县夕乐养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "社旗县",
+      "address": "潘河街道与嵩山路交叉口西南角玖们新城门面99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f04e02d6a14df6a7ce349a0448d8a3f5",
+      "name": "唐河县桐河乡吴庄村幸福院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "桐河乡吴庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0a4bdc27838a6c2da0ce0eb2c4043b5",
+      "name": "桐寨铺镇大毛庄村幸福大院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "唐河县桐寨铺镇大毛庄村大毛庄125号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1b5afc7a4864e90bc4d35b7176ec785",
+      "name": "唐河县文峰街道新春社区日间照料中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "文峰街道育才路12-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2abf3af992e2738984386626760b62e",
+      "name": "河南祥瑞智慧养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "中兴路与汉城路交叉口老年公寓院内301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f559b518fc349ff64c7e8725a0f6495f",
+      "name": "南阳市普惠养老服务指导中心",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "卧龙区",
+      "address": "光武街道光武西路百里奚新城小区华盛辖区万商街口向北50米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6df3b253dd5a009cbbd3ed9fa73e2b0",
+      "name": "新野县知安养老服务有限公司",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "新野县",
+      "address": "汉华街道办事处书院路西段南侧36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb2ea1bdade5d8ef4541e41e02af1b5f",
+      "name": "唐河县桐河乡沈桥村幸福院",
+      "province": "河南省",
+      "city": "南阳市",
+      "district": "唐河县",
+      "address": "桐河镇沈桥村小河陈",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

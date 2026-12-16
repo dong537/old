@@ -1,0 +1,476 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "驻马店市",
+  "recordCount": 26,
+  "records": [
+    {
+      "id": "0b366900acb64b88babdb46680f91c43",
+      "name": "驻马店祥云康养老服务有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "泌阳县",
+      "address": "花园街道尚东第一城事业1#",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "179e19d9b548579a731f497ab3e506ec",
+      "name": "新蔡臻爱健康养老服务有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "新蔡县",
+      "address": "化庄乡002乡道与002县道交叉口东南400米人民政府西50米爱心家园2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1805fd1ac0b882424b2749b17077217a",
+      "name": "新蔡县隆锦中西医结合医院有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "新蔡县",
+      "address": "古吕街道办事处新华街华星路东段南侧1幢1单元1-1-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e976ff4bd7140dc84b645e8aef49185",
+      "name": "西园街道综合养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "驿城区",
+      "address": "内衣厂家属院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f617545b1650d18e958f90f8fb66a06",
+      "name": "上蔡县中医院",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "上蔡县",
+      "address": "白云观大道北段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "208345dcaf2226c6b26ca52daa0b1d9e",
+      "name": "建业城老年人日间照料中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": null,
+      "address": "文明路与板桥路建业城物业三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "293a400e587990340f7812eea74ecb9b",
+      "name": "汝南县兰梦养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "汝南县",
+      "address": "古塔街道范胡社区265号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "368bea3525cc4002816307041a874b98",
+      "name": "东风街道综合养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "驿城区",
+      "address": "置地大道与丰华路交叉口路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47d47ba71eba4170ad428acaacaa82ca",
+      "name": "南海街道综合养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "驿城区",
+      "address": "前进大道与连江大道交叉口西北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4bfc437c4fbc4805aacc633adb02e489",
+      "name": "雪松街道纱厂社区日间照料中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "驿城区",
+      "address": "雪松街道纱厂社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "590c0f59479d5676ae02b58b76d94883",
+      "name": "上蔡县安祥养老服务有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "上蔡县",
+      "address": "蔡都办事处蔡侯路东段路南216号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67982b0a4f6941048b4a41dc9e840ae5",
+      "name": "东郊社区老年人日间照料中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "确山县",
+      "address": "东郊社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bafd70ac17840a7a75a951923508dea",
+      "name": "平舆县中心养老院",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "平舆县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f56fcd7fab4c20e1906f50aba2dca95",
+      "name": "河南省正民健康管理有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "正阳县",
+      "address": "真阳镇西顺河街一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85a04b07f9e739e8391b5b8f78986ce4",
+      "name": "正阳县爱之家养老服务有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "正阳县",
+      "address": "寒冻镇北街086号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fd3fb6513fb4a73add4092865ed678b",
+      "name": "金山办事处综合养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": null,
+      "address": "富强路与创业大道交叉口向北200米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae7018c481614ca2b2b58ce09370aa16",
+      "name": "正阳县社区综合养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "正阳县",
+      "address": "建公司北700米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b64d48660e2c4b388abdc133e4a12f13",
+      "name": "东湖社区日间照料中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "新蔡县",
+      "address": "古吕街道东湖社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb6c51a762874fd8b32943a675dc0021",
+      "name": "驻马店经济开发区置地北苑老年人日间照料中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": null,
+      "address": "学院路与泰山路交叉口向西200米置地北苑小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb0b0d688149404384407ca75de5f24c",
+      "name": "老街街道综合养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "驿城区",
+      "address": "练江大道与博山路交叉口向南200米路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8c31125482fcb5a0868af0a52c111ee",
+      "name": "驻马店祥泰养老服务有限公司汝南分公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "汝南县",
+      "address": "双星大道93号计生委院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbd860a78c82268654f71ea7c9e9ff9b",
+      "name": "汝南县百善养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "汝南县",
+      "address": "三门闸街道菜市场院内68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e35083412a664ff7b6a9576e057d905d",
+      "name": "人民街道综合养老服务中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "驿城区",
+      "address": "解放路与风光路交叉口东南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed572ead486fce03ab1fc36371b1c796",
+      "name": "新蔡县夕伴养老服务有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "新蔡县",
+      "address": "今是街道月亮湾大道和干宝大道交叉口西北角 50米路西6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9d6255bba7a4ec1992ce6957ff93b8f",
+      "name": "驻马店市经济开发区东高社区老年人日间照料中心",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": null,
+      "address": "文明路与丰泽路交叉口西北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb10634294ea8b4598ba7e08e2dfd7d2",
+      "name": "上蔡县安逸养老服务有限公司",
+      "province": "河南省",
+      "city": "驻马店市",
+      "district": "上蔡县",
+      "address": "蔡都办事处蔡候路中段路南80号-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

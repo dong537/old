@@ -1,0 +1,818 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "湛江市",
+  "recordCount": 45,
+  "records": [
+    {
+      "id": "066ad7439f9deb94157ed948b9ba1a6b",
+      "name": "西湖街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "雷州市",
+      "address": "西湖街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e2b47be4049ce01471d7c7a6079d69e",
+      "name": "徐闻县第二人民医院",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "徐闻县",
+      "address": "徐城镇木棉路85号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17f75265cebd3ed4843e39afdfb746f3",
+      "name": "湛江天源南油综合医院有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "南油第二生活区南油医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24f68b27e6a57b46c0d8bcb5814a0ea8",
+      "name": "湛江市心港养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "湛江经济技术开发区体育南路1号御景华府4幢2003房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27ad9b11feec4ab914c5f88d71b819a8",
+      "name": "湛江经济技术开发区南粤家康养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": null,
+      "address": "湛江经济技术开发区绿华路48号华都汇7号综合楼22A07-A070",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ef804c906fc49a199cdb627c932d6d2",
+      "name": "麻斜街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "麻斜街道教师村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3251de3ba6ab2ac3369f1bfc81868913",
+      "name": "广东医科大学附属第二医院",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "霞山区",
+      "address": "民有路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32e16e0d75da3f51ffc60aa72843848f",
+      "name": "湛江市福庆康养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "霞山区",
+      "address": "人民大道南81号新宇大厦1506房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b498cb67d084d3d9b45c668ca00f008",
+      "name": "坡头区社区居家养老综合服务示范中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "霞山区东新路22号东山花园北区3号楼1层 05号、4号楼1层01、02号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ca76a1655454660b8988f5acdcaeb68",
+      "name": "调顺街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "调顺街道调顺路102号港务局5区宿舍2栋101房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3cec346fd8ce12c88a8e7178c5fce800",
+      "name": "霞山区东新街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "霞山区",
+      "address": "东新路22号东山花园北区116号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e5e8519652ae6098345e3cdc1d45a2c",
+      "name": "吴川市梅菉拾岁康养坊",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "吴川市",
+      "address": "梅菉街道岭头街01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f13b0d8a265eb74d17060fa5de99bf4",
+      "name": "安医云健康科技",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": null,
+      "address": "开发区人民大道中26号工业大厦第 九层901室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "509b6bc3f55697e7229f983554573392",
+      "name": "廉江市南粤家康养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "廉江市",
+      "address": "廉江大道南38号翰林苑1幢公寓1204房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50cbe9c0e8644c25a738aee40214f6d5",
+      "name": "龙头镇社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "龙头镇上圩325国道旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5303d8a0ef1d455ef2fa544289e8361b",
+      "name": "白沙镇社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "雷州市",
+      "address": "白沙镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "535717970979061765",
+      "name": "霞山区社区居家养老综合服务示范中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "霞山区",
+      "address": "椹川大道东三路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53fb5ec6d1374dee9e972904e31c9405",
+      "name": "坡头镇社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "坡头镇文化站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54e223a72517b9e15c911fca8fa7e023",
+      "name": "喜悦粤湛健康管理有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "南油第二生活区南油医院门诊部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f769ab36d614fdaabe79a47050137f8",
+      "name": "南三镇社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "南三镇白沙村委会上木渭村文化楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6418d5a4c840ae64425a8b3201f079b2",
+      "name": "民主街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "海田路27号华盛城市花园6号楼1层托老所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6a7c046ba5e8ac22496f9c1fecf4a91a",
+      "name": "坡头平安医院",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "沟尾工业区麻坡路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b7eee745ad789eb13c160e367b6dc83",
+      "name": "湛江市玖玖养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": null,
+      "address": "开发区人民大道中26号工业大厦九层907室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7beaec110b375e01b87800e549e8433c",
+      "name": "新城街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "雷州市",
+      "address": "新城街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e2bedb4e62e4e0450bf8300293d2c1c",
+      "name": "湛江市晴和养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "官渡镇塘仔尾村1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f12f23ff7bfae361fc69347ed3c743d",
+      "name": "赤坎区北桥街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "北桥路37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f75789a1cd589e595b3c19adf78bfac",
+      "name": "南桥街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "源珠路3号鼎能东盟城商住小区二期2号楼2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c31916933aae0f67d6cf86c8f9e1ff8",
+      "name": "湛江市西南居家服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "吴川市",
+      "address": "海滨街道人民西路龙土养屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c7563e6cf3b61408ff0f8b86465be61",
+      "name": "广东医科大学附属医院",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "霞山区",
+      "address": "人民大道南57号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9eec999157e3b31698ef5bf894839c98",
+      "name": "寸金街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "寸金街道拥军社 区农林二路18号农林居一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1970835d63108a65bc8addba6e23a25",
+      "name": "湛江市心港养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": null,
+      "address": "湛江经济技术开发区体育南路1号御景华府4幢2003房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b311d028e40f686d711b036f225ed92e",
+      "name": "中山街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "北桥一横路39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bcde4f39e1cc623f4362099f1159bd43",
+      "name": "沙湾街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "明政路1号雅居乐雍逸廷花园6幢1层托老所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6169f6eff1b4bc1aa4281a0a0b098e9",
+      "name": "官渡镇社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "官渡镇广湛路三角市场对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c66e200199472ae3aa329d7f7bfecdc1",
+      "name": "广东省火炬农场医院.",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "雷州市",
+      "address": "龙门镇火炬农场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd172aaf9a13a9796ddd0b918a8fdf67",
+      "name": "雷城街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "雷州市",
+      "address": "雷城街道办敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc219da78e9fae532e757e2bdf176676",
+      "name": "湛江南粤家康优品商贸有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "霞山区",
+      "address": "东新路22号东山花园北区3号楼1层 05号、4号楼1层01、02号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e50ff32bfa47bc08705a7a9b61170bfa",
+      "name": "廉江市家爱好家政有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "廉江市",
+      "address": "安铺镇长安十一路43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e880736b76834dfd8adb44c176e9c793",
+      "name": "南调街道社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "海东新区申蓝路1号申蓝宝邸住宅小区15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f11fd487fbad47ad9e4d47340d6ff65e",
+      "name": "乾塘镇社区居家养老综合服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "乾塘镇大仁堂村文化楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1bba1b775c2a30ae29efe326ca2a6d9",
+      "name": "湛江市坡头区南调街道社区卫生服务中心)",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "南调路781号，湛江市海东新区申蓝路1号申蓝宝邸40号楼1层托老所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4e5894fea3b4ab433b8161cb354e785",
+      "name": "湛江市坡头区安和乐居养老服务中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "坡头区",
+      "address": "麻贯路106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f819f56c76806c28dd8066b7511f5e27",
+      "name": "廉江市社区居家养老综合服务示范中心",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "廉江市",
+      "address": "桂圆小区2号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f955aeaa6045c89ec48cf012d3aeb8cb",
+      "name": "湛江市乐嘉养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "赤坎区",
+      "address": "百姓东四路137号203房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fcbbd34fd23e9ec6765600c6708015d2",
+      "name": "广东菲式管家一键通居家养老服务有限公司",
+      "province": "广东省",
+      "city": "湛江市",
+      "district": "霞山区",
+      "address": "海淀路2号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

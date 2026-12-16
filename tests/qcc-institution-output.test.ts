@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { scanPublicOutput } from '../scripts/check-public-output';
+import { validateInstitutionReferenceFiles, type InstitutionReferenceLock } from '../scripts/check-qcc-institutions-output';
 
 const digest = (value: string) => createHash('sha256').update(value).digest('hex').slice(0, 12);
 const provinceSlug = 'p-' + digest('北京市');
@@ -138,4 +139,146 @@ test('全国机构线索投影拒绝标准字段中的全角联系方式', async
       await assert.rejects(scanPublicOutput(files.root), /联系信息|遮蔽/, value);
     }
   } finally { rmSync(files.root, { recursive: true, force: true }); }
+});
+
+function cleanedFixture() {
+  const files = new Map<string, string>();
+  const provinces = Array.from({ length: 31 }, (_, index) => {
+    const name = `测试省${index + 1}`;
+    const cityName = `测试市${index + 1}`;
+    const p = 'p-' + digest(name);
+    const c = 'c-' + digest(name + '|' + cityName);
+    const sourceRow = index === 0 ? 34 : index + 1;
+    const record = {
+      id: 'qi-' + sourceSha.slice(0, 12) + '-' + sourceRow, sourceRow,
+      name: cityName + '养老服务中心', region: name + cityName,
+      address: cityName + '民生路1号', beds: 50, chunk: 'chunk-001.v1.json',
+    };
+    const { chunk: _chunk, ...summary } = record;
+    const detail = { ...summary, creditCode: '52110101MJ0189463E', codeStatus: 'valid', sourceFields: {
+      '统一社会信用代码': '52110101MJ0189463E', '地址': summary.address,
+      '行政区划代码': null, '机构名称': summary.name, '地区': summary.region,
+      '床位数': 50, '省份': name, '城市': cityName, '区县': null, '经度': null, '纬度': null,
+    } };
+    if (index === 0) Object.assign(detail, {
+      mergedFrom: [
+        { id: 'qi-' + sourceSha.slice(0, 12) + '-32', sourceRow: 32,
+          reason: 'dedupe_round1_same_name_region_exact', detailSource: 'reports/养老线索去重计划_20261215.json' },
+        { id: 'qi-' + sourceSha.slice(0, 12) + '-33', sourceRow: 33,
+          reason: 'official_verified_duplicate', address: detail.address, beds: null,
+          creditCode: '52110101MJ0189463E', officialOrgId: '1a1b83a46c45054a' },
+      ],
+      officialVerified: { orgId: '1a1b83a46c45054a', evidence: '双源印证',
+        verdict: '官方地址唯一相符', checked: '2026-12-15' },
+      addressFrom: 'merged_same_site_longer', addressBefore: '民生路1号',
+      codeFrom: 'merged:qi-' + sourceSha.slice(0, 12) + '-33',
+    });
+    if (index === 1) {
+      Object.assign(record, { addressStatus: 'fragment' });
+      Object.assign(detail, { addressStatus: 'fragment', addressOriginal: '130503196002105846' });
+    }
+    const base = `data/qcc-institutions/${p}/${c}/`;
+    const envelope = { schemaVersion: 1, snapshotId: 'qi-cleaned-1', provinceSlug: p, citySlug: c };
+    files.set(base + 'index.v1.json', JSON.stringify({ ...envelope, records: [record] }));
+    files.set(base + 'chunk-001.v1.json', JSON.stringify({ ...envelope, records: [detail] }));
+    return { slug: p, name, count: 1,
+      cities: [{ slug: c, name: cityName, count: 1, indexPath: `${p}/${c}/index.v1.json` }] };
+  });
+  files.set('data/qcc-institutions/manifest.v1.json', JSON.stringify({
+    schemaVersion: 1, snapshotId: 'qi-cleaned-1', receivedAt: '2026-12-15', rowCount: 31,
+    source: { title: '企查查养老机构信息表', sha256: sourceSha, asOf: null }, provinces,
+  }));
+  const searchRecords = provinces.flatMap(province => province.cities.flatMap(city => {
+    const index = JSON.parse(files.get(`data/qcc-institutions/${city.indexPath}`)!);
+    return index.records.map((record: object) => ({ ...record, provinceSlug: province.slug, citySlug: city.slug }));
+  }));
+  files.set('data/qcc-institutions/search.v1.json', JSON.stringify({
+    schemaVersion: 1, snapshotId: 'qi-cleaned-1', records: searchRecords,
+  }));
+  const lock: InstitutionReferenceLock = {
+    schemaVersion: 1, filename: '养老机构信息.xlsx', sha256: sourceSha, bytes: 100, rowCount: 33,
+  };
+  const firstBase = `data/qcc-institutions/${provinces[0].slug}/${provinces[0].cities[0].slug}/`;
+  const secondBase = `data/qcc-institutions/${provinces[1].slug}/${provinces[1].cities[0].slug}/`;
+  const edit = (file: string, change: (value: any) => void) => {
+    const value = JSON.parse(files.get(file)!);
+    change(value);
+    files.set(file, JSON.stringify(value));
+  };
+  return { files, lock, firstBase, secondBase, edit };
+}
+
+test('清理后投影允许两轮合并资料并完整覆盖原件来源行', () => {
+  const { files, lock } = cleanedFixture();
+  assert.doesNotThrow(() => validateInstitutionReferenceFiles(files, lock));
+  assert.doesNotThrow(() => validateInstitutionReferenceFiles(files));
+});
+
+test('合并资料允许真实空值并区分第一轮未保留的字段', () => {
+  const { files, lock, firstBase, edit } = cleanedFixture();
+  edit(firstBase + 'chunk-001.v1.json', value => {
+    const record = value.records[0];
+    delete record.addressFrom;
+    delete record.addressBefore;
+    delete record.codeFrom;
+    Object.assign(record.mergedFrom[1], { address: null, beds: null, creditCode: null });
+    assert.equal(Object.hasOwn(record.mergedFrom[0], 'address'), false);
+    assert.equal(Object.hasOwn(record.mergedFrom[0], 'beds'), false);
+  });
+  assert.doesNotThrow(() => validateInstitutionReferenceFiles(files, lock));
+});
+
+test('清理后投影拒绝遗漏、重复、越界和伪造的合并来源行', () => {
+  for (const change of [
+    (record: any) => record.mergedFrom.shift(),
+    (record: any) => record.mergedFrom.push({ ...record.mergedFrom[0] }),
+    (record: any) => Object.assign(record.mergedFrom[0], { sourceRow: 2, id: 'qi-' + sourceSha.slice(0, 12) + '-2' }),
+    (record: any) => Object.assign(record.mergedFrom[0], { sourceRow: 35, id: 'qi-' + sourceSha.slice(0, 12) + '-35' }),
+    (record: any) => { record.mergedFrom[0].id = 'qi-' + sourceSha.slice(0, 12) + '-33'; },
+  ]) {
+    const { files, lock, firstBase, edit } = cleanedFixture();
+    edit(firstBase + 'chunk-001.v1.json', value => change(value.records[0]));
+    assert.throws(() => validateInstitutionReferenceFiles(files, lock), /来源行|ID/);
+  }
+});
+
+test('清理后投影严格检查新增元数据的类型、白名单与联系信息', () => {
+  for (const [change, error] of [
+    [(record: any) => { record.mergedFrom[0].phone = '13800000000'; }, /白名单/],
+    [(record: any) => { record.mergedFrom[0].detailSource = 'https://example.com/file.json'; }, /来源文件无效/],
+    [(record: any) => { record.mergedFrom[0].address = null; }, /白名单/],
+    [(record: any) => { record.mergedFrom[1].beds = -1; }, /计数无效/],
+    [(record: any) => { delete record.mergedFrom[1].beds; }, /白名单/],
+    [(record: any) => { record.mergedFrom[1].creditCode = '000000000000000000'; }, /信用代码校验失败/],
+    [(record: any) => { record.mergedFrom[1].officialOrgId = 'unrelated'; }, /官方关联不一致/],
+    [(record: any) => { record.officialVerified.checked = '2026-02-31'; }, /日期无效/],
+    [(record: any) => { record.officialVerified.phone = '13800000000'; }, /白名单/],
+    [(record: any) => { record.officialVerified.evidence = '（０２０）１２３４５６７８'; }, /联系信息/],
+    [(record: any) => { record.addressBefore = '１３８００１３８０００'; }, /联系信息/],
+    [(record: any) => { delete record.addressBefore; }, /地址补充来源与原值不一致/],
+    [(record: any) => { record.addressFrom = 'unreviewed'; }, /地址补充来源无效/],
+    [(record: any) => { record.codeFrom = 'merged:unknown'; }, /信用代码补充来源关联无效/],
+  ] as const) {
+    const { files, lock, firstBase, edit } = cleanedFixture();
+    edit(firstBase + 'chunk-001.v1.json', value => change(value.records[0]));
+    assert.throws(() => validateInstitutionReferenceFiles(files, lock), error);
+  }
+});
+
+test('清理后投影的地址状态必须在索引、搜索和详情中一致且保留原始地址', () => {
+  for (const [file, change] of [
+    ['index.v1.json', (record: any) => { record.addressStatus = 'unknown'; }],
+    ['index.v1.json', (record: any) => { delete record.addressStatus; }],
+    ['chunk-001.v1.json', (record: any) => { record.addressStatus = 'misaligned'; }],
+    ['chunk-001.v1.json', (record: any) => { delete record.addressOriginal; }],
+    ['chunk-001.v1.json', (record: any) => { record.addressOriginal = 115; }],
+    ['chunk-001.v1.json', (record: any) => { record.addressOriginal = 'office@example.com'; }],
+  ] as const) {
+    const { files, lock, secondBase, edit } = cleanedFixture();
+    edit(secondBase + file, value => change(value.records[0]));
+    assert.throws(() => validateInstitutionReferenceFiles(files, lock), /地址|索引|无效|联系信息|不一致/);
+  }
+  const { files, lock, edit } = cleanedFixture();
+  edit('data/qcc-institutions/search.v1.json', value => { value.records[1].addressStatus = 'misaligned'; });
+  assert.throws(() => validateInstitutionReferenceFiles(files, lock), /搜索索引|不一致/);
 });

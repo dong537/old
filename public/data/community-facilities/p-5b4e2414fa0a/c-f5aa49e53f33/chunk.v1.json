@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "曲靖市",
+  "recordCount": 15,
+  "records": [
+    {
+      "id": "0113c5ee45f63b77a47039e620f19f04",
+      "name": "曲靖瑷心陪护服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "麒麟区",
+      "address": "经开区金域蓝苑24栋4单元201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04e65061b6c9e0adaec593401159f62d",
+      "name": "罗平安康居养老服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "罗平县",
+      "address": "腊山街道办事处新村社区居委会金塘街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a94972da4eae003f33ee1c9b5b39d6a",
+      "name": "曲靖靖心陪护服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "麒麟区",
+      "address": "廖廓南路321号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5937afa99d42a9a8ea5ad4fe6f61ca6b",
+      "name": "云南积善家养老服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "麒麟区",
+      "address": "马龙区文华街道办事处珠江源大道凤苑路南侧171 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f7712d327a81e761a29d124dcf776e3",
+      "name": "曲靖易得康养老服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "麒麟区",
+      "address": "潇湘街道办事处寥廓南路654号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a83b037d9f3edeb0c0ee74f40a7003a",
+      "name": "曲靖开发区嘉玲家政服务中心",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "罗平县",
+      "address": "曲靖开发区西城街道三元名城步行街208号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7eacdef5aed85b62c49f3b8ea0b41d3e",
+      "name": "云南安养养老服务有限公司罗平分公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "罗平县",
+      "address": "罗雄镇振兴西街17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80bbeb065ba338900ef1addcbd16ef35",
+      "name": "云南诚与大健康管理有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "麒麟区",
+      "address": "麒麟东路81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86610888d9945839b6fac1b4c1535176",
+      "name": "曲靖三泰家政服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "麒麟区",
+      "address": "麒麟东路93-7号四楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87baaf9238458ea1bdea574969d8675e",
+      "name": "云南积善家养老服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "罗平县",
+      "address": "麒麟区文华街道办事处珠江源大道凤苑路南侧171号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91219d958e58fa6ca217a54c108ed4e0",
+      "name": "小橙长护养老服务有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "麒麟区",
+      "address": "白石江街道办事处幸福社区麒麟东路延长线（东江花园）110A幢第一层商铺27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b7d149a5327b3a6d2bb71066ec15d17",
+      "name": "罗平县金康护陪护中心",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "罗平县",
+      "address": "罗雄街道龙振二巷15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5f3e0a63ea882be815e1af3b53b962d",
+      "name": "会泽慈安康养有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "会泽县",
+      "address": "古城街道办事处瑞丰社区烟厂小区C区43栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf9f9ad7497e5869a514dc4752fcbcdd",
+      "name": "薪瑞养老服务会泽县有县公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "会泽县",
+      "address": "金钟街道办事处龙潭居委会大沙滩四组何仲丽家住宅房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc7ec3d0f0a650567ee1d67e6842d508",
+      "name": "宣威市松宁健康咨询有限公司",
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "会泽县",
+      "address": "瑞丰路299号金鼎财富中心9-4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

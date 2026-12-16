@@ -1,0 +1,602 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "临沧市",
+  "recordCount": 33,
+  "records": [
+    {
+      "id": "1117978791149453317",
+      "name": "耿马县勐撒镇洛凌社区居家养老服务中心",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "耿马傣族佤族自治县",
+      "address": "勐撒农场管委会老供销社院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19985f796eab3ea422e428101b776d4d",
+      "name": "双江万强养老有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "双江拉祜族佤族布朗族傣族自治县",
+      "address": "沙河乡土戈村委会千户村佤族片区78号二楼201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1aeabe33502d71a99e8516c2f0cc372b",
+      "name": "临沧明德医疗器械有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "旗山路华旭小区茶花苑10幢（办公楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "229ab036902c8647949d50e1697b02df",
+      "name": "临沧旺发家政服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "凤翔街道办事处南屏 社区红窝巷51号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "235eac0e9e1dbd066afac19829be4aab",
+      "name": "云县健舒老年人养护服务有限责任公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "云县",
+      "address": "爱华镇草皮街社区云州新城28栋102号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b05dc2e78e83a93a535fbf210e28ed0",
+      "name": "临沧凤庆县春晖养老有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "凤山镇文明社区官亭路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b113b8eeed04d706504f542e270e201",
+      "name": "临沧暖龄相伴养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "永德县",
+      "address": "德党镇永安社区永通路德阳花苑1栋3、4号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3dd800d4b54985037dc125a37f3e583f",
+      "name": "临沧云集康养养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "云县",
+      "address": "临翔区凤翔街道办事处塘平社区迎春巷4号1号楼201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3eeaddf89741affdcabc5cc4d9d4cde7",
+      "name": "百托养老有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "凤山镇凤山社区双营盘小区北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4bc597c814dbb44a720fe864a7f1371b",
+      "name": "临沧万福居民服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "永德县",
+      "address": "德党镇德顺社区凤凰城32栋1-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "550557e42cdf23e882c9affb9040662e",
+      "name": "临沧春满堂养老服务有限责任公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "凤翔街道办事处文华社区居民委员会蒋家寨128号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c1325cf3e0eda4e4d4f89dc326f7cd0",
+      "name": "临沧祥海家庭服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "临翔区旗山路华旭小区茶苑331号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61057ee04d31059766c682db2119889b",
+      "name": "云南福洋洋养老服务有限公司临沧分公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "忙畔街道玉龙社区玉龙花园292号20幢114室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "635e11dfa88f2a27f438ae0399a19985",
+      "name": "临沧旺发家政服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "临翔区凤翔街道办事处南屏社区红窝巷号1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65570b6ec953142aa64b6a276894d1e6",
+      "name": "凤庆县沐年养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "凤山镇五保山创业二手车自建房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "665574f5608005c1f917da51f62afb6d",
+      "name": "凤庆县康逸养诊所",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "凤山镇康逸养诊所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a282e2df6f4eb0cc24e6335e100a0dc",
+      "name": "永德县孝馨智慧养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "永德县",
+      "address": "德党镇得顺社区通明巷5号1栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8176604b887ae311fddecf75212a6cf2",
+      "name": "耿马洁梅养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "耿马傣族佤族自治县",
+      "address": "耿马镇湿地公园中国石油旁(达吉出租房)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "821720b99c14ec072ad510123ae0b803",
+      "name": "德善养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "凤翔街道办事处南屏社区晚翠路213号201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82760cf949686ec3ffe8f82a931e87c4",
+      "name": "临沧康馨护理站有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "忙畔街道办事处忙畔社区茶苑路555号临沧印象48栋6单元601",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8384478315763079dc2d123368d0bc9b",
+      "name": "耿马县残疾人托养中心",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "耿马傣族佤族自治县",
+      "address": "耿马镇甘东社区甘东西路50号（耿马至孟定路三公里处）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "899ba6dd1974714ad557ceb044eeb22f",
+      "name": "临沧桔康养老服务有限责任公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "凤翔街道办事处菜园社区南塘街383号百树广场小区7幢2单元302-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6dbf4e1e04b3c40d6a37a83942ce8a3",
+      "name": "云南福洋洋养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "云县",
+      "address": "爱华镇新兴街174号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6dde78f661daaf01f06960dcc977546",
+      "name": "临沧凤庆县安坤养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "凤山镇凤山社区凤梧93号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6333cbfb123c6145d94406b03eaff9f",
+      "name": "临沧祥海家庭服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "旗山路华旭小区茶苑路331号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc70e7f554c1359c9832d396bc17c066",
+      "name": "尚品兆福居家服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "凤山镇平村村委会秀水庭院2幢2-105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb69afa36c2dccbff737829c9fac7b6e",
+      "name": "临沧好大姐家政服务有限责任公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "凤翔街道办事处南屏社区南屏路158号401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d70b6070e1a3a537bca145ab18fb7895",
+      "name": "临沧康馨护理站有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "云县",
+      "address": "临翔区茶苑路555号临沧印象6单元601",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e72c26f4788222e6bd39b8cd732d99c0",
+      "name": "永德县自在康养有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "永德县",
+      "address": "德党镇德兴社区新农贸市场南B幢3-6",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecb4051d2b6fa7395dfd53ef49f5edfe",
+      "name": "临沧温暖养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "临翔区",
+      "address": "凤翔街道办事处忙角社区旗山路615号B栋2-6室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3dc2b09bfea312979ab94c3904a235a",
+      "name": "云县云宁养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "云县",
+      "address": "爱华镇世纪城小区二幢二单元602",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd5e0d9f844c6ba0e2aa80f63090a8b1",
+      "name": "凤庆星洁家政服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "凤庆县",
+      "address": "凤山镇龙泉社区胡广路148号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff9b928b0aef7e8f2806efd04e63f741",
+      "name": "临沧云集康养养老服务有限公司",
+      "province": "云南省",
+      "city": "临沧市",
+      "district": "耿马傣族佤族自治县",
+      "address": "临翔区凤翔街道办事处塘平社区迎春巷4号1号楼201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

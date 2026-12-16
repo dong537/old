@@ -1,0 +1,1538 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "临沂市",
+  "recordCount": 85,
+  "records": [
+    {
+      "id": "073196308fef11eeadb36ba4373890eb",
+      "name": "临沭县苍马山管委会苍前社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "临沭县",
+      "address": "临沭街道庙南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15c67523540903b5b213d5995accdeef",
+      "name": "沂水县天寿山养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "天寿山路以北、振兴路c00947号1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1cb3731c5b7d3f6fc93d58daf6d2369f",
+      "name": "兰陵县福满馨家政服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰陵县",
+      "address": "卞庄街道园丁福城A区南门沿街6-02",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21670c4e96d768fae448dfc08b9fbd8e",
+      "name": "山东普泽健康产业集团有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰山区",
+      "address": "银雀山街道沂蒙路与开阳路交汇华润中心B 号楼 3203",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29ec83dd9153a49e7f98dbf471dc6f9f",
+      "name": "临沂交运盛康医疗管理有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰山区",
+      "address": "解放路与琅琊街交汇路南临沂市交通医院院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d22ee6e782aac777fc1551e7e8a19d0",
+      "name": "沂水县巾帼家政服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "正阳路世纪广场2号楼A14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31e9aa2d0c4d09dafb066aeb272a8870",
+      "name": "沂水县院东头镇卫生院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "院东头镇政府驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35a1b0fce48e45bc5329cb04b3cb00df",
+      "name": "费县学田家政服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "费县",
+      "address": "幸福路与天景路交汇东50米路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d52f490d7a011ee9fa9afcb6a3c5108",
+      "name": "临沂市兰山区银雀山街道银东社区老年日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰山区",
+      "address": "金雀山路146号（东苗庄小区C7号楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4685899198b3a369195af9a00d03b193",
+      "name": "山东郡领家政服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰山区",
+      "address": "金雀山街道开元上城国际金融中心B座",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "637d38c09af511eeb05901826f3aacd5",
+      "name": "辛集镇辛集社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂南县",
+      "address": "辛集镇辛集社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ab36d91b3a18ca4d41156cb1aa292a3",
+      "name": "临沂沂蒙红嫂家政服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰山区",
+      "address": "柳青街道天津路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80bfcdc59797d80a21b127efa60847db",
+      "name": "山东颐兴养老服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "平邑县",
+      "address": "仲子路与通圣路交汇处北西沿街第18号一楼1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879573ccb2cf0173daf9700a0590",
+      "name": "沂水县院东头镇大峡谷社区农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "院东头镇大峡谷社区村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879573ccb2cf0173db0994f2061c",
+      "name": "沂水县院东头镇关帝庙村农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "院东头镇苗家庄社区村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879773cca6870173e056ea870f81",
+      "name": "沂水县许家湖镇袁家庄社区农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "许家湖镇袁家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879773cca6870173e06b7a010fc1",
+      "name": "沂水县许家湖镇东黄家庄村农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "许家湖镇东黄家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879773cca6870173e18ee64311da",
+      "name": "沂水县沂城街道东山社区农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "沂城街道东山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873ccd62c0173d652228501ab",
+      "name": "沂水县沙沟镇对崮峪社区农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "沙沟镇对崮峪社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873ccd62c0173d657207001b9",
+      "name": "沂水县沙沟镇麻庄社区农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "沙沟镇麻庄社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873ccd62c0173d65b731601bb",
+      "name": "沂水县沙沟镇朱雀社区农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "沙沟镇朱雀社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873ccd62c0173db13f4170745",
+      "name": "沂水县道托镇胡家旺社区牛心农村幸福院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "道托镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8adc22f08ffb11ee83f381612543979a",
+      "name": "临沭县青云镇华山社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "临沭县",
+      "address": "青云镇华山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9401ac4f7fe65060c4ade9361c5dfbaf",
+      "name": "临沂康苑智能居家养老有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "龙家圈街道杨家庄子文苑南沿街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fbec95097f011eeb6eaf9ac6b068829",
+      "name": "兰陵县庄坞镇天恩日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰陵县",
+      "address": "庄坞镇庄坞村635号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7811CDE7E0503C0A10077544",
+      "name": "东皋社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "东皋小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7812CDE7E0503C0A10077544",
+      "name": "海润日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "尚东国际三期院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7B13CDE7E0503C0A10077544",
+      "name": "阳光一百社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "阳光100北区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7B98CDE7E0503C0A10077544",
+      "name": "沂水县中康爱邻里社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "西城三路与鑫华西路交叉口西100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7C3DCDE7E0503C0A10077544",
+      "name": "高新区翡翠传奇老年日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "天鹅堡社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7EF0CDE7E0503C0A10077544",
+      "name": "沂水县沂城街道解家官庄社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "解家官庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7FEFCDE7E0503C0A10077544",
+      "name": "三官庙社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "河东区",
+      "address": "九曲街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8188CDE7E0503C0A10077544",
+      "name": "沂水县金鹏颐年园后埠东社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "东一环路888号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E81F4CDE7E0503C0A10077544",
+      "name": "沂水县中康爱邻里长虹社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "双城路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8258CDE7E0503C0A10077544",
+      "name": "星空喜园老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "郯城街道文化路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8280CDE7E0503C0A10077544",
+      "name": "博爱养老书香雅苑小区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "费县",
+      "address": "费城街道书香雅苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E82F7CDE7E0503C0A10077544",
+      "name": "沂水县春风养老水岸华庭日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "水岸华庭小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E833CCDE7E0503C0A10077544",
+      "name": "北方明珠社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "北方明珠小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8383CDE7E0503C0A10077544",
+      "name": "临沂爱沐亲居家服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰山区",
+      "address": "柳青街道开元花半里13号楼103",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8544CDE7E0503C0A10077544",
+      "name": "沂水县春风养老裕丰社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "鑫华路50-3裕丰小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8578CDE7E0503C0A10077544",
+      "name": "郯城益康老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "郯城街道文化路西段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8657CDE7E0503C0A10077544",
+      "name": "书苑府邸养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "师郯路东段南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E86FDCDE7E0503C0A10077544",
+      "name": "昌辰社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "昌辰御泽苑小区南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E87EBCDE7E0503C0A10077544",
+      "name": "西芙蓉社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂南县",
+      "address": "界湖街道西芙蓉社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E880ACDE7E0503C0A10077544",
+      "name": "中康爱邻里阳东社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "第二实验小学对过",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8864CDE7E0503C0A10077544",
+      "name": "高新区明悦郡老年日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "明悦郡社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8885CDE7E0503C0A10077544",
+      "name": "舒格兰老年日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰山区",
+      "address": "舒格兰小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E89DBCDE7E0503C0A10077544",
+      "name": "府东家园养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "河东区",
+      "address": "九曲街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8A21CDE7E0503C0A10077544",
+      "name": "后中疃社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂南县",
+      "address": "北外环中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8BEACDE7E0503C0A10077544",
+      "name": "西山社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂南县",
+      "address": "祥和路与历山路交汇处西南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8DB8CDE7E0503C0A10077544",
+      "name": "沂水县春风养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "阳西社区驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8E3CCDE7E0503C0A10077544",
+      "name": "盛世华府老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "郯城街道师郯路西段北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8E4BCDE7E0503C0A10077544",
+      "name": "沙埠庄社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "沙埠庄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8F74CDE7E0503C0A10077544",
+      "name": "临沂康成养老服务有限公司白鹭金岸老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "罗庄区",
+      "address": "临沂康成养老服务有限公司白鹭金岸养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8F78CDE7E0503C0A10077544",
+      "name": "联泰中心城老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "郯城街道文化路中段北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9117CDE7E0503C0A10077544",
+      "name": "未来城老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "人民路东段北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E917BCDE7E0503C0A10077544",
+      "name": "玉龙园社区日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "沂城街道玉龙园小区15号楼下",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9335CDE7E0503C0A10077544",
+      "name": "高新区天顺家园社区幸福食堂",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "天顺家园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E94DDCDE7E0503C0A10077544",
+      "name": "博爱养老和园首府西区养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "费县",
+      "address": "费城街道和园首府西区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E94E0CDE7E0503C0A10077544",
+      "name": "东方帝景养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "郯城街道沂河路西段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E968FCDE7E0503C0A10077544",
+      "name": "博爱养老正泰龙港小区养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "费县",
+      "address": "费城街道正泰·龙港",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E985ECDE7E0503C0A10077544",
+      "name": "桂花丽景养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "郯城街道采莲湖路北段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E98ACCDE7E0503C0A10077544",
+      "name": "高新区春城里社区幸福食堂",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "高新区春城里社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E99A4CDE7E0503C0A10077544",
+      "name": "博爱养老和园首府东区养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "费县",
+      "address": "费城街道和园首府东区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E99EDCDE7E0503C0A10077544",
+      "name": "高新区颐康观澜府社区幸福食堂",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "观澜府社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9A41CDE7E0503C0A10077544",
+      "name": "德慧苑养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "郯城县",
+      "address": "郯城街道师郯路东段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9A88CDE7E0503C0A10077544",
+      "name": "博爱养老联通花园小区养老服务站",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "费县",
+      "address": "费城街道联通花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8E47333E0503C0A11073F3D",
+      "name": "阳光国际街道综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "阳光国际小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8F87333E0503C0A11073F3D",
+      "name": "界湖街道综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂南县",
+      "address": "界湖街道后中疃社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9437333E0503C0A11073F3D",
+      "name": "春风街道综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "大名城西沿街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9487333E0503C0A11073F3D",
+      "name": "临沭街道综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "临沭县",
+      "address": "盛德御园北区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F99E7333E0503C0A11073F3D",
+      "name": "苍山街道综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰陵县",
+      "address": "苍山街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA537333E0503C0A11073F3D",
+      "name": "罗西街道综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "临沂高新区罗西街道二十九中对过",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA8E7333E0503C0A11073F3D",
+      "name": "山东金晖养老服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "罗庄区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAF67333E0503C0A11073F3D",
+      "name": "卞庄街道综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰陵县",
+      "address": "开阳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB237333E0503C0A11073F3D",
+      "name": "金鹏颐年园龙湾一品综合养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "龙湾一品小区东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a07886116ea532937ea6f7cf4fd6399b",
+      "name": "平邑华康老年养护院",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": null,
+      "address": "平邑县莲花山西首路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5d3e170c0c911ee9f4c7b88552b9739",
+      "name": "费县泰康老年人日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "费县",
+      "address": "上冶埠后村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ace9bff49a0a43066b6d3b873afe8770",
+      "name": "临沂市瑞禾智慧养老服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "兰陵县",
+      "address": "兰山区义堂镇戈九路与涑河北街交汇处战友医院3、4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b00cfa05837fb4aba7769f6ec36e754d",
+      "name": "平邑县沂蒙大姐家政服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "平邑县",
+      "address": "党校院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0afe3ff2cb971d025c14cf337073507",
+      "name": "临沂市瑞昇养老服务中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "平邑县",
+      "address": "阳光汽车驾驶培训有限公司宿舍楼01室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6239edc3b07ec0e569d3e6dd2533a83",
+      "name": "沂水吉祥家政服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "address": "长安路南段（公路局北100米）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e629cd25b9166466c6a80dbe6e944bf4",
+      "name": "中养旅居健康产业发展有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂南县",
+      "address": "铜井镇鲁食优品",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f33db0d08ff511eea5a17f626c059cce",
+      "name": "临沭县曹庄镇朱村日间照料中心",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "临沭县",
+      "address": "曹庄镇朱村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f70354b9e2efe872f0e09ddca588be8d",
+      "name": "盛椿萱养老服务有限公司",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "平邑县",
+      "address": "临涧镇马槽村村东100米路南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

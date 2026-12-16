@@ -1,0 +1,872 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "营口市",
+  "recordCount": 48,
+  "records": [
+    {
+      "id": "06ea390488edca8165242bc522c14a47",
+      "name": "营口安昕家庭护理服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "西市区新华路南39-甲30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c07f9f6bd164a088ef2fc7bfe81ef58",
+      "name": "老边街道鸿福社区养老服务站",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "老边街道鸿福社区养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "108497a45e29bde05856a6e7abadf73a",
+      "name": "营口爱银发创新创业管理服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "平安南路40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11947288bddf4b7d9dde35ee961bc3ad",
+      "name": "望海办事处居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "望海办事处汇丰社区办公楼（2-3）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "164157d74cf7e55a48febed0b0a7cb84",
+      "name": "营口市西市区奥泰园居家养老服务店",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "奥泰园小区9号楼10号房屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1db771c135434451b7d5c4949e093568",
+      "name": "滨海街道居家和社区养老服务中心鑫海社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "东海大街西392金海新苑小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1dc90ff92759f219ec08b2674bd0ad43",
+      "name": "营口瑞祥数智康养产业有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "鲅鱼圈区华海国际大厦B座1207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "211ebae6947047fc866db5e616637123",
+      "name": "得胜街道居家和社区养老服务中心红运社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "南海路48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23b5688c4d0f50be334305a5a9356780",
+      "name": "大石桥市美好阳光家政服务部",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "石桥大街东兴小区10门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "246d26cd4e89d3435a819714a9c8e448",
+      "name": "营口市西市区海岳健康养老产业发展中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "西市区东海大街西17-1号2单元93号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e008f2e01676b1e565702137509231f",
+      "name": "营口润恒物业管理有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "丽景家园六号楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fc92e1e48b24de8a89aa0e1604d4e64",
+      "name": "盖州市益馨居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "盖州市",
+      "address": "万福镇万福村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31f2366c32bf4dac8edb6d4445e28543",
+      "name": "营口市西市区天灏养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "清花大街西63号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a578b2a4f88691a0bc3e42378049fa0",
+      "name": "营口市助万佳养老服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "西市区康宁南里29-11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4cedbaa3e06a1353bca9cf37612de796",
+      "name": "营口瑞祥数智康养产业有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "鲅鱼圈营口华海国际大厦-1单元1207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52febd317b7e4d8c9ec28d75a8f9c9a5",
+      "name": "红旗镇居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "宋屯新区C6楼下",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "533533e7c3eb4360af7e4d6979536984",
+      "name": "红海办事处居家和社区养老服务站",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "红海新区F区28号楼对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c0fc54dda214387ab8094d9e5809db2",
+      "name": "辽宁省大石桥市钢都区域性中心敬老院养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "钢都街道钢都村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65528f9c7fcda1b2c71d1286af204da0",
+      "name": "大石桥市聚鑫管家家政服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "永安镇砀石山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66ddb026cd1f4be5be62ae56f0fc93a9",
+      "name": "金桥街道居家和社区养老服务中心李家屯村居家和社区养老服务站",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "金桥街道李家屯",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b568909af25673c36ff82646b7548d2",
+      "name": "营口市站前区原禧养老护理中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "福山花园小区10-甲6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7da92abd4ae74084b2440c436f9b4ab0",
+      "name": "海星办事处居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "滨海街启文路1-6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8473e44b0451f1d82a107244d8b3ed59",
+      "name": "营口瑞祥数智康养产业有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "营口华海国际物流大厦-1单元1207室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88d12956495910dfa780d23b65d36333",
+      "name": "营口市奥泰园居家养老服务店",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "奥泰园小区9号楼10号房屋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b2e848c31958e56211c932c5293759e",
+      "name": "营口市站前区原禧养老护理中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "站前区福山花园小区10-甲6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9303a94fc68f9d6267a80a403996d19e",
+      "name": "大石桥康居家庭护理服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "胜利大街26号泰和国际2号楼0单元406室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "950fd71a34d5567e9ba42b613cb53ce1",
+      "name": "营口爱银发创新创业管理服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "西市区平安路南40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9af5c27771db96dd58654b0325e78a5c",
+      "name": "营口市政兴物业服务管理有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "公园路11-2号7-7-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d37f4c5105a4e40b83cb4ef14064773",
+      "name": "熊岳镇居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "鲅鱼圈熊岳镇古城回迁楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e5f6bc85837479ba245a9d9661b6c5b",
+      "name": "营口市老边区人力资源和社会保障中心养老分中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "柳树镇东柳村及石灰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6c35aeb01158051b9318b68c93d44c4",
+      "name": "营口市站前区本源家政服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "东昌西里6-31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abafaded2fac9ddc08b5b120bf3952e5",
+      "name": "营口智合居家护理有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "新华东路5-6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0a32bac12c843af3b25b8eb861e36db",
+      "name": "营口安昕家庭护理服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "西市区渤海大街西44号甲-甲6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4a6c658902271ab8df93c6683cb9438",
+      "name": "扶众养老实业有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "25-唯美星海4#楼3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b91e2d3a8ad34c7ca8c63156d2a70b2d",
+      "name": "芦屯镇居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "鲅鱼圈区",
+      "address": "芦屯镇留屯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c62830ed64bd31588ac29f451864f6ee",
+      "name": "营口市奥泰园居家养老服务店",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "清华路奥泰园小区9-10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdc1c7f5108e235f0f5a9378cdc5cfb9",
+      "name": "营口智合居家护理有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "站前区新华东路5-6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf2fb2b5d14314be9280b5dc130a4b5a",
+      "name": "营口站前东桥血栓病医院有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "渤海大街东14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de42c538237653e44f4bfbc130ca5917",
+      "name": "营口市站前区三为老年文化有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "体育场南街11-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0cbed02612d4ef2081b8141ba02581e",
+      "name": "营口市助万佳养老服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "西市区康宁南里29-11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2eb48a7ee8d1bf16dec1f18c8f4d4d1",
+      "name": "营口爱银发创新创业管理服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "西市区平安路南40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3e8cbaffd0ea7b947c0f3d739ddccda",
+      "name": "营口市海岳健康养老产业发展中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "站前区",
+      "address": "西市区东海大街西17-1号2单元93号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed64883d84cfb22e28b2b2fcf632377b",
+      "name": "营口市助万佳养老服务有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "康宁南里29-11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee0b038af2c04169ac0d654cdce54d04",
+      "name": "边城镇展望社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "孙家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2908231a9541d3a8716e8fa430c2182",
+      "name": "营口三为老年文化有限公司",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "西市区",
+      "address": "站前区体育场街道11-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4ed55b161b04cdca39fb5532af310cf",
+      "name": "老边街道示范型居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "老边区",
+      "address": "繁荣路西23号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9eef8caa665b1af05868d8929680b6d",
+      "name": "大石桥市镁都街道繁荣社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "镁都街道繁荣社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa6ca589e45894d351fc98ebeb1d3b98",
+      "name": "大石桥市鑫安智汇居家养老服务中心",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "大石桥市",
+      "address": "永安镇砀石山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

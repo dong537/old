@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "文山壮族苗族自治州",
+  "recordCount": 6,
+  "records": [
+    {
+      "id": "0496488969015e26160649a4a82e6d4b",
+      "name": "广南众联壹心社会工作服务中心",
+      "province": "云南省",
+      "city": "文山壮族苗族自治州",
+      "district": "广南县",
+      "address": "北宁社区广南大道346号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40c6bd32ae6a3d97f0fe1c00f02c62e2",
+      "name": "富宁胜勋养老服务有限公司",
+      "province": "云南省",
+      "city": "文山壮族苗族自治州",
+      "district": "富宁县",
+      "address": "新华镇光辉路119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b9a0a70f99868c513a2e188ed27e116",
+      "name": "广南恩祥老年服务有限公司",
+      "province": "云南省",
+      "city": "文山壮族苗族自治州",
+      "district": "广南县",
+      "address": "莲城镇永安社区莲城西路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7233001215636801987",
+      "name": "马关县兴隆街社区居家养老服务中心",
+      "province": "云南省",
+      "city": "文山壮族苗族自治州",
+      "district": "马关县",
+      "address": "马白镇兴隆社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de4946857cc42dcedc3d21a3d84c3d2e",
+      "name": "卧龙街道综合养老服务中心",
+      "province": "云南省",
+      "city": "文山壮族苗族自治州",
+      "district": "文山市",
+      "address": "攀枝花上寨",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbd4eafd11ca669a21e371377d4e8ac8",
+      "name": "富宁伴颐家养老服务有限公司",
+      "province": "云南省",
+      "city": "文山壮族苗族自治州",
+      "district": "富宁县",
+      "address": "振兴社区博爱小区154号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江西省",
+  "city": "抚州市",
+  "recordCount": 44,
+  "records": [
+    {
+      "id": "0e5beffbd50a5816e050451e000482d4",
+      "name": "江西泓泰健康养老有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": null,
+      "address": "抚州高新技术产业开发区揭暄大道166号碧桂园天曜3栋商业I-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10959475f4f146e10042540bb59c0aee",
+      "name": "抚州市英洁家政服务有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "梦湖东路888号（滨湖世纪城二期四组团）5幢1-8室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1186604130902892544",
+      "name": "大竹山社区综合养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "南城县",
+      "address": "建昌镇惠丰雅郡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16998077d75111f08703b6e29d8d02dc",
+      "name": "金溪县好孝心养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "金溪县",
+      "address": "江西抚州市金溪县稻秀谷中大道3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18a1c74d38459b3dea9e701efc29dcdf",
+      "name": "江西泓泰健康养老有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "抚州高新技术产业开发区揭暄大道166号碧桂园天曜3栋商业1-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "449512df9bd9fa9f4f91a5497d57b038",
+      "name": "壹马当先经济技术合作有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "南昌市南昌县小蓝大道346号尚荣产业园8栋6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49c6dc959fdcb494369c7d8d8797ad77",
+      "name": "乐安县下大街社区嵌入式综合养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "乐安县",
+      "address": "鳌溪镇东环路惠民家园西1门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5783ad368ae0143b55104f808938edc7",
+      "name": "资溪县温馨养老服务有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "资溪县",
+      "address": "江省抚州市资溪县鹤城镇沙苑村华谊食品南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "688204c09584638054ae43a3b27d8f62",
+      "name": "抚州赣到家网络信息有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "南丰县",
+      "address": "抚州高新技术产业开发区金巢大道766号汎港华萃庭院16栋1208",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7040b5c583de45c066dbeb492c989db5",
+      "name": "沐椿康居家养老服务有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "背山路4号东栋6店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "907b5b0ec95ab8cace34b5db846d5a27",
+      "name": "抚州赣到家网络信息有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": null,
+      "address": "高新区金巢大道766号华萃庭院16栋1208室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "949318639915462666",
+      "name": "金峰街道东糖社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "东乡区",
+      "address": "东润华城（电商城对面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "950465111197655043",
+      "name": "坪溪村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "乐安县",
+      "address": "金竹乡坪溪村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "950690009425473628",
+      "name": "建设东路社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "旴江镇爱莲名苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "950690009425473652",
+      "name": "塘坊镇大株村颐养之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "塘坊镇大株村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "950690009425473668",
+      "name": "河东新区社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "旴江镇河东新区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "950690009425473672",
+      "name": "水南圩乡水南村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "水南圩乡水南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "967811463385010176",
+      "name": "荆公路街道荆公路社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "荆公路街道荆公路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97d5a5d6fc35886057e0b369dfc21050",
+      "name": "沐椿康居家养老服务有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": null,
+      "address": "临川区背山路 4号东栋外店6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000065666",
+      "name": "县学岭中科慧康养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "青云街办",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000065667",
+      "name": "青云峰社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "凤凰香域商铺1#---13",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000065677",
+      "name": "西大街社区综合养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "学府路278号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066386",
+      "name": "黎川县东方红社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "黎川县",
+      "address": "东兴路666",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066387",
+      "name": "黎川县水槽社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "黎川县",
+      "address": "日峰镇工业园区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066391",
+      "name": "黎川县日峰镇东门社区居家养服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "黎川县",
+      "address": "日峰镇东门社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066394",
+      "name": "黎川县日峰镇新华街社区居家养服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "黎川县",
+      "address": "日峰镇新华街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066396",
+      "name": "黎川县日峰镇国安新城社区居家养服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "黎川县",
+      "address": "日峰镇国安新城社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066633",
+      "name": "黄家社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "崇仁县",
+      "address": "街口路318号社会福利中心内银心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066889",
+      "name": "小陂村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "乐安县",
+      "address": "湖溪乡小陂村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066903",
+      "name": "水溪村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "乐安县",
+      "address": "罗陂乡水溪村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066909",
+      "name": "杏园村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "乐安县",
+      "address": "罗陂乡杏园村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000066981",
+      "name": "西马路社区居家养老服务中心",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "宜黄县",
+      "address": "城市社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000067073",
+      "name": "黄柏岭村农村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "宜黄县",
+      "address": "新丰乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000067439",
+      "name": "驿前镇姚西村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "驿前镇姚西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000067485",
+      "name": "龙虎村莲乡敬老堂",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "头陂村龙虎村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000067538",
+      "name": "甘竹镇朝华村幸福院",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "甘竹镇朝华村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000067542",
+      "name": "头陂镇西港村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "头陂镇西港村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000067572",
+      "name": "千善乡千善村幸福之家",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "广昌县",
+      "address": "千善乡千善村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f5a2bacaeade35560d9f1fa157c8863",
+      "name": "抚州颐乐健康养老服务有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "南丰县",
+      "address": "琴城镇新建路老审计局对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad5cd438eb2de462dad74115f60b352c",
+      "name": "江西省家和老龄产业发展有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "赣东大道（原市体育馆内）奥林假日1幢1-25室，1单元26、27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aeec20f7a9e8596d3cf3e92d132bf714",
+      "name": "江苏禾康养老产业有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": null,
+      "address": "文昌中心智慧养老中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0c7b59200cf28893872a0fac762b053",
+      "name": "江西泓泰健康养老有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": null,
+      "address": "抚州高新技术产业开发区揭暄大道166号碧桂园天曜3栋商业I-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b55a891ac4ae9c979e10c044c35e1ccc",
+      "name": "抚州家和家政服务有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "龙溪镇新城5栋二楼201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ccbfb9d3678e6f9b686ed0fdb6b315d8",
+      "name": "抚州赣到家网络信息有限公司",
+      "province": "江西省",
+      "city": "抚州市",
+      "district": "临川区",
+      "address": "高新区金巢大道766号华萃庭院16栋1208室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

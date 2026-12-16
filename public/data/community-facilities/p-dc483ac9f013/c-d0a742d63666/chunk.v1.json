@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "亳州市",
+  "recordCount": 7,
+  "records": [
+    {
+      "id": "1a94f77f12ba48025ddac35ab3ad1c07",
+      "name": "亳州市乐庭安和养老服务有限公司",
+      "province": "安徽省",
+      "city": "亳州市",
+      "district": "谯城区",
+      "address": "芍花路大唐国际城四号楼一单元305、306、307室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c8b850e299f4443b72c8332484ae4a1",
+      "name": "城关街道富园社区嵌入式养老机构",
+      "province": "安徽省",
+      "city": "亳州市",
+      "district": "蒙城县",
+      "address": "富园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a6f682424c04eccb28653588dcdd908",
+      "name": "涡阳县安康养老服务站",
+      "province": "安徽省",
+      "city": "亳州市",
+      "district": "涡阳县",
+      "address": "城关街道新城社区办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "51e29490e98fcd332994047023303488",
+      "name": "利辛县王人镇辛车村辛车养老服务站",
+      "province": "安徽省",
+      "city": "亳州市",
+      "district": "利辛县",
+      "address": "王人镇辛车社区东车小学北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a82a49a29bc5154a863379c722a0ee49",
+      "name": "利辛县汝集镇刘店社区养老服务站",
+      "province": "安徽省",
+      "city": "亳州市",
+      "district": "利辛县",
+      "address": "汝集镇刘店村养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c53d514b1ea4ecfa1f1162834b6ac00e",
+      "name": "利辛县韩湖养老服务站",
+      "province": "安徽省",
+      "city": "亳州市",
+      "district": "利辛县",
+      "address": "望疃镇丹凤新村韩湖庄韩湖小学院内1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d471bde8a7484e8aa242ce5b1a6b5f5b",
+      "name": "涡阳县永信社区托老所",
+      "province": "安徽省",
+      "city": "亳州市",
+      "district": "涡阳县",
+      "address": "道源社区九巷36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

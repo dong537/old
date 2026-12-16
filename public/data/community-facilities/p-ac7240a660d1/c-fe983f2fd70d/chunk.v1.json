@@ -1,0 +1,980 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江苏省",
+  "city": "镇江市",
+  "recordCount": 54,
+  "records": [
+    {
+      "id": "04e85141459142988699050e4fca3149",
+      "name": "镇江瑞和助老助残公益服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "丁卯桥路166号丁卯医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b78d4401da0a848cda48eff33394693",
+      "name": "镇江九久春晖养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "吕城镇荷花池小区党群服务站及小区10间物业用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dbf61f67a534afa71a78ee873c54c3d",
+      "name": "镇江市润州区悦心居家养老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "蛋山路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fac7942ecdc4529acfedb652a315a35",
+      "name": "镇江经济技术开发区丁卯街道瑞和居家养老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "丁卯街道谷阳新村都市汇2#1-2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "101e8907cbf8d206d793f0dd71db7718",
+      "name": "江苏爱瑞养老产业发展有限公司镇江分公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "中山西路59号西侧503室/505室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1208d0a9bcad4a3fbcf2955aec9221d2",
+      "name": "镇江市京口区中鼎老来乐综合服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "京口区",
+      "address": "江滨新村92-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "233aad152f3b7efeb1267a10dba91209",
+      "name": "镇江市京口区悦心居家养老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "京口区",
+      "address": "四牌楼街道道署街社区如意江南余福里2幢底层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "25b767aa17804e26878f73bdc408aeee",
+      "name": "江苏启扬养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "新区丁卯街道楚桥路76号楚桥雅苑14栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2639ddc9da054e1ea1d06f54f864f252",
+      "name": "镇江经济技术开发区大港街道肆阅社会工作服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "镇江经开区大港街道兴港社区东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "263fe730f052b735da79968f25ee81c0",
+      "name": "镇江乐普养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "丁卯桥路36-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26647ac83f4ec352fc91255d5857548b",
+      "name": "镇江悦华养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "中山西路59号西侧第6层605、607室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2865f94bda29fabfc82c5e4950adc4fc",
+      "name": "华颐养老有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "黄山西路29号镇江常发广场5号楼三层307室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29f320e411c884fb3cc978e52be5619b",
+      "name": "镇江元华医养养老产业发展有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "开发区齐梁路88号融锦广场25-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e1a41865b4c559d3ec07a68f3cbd99f",
+      "name": "苏州普康智慧养老产业科技有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "润康城10栋1单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fe15899f50accf8a96321e9b3e6d7a1",
+      "name": "江苏瑞德信息产业有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "水关路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3367e24e07fd06e00e671e222059aefa",
+      "name": "镇江句容市幸福苑养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "句容市开发区崇明路北二巷10幢103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "363f4c05e6fa2fb21bb621f2cadcf2ec",
+      "name": "丹阳市康乃馨养老护理服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "南环路凤凰新村45号1单元201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43ad9c16acf2cc1a06ea9f93608ed29b",
+      "name": "扬中市暖阳里养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "扬中市",
+      "address": "扬子中路301号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44abf1b965fc4c3c8e3855fedf4e9724",
+      "name": "丹阳界牌镇界牌新村居家社区养老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "界牌镇界牌新村六号会所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48416eb35a4f77ed40cca2fb01fc6b7a",
+      "name": "镇江市润州区康乃馨惠民服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "长江路99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c90092bcd28116f563ca2b7bdb9f8d5",
+      "name": "镇江市丹润康养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "常发广场6幢1503室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5131a5141cf558468bbeb098d14b479f",
+      "name": "丹阳市双诚养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "轮船站路40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "522f1a137fd885d8e836013a81913b34",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "京口区",
+      "address": "丹徒区新城家园西区12栋1-2层12-2室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c19498f565962bbd874ed92c3091419",
+      "name": "苏州普康智慧养老科技产业有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "京口区",
+      "address": "大市口街道城隍庙街6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "622d20f707784feb9c4bbf0f0ccfff68",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "丹徒区新城家园西区门面房12栋1-2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "65f6b1b3785959da05546d29675c9d1c",
+      "name": "丹阳市中康综合为老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "江苏丹阳市延陵滨河凤凰城15栋中康社区餐厅",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "672920d17366b640e09b8d56f5697d0f",
+      "name": "乐惠居养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "京口区",
+      "address": "贺家弄27号乐惠居",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69da55c8150e7acc1ee3d8abcd434310",
+      "name": "宁林养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "汤甲村汤甲综合服务大楼五楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e70e81b9aa240a6a1465cbd984f3626",
+      "name": "镇江玖护养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "大路镇瑞峰嘉苑普照卢门面房4-11、4-12",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7280755107da4be5a34eae033746e944",
+      "name": "镇江市颐乐家养老产业有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "京口区中南世纪大三期19幢一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "72c10574718f6f6b2087788a4fa5f0a4",
+      "name": "镇江欣安健康服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "京口区我家山水瑞雪苑2幢801室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "758a8b6d55a2eb719b60b866557089cf",
+      "name": "镇江苏逸通养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "健康公寓6-9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "793a29178975c478557b44e852f76c9e",
+      "name": "镇江聚力养老管理服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "扬中市",
+      "address": "明珠湾434号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a880d7eb181fbe9316130e05e208b77",
+      "name": "镇江市润州区康乃馨惠民服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "长江路99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cec10183c4c853a0b965f3c61a8ff92",
+      "name": "镇江玖护养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "镇江新区大路镇瑞峰嘉苑普照卢门面房4-11、4-12",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "928a73f53f67dfa61531775350aa5f9b",
+      "name": "丹阳市天与综合为老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "云阳街道爱家尚城A3#",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "933c63f84e418bd56d08e4d86a08dd46",
+      "name": "镇江市中鼎枫晚亭助老助残服务中心连锁机构",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "凤凰家园2幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93f772f306d721d6bf69b603e4460916",
+      "name": "康力元医疗科技有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "南京市玄武区华利国际46楼4612室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95f48f79111a92289938f310e2566a11",
+      "name": "丹阳市丹诺康养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "金陵西路88号吾悦广场办公楼2幢2103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c850b47d9a79c7c393973c92c532af6",
+      "name": "苏州市福爱养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "苏州高新区鹿山路369号国家环保产业园39栋317室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0816eadf4b40ff052fc1ae40e757c1d",
+      "name": "丹阳市九久春晖综合为老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "吕城镇荷花池小区党群服务站及小区10间物业用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a7850c1f7cb604c07ed3c9f6f70e2783",
+      "name": "青岛中康爱邻里智慧医养服务有限公司丹阳分公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "延陵镇滨河凤凰城15号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab2387d59fb3eacdfd922e19c86f44f9",
+      "name": "江苏爱瑞养老产业发展有限公司镇江分公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "京口区",
+      "address": "润州区中山西路59号西侧503室/505室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0ee05d816ca8b2ac2a678d7e12e4076",
+      "name": "镇江市暖阳养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "恒顺翠谷C3-111、112",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b46ff97083fecc75d2894a085abc6c58",
+      "name": "扬中康傅理养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "扬中市",
+      "address": "三茅街道扬子河北路37-38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6b77ba937d51541337d0241c10dbcaf",
+      "name": "康力元医疗科技有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "润州区",
+      "address": "雅居商务中心6楼616室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b801c4889fc2d8155e0e760b81bfb4fa",
+      "name": "镇江市丹诺康养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "京口区",
+      "address": "我家山水龙吟坊C区2幢第2层205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c07e5410d5bf86581ff1b15e64715569",
+      "name": "镇江人瑞养老产业管理有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "云阳街道南三环路丹阳高新技术创新园C1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ca8b698ff51635d7567ac7c2976373b1",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "扬中市",
+      "address": "上海市普陀区祁连山路111弄6号楼1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbc72e3ff559b3b2b23bfee6589b8253",
+      "name": "丹阳市瑞德综合为老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "新民中路201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf69b8478e454db496ba3a899ef2a3b5",
+      "name": "镇江新区悦心居家养老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "大港街道港南花苑社区居委会二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5b0510a89f13df120c61e3442514879",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "云阳路290号（云阳大桥旁）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecec1552d7af26b7e039f38a800a5cf4",
+      "name": "丹阳市安享养老服务有限公司",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": "丹阳市",
+      "address": "云阳镇汤甲村汤甲综合服务大楼5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f37ee86804e794de47e8409cf5771f82",
+      "name": "镇江市润州区悦心居家养老服务中心",
+      "province": "江苏省",
+      "city": "镇江市",
+      "district": null,
+      "address": "润州区蛋山路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

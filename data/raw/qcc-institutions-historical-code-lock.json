@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "sourceSha256": "6bc157e2695965ed8b1c85e82f6f8b7fa7d13102149f9f1512e9863b2489fd81",
+  "sourceRowCount": 41955,
+  "evidence": {
+    "filename": "养老机构信息.xlsx",
+    "parser": "scripts/build-qcc-institutions.py#code_status",
+    "verifiedAt": "2026-12-16"
+  },
+  "records": [
+    {
+      "id": "qi-6bc157e26959-7083",
+      "sourceRow": 7083,
+      "codeStatus": "valid",
+      "creditCode": "91220112MACUMKT05W"
+    },
+    {
+      "id": "qi-6bc157e26959-8017",
+      "sourceRow": 8017,
+      "codeStatus": "valid",
+      "creditCode": "91220602MA17HRHW19"
+    },
+    {
+      "id": "qi-6bc157e26959-10452",
+      "sourceRow": 10452,
+      "codeStatus": "valid",
+      "creditCode": "52310108734061443X"
+    },
+    {
+      "id": "qi-6bc157e26959-16719",
+      "sourceRow": 16719,
+      "codeStatus": "valid",
+      "creditCode": "52341302MJA751661Y"
+    },
+    {
+      "id": "qi-6bc157e26959-17640",
+      "sourceRow": 17640,
+      "codeStatus": "valid",
+      "creditCode": "52350105MJB6557357"
+    },
+    {
+      "id": "qi-6bc157e26959-18582",
+      "sourceRow": 18582,
+      "codeStatus": "valid",
+      "creditCode": "12360200MB1H65928P"
+    },
+    {
+      "id": "qi-6bc157e26959-18628",
+      "sourceRow": 18628,
+      "codeStatus": "invalid",
+      "creditCode": null
+    },
+    {
+      "id": "qi-6bc157e26959-18647",
+      "sourceRow": 18647,
+      "codeStatus": "invalid",
+      "creditCode": null
+    },
+    {
+      "id": "qi-6bc157e26959-21124",
+      "sourceRow": 21124,
+      "codeStatus": "placeholder",
+      "creditCode": null
+    },
+    {
+      "id": "qi-6bc157e26959-21701",
+      "sourceRow": 21701,
+      "codeStatus": "valid",
+      "creditCode": "12370983MB2330812L"
+    },
+    {
+      "id": "qi-6bc157e26959-22766",
+      "sourceRow": 22766,
+      "codeStatus": "valid",
+      "creditCode": "52410184MJY806451T"
+    },
+    {
+      "id": "qi-6bc157e26959-23934",
+      "sourceRow": 23934,
+      "codeStatus": "valid",
+      "creditCode": "52410702MJY589514P"
+    },
+    {
+      "id": "qi-6bc157e26959-27419",
+      "sourceRow": 27419,
+      "codeStatus": "valid",
+      "creditCode": "9142052633190758XW"
+    },
+    {
+      "id": "qi-6bc157e26959-27420",
+      "sourceRow": 27420,
+      "codeStatus": "valid",
+      "creditCode": "52420526MJH6012019"
+    },
+    {
+      "id": "qi-6bc157e26959-27422",
+      "sourceRow": 27422,
+      "codeStatus": "valid",
+      "creditCode": "124205260554123019"
+    },
+    {
+      "id": "qi-6bc157e26959-27653",
+      "sourceRow": 27653,
+      "codeStatus": "valid",
+      "creditCode": "124206260892835011"
+    },
+    {
+      "id": "qi-6bc157e26959-27654",
+      "sourceRow": 27654,
+      "codeStatus": "valid",
+      "creditCode": "12420626420562907L"
+    },
+    {
+      "id": "qi-6bc157e26959-28023",
+      "sourceRow": 28023,
+      "codeStatus": "valid",
+      "creditCode": "12421000732702534N"
+    },
+    {
+      "id": "qi-6bc157e26959-28024",
+      "sourceRow": 28024,
+      "codeStatus": "valid",
+      "creditCode": "12421003732715001N"
+    },
+    {
+      "id": "qi-6bc157e26959-28223",
+      "sourceRow": 28223,
+      "codeStatus": "valid",
+      "creditCode": "91421102MA7LMC9E3B"
+    },
+    {
+      "id": "qi-6bc157e26959-28355",
+      "sourceRow": 28355,
+      "codeStatus": "valid",
+      "creditCode": "12421126MB1E986393"
+    },
+    {
+      "id": "qi-6bc157e26959-28357",
+      "sourceRow": 28357,
+      "codeStatus": "valid",
+      "creditCode": "12421126MB1A33364Q"
+    },
+    {
+      "id": "qi-6bc157e26959-28358",
+      "sourceRow": 28358,
+      "codeStatus": "valid",
+      "creditCode": "12421126F86901430B"
+    },
+    {
+      "id": "qi-6bc157e26959-28359",
+      "sourceRow": 28359,
+      "codeStatus": "valid",
+      "creditCode": "12421126MB1A99005E"
+    },
+    {
+      "id": "qi-6bc157e26959-28360",
+      "sourceRow": 28360,
+      "codeStatus": "valid",
+      "creditCode": "12421126MB1D64825A"
+    },
+    {
+      "id": "qi-6bc157e26959-28361",
+      "sourceRow": 28361,
+      "codeStatus": "valid",
+      "creditCode": "12421126MB1D648410"
+    },
+    {
+      "id": "qi-6bc157e26959-28362",
+      "sourceRow": 28362,
+      "codeStatus": "valid",
+      "creditCode": "12421126MB1A04416F"
+    },
+    {
+      "id": "qi-6bc157e26959-28739",
+      "sourceRow": 28739,
+      "codeStatus": "valid",
+      "creditCode": "124228274222159683"
+    },
+    {
+      "id": "qi-6bc157e26959-28802",
+      "sourceRow": 28802,
+      "codeStatus": "invalid",
+      "creditCode": null
+    },
+    {
+      "id": "qi-6bc157e26959-28839",
+      "sourceRow": 28839,
+      "codeStatus": "valid",
+      "creditCode": "12429006MB0W34891D"
+    },
+    {
+      "id": "qi-6bc157e26959-28840",
+      "sourceRow": 28840,
+      "codeStatus": "valid",
+      "creditCode": "124290063524017999"
+    },
+    {
+      "id": "qi-6bc157e26959-31354",
+      "sourceRow": 31354,
+      "codeStatus": "valid",
+      "creditCode": "91440705MAD9CCUD4W"
+    },
+    {
+      "id": "qi-6bc157e26959-32157",
+      "sourceRow": 32157,
+      "codeStatus": "valid",
+      "creditCode": "12441900457229665F"
+    },
+    {
+      "id": "qi-6bc157e26959-33963",
+      "sourceRow": 33963,
+      "codeStatus": "valid",
+      "creditCode": "91500225MA614CKN9M"
+    },
+    {
+      "id": "qi-6bc157e26959-34983",
+      "sourceRow": 34983,
+      "codeStatus": "placeholder",
+      "creditCode": null
+    },
+    {
+      "id": "qi-6bc157e26959-34984",
+      "sourceRow": 34984,
+      "codeStatus": "placeholder",
+      "creditCode": null
+    },
+    {
+      "id": "qi-6bc157e26959-35127",
+      "sourceRow": 35127,
+      "codeStatus": "valid",
+      "creditCode": "91500240MA6064D122"
+    },
+    {
+      "id": "qi-6bc157e26959-38774",
+      "sourceRow": 38774,
+      "codeStatus": "valid",
+      "creditCode": "125301034313907760"
+    },
+    {
+      "id": "qi-6bc157e26959-38786",
+      "sourceRow": 38786,
+      "codeStatus": "valid",
+      "creditCode": "91530111MA6Q1G7G61"
+    },
+    {
+      "id": "qi-6bc157e26959-38807",
+      "sourceRow": 38807,
+      "codeStatus": "valid",
+      "creditCode": "91530111MABX42F50E"
+    },
+    {
+      "id": "qi-6bc157e26959-38882",
+      "sourceRow": 38882,
+      "codeStatus": "valid",
+      "creditCode": "52530129MJT3709944"
+    },
+    {
+      "id": "qi-6bc157e26959-41167",
+      "sourceRow": 41167,
+      "codeStatus": "valid",
+      "creditCode": "52640423MJY9212306"
+    },
+    {
+      "id": "qi-6bc157e26959-41184",
+      "sourceRow": 41184,
+      "codeStatus": "valid",
+      "creditCode": "52640500MJY978202D"
+    },
+    {
+      "id": "qi-6bc157e26959-41324",
+      "sourceRow": 41324,
+      "codeStatus": "invalid",
+      "creditCode": null
+    }
+  ],
+  "recordsSha256": "f533d94737188616bdffe9f49f6594fd704b0194eaa13def97d04c2ce6816be8"
+}

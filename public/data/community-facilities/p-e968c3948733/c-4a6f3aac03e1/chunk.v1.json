@@ -1,0 +1,404 @@
+{
+  "schemaVersion": "1.0",
+  "province": "青海省",
+  "city": "海东市",
+  "recordCount": 22,
+  "records": [
+    {
+      "id": "1f13e4de3cdd2a12b429186b9e800e2e",
+      "name": "青海有强社会服务有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "化隆县巴燕镇儿童福利院、社会福利中心1号养护楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1fe1e0606fed4a3082d4d27e7db8f722",
+      "name": "互助县南街社区老年日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "互助土族自治县",
+      "address": "天佑德大道华奥新宁苑19号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24221d08b4f44c09e7c7fda6b3cb1d49",
+      "name": "青海弘远医养健康产业有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "乐都区",
+      "address": "碾伯街道乐康路养老示范基地办公楼3楼301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2610de3e14814e529404c4c033061587",
+      "name": "互助县鼓楼社区老年日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "互助土族自治县",
+      "address": "安定西路鼓楼花园D-10号楼2单元2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3046caf6f9b1661a1f8601e5ae8e8203",
+      "name": "循化县惠康康养服务中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "循化撒拉族自治县",
+      "address": "循化县积石镇加入村和平路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "388796006fdf511e61cd95ac0236a8fe",
+      "name": "青海尚博就业创业服务有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "乐都区",
+      "address": "乐育助人品牌服务基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41e55189925244c18492a6703ce70f6d",
+      "name": "青海嘉特养老服务有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "化隆县群科新区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "432fa5046b8183572e90706b47eba4dc",
+      "name": "化隆县雄先乡养护院",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "化隆县雄先乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d60c08e2984dacdd64f0e70266aa94e",
+      "name": "循化撒拉族自治县社会工作服务中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "循化撒拉族自治县",
+      "address": "循化县天池路秀水大厦",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62f044439b69c6e0e19aa693055820f9",
+      "name": "青海嘉特管家家庭服务有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "乐都区",
+      "address": "新都花园郁金香苑5号楼1楼古城东社区日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62fc6a48c9fcbdbb6cb26a267e3a4c8a",
+      "name": "互助互相家政集团有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "循化撒拉族自治县",
+      "address": "文都藏族乡乡政府",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "747c66746a344188ba6766465daf667f",
+      "name": "互助县明珠社区老年日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "互助土族自治县",
+      "address": "天佑德大道合盛七彩明珠18号楼2单元3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88f6cb8653181d398c6a2838e734a4a5",
+      "name": "青海爱之暖社会工作服务中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "乐都区",
+      "address": "滨河北路隆泰家园六号楼日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac5f2eaa0f2740ec86dc0fda088b1d6e",
+      "name": "化隆县群科新区城北日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "城北日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac74d31bd6cb4e04ab3b903acf64e70c",
+      "name": "互助县西街社区老年日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "互助土族自治县",
+      "address": "花园路1号休闲佳苑10号楼4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5e548d63ba8af437ff0d9fbd93a6230",
+      "name": "化隆县舒心圣牛养老服务中心1",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "化隆县群科新区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7c9e7cb14cb44b7a0fd7473789e63c3",
+      "name": "化隆县巴燕镇城西日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "初级中学路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c65de6b2e4ebf5a9b4e19be46e86bac7",
+      "name": "青海有强社会服务有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "乐都区",
+      "address": "碾伯镇兴乐佳苑16-141",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de90c9d5e390b1449d0fcf2f068a4706",
+      "name": "化隆县昂思多普乐园",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "化隆县昂思多镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2452b5b7c174789a85e22f725adc4d9",
+      "name": "化隆县群科新区城西区社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "化隆回族自治县",
+      "address": "兴隆佳苑院内城西日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e66b70518467eba72c9e23e64c7dd89a",
+      "name": "青海爱巢养老服务有限公司",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "乐都区",
+      "address": "西宁市城西区海晏路79号12号楼科教大厦19楼C-134号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd3b1b6715034fac8a75a585b30c7258",
+      "name": "互助县东街社区老年日间照料中心",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "互助土族自治县",
+      "address": "东新街新安苑4号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

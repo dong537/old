@@ -1,0 +1,548 @@
+{
+  "schemaVersion": "1.0",
+  "province": "青海省",
+  "city": "海北藏族自治州",
+  "recordCount": 30,
+  "records": [
+    {
+      "id": "2b677751c6209ac0cd138b45bf6848bb",
+      "name": "东川镇养老综合服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "海北州门源县东川镇孔家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31d1aa0f5cc58b88312756fc4e7a2f94",
+      "name": "刚察县志远社会工作服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "城北社区北大街5号（原森林公安院内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35a0f9aa0963217123ecb7ac14cd7597",
+      "name": "泉口镇养老服务活动中心养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "门源县泉口镇旱台村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37fcfc6d22964b59ca9d74f24c0f8c2d",
+      "name": "康乐社区日间照料中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "门源县浩门镇城东区康乐路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "432856ee1ad7d1f6e81347b94c7d903a",
+      "name": "门源县颂暖社会工作服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "海北州门源县浩门镇街心花园5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "449d0f49ac6a8a526dc0b96d631d9a3e",
+      "name": "海晏县博爱社会工作服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "海晏县",
+      "address": "青海湖路19-30",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44a3e9a3bb0c33340a3502ba9f905fd5",
+      "name": "浩门镇气象路社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "海北州门源县浩门镇东秀水花园二期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4cc21e139b519d3553a4fc84574eec89",
+      "name": "沙柳河镇尕渠村助餐点",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "沙柳河镇尕渠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ef354dea8045385b1f677b6cbcc8976",
+      "name": "海晏县区域性养老服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "海晏县",
+      "address": "将军路与原子路交叉口东南60米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6398025a847f76293aeaaff51ba03909",
+      "name": "沙柳河镇果洛藏贡麻村助餐点",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66001cbef3fb10d3152178596d99140b",
+      "name": "北山乡养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "北山乡沙沟梁村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74d1fe5e3631995a230dd839bd5addb1",
+      "name": "西滩乡上西滩村互助幸福院",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "海北州门源县西滩乡上西滩村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7593ce8e90e9ed5608e33c5cfbfe7d63",
+      "name": "马场社区嵌入式养老服务设施",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "青石嘴镇马场社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82505e66bc3b64c6c883c324ffd258d8",
+      "name": "沙柳河镇潘保村助餐点",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "沙柳河镇潘保村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "849ebc766f36012db8a6d76a3873ccd7",
+      "name": "扎麻什乡养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "祁连县",
+      "address": "扎麻什",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85ea9e1c429f05df0a91bbfaf375e9c5",
+      "name": "沙柳河镇河东新村助餐点",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86478deca528c82ec77b068038ba237c",
+      "name": "刚察县华康社会工作服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "沙柳河镇城西社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "881459712b6246faa8ab4b53e95f52e5",
+      "name": "刚察县城西社区日间照料中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "拉色波17-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bfb095466eecb32acf94cb5f5589216",
+      "name": "城西社区嵌入式养老服务设施",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "祁连县",
+      "address": "八宝镇城西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e46efcbc1a63a61a6ace2319ec13897",
+      "name": "仙米乡养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "仙米乡大庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94efa66908c7a25f71f0f5010c8a38f7",
+      "name": "伊克乌兰乡角什科贡麻村互助幸福院",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "伊克乌兰乡角什科贡麻村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a625ed8bf8f6c2c4721b7f819b61138",
+      "name": "麻莲乡养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "海北州门源县麻莲乡瓜拉村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a368aae1d52ac735269751965630e60f",
+      "name": "峨堡镇养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "祁连县",
+      "address": "峨堡镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bede09423c612f610a15df32f6a2531c",
+      "name": "默勒镇养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "祁连县",
+      "address": "默勒镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7126132b54fd6492c9f4b62f794221e",
+      "name": "青海欣瑞苑养老服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "海北州门源县浩门镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d41b83ac46679bfdef4362737ed33b62",
+      "name": "花园社区嵌入式养老服务设施",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "花园东路二巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9ff5ce2b5941b90e511dd85b580ec46",
+      "name": "沙柳河镇城东社区助餐点",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "沙柳河镇城东社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1de06f5f84eb238539ff7c335a43b41",
+      "name": "西滩乡养老服务活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "address": "西滩乡人民政府旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eac27d2c2196c3b36cbcf4269f1c746f",
+      "name": "沙柳河镇职工文化广场老年活动中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "刚察县",
+      "address": "沙柳河镇职工文化广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd38072b80af7df31bf6e5c5dd9b7837",
+      "name": "祁连县馨宇社会工作服务中心",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "祁连县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

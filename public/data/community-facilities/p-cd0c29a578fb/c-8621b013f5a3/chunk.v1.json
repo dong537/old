@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "province": "新疆维吾尔自治区",
+  "city": "博尔塔拉蒙古自治州",
+  "recordCount": 4,
+  "records": [
+    {
+      "id": "08ef78f07ed82cf1c9892ff984baf780",
+      "name": "博乐市长城社区老来乐居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "博乐市",
+      "address": "建国路88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a823dc55b34ec1ad78aef8df15e7a1f7",
+      "name": "精河县丽姐家政服务部",
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "精河县",
+      "address": "新疆博尔塔拉蒙古自治州精河县城镇文化南路6号云展都汇国际小区商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1e6297fb9d7990d099aaea197acd613",
+      "name": "博乐市爱康老年病医院有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "博乐市",
+      "address": "新疆博州博乐市联通路1号（原水利局办公楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4688b9e7552cb035a1ae0d57dd8f026",
+      "name": "精河县卓越社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "精河县",
+      "address": "交通路7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

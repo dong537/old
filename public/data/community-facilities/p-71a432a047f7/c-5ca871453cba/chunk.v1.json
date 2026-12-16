@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "铁岭市",
+  "recordCount": 4,
+  "records": [
+    {
+      "id": "120c300588ff4d0084ec2576f0e4d806",
+      "name": "开原市下肥镇中心卫生院",
+      "province": "辽宁省",
+      "city": "铁岭市",
+      "district": "开原市",
+      "address": "下肥镇西下肥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1048233d74a0edd9394f2a3fb5f10a9",
+      "name": "铁岭市银州区凯旋城居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "铁岭市",
+      "district": "银州区",
+      "address": "龙山乡正南国际凯旋城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a26e9ec8ccae08360b0475d6d3582599",
+      "name": "开原市夕阳红文化事业发展有限公司",
+      "province": "辽宁省",
+      "city": "铁岭市",
+      "district": "开原市",
+      "address": "兴顺街36号9",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e99f1e5810f08e5a9fe8fb27d612f58d",
+      "name": "铁岭乐康享居家养老科技服务有限公司",
+      "province": "辽宁省",
+      "city": "铁岭市",
+      "district": "铁岭县",
+      "address": "经济开发区茨榆台75幢1-1-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "1.0",
+  "province": "青海省",
+  "city": "海南藏族自治州",
+  "recordCount": 24,
+  "records": [
+    {
+      "id": "01135f31ad2119740884b938f1cc8caa",
+      "name": "兴海县河卡社区日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "兴海县",
+      "address": "河卡镇种羊场乡镇府旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04d82e54fe1a4cec94b447a9ca42de49",
+      "name": "贵德县城西社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "河阴镇城西居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e79dc431e18f5e1a1e56b623c6ba39a",
+      "name": "贵南县启善社会工作服务中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵南县",
+      "address": "茫曲镇文化路滨河小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "103e5e4cd6904050abbb3e01c8469814",
+      "name": "贵德县东河社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "河东乡东河社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f53b46e562205491383dcd9de3c3ab4",
+      "name": "青海天颐养老服务有限公司",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "共和县",
+      "address": "恰卜恰镇城南社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21ca24c28a68e604ad02575e4acf8800",
+      "name": "兴海县温泉社区日间照料中心@",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "兴海县",
+      "address": "温泉乡长水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29cdb4d47b753317ef1791d383bad650",
+      "name": "青海省家多宝养老为老服务中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "环城南路贵德县老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d44d581512369a87a43ff0b9893ed45",
+      "name": "1共和县政和日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "共和县",
+      "address": "香卡壹号院15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d776bb630a54612aedfb15977c78423",
+      "name": "贵德县常牧社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "河东乡周家村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33d0561c6940014d7972e445284165aa",
+      "name": "西宁市城西区巾帼居家养老服务中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "同德县",
+      "address": "西宁市城西区虎台二巷，",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36d9cc4d686a446714953201ff5165d6",
+      "name": "兴海县城东日间照料中心//",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "兴海县",
+      "address": "和平路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d2f471d0a7f45a5ab2ba45b603381db",
+      "name": "贵德县古城社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "河阴镇郭拉村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b5d600ebb354835884fcf27769dbb73",
+      "name": "贵德县曲丹峪老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "常牧镇曲丹峪大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fe70697c4b4d46222985b8d63303670",
+      "name": "唐谷镇日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "同德县",
+      "address": "唐谷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "621d4ca42eec49ef8a47e6eaa83139b8",
+      "name": "贵德县城东社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "河阴镇城东社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e0f91d02eb46b4aa920833f0fa22e89",
+      "name": "共和县城东日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "共和县",
+      "address": "倒淌河巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a7184311e32061566c2c57993fec8c4",
+      "name": "贵南县城西社区嵌入式养老服务中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵南县",
+      "address": "茫曲镇宇拓路格桑花园小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1c678423f8099a36180af5b4369ff91",
+      "name": "河北乡日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "同德县",
+      "address": "河北乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9ff2f8259ef8de728e1bac3ac1636cc",
+      "name": "1共和县黄河路日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "共和县",
+      "address": "恰卜恰镇黄河北大街70号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d364b7e7e77248b8a27164d4475e3a51",
+      "name": "贵德县林荫社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "贵德县",
+      "address": "河阴镇城西廉租房小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d701a176b1599280ff5bba81fa784d5c",
+      "name": "兴海县东格尔居家养老服务中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "兴海县",
+      "address": "子科滩镇西大街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd92b5086b3c48509a224fc1d1d5052d",
+      "name": "恰卜恰镇城南老年日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "共和县",
+      "address": "同德西路64号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eaf122488f9e465b8280f570b02cd351",
+      "name": "兴海县城南社区老年人日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "兴海县",
+      "address": "城南社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2d73283ffac338ece04f51b8add075f",
+      "name": "尕巴松多镇日间照料中心",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "district": "同德县",
+      "address": "尕巴松多镇武装部对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

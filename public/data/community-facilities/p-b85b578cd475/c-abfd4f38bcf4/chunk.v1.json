@@ -1,0 +1,692 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "枣庄市",
+  "recordCount": 38,
+  "records": [
+    {
+      "id": "02bd952dda6e59886bebc5a6ff8a1d42",
+      "name": "康顺养老产业发展有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "峄城区",
+      "address": "中文化路街道振兴路和吉品街十字路口南100米路东231号办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bbf141bdf54277c7f70ff2b13cdd75d",
+      "name": "滕州滕善吉养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "荆河街道杏坛路与马号街交汇处往东50米九州写字楼4楼406室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ce3ad0d36720dbc1ae54935f95c22ce",
+      "name": "枣庄宜康健康管理有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "薛城区",
+      "address": "来泉巷18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fad94fb4f889a7ac09fdead2c106057",
+      "name": "滕州市老来客养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "级索镇耀国路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "181749dfc20e436957699376b0f7a1ea",
+      "name": "枣庄未来家养老产业发展有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "荆河街道荆河西路516号翔宇大厦1202-03室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1b97f561035c3edabd25df6a3953e294",
+      "name": "垎塔埠街道官庄社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "市中区",
+      "address": "各塔埠街道官庄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "22118f57e3b10c7f8b6bbdf013cbda11",
+      "name": "滕州市益馨社会工作发展服务中心",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "善南街道丁庄居",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39a68208182d416dfbe554d2b8d48383",
+      "name": "枣庄和煦里健康产业有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "市中区",
+      "address": "光明路街道建设路同兴家园1号楼1号门市，市中区助联体服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3adda03102401bde744db6dfed919b0e",
+      "name": "山东正源医康医疗服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "龙泉街道南侯庄东街房西数3户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f68d6ac5d2dd4c4ee82c48eb88cc00e",
+      "name": "枣庄康顺家政服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "薛城区",
+      "address": "临城街道燕山路与福泉巷交叉口东侧路南自西向东数第四间门市门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3fa53e8e900832583add819b28420543",
+      "name": "爱合颐养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "峄城区",
+      "address": "沿河西路27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "477e0c9bc251b9bb775781f9fb76ffe7",
+      "name": "枣庄悦享家医养健康有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "峄城区",
+      "address": "峄城坛山街道凤凰路与仙坛路交叉口东南320米（仙坛老年公寓）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e01eb567efa269cc51e6f2601d183f0",
+      "name": "康顺养老产业发展有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "市中区",
+      "address": "中文化路街道振兴路和吉品街十字路口南100米路东231号办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5550365531d739016a8cf4e22a5fb27e",
+      "name": "全护通护理有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "荆河街道九州清晏公寓411号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57652607095742f688b82042d32fb525",
+      "name": "滕州市康立医院有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "级索镇时庄村东120米203省道北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d821441bfef8375ba744dc904fc1d5f",
+      "name": "枣庄市峄心养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "峄城区",
+      "address": "宏学南路熙悦府2号楼103室门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "605f890bb38dab7c307338530d19831d",
+      "name": "枣庄市和和养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "市中区",
+      "address": "龙头路体育馆院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "640983c6237a54f45dc3cc38ec749866",
+      "name": "滕州康怡养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "龙泉街道警培小区8号楼西9号营业房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79ae2f36b7fd21bc9bd4c5bbbfcfa026",
+      "name": "枣庄市台儿庄区心安养老服务有限责任公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "台儿庄区",
+      "address": "台儿庄马兰屯镇运河大道4099号公馆308商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a3655da7c8dfc35e6aea593004d8636",
+      "name": "枣庄鑫康养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "市中区",
+      "address": "永安镇光明大道S1888号3号时代公馆B座",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473ec8f5f0173f5843b03008c",
+      "name": "峄城区底阁镇东甘寺村幸福院",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "峄城区",
+      "address": "底阁镇东甘期寺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e0d496f8bbc2ee032490b91c2cccd87",
+      "name": "枣庄阳光到家养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": null,
+      "address": "薛城临城街道古路街财富大世界E区5号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "914e58727120dfe12a36fe3af96da014",
+      "name": "枣庄福之康养老服务有限责任公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "北辛街道塔寺北路2568号院内一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a259f521a44a2c2742de6c633b925c0",
+      "name": "山东国欣颐养集团枣庄中心医院",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "薛城区",
+      "address": "祁连山路2666号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cd749edd34288fcfb981e01d491d16a",
+      "name": "枣庄阳光大姐家政服务有限公司滕州分公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "北辛街道北辛中路拓展大厦B座5001-2室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8E9ECDE7E0503C0A10077544",
+      "name": "花城社区日间照料中心",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "薛城区",
+      "address": "花城社区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8C47333E0503C0A11073F3D",
+      "name": "北辛街道综合养老服务中心",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "北辛街道新兴中路42-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4653484371a4ebebda265ba2c9aba8b",
+      "name": "青晖康养服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "荆河街道振兴南路上善家园小区门市18--16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2cb220ad8a95c86979a38ab31d79710",
+      "name": "枣庄阳光到家养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "薛城区",
+      "address": "薛城临城街道古路街财富大世界E区5号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b689dac34d777f932114f14aca80a91b",
+      "name": "矿区街道北马路社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "市中区",
+      "address": "矿区街道北马路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c782bce5d1c64a810c7e39f655fe4b67",
+      "name": "枣庄阳光大姐家政服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "薛城区",
+      "address": "中区振兴中路63号(枣庄市妇女儿童活动中心院内北一楼)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfdf744c4b016dd7c796d5ef4953baee",
+      "name": "滕州市高雅厚德养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "龙泉街道赵楼居5巷3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d574c180e0ecce0fa7cbc997acccd33e",
+      "name": "山东老来俏健康养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "荆河街道大同南路399号天客来小区19号楼3037铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb29e15b05b50ab1a2d7c6e1895238ad",
+      "name": "滕州兼爱智慧养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "北辛街道善国北路路西39号丙25号营业房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb60995facb66e08c6e9194577432f2a",
+      "name": "滕州市长护社区养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "龙泉院党群服务中心二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f261475bafb2e77c64dbea24fba84025",
+      "name": "康顺养老产业发展有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "台儿庄区",
+      "address": "中文化路街道振兴路和吉品街十字路口南100米路东231号办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f55bc0692ec4e021f44716b661423161",
+      "name": "枣庄满中满养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "荆河街道荆河中路翔宇儿童城二楼2B008",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fae44beaad96111f64c68dd1f644df2f",
+      "name": "滕州市心安养老服务有限公司",
+      "province": "山东省",
+      "city": "枣庄市",
+      "district": "滕州市",
+      "address": "龙泉街道金河湾A区15号楼一层101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "schemaVersion": "1.0",
+  "province": "新疆维吾尔自治区",
+  "city": "和田地区",
+  "recordCount": 47,
+  "records": [
+    {
+      "id": "01bb82f4d08d05074c6e75eb36da1d8b",
+      "name": "和田市乌鲁木齐南路社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "古勒巴格街道乌鲁木齐南路二环南路106号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05e0f9727e2570a46c3c463f9ef0f4b5",
+      "name": "新疆煦阳亚新信息科技有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "民丰县",
+      "address": "新疆和田地区墨玉县奎牙镇阔时科瑞克村委会158-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a9d9ac730c6f31fc38a697802e0e3ce",
+      "name": "洛浦县温柔家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "新疆和田地区洛浦县城区街道英买里社区东西商业街2-322号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1891d4e56ba240b98794440a79cadafc",
+      "name": "于田县新城区建德社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "于田县",
+      "address": "民政社会福利院区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2020895a07a06aa8f84e9cdf82cc0db3",
+      "name": "新疆煦阳亚新信息科技有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "新疆和田地区墨玉县奎牙镇阔什科瑞克村委会158-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28161d23850f4a789e71b0732393c785",
+      "name": "和田市纳尔巴格街道民心社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "纳尔巴格街道民心社区台北东路群库勒巷49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d5c91e7e8e54a61a833e6001a249ee7",
+      "name": "墨玉县波斯坦社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "博斯坦街道博斯坦社区北路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32b65a7b46ecacee525f056f720fc78d",
+      "name": "皮山县朝阳日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "皮山县",
+      "address": "建设路12号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35b857a7dde68180fa0f33a49ce87821",
+      "name": "新疆乐夕阳养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "波斯坦街道兴民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4108d15c86864b9d9ac48d23c3841323",
+      "name": "墨玉县古则社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "古则社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "469fd3446cb444344d8414e7c216e4c1",
+      "name": "民丰县民政局社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "民丰县",
+      "address": "滨河南路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c784f2a540f448d8d2b28b14c679184",
+      "name": "洛浦县兴业社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "城区街道玉龙湾路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5207d64bf95668e0c98249b8e5dd39c7",
+      "name": "策勒县益民家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "策勒县",
+      "address": "新疆和田地区策勒县策勒镇渠勒村2小队68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58cbff55116a357e72570b2c3198ff4b",
+      "name": "皮山县萨干日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "皮山县",
+      "address": "新城街道萨干社区幸福路130号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67bac3ee4ff7411a9eceed23a291d5e4",
+      "name": "策勒县色日克街道色日克社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "策勒县",
+      "address": "色日克街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "724f54813c7d596a409913739e923818",
+      "name": "和田地区智慧嘉民政服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "塔乃依南路158号嘉华园写字楼7楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73855dbb37744bf6bd042fec7b7e563d",
+      "name": "墨玉县众和社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "博斯坦街办兴民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "881086ee6b774a499e221666b4b322a1",
+      "name": "于田县团结社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "于田县",
+      "address": "民政社会福利园区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b90d8d97a3a2cdc0f5f049584c2e61a",
+      "name": "洛浦县众康民政服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "新疆和田地区洛浦县洛浦镇阳光小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f1e2e9688784a4f88d769e955918972",
+      "name": "和田市拉斯奎镇沙陀社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "拉斯奎镇沙陀社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8fb5752eb011444d9b5a174724bd6775",
+      "name": "于田县玉成社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "于田县",
+      "address": "民政社会福利园区3号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cfaa1af643f8caf92267afa907759c6",
+      "name": "和田市爱心社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "北京和田工业园区滨河路8号412号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d0421653857fdfec28fe4cc0faddbf7",
+      "name": "洛浦县博爱家庭服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "新疆和田地区洛浦县城区街道办事处英买里社区东西商业街138号2-3-320室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e8b39a7b0a1935d2687708e4e63effe",
+      "name": "洛浦县宏安人力资源服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "新疆和田地区洛浦县城区街道古里巴格社区朝阳路125号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0593369a3224e3f9985ab4d3822351e",
+      "name": "和田市古江巴格街道塔木巴格社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "古江巴格街道塔木巴格社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a12371394ec537c12e79d8ce7b657b35",
+      "name": "尼勒克县焕康沅养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "民丰县",
+      "address": "文化东路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5d1f8907ec44a873ca20693cb3f4d3f",
+      "name": "和田市玉都护理服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "新疆和田地区和田市伊里其乡夏玛勒巴格片区柳树社区19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a88f12181bcd0c26ae6e65840e65ac6e",
+      "name": "策勒县色日克街道玛合玛勒社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "策勒县",
+      "address": "新疆和田地区策勒县玛合玛勒社区天津小区党群服务中心对面日间照料中心（整个楼一层二层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac9e97b9063c4878aa70f4fca76dc9b5",
+      "name": "皮山县繁荣社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "皮山县",
+      "address": "老城街道办爱民社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0fe77a620434ee897fe2c8c36f0ebe8",
+      "name": "和田市纳尔巴格街道滨河社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "纳尔巴格街道滨河社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2c851f3913d44b49d51db4ae617a071",
+      "name": "墨玉县滨河社区居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "其乃巴格街办滨河社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5c225bb661bae5350cec9143820183a",
+      "name": "洛浦金庚罗科曼康复医疗中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "北京东路120号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6fb678a81874ed892867e682f2c1369",
+      "name": "和田市肖尔巴格乡英巴格社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "肖尔巴格乡英巴格社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be0aa6803622d91c328eb5469757f109",
+      "name": "皮山县绿洲社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "皮山县",
+      "address": "工业园区创业东路10号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3eb245fa1a946a690b3d9773b134357",
+      "name": "洛浦县库拉买里社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "和田路367号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0a678b20230e08c625eea7a3e656506",
+      "name": "于田县库尔班大叔助老志愿者服务队",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "于田县",
+      "address": "新城区街道和谐社区玉城西路84号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de412524901ab2cba0912b3dcf91894c",
+      "name": "新疆慈祥妈咪家政服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "策勒县",
+      "address": "新疆和田地区策勒县玛合玛勒社区天津小区党群服务中心对面日间照料中心（整个楼一层二层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e02452c8ed9c9135a85fc71fda807109",
+      "name": "和田县睦社民政服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田县",
+      "address": "和田市古勒巴格街道塔乃依南路158号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3bf4bd4dbd7e9b22589b3832ebba74e",
+      "name": "皮山县进德民政服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "皮山县",
+      "address": "城镇街道繁荣社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3f97f959d4d569c33073a8da6d50f5a",
+      "name": "新疆格瑞达养老服务有限公司墨玉分公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "其乃巴格街道和墨路157号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6415f2e1645f3aad613226866a34683",
+      "name": "墨玉县众和社会工作服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "博斯坦街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebc802a79171659631a77bd731915650",
+      "name": "墨玉县爱鑫养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "新疆和田地区墨玉县现代农业产业园商业二区55-2-10二栋楼10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ece288f52431400c9b52807e72861d91",
+      "name": "墨玉县喀拉喀什镇同心小区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "斯孜街道同心路417号同心小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0a7f23de1cc4b47a5cac21c29ed0f50",
+      "name": "墨玉县斯孜社区居家养老服务中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "斯孜街办斯孜社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f18074979dc0b1913f344ca3aa8ff276",
+      "name": "和田市和美社区日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "和田市",
+      "address": "努尔巴格街道和平社区乌鲁木齐北路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3e3b320e48a4d259c7bd4d800d4c469",
+      "name": "洛浦县民乐社区老年人日间照料中心",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "洛浦县",
+      "address": "城区街道杭桂路267号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe6206176aa3fd07d67adab498d090a6",
+      "name": "新疆椿萱养老服务有限公司",
+      "province": "新疆维吾尔自治区",
+      "city": "和田地区",
+      "district": "墨玉县",
+      "address": "新疆和田地区墨玉县斯孜街道同心嘉园社区同心路417号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

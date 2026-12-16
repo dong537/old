@@ -1,0 +1,1394 @@
+{
+  "schemaVersion": "1.0",
+  "province": "安徽省",
+  "city": "芜湖市",
+  "recordCount": 77,
+  "records": [
+    {
+      "id": "002e3a233a68457ab2846010c59beaa5",
+      "name": "经开区龙山街道祥瑞社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": null,
+      "address": "祥瑞社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "01f45bba04834991802d690103e46830",
+      "name": "合肥瑶海静安养亲护养院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "无为市",
+      "address": "泰山社区党群服务中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "02852b7c41294776beee73bfbdc3df26",
+      "name": "芜湖市繁昌区繁阳镇新光社区日间照料中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "阳光花园B区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06e3fdd997ee492aa47632a4cfee1fe3",
+      "name": "湾里街道银湖社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "银湖小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0822d9749f6d03e5e8d48690bd0aee97",
+      "name": "圣庭湖畔社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "火龙街道圣庭湖畔小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b981c9bb43444748dfe365220d41fff",
+      "name": "裕溪口街道新三村社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "裕溪口新三村2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bec90bc6e524a9d9c14e7275437844a",
+      "name": "芜湖探索健康养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "南街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dd053d44a894ec495d7da1d4b076eac",
+      "name": "洗布山社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "张家山领秀城21幢门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0eb7f4a839514ca3908aec8d4e8a0f08",
+      "name": "四褐山街道曹姑社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "曹姑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "122efc8e0b6f429a49fd75c15750a76d",
+      "name": "芜湖智慧普康养老产业服务有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "赭麓街道旭日天都社区综合用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1331c8c6402e4284b1a0c67df7ab73fd",
+      "name": "潮音街社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "长江长2期39幢西侧1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15914d3349894676b081971f558f228b",
+      "name": "合肥瑶海静安养亲护养院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "无为市",
+      "address": "滨湖社区党群服务中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bb0a753e3ea4cec9a924e7bb2e0c2ac",
+      "name": "经开区龙山街道祥和社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": null,
+      "address": "祥和社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ddfe55fcc5546b295d60294871f6b91",
+      "name": "丽城社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "文津花园社区用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2265b1bc283b458d89c58b726f3e6b62",
+      "name": "李巷社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "江南春城小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "267dc90713424cd29def8a1e2bc7226e",
+      "name": "六郎镇中窑村养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "湾沚区",
+      "address": "村部旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b5b02953b064cb69f27269cbbe5b4bd",
+      "name": "新义村养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "白马街道新义行政村三元自然村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2cebaf839cb048bd8d1a3ac05770c0f8",
+      "name": "青山街社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "北京西路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d251c36c3004138bd342421b86625ae",
+      "name": "湾里街道华强社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "石城湖小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e6ca475b4f045fd908b7dcf6a736aac",
+      "name": "清水街道万春社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "万春花园西高层中心广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f48ab8bfcac4882b46e6f423fc63230",
+      "name": "汀苑社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "东方蓝海27号楼西面102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31836e2cd5914f37ab3ab2c5700fb116",
+      "name": "裕溪口街道新裕路社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "裕溪口沿江西路裕溪家园1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33ccdd6300a9d3b1d38b974cfcd3f60e",
+      "name": "襄安镇松院村幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "无为市",
+      "address": "襄安镇松院村党群服务中心内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3679265d674b49bd9ded2468ecfd2e1a",
+      "name": "瑞东园社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "瑞东园小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "369bd97e686044909db8c007544b8309",
+      "name": "陡门口社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "弋矶山街道福达花园4号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c5ac98eaf6f9bf916cc9625f2e52d23",
+      "name": "芜湖崇盛养老服务有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": null,
+      "address": "鸠江区湾里街道九华北路116号4#综合楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ced3efbf83942e39a3379b5012bd6e8",
+      "name": "芜湖市繁昌区繁阳镇新建社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "富鑫园12号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "459ce6dff0e446a3ad80a5c0f63cc3db",
+      "name": "禹王宫社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "中南街道技术监督局宿舍",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "514f5228ed3841af96e28825cfd628cf",
+      "name": "繁昌区横山桥幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "繁昌经济开发区横山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52469e61bd10479a90f9ecb9982209ba",
+      "name": "四褐山街道管山社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "管山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "550e457164f8f188d66cfb026967ad83",
+      "name": "芜湖安康通健康管理有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": null,
+      "address": "镜湖区荆山街道凯旋社区伊顿公馆4-15号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b9547d45c60412683fa1a345e26f0fb",
+      "name": "湾沚镇永丰社区养老服务中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "湾沚区",
+      "address": "都市花园北门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5dc1712a3776e49840f4380d4952d14a",
+      "name": "芜湖合顺智养科技有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "南陵县",
+      "address": "籍山镇籍山路南侧中央商业广场1幢2411室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f44b2e2ec8344a58bfc1d622e5762c2",
+      "name": "清水街道竹秀社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "竹秀三期共建房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62a6e28adae447418a881012e8d75d23",
+      "name": "三山街道养老服务中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "三山街道三华社区比华利山庄小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67bc6329b9af137dd0ed717740792739",
+      "name": "陶辛镇养老服务指导中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "湾沚区",
+      "address": "陶辛镇水韵村陶辛镇养老服务中心内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b8531c4f253495da8a169f7a9ff0c2b",
+      "name": "湾里街道凤鸣湖社区居家养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "湾里街道凤鸣湖社区社区用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "702bc219495bb73ad832b2ccfc4f5409",
+      "name": "南陵县佳家家政服务有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "南陵县",
+      "address": "籍山镇大港社区党群服务中心三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "708b329ac7c34e2ca9242df15a73ba45",
+      "name": "湾里街道合南社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "湾里街道合南社区社区用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7262be1a32d64fb29eb360428fe65e45",
+      "name": "芜湖市繁昌区繁阳镇新化社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "富鑫园小区12号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7681fe2c0d5d4e458690fba7350b54a7",
+      "name": "官陡街道鸠兹社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "鸠兹家苑和园南大门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "813d396c67ec4a8ab33990001b5248bf",
+      "name": "三山里社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "三山里华亭阳光小区物业楼2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "827a75f930867b2e8c9bc74a14208e25",
+      "name": "围山村养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "火龙街道围地颁发日期:2021 年10山村袁村自然村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87aa930ac28bdcc2c6c923f20ca4271d",
+      "name": "汤沟镇早映村幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "汤沟镇黄马村面坊自然村1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b586db4f81cfc896132278e23418887",
+      "name": "芜湖市繁昌区繁阳镇铁塔幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "繁阳镇安定小区28栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "962434eeb0b44ee9b4bc3384354b37ce",
+      "name": "三潭社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "江岸明珠2期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3d4ad2f50a44b67a582ecc424b32382",
+      "name": "柏庄社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "澛港街道柏庄社区居委会1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5c020899dac168363282449ae8b34fa",
+      "name": "籍山镇三连村农村幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "南陵县",
+      "address": "三连村卫生室楼上",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a758c7e2a8bb4887801831868c975c97",
+      "name": "兴隆街社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "金域蓝湾C1区4号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8246a482b6d41469e53e08e2b69ab76",
+      "name": "湾里街道石城社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "港湾嘉园内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a89cac89517d402c8483a134c154a97a",
+      "name": "花桥镇咸定村农村幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "湾沚区",
+      "address": "花桥镇咸定村村部旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a97d86b856b6e5c72b99b42eb465b352",
+      "name": "芜湖尊康医疗科技有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": null,
+      "address": "国家广告产业园8楼803",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac4767a901c24efa8e6afc1725422b0f",
+      "name": "清竹社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "金石新城小区（原白马街道卫生服务中心）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad12744891184379a9ebfd73f899bddc",
+      "name": "芜湖市繁昌区平铺镇新林社区日间照料中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "平埔镇新林社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af6dcd893544cd9cde6dd860d390ede8",
+      "name": "芜湖安康通健康管理有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "荆山街道凯旋社区伊顿公馆4-15号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b140d65d24d94a91810dd006d848543e",
+      "name": "儒林西苑社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "儒林西苑小区西门商业街S1#楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b20b55c94881e5f40647ee9675108f2d",
+      "name": "江湾社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "江湾社区党群服务中心旁的社区养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b268bbf322514c489a9724adba9fac22",
+      "name": "芜湖市繁昌区繁阳镇西苑社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "城西花苑小区大门口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5f696235eb23c0dd1c7aee165dc94e0",
+      "name": "家发镇官塘村农村幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "南陵县",
+      "address": "官塘村村部旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b763a54953f546248f50724aeec1025f",
+      "name": "中央城社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "中央城F区11栋一单元101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b828bd4f6bfe4588adb9559d9ffe13d6",
+      "name": "湾沚镇前进社区养老服务中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "湾沚区",
+      "address": "前进社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b95ada5dc9a843baa323402ed0859e37",
+      "name": "江城国际社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "瑞华苑小区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb82df08c42b43eeb6d121c639281ecf",
+      "name": "永盛花园社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "火龙街道永盛花园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bcc7cd38030b982b1f6b3c7950fb98f1",
+      "name": "马山村农村幸福院",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "南陵县",
+      "address": "马山村卫生室二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bcd6ac54eb64c536851991485bd28498",
+      "name": "芜湖援通智能化养老服务中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "官陡街道鸠兹家苑和园养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c583a7db03b24317a549e2347c2a3939",
+      "name": "红杨镇红杨树社区养老服务中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "湾沚区",
+      "address": "红杨镇中心商贸城小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c758a248d0424abaad572da875717010",
+      "name": "滨江社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "花津南路金域华府11栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8b95cd4597240148c2b3a0d1ad6a77d",
+      "name": "芜湖市繁昌区孙村镇黄浒社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "孙村镇黄浒街道老芜铜路103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9865ad094b24fb8889113ceea283cc3",
+      "name": "湾里街道金湾社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "金湾社区内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d714c3fe372d6158b2c25b4d4348cac2",
+      "name": "安徽周全养老有限公司",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "南陵县",
+      "address": "籍山镇玉带路54栋301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df7a0f748af44645b2fcfdfd60b863a4",
+      "name": "四褐山街道四湾社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "四褐山街道褐山路电力一村内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0badd1e81634ef8bd117cd2f12a2d92",
+      "name": "官陡街道赤铸山社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "赤铸山社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9f06fccb464488fbaf4adbfc1479891",
+      "name": "芜湖市繁昌区平铺镇平铺社区日间照料中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "平埔镇平铺社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ece7db73aa584766b148a9c604217bba",
+      "name": "芜湖市繁昌区繁阳镇云路社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "繁昌区",
+      "address": "金峨路与春谷路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef54c356e4b649198a609860ed60cbef",
+      "name": "滨江社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "镜湖区",
+      "address": "范罗山滨江社区翠铂湾1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f686a00abd3a42f7a662f15c4b9a01cd",
+      "name": "弋江区养老服务指导中心",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "弋江区",
+      "address": "龙湖街道西湖新城小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fdc21d400cfe42bba5dce60f315743ec",
+      "name": "四褐山街道四山社区养老服务站",
+      "province": "安徽省",
+      "city": "芜湖市",
+      "district": "鸠江区",
+      "address": "四山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

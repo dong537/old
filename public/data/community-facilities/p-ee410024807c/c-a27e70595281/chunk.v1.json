@@ -1,0 +1,566 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "珠海市",
+  "recordCount": 31,
+  "records": [
+    {
+      "id": "0636f67bc5c80d0266aafa8d9931314e",
+      "name": "珠海高栏港经济区仁爱康怡社会工作服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "南水镇南水街16号1栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d9fd32d72ee3414f551bee58cbeb244",
+      "name": "珠海市御康园养老服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "红旗镇富康路68号综合楼3楼302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16019817c5c447ed81aecec297a20794",
+      "name": "荷塘社区居家养老服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "横琴粤澳深度合作区濠江路968号华发首府悦天地商业三层316号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "168b433e3b4436be0ae11b03aadcadb1",
+      "name": "珠海市福乐社会工作服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "香洲区南屏镇十二村居家养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1cfc1aa3bd4acc38855e5ab8a1118959",
+      "name": "华发家政服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "香洲区",
+      "address": "屏湾一路199号南湾公交首末站(办公楼)3楼316",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "228ac3142ee444e2b31e344ae41eb491",
+      "name": "新家园社区居家养老服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "彩虹路2号横琴新家园9栋和10栋之间新家园社区居家养老中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29bb59174821e756b2ccf0fe05fae9e9",
+      "name": "珠海市斗门区百越社工服务社",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "斗门区",
+      "address": "井岸镇尖峰前路379号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231369580118069",
+      "name": "桂山镇居家养老综合服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "桂山镇吉祥巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231369580118074",
+      "name": "珠海市蒲公英社会工作服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "香洲区兴业路52号银桦新村1,2栋第二层商场A12内A102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4313c48157290f7ca143602653cd1caf",
+      "name": "珠海市向日葵社会工作服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "斗门区",
+      "address": "井岸镇毛山里东49号302房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5547d687ad0ef0f22598a0b324a249e6",
+      "name": "珠海市绿美家政服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "唐家湾镇唐家八一路23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62800f66197a401f917ec19f587c183f",
+      "name": "万山镇居家养老综合服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "万山镇港湾路21号2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "755445c4b51331ad0524e543e6b9eeab",
+      "name": "珠海市银龄通康养服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "斗门区",
+      "address": "井岸镇滨江路488号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "777538dd1ba78837ec6167843177767f",
+      "name": "珠海香洲福寿鑫康林养老服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "香洲区",
+      "address": "胡湾路30号5栋101房之2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e16fab3c2ed63c7db048e1f1f14dff6",
+      "name": "珠海康大物业服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "香洲区",
+      "address": "湖湾里五街43号201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bc5a8b9712babf8996fd53018dc5a0d",
+      "name": "珠海高新区厚德社会工作服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "高新区唐家湾镇港乐路1号A区厂房9层903B",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9310f04faacb2d3c3625fa70d10a7493",
+      "name": "珠海悦家家庭服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "三灶镇金海岸大道东502号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93d027babd6ab2ed38c03298380ec041",
+      "name": "珠海金湾福寿康养老服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "红旗镇永达路66号3#436室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4e74b7ea45ccf94be5fbd78b179bfb7",
+      "name": "横琴莲花社区居家养老服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "横琴粤澳深度合作区濠江路968号华发首府悦天地商业三层316号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b54b8bbacda7ee32680cdbbf47722c2a",
+      "name": "珠海市有莉有聚健康管理有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "红旗镇永泰路76号2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b81e08bcd62ab31d4d4588e7f69656cd",
+      "name": "珠海市御康园养老服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "斗门区",
+      "address": "白蕉镇万科魅力之城商业街21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc3fe35ca1d9f7b8357218831fc3d66f",
+      "name": "珠海为智居家养老服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "高新区唐家湾镇金唐路1号港湾1号科创园24栋C区5层505-2室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bcba1d412ffadac1c9a8c160741c7d14",
+      "name": "珠海悦家家庭服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "斗门区",
+      "address": "金湾区三灶镇金海岸大道东502号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfd7bf7b40dedf77aae4cb3a15009f4c",
+      "name": "华发家政服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "香洲区屏湾一路199号南湾公交首末站(办公楼)3楼316",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7cdfd78b51341c482aa0c091c97e29c",
+      "name": "小横琴社区居家养老服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "横琴粤澳深度合作区濠江路968号华发首府悦天地商业三层316号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d53c9a7671997d5bc2c01d22ccab1a96",
+      "name": "珠海市高新区唐家湾镇精诚护理工作室",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": null,
+      "address": "高新区唐家湾镇金唐路333号194栋203房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7e2cff461cabb97dab15af4b977c6af",
+      "name": "珠海中易中医诊所有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "香洲区",
+      "address": "迎宾北路1210号（鸿泰溪城花园）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e988adf61d0341d44342d8bac0609b2e",
+      "name": "珠海正圆青鸟颐养服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "香洲区",
+      "address": "心华路245号2栋413",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f08a70e1d77a81cc77699c831b5efc2f",
+      "name": "广东家和顺意职业培训学校有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "三灶镇金海岸大道东548号铺（家和顺意职业培训学校）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f386db00a64a0854f3f4fcb6bb672be8",
+      "name": "珠海斗门福鑫寿康静养老服务有限公司",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "斗门区",
+      "address": "斗门白蕉科技工业园白蕉南路27号D101-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8bd74fbbb4afd566f45d5d719f6e548",
+      "name": "珠海市金湾区恒爱社会工作综合服务中心",
+      "province": "广东省",
+      "city": "珠海市",
+      "district": "金湾区",
+      "address": "三灶镇中心村润福市场二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

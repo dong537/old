@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广西壮族自治区",
+  "city": "贵港市",
+  "recordCount": 2,
+  "records": [
+    {
+      "id": "581c257d8caf586f40b7008c647417ff",
+      "name": "覃塘区东龙镇区域养老服务中心",
+      "province": "广西壮族自治区",
+      "city": "贵港市",
+      "district": "覃塘区",
+      "address": "东龙镇东龙街犁壁山脚下（原东龙敬老院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "922a79917595859f9480633f8c6c0645",
+      "name": "贵港市港南区秀和社会工作服务中心",
+      "province": "广西壮族自治区",
+      "city": "贵港市",
+      "district": "港南区",
+      "address": "江二路27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

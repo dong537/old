@@ -24,7 +24,7 @@ test('reference directory places visible conditions before results and keeps evi
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDirectoryContent, {
     manifest, index, query: { province: 'hebei', city: 'shijiazhuang' },
   }));
-  assert.match(html, /class="[^"]*directory-workspace/);
+  assert.match(html, /class="[^"]*reference-directory-flow/);
   assert.match(html, /<aside[^>]*aria-label="查找条件"/);
   assert.ok(html.indexOf('aria-label="查找条件"') < html.indexOf('aria-label="全国养老机构来源线索列表"'));
   assert.match(html, /<summary[^>]*>[^]*查找条件/);
@@ -35,12 +35,13 @@ test('reference directory places visible conditions before results and keeps evi
   assert.match(html, /本来源未提供：护理型床位、月费用、机构星级/);
 });
 
-test('reference search leads into left-side region filters and right-side results', () => {
+test('reference search leads into region filters above full-width results', () => {
   const html = renderToStaticMarkup(React.createElement(InstitutionReferenceDirectoryContent, {
     manifest, index, query: { province: 'hebei', city: 'shijiazhuang' },
   }));
-  assert.match(html, /class="directory-workspace"/);
-  assert.match(html, /<aside class="directory-sidebar" aria-label="查找条件"/);
+  assert.match(html, /<section class="reference-directory-filter-band" aria-label="地区筛选"/);
+  assert.match(html, /<aside class="directory-sidebar reference-directory-sidebar" aria-label="查找条件"/);
+  assert.match(html, /class="directory-results reference-directory-results"/);
   assert.match(html, /aria-label="选择线索省份和可选城市" class="flex flex-col gap-3"/);
   assert.ok(html.indexOf('aria-label="检索养老机构来源线索"') < html.indexOf('aria-label="查找条件"'));
   assert.ok(html.indexOf('aria-label="查找条件"') < html.indexOf('aria-label="全国养老机构来源线索列表"'));

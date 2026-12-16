@@ -1,0 +1,800 @@
+{
+  "schemaVersion": "1.0",
+  "province": "西藏自治区",
+  "city": "拉萨市",
+  "recordCount": 44,
+  "records": [
+    {
+      "id": "13e238d74ec64ccb99941f6b4206549b",
+      "name": "曲水县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "福利院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1651da507e36ea6e4fd46881b24aab8e",
+      "name": "城关区洛欧老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "城关区",
+      "address": "夺底街道办事处隔壁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16c4dfa81bbe494aba20835b70c39b60",
+      "name": "林周县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "西藏拉萨市林周县卡孜乡康姆桑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1833372df12b67abce3871155799f4b3",
+      "name": "柳梧新区老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": null,
+      "address": "新村北路响冲小区日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1cb2722fdf7744c1898a558715f08c91",
+      "name": "堆龙德庆区德庆镇邱桑村农村幸福院",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "德庆镇邱桑村院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d4365c6157e4873a1d33573a207c16e",
+      "name": "城关区公德林街道幸福社区居家养老驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "城关区",
+      "address": "西藏拉萨市城关区娘热路67号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2047d49013db29397e235cccd2e657a8",
+      "name": "尼木县林岗村农村幸福院",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "尼木县",
+      "address": "塔荣镇林岗村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "311f99433a18809fe8dee89a750f2624",
+      "name": "西藏三沐居家养老照护有限公司",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "堆龙德庆区羊达街道工业园B区领峰智慧物流园501号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31d94b9429154bea8da1a8a7d8d92040",
+      "name": "城关区老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "城关区",
+      "address": "塔玛西路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36b251c0e726746ef8dfe27343093e0e",
+      "name": "林周县颐养综合服务中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "甘丹曲果镇甘曲路林周县颐养综合服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3dfe889f2ade41f0a12536c81c36878a",
+      "name": "古荣老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "古荣镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "409a0daf91284a93bce25789f469fe24",
+      "name": "城关区策门林老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "城关区",
+      "address": "吉崩岗街道噶丹康桑巷子内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ad434444aca37da641ece0153713ee6",
+      "name": "曲水县四季村养老驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "西藏拉萨市曲水县才纳镇四季吉祥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4eb891788c7b46e192fdc304b1ddc77d",
+      "name": "林周县色康村互助养老睦邻点",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "甘曲镇残疾人就业扶持中心商品房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "692b3592f62f42879fee6cf64bec6dd7",
+      "name": "城关区纳金路北老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "城关区",
+      "address": "西藏拉萨市城关区纳金路北社区居民委员会内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6efa547e4b64c04d17b77e5f93568e85",
+      "name": "曲水县才纳村农村幸福驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "才纳村才纳4组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7888086535b394cedefcb53cf8bb8ac1",
+      "name": "曲水县曲甫村农村幸福驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "曲水镇曲甫村村委会对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cf68eedb5f8b07e335eade69552c5dd",
+      "name": "达孜区西藏三沐居家养老照护有限公司",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "达孜区",
+      "address": "堆龙德庆区羊达街道工业园B区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d4a2df080534667b45a78c5231b2bcd",
+      "name": "拉萨市老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "达孜区",
+      "address": "五保集中供养服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ea4750b9b32dbce12937ab118d434c8",
+      "name": "林周县唐古镇唐古村农村幸福院",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "唐古镇唐古村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80c0ee22121a30b3e907e01df6205908",
+      "name": "曲水县江村养老驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "南木乡江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8de371d9068e8aa1d310464b5468f676",
+      "name": "堆龙德庆区林琼岗老年人日间照料",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "林琼岗退休基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96d71c1ed404ca883ebeaac92ca9f589",
+      "name": "白林社区养老驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "城关区",
+      "address": "鲁固路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "98175706c1774316ab65b9c7c6997468",
+      "name": "堆龙德庆区老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "祥和苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cdab89af4004aaa993c199ccf9972b6",
+      "name": "当雄县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "当雄县",
+      "address": "当曲卡镇当曲河东路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e8135e3fb0b4d488d2185969e4d4391",
+      "name": "拉萨市堆龙德庆区乃琼镇老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "乃琼街道波玛村南木堆村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad6083b76b7686e2e8178e434ffe9697",
+      "name": "八廓街道鲁固社区养老驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "城关区",
+      "address": "鲁固路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af82dbbc3e0a43749688713e560714a1",
+      "name": "尼木县尚日老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "尼木县",
+      "address": "塔荣镇尚日村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1ace30675155d2eb9a24eace7591fc7",
+      "name": "林周县强嘎镇切玛互助养老睦邻点",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "西藏拉萨市林周县残疾人就业安置扶持中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "baa2ad1985419677ffdb88c59e1510c3",
+      "name": "墨竹工卡县尼玛江热乡羊日岗村农村幸福驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "墨竹工卡县",
+      "address": "尼玛江热乡羊日岗农村幸福驿站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd0cfb27b03c4b57919e430b82e61a4f",
+      "name": "德庆镇老幼日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "德庆镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bda9b5597a9e4eb5df3760fa6be2990d",
+      "name": "林周县卡孜乡互助养老睦邻点",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "西藏拉萨市林周县残疾人就业安置服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "caabc7d8bd89d0c5ba63197ab67be6ad",
+      "name": "西藏三沐居家养老照护有限公司",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "羊达街道工业园B区领峰智慧物流园501号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdf5b1a613677fbde72e01fffb0f823c",
+      "name": "曲水县色达村农村幸福院",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "达嘎镇色达村4组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1738fd38f4f4bf0a2b95bf6c2ef210d",
+      "name": "尼木县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "尼木县",
+      "address": "幸福南路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1fffa6694e4f48424cd9b60d0e85964",
+      "name": "林周县江热夏乡江夏村农村幸福院",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "江热夏乡江热夏村农村幸福院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5768489b643977e4137112e76f60bec",
+      "name": "曲水县三有村养老幸福驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "曲水县",
+      "address": "达嘎镇拉萨河畔三有村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5c2760931c0a01d40c6c036dc4e7d1c",
+      "name": "林周县阿朗乡拉康村农村幸福院",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "阿朗乡拉康村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df69364f574bc7530b587238f7ddf05b",
+      "name": "帕古乡彭岗村农村幸福苑",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "尼木县",
+      "address": "塔荣镇尚日东路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef27b6b92d90c2fdb63f578c973aaf6f",
+      "name": "曲嘎强村农村幸福驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "强嘎镇曲嘎强村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3e15d831191361cbd34c6d0f5afb11e",
+      "name": "林周县强嘎镇典冲村互助养老睦邻点",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "林周县",
+      "address": "西藏拉萨市林周县残疾人就业安置扶持中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f83e6ddd7105c41a8834f4a846ea1304",
+      "name": "堆龙德庆区马镇措麦村农村幸福院",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "马镇措麦村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "feba7979824d424d9db96b65d6d21898",
+      "name": "墨竹工卡县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "墨竹工卡县",
+      "address": "民政和退役军人事务局嘎则新区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fff694b6b411c2baf8ef3061ffa72f4f",
+      "name": "堆龙德庆区羊达街道养老驿站",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "堆龙德庆区",
+      "address": "堆龙大道37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

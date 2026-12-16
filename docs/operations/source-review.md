@@ -19,8 +19,9 @@
 
 ## 定期复核台账
 
-- data/source-review-register.json 是来源族级的非个人信息台账。每项写明来源文件、复核范围、责任角色、实际复核日、下次复核日、已核版本、已核来源文件 SHA-256、证据引用、决定及发布 SHA。它不保存个人来信，也不表示 10 组来源已逐家核验。
-- 当前 10 组的 ownerRole 均为“项目所有者（用户本人）”，首次复核待办日期为 2026-11-30；lastReviewedOn、reviewedRevision、reviewedManifestSha256、证据和结论均为空，明确表示尚未实际复核。完成首次复核后建议每 30 天设下一次到期日；实际核对完成后才写 lastReviewedOn、reviewedRevision、reviewedManifestSha256、evidenceRefs 和 decision。当前文件哈希可用脚本的 --json 输出读取。更新已发布时还要填写真实 40 位 releaseSha。下次日期必须晚于复核日；没有实际复核不得仅改日期来消除提醒。
+- data/source-review-register.json 是来源族级的非个人信息台账。每项写明来源文件、复核范围、责任角色、实际复核日、下次复核日、已核版本、已核来源文件 SHA-256、证据引用、决定及发布 SHA。它不保存个人来信，也不表示任何来源组已逐家核验。
+- 当前台账登记 15 组来源，ownerRole 均为“项目所有者（用户本人）”；lastReviewedOn、reviewedRevision、reviewedManifestSha256、证据和结论为空的项目明确表示尚未实际复核。首次及后续复核日期以台账各项为准。完成复核后才写入实际日期、版本、文件哈希、证据和结论。当前文件哈希可用脚本的 --json 输出读取。更新已发布时还要填写真实 40 位 releaseSha。下次日期必须晚于复核日；没有实际复核不得仅改日期来消除提醒。
+- 全国文章选题库按选题规划复核，核对工作簿授权、公开字段和六类行数。其 snapshotId 从公开清单及公开分片的内容派生，供版本变化追踪。文章发布与机构事实核实分别审核。
 - 每次更换源快照，检查器会对比当前版本与 reviewedRevision，以及公开来源文件字节的 SHA-256 与 reviewedManifestSha256；即使版本号未变，内容变化也进入待办。未指派、未复核、未排期、到期、待发布更新及 withheld 暂缓/撤除决定也保持可见。新增 public/data 顶层来源族而未加入台账会报错；两组企查查关联投影 qcc-institution-links、qcc-institution-registry-links 明确排除，因为它们由现有来源族派生。一个来源族的复核不能替代该族内部每条机构状态核验。地方官方来源还要逐个来源核对发布日期和覆盖边界。
 - 本地运行 node scripts/check-source-reviews.mjs；自动化或发布门禁可加 --strict，待办时退出码为 2，结构或来源文件错误时为 1。可用 --as-of YYYY-MM-DD 固定检查日期、--json 输出机器可读结果。
 - .github/workflows/source-review.yml 每周一北京时间约 09:00 在 GitHub 默认分支运行，另可手动触发。报告写入 Actions Summary；有待办则工作流失败以提醒维护者。GitHub 调度可能延迟，失败通知取决于仓库通知设置。工作流不采集、不写入来源、不创建公开 Issue，也不自动认定资料有效。只有该工作流进入远端默认分支后定时任务才会激活。

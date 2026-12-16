@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "德宏傣族景颇族自治州",
+  "recordCount": 2,
+  "records": [
+    {
+      "id": "37037a2b2d5831ae56cc8d5c5f1a07f7",
+      "name": "盈江县亲邻康养服务有限公司",
+      "province": "云南省",
+      "city": "德宏傣族景颇族自治州",
+      "district": "盈江县",
+      "address": "平原镇盈东居民委员会允罕路76号三楼301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61760244402af3ca1bfb9cd0b2b9b4f9",
+      "name": "德宏暖心养老服务有限公司",
+      "province": "云南省",
+      "city": "德宏傣族景颇族自治州",
+      "district": "芒市",
+      "address": "勇罕街35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

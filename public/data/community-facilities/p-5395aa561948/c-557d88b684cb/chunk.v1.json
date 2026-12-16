@@ -1,0 +1,1916 @@
+{
+  "schemaVersion": "1.0",
+  "province": "浙江省",
+  "city": "温州市",
+  "recordCount": 106,
+  "records": [
+    {
+      "id": "0b8c75d33012c9f4945c968b9d381c9c",
+      "name": "瑞安惠仁护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "玉海街道玉海商务广场7幢106室、107室、118室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c25e61e44a412d5405d90d1141a9798",
+      "name": "温州瓯健健康管理服务有限公司大南护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "飞霞南路仓坦大楼一层24、26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e34e69ad2d86cc14abf80d66bad4dfb",
+      "name": "温州市集爱健康养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "玉海街道东塔大厦4幢2单元301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e79b6e2ced5b7daf255ea18ce2e5062",
+      "name": "温州亮亮医养服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "永宁西路1366号泓玺园1幢105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fd09bd7f7780df158e27e85d3156a39",
+      "name": "温州嘉园养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "经贸新村9幢1单元101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "112d08a0d036b01805221009250045fb",
+      "name": "温州易得康医养服务有限公司城东护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "双雁大厦21号店面21-1店面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "129af74c29491b11c71bfec1911c38b6",
+      "name": "温州瓯海易得康健康管理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "茶山街道贾岙路110号霞都家园1、3幢104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1309675345138036736",
+      "name": "丽岙街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "丽岙街道下章路94号白门锦园一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310106627034722304",
+      "name": "南郊街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "浙江省温州市鹿城区南郊街道清泰锦园5幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310423686855667712",
+      "name": "藤桥镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "育才路162正东方向57米新藤社区管理委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310488571199238144",
+      "name": "瞿源村居家养老服务照料中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "金溪路76号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310492773795377152",
+      "name": "广化街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "广化街道双桥社区乐组团16幢4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310505573078937600",
+      "name": "乐清市天成养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "天成街道巉头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1310859412952985600",
+      "name": "海滨街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "海滨街道海宁路1181号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1311129872093556736",
+      "name": "平阳县麻步镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "平阳县",
+      "address": "麻步镇兴贤中路141-149号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1311136328175988736",
+      "name": "平阳县鳌江镇养老服务中心社区",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "平阳县",
+      "address": "鳌江镇水深路陶然楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1313737873002475520",
+      "name": "温州光大百龄帮养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "潘桥街道汇宁住宅小区6栋105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1314406204093116416",
+      "name": "丰门街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "望浦锦园1幢2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1314538495092076544",
+      "name": "金乡镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "苍南县",
+      "address": "金乡镇东门大街60号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1314744577043345408",
+      "name": "钱库镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "苍南县",
+      "address": "钱库镇钱南路181-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1314757380588318720",
+      "name": "望里镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "苍南县",
+      "address": "望里镇祺临村60-1号猪肝山片区（林氏宗祠）旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1314826880012660736",
+      "name": "平阳县顺溪镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "平阳县",
+      "address": "南新路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1315576103788228608",
+      "name": "杨府山社区居家养老照料中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "浙江省温州市鹿城区滨江街道杨府山住宅小区1幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1315927062074765312",
+      "name": "温州市鹿城区松台街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "渡船巷52号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316253105901940736",
+      "name": "平阳县南雁镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "平阳县",
+      "address": "南雁镇东门社区附属办公楼旧址",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316255180576665600",
+      "name": "平阳县万全镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "平阳县",
+      "address": "万全镇郑林东路1-13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316273467544973312",
+      "name": "七都街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "七都街道飞虹公寓14幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316560091008872448",
+      "name": "滨江街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "上陡门路72号滨瓯景园三幢二单元一楼滨江街道老人服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316560919778177024",
+      "name": "平阳县昆阳镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "平阳县",
+      "address": "昆阳镇横阳社区横阳路149号侧方",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316642517273948160",
+      "name": "山福镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "山福镇沙头工业园区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1316656884145074176",
+      "name": "五马街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "瓯江路5319号江晨佳苑2幢2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1317373784479117312",
+      "name": "二源养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "文成县",
+      "address": "二源镇湖底村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1317721375624540160",
+      "name": "桂山养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "文成县",
+      "address": "桂山乡三垟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1317783464040869888",
+      "name": "永嘉县三江椿萱养老院",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "三江街道芦田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "132c20ade7e84b1e217554001a2ebc13",
+      "name": "温州夕霞养老服务有限公司瓯海梧田护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "梧田街道安康锦园7幢104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1338763516010180608",
+      "name": "文成县慢城养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "文成县",
+      "address": "大峃镇如意路57号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1338764454531837952",
+      "name": "南田镇养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "文成县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1417688431259340800",
+      "name": "灵溪镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "苍南县",
+      "address": "灵溪镇灵溪镇玉南一街72-90号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15857d41466fbf7266fa9e1374bd2719",
+      "name": "温州梧柏医养服务有限公司广化护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "双乐住宅区双2-5幢125号1楼东北间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "162880372481f3f72fc36c80cff32e94",
+      "name": "温州家泰福医养服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "洞头区",
+      "address": "垟田西锦园1，2幢112室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17b2f99421fcc7358e958ba852951fe0",
+      "name": "瑞安福寿康护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "玉海街道虹桥花园6幢26-28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "217157ad83fcf35ede5c699a1ab1a8b8",
+      "name": "温州福寿康医养服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "洞头区",
+      "address": "鹿城区车站大道交行广场1幢2201室南首",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27c080c45ee45ab6040611e3eebc5b9e",
+      "name": "乐清椿熙堂和嘉护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "柳市镇柳青南路2658号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c83860bb6b38e0dadc613e7f6b10c92",
+      "name": "温州志禾医养服务有限公司五马护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "鹿城区五马街道永楠路永楠公寓3幢 106、107室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d014140c4981b3b31b39a0cbcd8e504",
+      "name": "永嘉安和护理站有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "桥下镇垟塆村垟塆锦园1幢109室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "405090cff1c4e1f7ade5adc3829bb71f",
+      "name": "温州顾邦洁净护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "南郊街道牛山北路277号德政嘉园14、18幢101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4571a226fdf786de1e4540947adaf2fa",
+      "name": "温州市绿谷源养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "城南街道百珍西路666号南城嘉园E栋2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47ef6c21fd11e822ccb12ae8aeeb8090",
+      "name": "瑞安瑞祥健康护理科技有限公司玉海护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "玉海街道外滩佳园2幢25-26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "482f083c505f651d4f8963338eca1304",
+      "name": "瑞安博康嘉源护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "玉海街道后垟32幢西至东第一间、第二间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4bcd37ecab15b18e562c2da12f94d943",
+      "name": "温州洞头普康护理站有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "洞头区",
+      "address": "北岙街道霞光大道373号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c4525c2c96ec7e940435054dcee4ac3",
+      "name": "乐清市瑞祥养老服务有限公司乐成护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "乐成街道乐怡路178.180.182号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d1d054a02b3a0fa29f3b57748a94eae",
+      "name": "瑞安夕霞护理有限公司城关护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "安阳街道安康路127弄2幢161-163号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f0dbfec418a90f58916649f05b3dc6c",
+      "name": "温州颐福医养服务有限公司金丝桥护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "蒲鞋市街道龟湖路31弄7号102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f3b73113fe8e0f066d8ef5fc92d1d84",
+      "name": "温州市颐泰医养服务有限公司瓯海护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "娄桥街道融悦锦园10栋107-108室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5220940004f8679acd0f114515d5ff2b",
+      "name": "瑞安椿熙堂和逸护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "安阳街道安盛路86、88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5578a3fb2d17ff95249f830e34f33c1d",
+      "name": "永嘉奕楠养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "南城街道黄屿村兴隆锦苑1、2幢105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56fff07956b4246b7ecf63738b5bf5b3",
+      "name": "温州顾邦洁净护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "鹿城区南郊街道牛山北路277号德政嘉园14、18幢101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58fa0a05120fe567671145a3cb31ce67",
+      "name": "温州寿福居健康养老服务有限公司海滨护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "海滨街道海宁路1181号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5VdI4JS",
+      "name": "南白象街道养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "南白象街道横港头锦园二组团4幢附属楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c94746a40dc219303badfd23188416d",
+      "name": "温州市鹿城区福源养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "环城东路绿景大厦1-2幢205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "617d8127105ad97dfa39d00fe38d9f59",
+      "name": "浙江享颐健康养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "杭州市上城区四季青街道尊宝大厦金尊3405室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6648edde212997015b347f67f144ae73",
+      "name": "温州博瑞健康养老服务有限公司大南护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "大南街道茶院小区1幢104-9",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67365eb516725fdd9351fad799513a0f",
+      "name": "温州万峰医养服务有限公司安澜护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "五马街道安澜小区19幢75号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6abd43651c5f51915747f8a65572de52",
+      "name": "温州瓯健健康管理服务有限公司大南护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "鹿城区飞霞南路仓坦大楼一层24、26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d4bd84fe9e94f6af5f616e2f8c9892b",
+      "name": "温州椿山护理站有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "洞头区",
+      "address": "北岙街道康居路151号D幢111室-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "713d3bb35f1032214cb33f7d5959c1f3",
+      "name": "温州家泰福医养服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "双屿街道垟田西锦园1，2，幢112室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7222c4461a5088114ec2c20c91f13c5b",
+      "name": "温州椿龄荟健康咨询服务有限责任公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "洞头区",
+      "address": "苍南县灵溪镇华府新世界花园6幢115室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "751268bfc71ef1175b066f7dc43ec3bd",
+      "name": "温州亮亮医养服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "五马街道人民中路碧玉大楼214室-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75222e9cda273920f50d3a872a560eee",
+      "name": "阁巷养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "南滨街道阁巷一村凤翔路 50 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7da44313b0ab51267b5e840eadf71093",
+      "name": "温州近距离养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "高新大道166号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85d679507edecce2ce717cb05149b6ad",
+      "name": "浙江爱无疆养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "安阳街道瑞都景园2 幢一单元301室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86156d06b99e635661f91529836e490c",
+      "name": "温州夕霞养老服务有限公司乐清乐成护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "乐成街道宁康东路84号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "987fe62a148adc7f9c468b20227bec80",
+      "name": "乐清福寿兴康护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "乐成街道鸣阳路317号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b41490adbb297f2b1a1fcc6461fe0e9",
+      "name": "温州市福如海医养服务有限公司永中护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "永中街道永顺路111号奥东锦园2栋106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e47d4156240542d94353bb5a72a8365",
+      "name": "瑞安市爱馨养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "安阳街道绍箕路25号祥和未来社区邻里中心一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f55a88f5ae4943215ca5e7bb2edbdc4",
+      "name": "浙江好帮手养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "瓯海区娄桥街道昌吉路101号东耕安心公寓15幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f9b7955782670a012bd1245961c75c5",
+      "name": "温州咪咪兔家政服务有限责任公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "东城街道环城西路306号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1hvGKA",
+      "name": "宾阳门养老服务照料中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "东塔大厦4幢2单元302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae235175c1bfe536956328e1209c78bc",
+      "name": "中佳健康股份有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "郭溪街道浦北锦苑2号楼一层（东首）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aea923a7d0ea52d98e70cf61d5b082e6",
+      "name": "温州椿龄荟健康咨询服务有限责任公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "苍南县灵溪镇华府新世界花园6幢115室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af6be5c62e24793d25b4432f66d8e775",
+      "name": "温州志禾医养服务有限公司五马护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "五马街道永楠路永楠公寓3幢106，107室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b35c2dd91040e4886411d5092a7a9001",
+      "name": "温州爱嘉养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "娄桥街道经九路天弘景园3幢2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3edcaaed0ed509d03d72d3d58637aff",
+      "name": "温州福寿康医养服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "车站大道交行广场26A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5f027a8b776959a8f8d15a285cf364c",
+      "name": "瑞安柏嘉健康养老服务有限公司玉海护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6f5b1715ea1502e555a837900e473fb",
+      "name": "温州椿龄荟健康咨询服务有限责任公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "苍南县灵溪镇华府新世界花园6幢115室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7135e6455b1e6bb805f4e1cac7deb40",
+      "name": "温州瑞祥医养服务有限公司五马护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "五马街道望江东路屯前公寓5幢103-17室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba67b486b30401818a17bcb8c74d9d34",
+      "name": "温州椿熙堂养老服务管理有限公司北城护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "北城街道鹅浦景园4-6幢106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb4322c0751470511b45acf38576d97c",
+      "name": "温州易得康医养服务有限公司南城护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "永嘉县",
+      "address": "南城街道翡翠园1幢115室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c42fa714ba18d756a3d9878ab5208dc7",
+      "name": "温州椿熙堂养老服务管理有限公司滨江护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "车站大道624号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5285dee9dcdbf51e0fd70535a3bd7b2",
+      "name": "温州福寿康医养服务有限公司瓯海新桥护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "新桥街道山前社区新桥银铃之家一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7296f06cd3f83a0b61f08b0eb325d36",
+      "name": "瑞安市乐享居家养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "东山街道上李埠村东山西路5号边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9a6654b133b390ee3cf092585439884",
+      "name": "瑞安晨希健康养老服务有限公司锦湖护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "万松西路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc106fbca2b3baa66d83261ea9071d57",
+      "name": "温州寿福居健康养老服务有限公司海滨护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "洞头区",
+      "address": "龙湾区海滨街道海宁路1181号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdb99dc47caba10cca1e17881d7ee7b6",
+      "name": "温州万峰医养服务有限公司安澜护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瓯海区",
+      "address": "鹿城区五马街道安澜小区19幢75号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dcf6732cb1b5aeacaaba874382c1b42f",
+      "name": "温州易得康医养服务有限公司龙湾永中护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "永中街道永中西路799号龙府锦园46幢103室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e090a07faef0c13d34ce6dc1b18eaa27",
+      "name": "温州市福如海医养服务有限公司永中护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "洞头区",
+      "address": "龙湾区永中街道永顺路111号奥东锦园2栋106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e51f4b93f354038c26352f04efa05414",
+      "name": "温州市爱尚家养老服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "城东街道香格里拉嘉园A幢805室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e520c4941ebafa7874e0afa2a903c0f2",
+      "name": "乐清市美德养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "乐清市",
+      "address": "淡溪镇梅溪村皇景养老院美德办事处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7c6fe6da9a3df792a42201ae42f9667",
+      "name": "瑞安颐祥康护理有限公司瑞安颐祥康护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "玉海街道玉海街6、8、10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3877049d1bc9475b7cbbc8cad578e3f",
+      "name": "瑞安易得康护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "瑞安市",
+      "address": "玉海街道东塔大厦4幢广场南路15、17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f421875c30e0cc125fc337f463a3d398",
+      "name": "温州易得康医养服务有限公司松台护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "松台街道珠冠大厦1-4幢109-3室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4e85235e9660a69a624ccdb5c158997",
+      "name": "龙港福寿康护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙港市",
+      "address": "兴翔景园2-3幢107-108室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5f3081849ae0b96ffaac2c4cf7f0f24",
+      "name": "龙港颐多康护理有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙港市",
+      "address": "华中村鉴后西路148号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fbae008fb116ef276eb2a5694bce5d7c",
+      "name": "温州康安医养服务有限公司南浦护理站",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "address": "上吕浦锦园5幢110",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "vizqIXP",
+      "name": "玉壶镇居家养老服务中心",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "文成县",
+      "address": "玉壶镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "z07ijDc",
+      "name": "温州瑞延医养服务有限公司",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "龙湾区",
+      "address": "永中街道迅通路222号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

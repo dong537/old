@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "巴彦淖尔市",
+  "recordCount": 21,
+  "records": [
+    {
+      "id": "03552592da9349db8274dd04bcececb3",
+      "name": "杭锦后旗公园社区居家智慧养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "杭锦后旗",
+      "address": "一线路公园门口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c6aa2a191e4950702ed511fb1b43cd1",
+      "name": "乌拉特前旗残疾人托养服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "中蒙医院住院部十楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34a135b2e84e4061b216d80d4f42b534",
+      "name": "获各琦苏木区域养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特后旗",
+      "address": "/巴彦淖尔市/乌拉特后旗/获各琦苏木",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36dc8e30217c4c8bb4489b51954ecd43",
+      "name": "乌拉特前旗阿吉泰社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "中蒙医院后院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43399202921e06fb22e4e412d1b58fd4",
+      "name": "寿福康太智慧养老有限责任公司",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特中旗",
+      "address": "乌拉特中 旗海流图镇新龙城一期东门从南向北第6户",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4faa326cbebb43b8be99ba3dc28b127f",
+      "name": "磴口县巴彦高勒镇和平社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "磴口县",
+      "address": "和平社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "700a4169ca2c04802df4569cd5da2652",
+      "name": "乌拉特前旗好帮手社区服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "乌拉山镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75395c134d0e426ba7183551418e9eae",
+      "name": "团结街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "临河区",
+      "address": "团结街道金川新天地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79ed23c6f10f8f1358f45f955a279635",
+      "name": "内蒙古杨子林曦养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "内蒙古巴彦淖尔市乌拉特前旗乌拉山镇联光一社54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c676fccd9f74a548a13054724176e47",
+      "name": "乌拉特中旗图雅巾帼便民为老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特中旗",
+      "address": "海流图镇牧民小区东门北2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81616e9afb6389d85bd3b832b6630b7e",
+      "name": "乌拉特后旗蒙医药学会",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特后旗",
+      "address": "蒙医院对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c47822c7fcb40c1a6506463d0dcbe6b",
+      "name": "巴音镇综合养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特后旗",
+      "address": "/巴彦淖尔市/乌拉特后旗/巴音宝力格镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b6dab8e3f10b18c49c1e4e5aee012c0",
+      "name": "乌拉特前旗志愿者协会",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "乌拉山镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3aaba4a8f51440eb94f8f28b2fd25dd",
+      "name": "杭锦后旗智慧居家养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "杭锦后旗",
+      "address": "佳禾尚苑2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "add2765e8f1045bcad905c0f8dc00617",
+      "name": "金川街道养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "临河区",
+      "address": "惠民雅居G7号楼105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbd0e64b8b7a4dda87b814262939073b",
+      "name": "解放街道育龙社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "临河区",
+      "address": "解放西街中华北路解放街道办事处育龙社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d22c1fa854c0b6fa1d79360013f52a8d",
+      "name": "乌拉特前旗逸康医院",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "乡企大街1号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2e0d421c5334d878daa90d9c1164d79",
+      "name": "五原县旧城社区居家养老服务站",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "五原县",
+      "address": "旧城社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d630e295fac54aeaafe3962973dc01d5",
+      "name": "乌拉特前旗蒙泰社区养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "内蒙古巴彦淖尔市乌拉特前旗利民小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dfe17ef4e0ee42988b77412fb3b673d7",
+      "name": "乌拉特前旗西山咀中医医院社区养老服务站",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特前旗",
+      "address": "红卫南路乌拉特前旗西山咀中医医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e179ae13838445d5c6622d6413482d7e",
+      "name": "乌拉特后旗萨莲悦居养老服务公司",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "district": "乌拉特后旗",
+      "address": "巴音镇盛安小区B座商店-2-229",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "1.0",
+  "province": "黑龙江省",
+  "city": "佳木斯市",
+  "recordCount": 27,
+  "records": [
+    {
+      "id": "1f9d2c7778d0423faf256a554c2cde21",
+      "name": "富锦市朝阳社区老年日间照料室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "东平路北段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2be0bdb82855455fb50638c01f4e3b6a",
+      "name": "富锦市上街基镇西安村幸福大院",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "西安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36ef344ea46b45a6817d0cbbd301f969",
+      "name": "鸭绿河农场老年活动中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "同江市",
+      "address": "建三江鸭绿河农场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d4fbfe89a24457397da51b8388def2b",
+      "name": "东兴社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "东风区",
+      "address": "东兴城火电小区二项目住宅小区门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d6de3e30a4f43a086d37a1e54a4f21c",
+      "name": "富锦市向阳川镇东兴村幸福大院",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "东兴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "529693f2fab743fbaaa0122e445ea303",
+      "name": "造纸社区居家和社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "东风区",
+      "address": "建国街道一楼大厅，二楼办公室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "535ff98f70e54f3c944ca660dbd6c9fc",
+      "name": "桦南县育博社区老年活动室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦南县",
+      "address": "印象老街1号楼门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57356a2258414692a2a5f69ff4568f65",
+      "name": "桦川县团结社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦川县",
+      "address": "星城国际北厢楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61da86d969344cc880a7d3f79e9f3ff7",
+      "name": "富锦市繁荣社区老年日间照料室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "繁荣社区35组文博小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "631f925db1104a8f939d60849908a1aa",
+      "name": "富锦市福前社区老年日间照料室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "福前社区3组紧邻铁路中学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64bda779813843f197f5c0423f859494",
+      "name": "富锦市宏胜镇庆丰村幸福大院",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "庆丰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "691f476e64db439f851a6f31da6b97ca",
+      "name": "江川农场第四居民委员会日间照料中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦川县",
+      "address": "江川农场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "762e1801b50044238e31bb59e7f85452",
+      "name": "江川农场第一居民委员会日间照料中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦川县",
+      "address": "江川农场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e16995a375347b6a03ff1345021f272",
+      "name": "桦川县花园社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦川县",
+      "address": "凌云小区西厢楼11号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88e241d9eaea4849a55f4fb361b4e158",
+      "name": "警安社区居家和社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "东风区",
+      "address": "建国街中段水源胡同中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "acc13dbe45a640f1a6f75da7e8ed76d0",
+      "name": "佳东社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "东风区",
+      "address": "吴广巷小区R2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b628f7ebf6ad4ba8aa3948f49bebd0af",
+      "name": "桦南县铁西社区老年人活动室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦南县",
+      "address": "粮库路中段（原铁路小学院内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9a7b330549e4309af36a86a93f7a30c",
+      "name": "桦南县铁东社区老年活动室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦南县",
+      "address": "桦东新城25号楼西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2c63bdf533d42abb352311b7e66d605",
+      "name": "富锦市南岗社区老年日间照料室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "盛和新城2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf2e652daaa34d47b635664b1a86aae1",
+      "name": "机务社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "东风区",
+      "address": "体育场小区1号楼101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf92523762fc916bcdc24a201ff6c32e",
+      "name": "城南社区居家养老服务驿站",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "抚远市",
+      "address": "抚远镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d051deddd0864bf1aaabf8bbfeac5e50",
+      "name": "富锦市砚山镇西五顶村幸福大院",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "西五顶村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d45b7656194eccb4e40f0d9c751f0b4f",
+      "name": "同江市益寿康年养老服务中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "同江市",
+      "address": "悦达广场东侧城市社区居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d64f3473b6ac4dd6a42078ace2bc29ed",
+      "name": "江川农场第三居民委员会日间照料中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦川县",
+      "address": "江川农场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e20d50041fe74b3ea8017072f27a0d46",
+      "name": "富锦市向阳社区老年日间照料室",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "富锦市",
+      "address": "向阳路中段280号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e52aad46e03e438985da59a2819d59d3",
+      "name": "江川农场第二居民委员会日间照料中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "桦川县",
+      "address": "江川农场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fefe0c37a5104de5b5dea8721a517060",
+      "name": "达贤社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": "东风区",
+      "address": "佳南街道办事处一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

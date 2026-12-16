@@ -1,0 +1,458 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖南省",
+  "city": "娄底市",
+  "recordCount": 25,
+  "records": [
+    {
+      "id": "12008901eb26af6d6672029b4e80d539",
+      "name": "娄底市沐年健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "涟源市",
+      "address": "娄星区杉山镇娄北连接线西侧、福源路南北福源小区22栋106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12a6e15ed778b0cc9420ae1ff58b4a9e",
+      "name": "双峰县安宥养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "双峰县",
+      "address": "洪山殿镇，桃林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ab4bb1d428ca87a79dc87cc875dee4b",
+      "name": "冷水江聚福缘养老服务中心有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "聚福缘养老服务中心有限公司",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f232f58d335977f7a8ab8129bf457dd",
+      "name": "冷水江市天恩祥养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "冷水江街道红日路（社保大楼202室）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1f6455fce00836521171c92fcebcfdf7",
+      "name": "娄底承欢健康养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "涟源市",
+      "address": "娄星区长青街道氐星路星海名都国际大楼28栋408商务会所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2704299ca9d4e65aa69d9fba67b6c51b",
+      "name": "冷水江市爱妻家政服务中心",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "布溪街道锑都南路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27277a4a58111399693d205683bcf9b7",
+      "name": "涟源洪康医院有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "涟源市",
+      "address": "石马山街道青烟社区新城南路238好",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3503090a3b7d41a1c5554bc2005148cb",
+      "name": "冷水江市众鑫康养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "冷水江街道永兴村3组58栋101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3719cf6867f6abb745201e2f5b706b26",
+      "name": "冷水江市万佳乐家政服务中心",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "沙塘湾街道金竹西路桃园小区南组团东23栋24号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "372d311086d2067dfe3e72935e6e3af6",
+      "name": "冷水江市诚心家政服务部轧钢店",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "锑都中路（原计生委对面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "404f09de6909c2b108ee6e1cb600bf20",
+      "name": "冷水江市雨花养老服务中心",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "布溪街道办事处布溪居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "465f60d81f7bc5443f3400d2286945ad",
+      "name": "冷水江市布溪街道综合养老服务中心",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e326a7c60778604bd6e74fd323f6fa3",
+      "name": "涟源市诺民养老机构",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "涟源市",
+      "address": "润中小区23栋养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a4b89d62ce6421586f47820316f0a9e",
+      "name": "大埠桥街道南阳村养老服务站",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": null,
+      "address": "南阳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80e9038c254fe34c8c889c10db0383e2",
+      "name": "涟源市康如家政服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "涟源市",
+      "address": "七星街镇湘波村（涟源市七星街镇综合养老中心住宿楼2#楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80ef7d6ab01b4ab98f88d185d946aad0",
+      "name": "大埠桥街道黑石边社区养老服务站",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": null,
+      "address": "大埠桥街道办事处黑石边社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "822bd92ee31c75857ec83343093b2779",
+      "name": "娄底湘健养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "金竹西路（东站农产品综合市场2栋102门面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "832bfba827eccd6c95f1ff85da6b490c",
+      "name": "涟源市久久红健康管理有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "涟源市",
+      "address": "娄底高新区创业大厦4楼403室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87b60ba9e680c42ea8f060fbaffd1f8c",
+      "name": "冷水江市新亮点养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "渣渡镇杨新村1组069号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c8c29e642c1e2944eb40bdad0e1428e",
+      "name": "冷水江市广通家政服务部",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "新城路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6f026e76340009cce9d411f8368e6b9",
+      "name": "冷水江市心悦家政服务中心",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "锑都中路（原同兴卫生院旁边）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0cee341aafd51a81957215666608d38",
+      "name": "湖南鑫希望福佑养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "禾青镇宝兴社区1组(娄底资氮医院办公楼101室)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c611efa5deb6f13ef2ed3946955f6e7b",
+      "name": "冷水江市时光里养老服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "冷水江市",
+      "address": "布溪街道锑都南路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5131b269640e14a744c33586b4b013a",
+      "name": "承全家政服务有限公司",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "涟源市",
+      "address": "石马山镇创安金城5栋202号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb770832b3234291a61b4ef6c3a60c47",
+      "name": "长青街道甘子冲社区养老服务站",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "娄星区",
+      "address": "长青街道办事处甘子冲社区日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

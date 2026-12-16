@@ -160,11 +160,11 @@ export function McaPublicDirectoryContent({ records, params, globalProvinces, gl
     form?.scrollIntoView({ block: 'start' });
     form?.querySelector<HTMLInputElement>('input[type="search"]')?.focus({ preventScroll: true });
   };
-  return <DirectoryNavigation><div className="mca-directory-layout">
-    <div className="directory-filter-panel mca-directory-filter-panel">
+  return <DirectoryNavigation><div className="mca-directory-layout mca-directory-flow">
+    <section className="directory-filter-panel mca-directory-filter-panel mca-directory-filter-band" aria-label="机构筛选条件">
       <FilterForm key={queryKey} records={records} result={result} globalProvinces={provinceOptions} globalTypes={typeOptions} defaultCities={cityDefaults} idPrefix="mca-public-search" />
-    </div>
-    <div className="mca-directory-results-column">
+    </section>
+    <div className="mca-directory-results-column mca-directory-results-full">
       <section data-directory-results className="min-w-0" aria-label="养老机构查询结果" aria-describedby="directory-result-count">
         {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath('/quanguo/pingtai/')} className="underlink">清除条件</a></div>}
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3 border-b border-[#dfe5de] pb-3"><h2 className="m-0 text-[20px] font-semibold text-ink">养老机构查询</h2><p id="directory-result-count" className="m-0 text-sm text-body" role="status">共 <strong className="text-[20px] text-brand-dark">{result.total.toLocaleString('zh-CN')}</strong> 家 · 第 {result.page}/{result.pageCount} 页</p><button type="button" onClick={focusFilters} className="underlink inline-flex min-h-11 items-center text-sm md:ml-auto">修改筛选 ↑</button></div>
@@ -188,23 +188,23 @@ export function McaPublicDirectoryContent({ records, params, globalProvinces, gl
               card.feeText.includes('冲突') || (record.listedMonthlyFeeMin !== null && record.listedMonthlyFeeMax !== null && record.listedMonthlyFeeMin > record.listedMonthlyFeeMax) ? 'conflict' :
               card.feeWarning ? 'zero' : record.listedMonthlyFeeMin === null || record.listedMonthlyFeeMax === null ? 'partial' : 'complete';
             const feeText = feeState === 'missing' ? '价格未提供' : feeState === 'conflict' ? '费用资料有冲突' : card.feeText?.replace('（平台列示）', '');
-            return <li key={record.mcaId} className="min-w-0"><article className="directory-result-card mca-directory-card">
-              <div className="flex flex-1 flex-col gap-4 p-4 sm:p-5">
-                <header className="min-w-0 border-b border-line pb-3">
+            return <li key={record.mcaId} className="min-w-0"><article className="directory-result-card mca-directory-card mca-directory-row">
+              <div className="mca-directory-row-content flex flex-1 flex-col gap-4 p-4 sm:p-5">
+                <header className="mca-directory-row-heading min-w-0 border-b border-line pb-3">
                   <h3 className="m-0 break-words text-xl font-semibold leading-snug text-ink">{detailHref ? <a href={detailHref} className="text-ink no-underline hover:text-brand">{card.displayName}</a> : card.displayName}</h3>
                   <p className="mb-0 mt-1.5 text-sm text-sub">{card.displayRegion} <span aria-hidden="true">·</span> {card.displayType}</p>
                   <p className="mb-0 mt-1 break-words text-[13px] leading-5 text-body">详细地址：{card.displayAddress}</p>
                 </header>
-                <div className="grid min-w-0 gap-3 min-[560px]:grid-cols-[minmax(0,4fr)_minmax(0,5fr)]">
-                  <div data-fee-state={feeState} className={'min-w-0 rounded border px-3 py-2.5 ' + (feeState === 'complete' ? 'border-brand-line bg-brand-tint/40' : feeState === 'missing' ? 'border-line bg-page' : 'border-caution-line bg-caution-bg')}>
+                <div className="mca-directory-row-facts grid min-w-0 gap-3 min-[560px]:grid-cols-[minmax(0,4fr)_minmax(0,5fr)]">
+                  <div data-fee-state={feeState} className={'mca-directory-row-fee min-w-0 rounded border px-3 py-2.5 ' + (feeState === 'complete' ? 'border-brand-line bg-brand-tint/40' : feeState === 'missing' ? 'border-line bg-page' : 'border-caution-line bg-caution-bg')}>
                     <span className="block text-xs font-medium text-sub">参考月费</span>
                     <p className={'mb-0 mt-1 break-words font-semibold leading-snug ' + (feeState === 'complete' ? 'text-lg text-brand-dark' : 'text-sm text-ink')}>{feeText}</p>
                   </div>
-                  <div className="min-w-0 rounded border border-line px-3 py-2.5"><p className="m-0 break-words text-sm leading-6 text-body">平台列表服务类别：{services.length ? services.join('、') : resolvedText(record.serviceCategoryLabel, String)}</p></div>
+                  <div className="mca-directory-row-services min-w-0 rounded border border-line px-3 py-2.5"><p className="m-0 break-words text-sm leading-6 text-body">平台列表服务类别：{services.length ? services.join('、') : resolvedText(record.serviceCategoryLabel, String)}</p></div>
                 </div>
-                <div className="grid grid-cols-2 gap-x-3 gap-y-2 border-t border-[#edf0ec] pt-3 text-[13px] text-body"><p className="m-0">平台列示床位：<strong className="font-medium text-ink">{card.bedsText}</strong></p><p className="m-0">护理型床位：<strong className="font-medium text-ink">{card.nursingBedsText}</strong></p></div>
+                <div className="mca-directory-row-bed-counts grid grid-cols-2 gap-x-3 gap-y-2 border-t border-[#edf0ec] pt-3 text-[13px] text-body"><p className="m-0">平台列示床位：<strong className="font-medium text-ink">{card.bedsText}</strong></p><p className="m-0">护理型床位：<strong className="font-medium text-ink">{card.nursingBedsText}</strong></p></div>
               </div>
-              <footer className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-[#edf0ec] bg-[#fafcfa] px-4 py-2 sm:px-5"><span className="flex flex-wrap items-center gap-3"><CompareToggle pick={{ id: record.mcaId, name: card.displayName, source: csvRecord ? 'csv' : 'observed', detailPath: record.detailPath, observedAt: csvRecord?.csvUpdatedAtLocal ?? record.listObservedAtUtc?.latest ?? null }} />{detailHref && <a href={detailHref} className="font-semibold text-brand-dark no-underline hover:underline">查看机构详情 →</a>}</span><a href={mcaOfficialDetailHref(record.mcaId)} target="_blank" rel="noopener noreferrer" className="underlink inline-flex min-h-11 items-center whitespace-nowrap text-sm font-semibold">官网原页 ↗</a></footer>
+              <footer className="mca-directory-row-actions flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-[#edf0ec] bg-[#fafcfa] px-4 py-2 sm:px-5"><span className="flex flex-wrap items-center gap-3"><CompareToggle pick={{ id: record.mcaId, name: card.displayName, source: csvRecord ? 'csv' : 'observed', detailPath: record.detailPath, observedAt: csvRecord?.csvUpdatedAtLocal ?? record.listObservedAtUtc?.latest ?? null }} />{detailHref && <a href={detailHref} className="font-semibold text-brand-dark no-underline hover:underline">查看机构详情 →</a>}</span><a href={mcaOfficialDetailHref(record.mcaId)} target="_blank" rel="noopener noreferrer" className="underlink inline-flex min-h-11 items-center whitespace-nowrap text-sm font-semibold">官网原页 ↗</a></footer>
             </article></li>;
           })}</ul>}
         {result.total > 0 && <DirectoryPager label="平台记录分页" page={result.page} pageCount={result.pageCount} hrefFor={next => sitePath(publicDirectoryHref(selected, next))} />}

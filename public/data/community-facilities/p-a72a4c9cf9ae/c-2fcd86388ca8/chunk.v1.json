@@ -1,0 +1,944 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "长治市",
+  "recordCount": 52,
+  "records": [
+    {
+      "id": "02bb978c628e3206426bb5b5cb0e046b",
+      "name": "长治市潞城区潞华办居家养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞城区",
+      "address": "西华北路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bab4d2277384721ac334fe6b7da5fa6",
+      "name": "东井岭乡北行头村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "东井岭乡北行头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c3bf87411660d16429d124872ebd847",
+      "name": "长治市上党区光明北路社区居家养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "上党区",
+      "address": "光明北路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f1c0c60e20c495298a06b1f69f21f3c",
+      "name": "长治市潞州区东街街道东方社区卫生服务站",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "东大街446号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e79477593c8473fa988733c975ae7c2",
+      "name": "沁源县沁河镇朱鹤岭社区智慧养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "沁源县",
+      "address": "嘉和小区商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ffa8077efd445bea58fe98162a3277c",
+      "name": "东井岭乡塔店村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "东井岭乡塔店村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2045bdb78a5b3919c8383b12aab8413f",
+      "name": "长治慧宁养老服务有限公司",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "黎城县",
+      "address": "潞州区西大街下梅辉坡小区3-4层部分写字楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27be048df19e48d29867bbb34c78dd0b",
+      "name": "长治市潞州区英雄中路街道县前巷社区居家康养服务站",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "英雄中路街道县前巷72号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b07a26b3a12bc02d737073573a39113",
+      "name": "幸福食光老年餐厅",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "龙泉镇龙泉敬老与一楼西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b2fe9cdc3114bd8b6166c7f6a18d82b",
+      "name": "黄山乡沙窟村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "黄山乡沙窟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33afa18776dc4aa6bff52e478e53fcb4",
+      "name": "澳瑞特社区居家养老服务站",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "太行东街750号东篱养老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a41cfad4c31d1225cf8ea30cbd39a35",
+      "name": "黎城县黎侯镇学府社区养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "黎城县",
+      "address": "黎侯镇学府社区龙悦府小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43cc4f08eafdb2647f7463c8dab4fb8a",
+      "name": "沁县西湖社区幸福养老中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "沁县",
+      "address": "沁阳西街418号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4694a3eb7d72bb785fef3149e36d1e6b",
+      "name": "长治市上党区府后街社区居家养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "上党区",
+      "address": "黎都西街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4742f1c454d74f32a53917db39b7f5c9",
+      "name": "长治市潞州区安宁智慧康复养老护理院",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "东街街道安康社区居民委员会三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b560be86ba6406fb2750fbcbc3d7e2e",
+      "name": "沁源县王陶镇王陶村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "沁源县",
+      "address": "王陶镇王陶村陶宁街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "516c4391753d4369b565da33c7cbb97a",
+      "name": "长治市壶关县城北养老幸福工程",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "南园村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54e3c9a2fd7148813500858e704cb92b",
+      "name": "屯留区瓶城社区居家养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "屯留区",
+      "address": "麟绛街道滨河路瓶城片区棚户区A区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "558da007d339401889421f96fd721e07",
+      "name": "学府社区悦享夕阳养老幸福园",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞城区",
+      "address": "学府街兴禾花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ed7c93cd8354779ae8ac4b96bf49140",
+      "name": "东井岭乡南行头村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "东井岭乡南行头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64af9aaea2d643a2803c73106aa4849d",
+      "name": "长治市紫兴康养有限公司",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "云步街20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6718c247f77a4402a1091d9a13bd73d2",
+      "name": "解放西社区滨湖智慧康养幸福之家",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "解放西街综合食品厂6号楼后",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e6a00da8cb34a12b10f7ec69868d2a3",
+      "name": "长治市上党区长乐社区居家养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "上党区",
+      "address": "迎宾街南正大路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ef2a00810cb4f99b62e9caeb59f209a",
+      "name": "百尺镇东柏林村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "百尺镇东柏林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75ed8efed37d40599dc3dc33284c7639",
+      "name": "石坡乡盘马池村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "石坡乡盘马池村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c93fc7dab9949ac90614b2aae9a61bd",
+      "name": "龙泉镇刘寨村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "五龙山乡刘寨",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7efe94d11d99467b94be6c6147df56c6",
+      "name": "五龙山乡欢掌底村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "五龙山乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8504f73246911f973cdd270a15fa6a9b",
+      "name": "和盛铭家政服务有限公司",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "襄垣县",
+      "address": "政府东政府小区党群服务站一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ad53213d8bb9272585d5409925a3352",
+      "name": "潞华街道西华社区养老幸福工程",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞城区",
+      "address": "潞华街道西华北路002号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b095dcff3cfd4f37a37fcce48fa10a0",
+      "name": "成家川街道天脊社区养老幸福工程",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞城区",
+      "address": "天脊医院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b3c5a4d74df47f3bbe43dfd6fb0b503",
+      "name": "龙泉镇水池村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "龙泉镇水池村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d629c689cef412284d59dbb98c238f1",
+      "name": "东井岭乡东掌村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "东井岭乡东掌村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f5ffe3bf93b42aba1109b50a99e2c9c",
+      "name": "龙泉镇秦庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "龙泉镇秦庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fa384df7f1125b9c5d374cb0877bdcc",
+      "name": "黎城县仵桥社区养老幸福中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "黎城县",
+      "address": "仵桥社区宏远小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a05bce5d42b747a497eb7ddb69835fde",
+      "name": "老顶山镇关村养老服务站",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "东环路长治漳泽农商银行老顶山支行北侧约130米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6bbadc37f0d406a97ceb19ca8fcb566",
+      "name": "树掌镇树掌村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "树掌镇树掌村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "afc15e119d4bfaac744ca7bc4646368b",
+      "name": "长治市潞州区乐长福滨湖社区养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "捉马西大街兴业路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9e8861d129906bd774606eec832046c",
+      "name": "长治市潞州区东街街道下东社区幸福养老工程",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "潞阳门中路511号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bae4821449354ad2b1a15547a5a2bc89",
+      "name": "长治市潞州区安宁智慧康复养老护理院",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "石槽街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd72d6cfb04d42a88911345a0790e5c7",
+      "name": "店上镇林青庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "店上镇林青庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf6b81f5ded1c342ea15624bc8cb1ba4",
+      "name": "长治市屯留区幸福常村居家社区养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "屯留区",
+      "address": "城区太行西街与西二环路西南角（长治市屯留区常村煤矿社区内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3bb8afd3d3329fc85eda087aeef66c1",
+      "name": "八一社区居家养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "紫金街街道长兴中路市政府家属院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c849c4b82244fecd6afe64e1e4b4d617",
+      "name": "武乡乐享福养老服务有限公司",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "武乡县",
+      "address": "丰州镇太行西街533号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d37d596a0d81411f94db80ae4e8be408",
+      "name": "全民福医养照护院",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "长治太行西街289号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d60ca28ac0044169b8dce4181e2d5ade",
+      "name": "黄山乡南河村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "黄山乡南河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1b06795ecb76cbaae3ed9fb21c1d574",
+      "name": "长治市上党区银龄养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "上党区",
+      "address": "韩店街道光明路东侧，欣欣幼儿园西北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e31a6124a087f10af71b4a1cf4a2d105",
+      "name": "长治市潞州区安宁智慧康复养老护理院",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "府后东街339号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6973bbfb595528537e88c5575a8ee79",
+      "name": "长治市潞州区众福康养院",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞州区",
+      "address": "北二环西街456号泽馨苑小区南区B27号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed1fb35ec19131d9468cec039415b825",
+      "name": "襄垣县开元社区汇友养老服务中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "襄垣县",
+      "address": "古韩镇学府南路西侧韩州街北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f114cbbf32e59679ab42ae9a3cc5a0f9",
+      "name": "黎城县西关社区养老幸福工程",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "黎城县",
+      "address": "河下西街公园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f339852f45c94696b4ac7e66a8a98dcd",
+      "name": "长治市潞城区西街社区养老幸福工程",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "潞城区",
+      "address": "潞华街道西街社区滨河西巷西一排1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7ff75611b654e728dfc8ffcc64c1220",
+      "name": "龙泉镇龙丽庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "长治市",
+      "district": "壶关县",
+      "address": "龙泉镇龙丽庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

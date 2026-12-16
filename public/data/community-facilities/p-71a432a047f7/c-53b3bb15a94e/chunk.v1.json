@@ -1,0 +1,1304 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "朝阳市",
+  "recordCount": 72,
+  "records": [
+    {
+      "id": "01a931d87a1e4a43a22d6f52b87a0376",
+      "name": "海龙街道中华园社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "中山大街四段海龙街道中华园小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "046770d99e71d1a4e792594dfe17b3a9",
+      "name": "北票市台吉街道电厂社区居家和社区养老服务站",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "北票市",
+      "address": "台吉街道电厂小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b634c1f92f54f9293657ae05731bba1",
+      "name": "七道泉子镇铁匠炉村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "七道泉子镇铁匠炉村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bef20f40589471d869b45c72e9c06ee",
+      "name": "召都巴镇瓦盆沟村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇瓦盆沟村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c940c10fe6148439fcef8b2c60b2c75",
+      "name": "边杖子镇火神庙村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "边杖子镇火神庙村庙北组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d762ddfdfce43318c3fd4c259fc4155",
+      "name": "大平房镇公皋村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "大平房镇公皋村四组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1155aab8689664d4d633bae379702eb7",
+      "name": "北票市沐程居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "北票市",
+      "address": "下府经济开发区三府村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14e9f0ae7e744af6a746e59ca3f5498b",
+      "name": "大平房镇大板村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "大平房镇大板村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1801bad7b0b74a308c25d4c86c3fd4a6",
+      "name": "北票市台吉镇居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "北票市",
+      "address": "2-184号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19c869db755c4539a1fecc521f7c47b2",
+      "name": "西大营子镇中涝村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "西大营子镇中涝村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c758a1b592445e7bf6a01bfa76bbf97",
+      "name": "新华街道竹林社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "竹林路五段竹林小区27号楼对面平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d5ab8e21d0143d8a0a5bdd7a866980e",
+      "name": "边杖子镇辛杖子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "边杖子镇辛杖子村辛西组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e35ffeff05b449fa1ef3c1f3bc42ccb",
+      "name": "西大营子镇西城社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "西大营子镇西城佳苑小区29-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26368d25442741cd9e12168cc8f717af",
+      "name": "海龙街道紫金苑社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "和平街四段22号海龙街道紫金苑小区物业楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "285813928b844093815251631078ad08",
+      "name": "海龙街道丰源社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "中山大街四段110号楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30baaf94640641ab930c7b67cbcb26a1",
+      "name": "边杖子镇边杖子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "边杖子镇边杖子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3527dfc9c7ea41098b21724d1ad9d61b",
+      "name": "大平房镇黄花滩村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "大平房镇黄花滩村六组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a5f8fa6fb4b4c20a4c8933f4f828d99",
+      "name": "西大营子镇北山村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "西大营子镇北山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41176e8b5ce24e0eb70054c4ea7602e0",
+      "name": "七道泉子镇水泉村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "七道泉子镇水泉村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47236cc6e6374895920a8df60c8da29d",
+      "name": "西大营子镇沟门子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "西大营子镇沟门子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47559f6a1b3aafa9af0d8b140092c661",
+      "name": "北票市居家和社区养老服务运营管理中心",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "北票市",
+      "address": "冠山街道办事处宏岳社区市府街一段13-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f8b17190342c43688a14ef3493dfcaf",
+      "name": "朝阳永盛养老服务有限公司",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "双塔区",
+      "address": "燕明路101-4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "522033a1222443b39fbf40228585d691",
+      "name": "召都巴镇宋杖子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇宋杖子村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58eac01240e444a68f513af1102a810d",
+      "name": "大平房镇八棱观村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "大平房镇八棱观村十六组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b93c765734d4af5a380524cdcca0826",
+      "name": "联合镇赵家沟村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "联合镇赵家沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64b15f456e6a483ca1b35fea33d5e65e",
+      "name": "龙泉街道浪马社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "龙泉街道浪马社区7号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68902af1bdc94f2d91bf033ca97b08e1",
+      "name": "新华街道中山社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "云水路五段25-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6adb775b8ec54a68b7dfba7a93d02b1c",
+      "name": "大平房镇东平房村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "大平房镇东平房村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c8ad09a22c14e6eb10a778826e09982",
+      "name": "七道泉子镇潘井村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "七道泉子镇潘井村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6cf2b546fa7f450abc2746a39c1e8ab0",
+      "name": "海龙街道文昌社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "中山大街四段110号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7577bf23c69745feb921cd585fcc55ec",
+      "name": "联合镇下麻地村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "联合镇下麻地村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7635510a7827444d83300e1fdb8f707a",
+      "name": "新华街道长江社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "中山大街一段55-17-102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bf84aecb17e457cb901b62138133701",
+      "name": "新华街道柳城社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "新华街道竹林路五段202号与206号中间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "805ff5dd63fdf39866be88b6aa01796c",
+      "name": "朝阳舜和老年服务有限公司",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "朝阳县",
+      "address": "新柳城街道祥泰居文体交叉路口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81dd70715a0f446091edec161c259878",
+      "name": "新华街道马山社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "新华街道马山街幸福路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c1c6e46545e4598aadb1ef057a6800e",
+      "name": "台吉街道居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "北票市",
+      "address": "台吉街道金南社区黄河路86号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e5de5dc33764c6f9178048ac8effedb",
+      "name": "召都巴镇李杖子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇李杖子村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f5f60261d1747a997425b2b219352f0",
+      "name": "召都巴镇烧锅村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇烧锅村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90a35b8699de4daa9d617812f1ba357a",
+      "name": "新华街道海河社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "新华街道芙蓉小区院内和新龙城小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9185da4b8f534b4baaf059ee37131aec",
+      "name": "新华街道新北社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "黄河路五段枫香雅郡小区92-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9623d1edf77843b9b3d59b43ea90eed6",
+      "name": "召都巴镇刘杖子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇刘杖子村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986f7181f26f4a80b541c2bbc97530dd",
+      "name": "边杖子镇姑营子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "边杖子镇姑营子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d281d945cb241119e830a8e22521684",
+      "name": "联合镇大三家子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "联合镇大三家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ff1d145e2b54268bea161362a46fe45",
+      "name": "召都巴镇尹杖子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇尹杖子村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab0966cb7ca8426493882339f26c3a72",
+      "name": "北票市冠山街道新村社区居家和社区养老服务站",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "北票市",
+      "address": "冠山新村60号楼1单元1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "afda862b3a2949668ca5be7191ba7247",
+      "name": "海龙街道利民社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "龙达街147号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4ac1f17ef4dc5315618aa0278c576e4",
+      "name": "朝阳市龙城区济民居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "龙泉街道向阳社区西区3号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b700c4311f2d4dc097a9a1fbcf014cb3",
+      "name": "七道泉子镇山咀村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "七道泉子镇山咀村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc7780a422ed46c2b60d463b90d51add",
+      "name": "联合镇山咀村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "联合镇山咀村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be9cd6357ed84a7a9a2ca9e43349ff18",
+      "name": "龙泉街道向阳社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "龙泉街道向阳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c42ebbc8b4978e3d79bd85c27469d7b2",
+      "name": "北票市厚爱居家护理有限公司",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "北票市",
+      "address": "雨水蓬莱二期门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c467e888eac140df9e87b7aaa41d988e",
+      "name": "朝阳市龙城区海龙街道圆梦居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "海龙街道锦绣社区一号楼东侧平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c98c758e02bce93f75694f72ca3b41ab",
+      "name": "朝阳怡和健康护理服务有限公司",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "双塔区",
+      "address": "营州路三段70-1号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9aef95c5c1b2ca024d4b2fa107cb813",
+      "name": "朝阳县凌水养老服务中心",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "朝阳县",
+      "address": "柳城街道凌河壹号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ccbe2e106978419b95b60d6a58b80195",
+      "name": "龙泉街道龙兴社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "龙泉街道竹林路五段273-20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce44fc70dff5955dbe1ce2bece1ac881",
+      "name": "朝阳安平集团物业管理有限公司",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "双塔区",
+      "address": "长江路三段10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfecaef2767d47c99c5cfbe90f3b4ac6",
+      "name": "边杖子镇朱杖子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "边杖子镇朱杖子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d025c496c96d41f0a8eaba0beb9fcc93",
+      "name": "海龙街道锦绣社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "海龙街道锦绣社区锦绣家园小区一号楼东侧平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d41657e3efed4980a1754cf28509f47f",
+      "name": "联合镇林家沟村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "联合镇林家沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d59551ce137a4323a4eb63221848a806",
+      "name": "龙泉街道龙园社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "龙泉街道长江路六段23号办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d60304318ce9a97ffb945cab8aaccb9a",
+      "name": "朝阳益康老年公寓居家服务",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "双塔区",
+      "address": "凌河街四段186号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6b9153010ae4720997f23b95e619c37",
+      "name": "大平房镇西街村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "大平房镇西街村六组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db5443d3173e460685bd156618ade8d7",
+      "name": "联合镇下三家子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "联合镇下三家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5fb98030b814ec28f881341f3fc3128",
+      "name": "召都巴镇黄酒管村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇黄酒馆村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e87399d50f5d4c380f799cce365359b5",
+      "name": "朝阳怡和家庭服务有限公司",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "双塔区",
+      "address": "营州路三段70-1号办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed355df7d67d499b9013f7d6f15d628a",
+      "name": "联合镇北台子村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "联合镇北台子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef92b060a0c04cd5b5a98b4373b1b4c5",
+      "name": "龙泉街道燕都社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "龙泉街道海河路五段144-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f721dd4a59ea48c88635781451f6a026",
+      "name": "西大营子镇郝家村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "西大营子镇郝家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7cf53a9ba794c6288cb57858149c658",
+      "name": "召都巴镇杠头沟村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "召都巴镇杠头沟村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f98e7c7f62a84b06ae1d33188833e5b7",
+      "name": "海龙街道文盛社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "中山大街四段110号海龙街道幸福里小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9ce83f9c78e4b848920c3c3c15013df",
+      "name": "海龙街道豪德社区日间照料室",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "辽西汽配城C1区商务中心4楼453室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe5b139b7c984b028f34a2e65bf4473b",
+      "name": "西大营子镇河南村农村幸福院",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "district": "龙城区",
+      "address": "西大营子镇河南村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

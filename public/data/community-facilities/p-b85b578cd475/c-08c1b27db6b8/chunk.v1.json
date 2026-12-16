@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "潍坊市",
+  "recordCount": 64,
+  "records": [
+    {
+      "id": "00b9cbd4b534527c2fec0c54eff1930c",
+      "name": "清源堂医疗科技服务有限责任公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "密州街道东武街77号龙旺华庭沿街房1号楼106-110",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0738be41a18c97c88cba227cc9ac1290",
+      "name": "诸城市颐安老年服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "舜王街道四平路 101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b637c10504811edae18f7d170f97b19",
+      "name": "寿光市台头镇镇级综合性养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "台头镇三座楼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "102cf98a4249057b9c393e57d0c8af94",
+      "name": "昌邑市阳光大姐家政服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "奎聚街道天水路42号8幢（昌邑宾馆院内北办公楼一楼））",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "121cdbd9ce1e185d18fcea9a888257e8",
+      "name": "潍坊清颐源养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "密州街道东武古城137号商务楼309",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "264a97fada2ffa2fe2773ed80d282920",
+      "name": "诸城市吉康养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "密州街道人民东路88号希努尔商贸城A1座A008号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39f3d666e91e0e6bae0e6ad9c797f4f9",
+      "name": "银发时代康养服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "洛城街道圣城东街路南，尧河路东全福元东城城市综合体A5号楼809室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ade825247b8171b481425eca78e6503",
+      "name": "诸城市悦福养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "超然路153号得利斯世纪城60号楼31号商业",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3fbe8431d59dc8fe92051a8ee1607b67",
+      "name": "诸城爱馨大姐家政服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "密州街道兴华东路31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41312b176f9e9127f6b3b77a7b2c24a4",
+      "name": "昌邑市下营镇综合养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "下营镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44fe16c041ed11ec9acd39f1a27d779a",
+      "name": "青州市王坟镇综合养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "青州市",
+      "address": "王坟镇许家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45be0a3db4fd0a6831adfa77081d0317",
+      "name": "山东颐兴养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "人民东路109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b133478476c47a6f9c0a34e8c43e401",
+      "name": "昌邑市瑞和养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "奎聚街道利民街366号9幢9号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "513a5a299e8b10cd6984ef9e5fe2912d",
+      "name": "寿光晨歌健康养老有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "洛城全福元城市综合体A6号楼704室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55c99860fe071cd24ff942a97691ebec",
+      "name": "寿光市颐馨苑养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "圣城街道银海路 东文庙街北兆祥小区物业楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b2218ea1d8580a7db3f1a6896604285",
+      "name": "诸城市康辅养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "东关北街132号-1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60d3e35c4062aacba8b65b1d455d5054",
+      "name": "潍坊百善康养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": null,
+      "address": "坊子区凤凰街道北海路8776号新地都大厦2号楼4楼420室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e8ae523ce7164f202bfa6a935a4b125",
+      "name": "青州市王母宫经济发展区综合养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "青州市",
+      "address": "经济开发区王母宫花园A区社区服务楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f10aefeb43f747da2cac2ead46de822",
+      "name": "昌邑市饮马镇综合养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "饮马镇西南村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f5556de19cfec847f301d54d033c1b3",
+      "name": "潍坊滨海经济技术开发区中医院",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": null,
+      "address": "滨海经济技术开发区央子街道06742号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70b78a89c7ea87d4f62b274e692da36c",
+      "name": "潍坊百善康养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "坊子区凤凰街道北海路8776号新地都大厦2号楼4楼420室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71a811a2d44501baddadb0c8e8241f48",
+      "name": "寿光育才家政有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "洛城全福元人才公寓妇女儿童中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7be852d2b01ba3d0d2eb0b4c1682e00e",
+      "name": "昌邑市北孟镇综合养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "北孟镇景宏明苑小区东临三层楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7df5775ba08ffbd4219d31069845b648",
+      "name": "潍坊泽仁养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "圣城街道东升路与公园街路口西20米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "897e725c02f78e952b1649b7862ef4bd",
+      "name": "诸城市祚源养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "密州街道繁荣东路81号繁荣家园1号楼715号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a479720420511eca16c5bb8c4d2ee50",
+      "name": "青州市庙子镇综合养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "青州市",
+      "address": "庙子镇南术店村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "904ef1fedfcc14273630523b002cccca",
+      "name": "昌邑市夕阳红养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "奎聚街道新昌路中台村108号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "917a982abea599fa34a8499e1b808c16",
+      "name": "昌邑市卜庄镇综合养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "卜庄镇青年路237号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9351875e31c37d2af9f45611be93262d",
+      "name": "诸城阳光大姐服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "诸城开发区四平路红星家园B区南门东第三门店",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b06c461d14ecf875d350f05180311b1",
+      "name": "滨海区兴宏信家政服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": null,
+      "address": "禧源路00570号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7A34CDE7E0503C0A10077544",
+      "name": "潍坊市坊子区仁康日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "坊子区",
+      "address": "工矿街37号南侧平房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7A38CDE7E0503C0A10077544",
+      "name": "友谊社区日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寒亭区",
+      "address": "友谊社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E83DECDE7E0503C0A10077544",
+      "name": "潍坊市坊子区西华昌社区仁康养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "坊子区",
+      "address": "工矿街37号内科二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8671CDE7E0503C0A10077544",
+      "name": "坊子区凤凰社区仁济日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "坊子区",
+      "address": "郑营路和龙泉街交叉口东北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8793CDE7E0503C0A10077544",
+      "name": "安丘市和甫养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "安丘市",
+      "address": "大华中央城和园沿街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8826CDE7E0503C0A10077544",
+      "name": "诸城市湖东老年人日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "朱家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E909DCDE7E0503C0A10077544",
+      "name": "盛华老年人日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "东郭西巷",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9139CDE7E0503C0A10077544",
+      "name": "西冯老年人日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "西冯社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E92D7CDE7E0503C0A10077544",
+      "name": "诸城市孔二社区舒尚老年人日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "孔戈庄二村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8CA7333E0503C0A11073F3D",
+      "name": "奎聚街道综合服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "解放路南首路东（美澳家园东）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F92B7333E0503C0A11073F3D",
+      "name": "寿光市颐康养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "洛城街道东环路315号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA6E7333E0503C0A11073F3D",
+      "name": "安丘市兴安街道综合养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "安丘市",
+      "address": "人民路原人社局办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA977333E0503C0A11073F3D",
+      "name": "围子街道综合养老服务站",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "院校东街18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a54cee6f132d4bc451999cd30ff9d8dc",
+      "name": "潍坊天与养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "奎文区北苑街道芝尔庄君泰街11号楼（原15#）04号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a98aa1dfc29b0535f1fd0b74ff75291d",
+      "name": "青州市福康养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "青州市",
+      "address": "云门山街道风凰山路1009号烟厂宿舍东一区院内“老年活动中心”",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1f1dca6c5f97b70f2cc255e19d3cd80",
+      "name": "都昌街道综合服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "都昌街道方天颐10号楼三层、四层、五层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b90576ba8e476fbc8f2684ccaa162263",
+      "name": "昌邑市龙池镇综合养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "龙池镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0a1d5b32e79aa2079bbd706f7fb565a",
+      "name": "山东古州鸿星养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "青州市",
+      "address": "云门山街道海岱小区步行街3号楼04室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1321c0a2f0fad209c958cebca64d467",
+      "name": "滨海开发区孙姐家政服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": null,
+      "address": "滨海区央子街道听涛路上书房小区27号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c13395c34e764ac0a77dc161072c0b41",
+      "name": "青州市弥河镇综合养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "青州市",
+      "address": "弥河镇政府南200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c17668ab53adf5f6bd7df979fe15f776",
+      "name": "山东蓝创科技股份有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": null,
+      "address": "高新技术开发区光电路155号潍坊高新区光电产业加速器（一期）1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5784c0d8bb4dc994c3f9ee49e4772f6",
+      "name": "潍坊颐年安养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "洛城街道圣城东街路南，尧河路东全福元东城城市综合体A5号楼803室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb1caeaab2611c05484f414dee9b4262",
+      "name": "高密市盛泽家政有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "高密市",
+      "address": "密水街道夷安大道（南）1218号1幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4a2d1850b03d5403b48531b84118ef7",
+      "name": "昌邑市柳疃镇综合养老服务机构",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "政府街昌邑市柳疃中心卫生院西北侧约60米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db690c64e72b651586b6277a3963b5e1",
+      "name": "潍坊滨海经济技术开发区大家洼街道社区卫生服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": null,
+      "address": "滨海经济技术开发区沂河大街17375",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de4a49b526e24d42b43abae4990979e9",
+      "name": "昌乐县鄌郚镇综合养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌乐县",
+      "address": "鄌郚镇政府驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3ee8a5322d839a0e0093de0ab22acb6",
+      "name": "潍坊慧安养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "密州街道东武街139号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e53ca401cf7dcdcc554286d6a4a290c0",
+      "name": "昌邑市昌鑫家政有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "昌邑市",
+      "address": "奎聚街道富昌街128号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7295d27c813ee77ff83c7dc937bd7c2",
+      "name": "诸城市景宜城市服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "兴华东路50号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eace6880a6f811ee95cbd57f27e8d18c",
+      "name": "诸城市立康老年人日间照料中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "常山大道大郝家村西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6d9b83702df42a080b38ec003c44095",
+      "name": "石堆镇综合养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "安丘市",
+      "address": "石堆镇甘泉村南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f700f94eb8c9d35694fd5f418611140e",
+      "name": "寿光市悦喜健康养老服务有限公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "寿光市",
+      "address": "圣城街道赵旺铺村元丰街与幸福路交叉口东900米路北200号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8de371041ed11ec9acd39f1a27d779a",
+      "name": "青州市何官镇综合养老服务中心",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "青州市",
+      "address": "何官镇南小王村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa09e752fe77cc2194e101ceb0c6632e",
+      "name": "山东紫荆医疗护理有限公司诸城分公司",
+      "province": "山东省",
+      "city": "潍坊市",
+      "district": "诸城市",
+      "address": "密州街道兴华东路50号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "晋城市",
+  "recordCount": 39,
+  "records": [
+    {
+      "id": "001a6a6275a66b637b64bd5ccc8cce19",
+      "name": "高平市城南社区龙帝水云间智慧养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "高平市",
+      "address": "康乐西街金峰东路78号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "01e1f04acd4692c7318177ec0cdbbeaf",
+      "name": "晋城市文苑养老服务有限公司高平分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "高平市",
+      "address": "东城办事处凤和社区丹凤小区1排28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04e6117d82af1a62a6b89a4c7286e548",
+      "name": "晋城市艺桥陪护服务有限公司陵川分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "陵川县",
+      "address": "崇文镇后川村陵川县人民政府",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b44e1d2c231c41da4926f63a7aa2447",
+      "name": "西河乡上庄头社区老年人日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "西河乡上庄头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d31e4b436d1da382af7c206d04e46eb",
+      "name": "陵川县安颐达养老综合服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "陵川县",
+      "address": "崇文镇古陵路中段百禾园美食城113号商铺以及二楼210-211号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "102055f49b9e293eee8653dcbe3f7a44",
+      "name": "山西小爱到家康养产业有限公司泽州分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "金村镇大岭头村水韵幸福里一号楼4号5号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "150a1917803203de9031b58968b1c44c",
+      "name": "泽州县晋享照护养老有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "金村镇太岳街2999号南洋花城13号楼1单元6层603室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16103b1da6cf99b93b5cc4220c823159",
+      "name": "阳城县康美养老服务有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇卧庄村景凤里小区1-3号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e41020eb1beaf7d8015804d7de5463a",
+      "name": "高平市圪塔社区龙帝水云间智慧养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "高平市",
+      "address": "圪塔社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2053397a9fef4005b3308cb7f1a1272e",
+      "name": "凤阳社区日照",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "城区",
+      "address": "和景小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31d93f60172aef976e21702fd84567a4",
+      "name": "山西小爱到家康养产业有限公司阳城分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇坪头社区坪头路64号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e4d2bed35d9471b90908f3f640ef020",
+      "name": "城区东街街道建设路社区老年日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "城区",
+      "address": "建设路973号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "436d053dfce54200acaa8efaa3d8e186",
+      "name": "泽州县金村中心养老院侯匠社区居家养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "红星东街侯匠社区门面房6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4523aa0b5d73f2f08471c0d3ff812e76",
+      "name": "凤城镇壁头社区老年人日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇壁头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "516084889ff5860d1704a1018d44c9a6",
+      "name": "阳城县颐佳护理服务有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇卧庄村原行政集中办公区A区209室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5911a83d98cc43d0acd9743e9e50f102",
+      "name": "龙港镇梅苑居家社区养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "沁水县",
+      "address": "龙港镇北坛路梅苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d4b7133852553a7e5e00b8c5c4d8dc8",
+      "name": "山西小爱到家康养产业有限公司陵川分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "陵川县",
+      "address": "崇文镇城东社区二号楼三层305室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67d1c304083d360515fd4a4db49920f6",
+      "name": "山西欣宁健康咨询有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "西河乡王曲村社会福利中心大院内西楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6de1ffd824d7a5bf377b32cbfab2b607",
+      "name": "晋城市文苑养老服务有限公司泽州分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "南村镇南村村南园巷2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77964b469a7b7709ccdd72c786ec6a22",
+      "name": "红马甲集团股份有限公司阳城分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇水村社区晋东路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80ff21379012f53296e7a337c7cde156",
+      "name": "阳城县宏福护理有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇鸣凤社区金山凤凰苑三号楼下1301商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8142fd656f125ffed8d79cdc52aa2e32",
+      "name": "阳城县橙子阿姨家政服务有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇水村村北璋小区40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82d499ba75d69183b50c4dcb537aac4d",
+      "name": "泽州县金村中心养老院水西社区养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "丹河新城御水西城小区5号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bfe73136a494d858af15a0e7c74ff6f",
+      "name": "城区南街街道西巷社区老年日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "城区",
+      "address": "栖凤小区353号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c579926cab14100a17ba1c527a33f0d",
+      "name": "城区东街街道凤台社区日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "城区",
+      "address": "凤台小区47号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a91ce2d019e84f0aa5a529e173dcc8c2",
+      "name": "城区西上庄街道屋厦村老年日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "城区",
+      "address": "西上庄街道办事处屋厦村办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b083577f37d241f68708703876a64dfe",
+      "name": "南城办事处龙渠社区智慧养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "高平市",
+      "address": "南城街街道办事处龙渠社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2ff6ea3aac2af34d3637b24955fedea",
+      "name": "陵川县安颐达养老综合服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "陵川县",
+      "address": "崇文镇沙上头社区办公楼西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba5b75f069894d39a1d2d82f188b7742",
+      "name": "城区北石店镇王台铺矿社区老年日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "城区",
+      "address": "北石店王台社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bda844de09201a34f928a63ff7936f93",
+      "name": "泽州县金村中心养老院府城社区养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "丹河新城玉府和苑小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c052afcf21453f794a5effb4d55fe92d",
+      "name": "泽州县金村中心养老院水东社区养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "水东社区服务用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c11e2abb3068791bee6487990cd486e5",
+      "name": "阳城县好月嫂家庭服务有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "阳城县",
+      "address": "凤城镇水村鸦岩底53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c66d3eb379276b929cfb25364aaf2dac",
+      "name": "晋城市尊康养老服务有限公司高平分公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "高平市",
+      "address": "南城街道龙渠社区正街龙渠供销社北20米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3396b5ea2a4ff2197b13da41e3dbb38",
+      "name": "晋城市福居养老服务有限公司",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "南洋花城小区11号楼2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3d356ae8861d86c4bfec8babe335a62",
+      "name": "南街街道泰昌社区老年日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "城区",
+      "address": "阳电小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6b8235e74e44d6cbbd87ec653865598",
+      "name": "东安居家社区养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "沁水县",
+      "address": "龙港镇东安社区龙岗居委会一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecf7a2ad854c4abda3f03ddab86c3282",
+      "name": "柳庄居家社区养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "沁水县",
+      "address": "柳庄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9606e29b92b0f832c6aeb5d1bfbbfdf",
+      "name": "泽州县金村中心养老院赵庄社区养老服务中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "泽州县",
+      "address": "赵庄社区回迁楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe4a152cc65a4e41958d716416927ca4",
+      "name": "河西镇常乐村老年日间照料中心",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": "高平市",
+      "address": "河西镇常乐村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

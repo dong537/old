@@ -1,0 +1,620 @@
+{
+  "schemaVersion": "1.0",
+  "province": "福建省",
+  "city": "宁德市",
+  "recordCount": 34,
+  "records": [
+    {
+      "id": "074b495faeb028ceed5a01d27218e733",
+      "name": "通用环球青鸟健康养老有限公司宁德分公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "八一五中路23号A 幢201D",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "198836741bf0ea4a714d6fc7601b40d5",
+      "name": "霞浦县社区居家养老服务中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "霞浦县",
+      "address": "松港街道太康路396号未来广场5号楼二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e3d20e8c5583ccfd3bf3e0dc3cc46f3",
+      "name": "城北街道富春社区居家养老服务中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "福安市",
+      "address": "新华北路26号2幢201室第一间",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "233ffd7cf76555e370fc3a1efa2aa084",
+      "name": "宁德市蕉城区爱加倍养老服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "七都镇六都村国道路69号2幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30a608b70b3bba5ef23d7f8324366ce7",
+      "name": "宁德富又春养老服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "东桥经济技术开发区市场监督管理局",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32fdfc77763242a1c3535a328fcd00f4",
+      "name": "福建省中易生活服务科技有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "霞浦县",
+      "address": "太康路361号东方伟业2栋2梯509",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34dd83c971cb819f8416c7acc7868722",
+      "name": "宁德富又春养老服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": null,
+      "address": "东桥经济开发区闽东中路32号联信财富广场B-3幢150-1室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3938ab799e6b1fbe3c913385d804a090",
+      "name": "宁德心意美养老服务有限责任公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "王坑路6号璀璨悦璟6幢1梯405室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3dc6868a85a4a1fb138f782f5c7faef2",
+      "name": "古田县城东街道利洋村居家养老服务照料中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "古田县",
+      "address": "城东街道利洋村29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3fca859c42764e401351e7d48bc48e0d",
+      "name": "宁德市好帮手家政服务有限责任公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": null,
+      "address": "东侨经济开发区万安西路8号1幢二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a0f2be1ddced17ba3cc230e3bdcd071",
+      "name": "宁德市众美之家养老服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": null,
+      "address": "东侨经济开发区万安东路8号翠屏路商业步行街2幢3层303",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ec6cfcd4f14d0e158d1606475e259a8",
+      "name": "宁德蕉城区禾康养老服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "金涵畲族乡金溪路3号福乐家园3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9473305b47e5001b52f7e22f80cc2e2b",
+      "name": "宁德市安馨养老服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "蕉城南路83号10幢2梯304室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95ea51f449e0c818d5a88a871569fe37",
+      "name": "宁德市好帮手家政服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "东侨经济开发区万安西路8号1幢二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "998e909457afbdd52130da2cb48c276a",
+      "name": "霞浦县富红家政服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "霞浦县",
+      "address": "永康路355号晶海公馆2幢305室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007665ADlsdfjADEFo",
+      "name": "城西街道社区居家养老服务中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "古田县",
+      "address": "城西街道城西路8-7号鑫海大厦二层商场2-2室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007666ADlsdfjADEFo",
+      "name": "古锋镇老年人日间照料中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "屏南县",
+      "address": "华庭世家1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007667ADlsdfjADEFo",
+      "name": "城南社区照料中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "柘荣县",
+      "address": "双城镇柳城西路7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007673ADlsdfjADEFo",
+      "name": "福鼎市树仁社会工作服务中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "福鼎市",
+      "address": "福建宁德福鼎市山前街道城东小区16栋5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007674ADlsdfjADEFo",
+      "name": "狮城镇兴福社区居家养老服务照料中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "周宁县",
+      "address": "狮城镇兴福路151号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007676ADlsdfjADEFo",
+      "name": "狮城镇龙潭村居家养老服务照料中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "周宁县",
+      "address": "狮城镇龙潭育才路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007677ADlsdfjADEFo",
+      "name": "七步镇七步村居家养老服务照料中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "周宁县",
+      "address": "七步村青龙路66-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007688ADlsdfjADEFo",
+      "name": "廉明居养老服务照料中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "福安市",
+      "address": "溪潭镇廉明街31-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "DJswir00000000007689ADlsdfjADEFo",
+      "name": "城南街道东风社区日间照料服务中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "福安市",
+      "address": "城南街道三姓路29-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012659NjlnBsdfjks",
+      "name": "城西街道青云社区居家养老服务站",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "古田县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012810NjlnBsdfjks",
+      "name": "棠口镇老年人居家养老服务中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "屏南县",
+      "address": "华庭世家1栋一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012811NjlnBsdfjks",
+      "name": "屏城乡社区居家养老服务中心",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "屏南县",
+      "address": "屏城社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a6ecc0768036da74c5ed6fbddc0cdab4",
+      "name": "福鼎市暖阳生活服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "福鼎市",
+      "address": "平和路148号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adb221c89547db92ebde2b7b1d3ca84b",
+      "name": "宁德心意美养老服务有限责任公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": null,
+      "address": "蕉城区王坑路6号璀璨悦璟6幢1梯405室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c29e83bd018d14114a2b3cd9a594f1b5",
+      "name": "宁德联家生活服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "天湖东路11-8号美福嘉园A区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7f0db79698b2f7dae646059267ce3c3",
+      "name": "厦门智宇信息技术有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "福鼎市",
+      "address": "贝瑞佳月子会所（福鼎市山前街道百胜新区望江路86号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de4f9c33334aa945a63884829ec46f37",
+      "name": "宁德云联禾康信息技术服务有限公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": null,
+      "address": "东侨经济开发区金马北路1号亿利城E区1幢101社区用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec07a8119ace490bc7efc4c67e47e436",
+      "name": "浙江孝佰汇康养产业发展有限公司宁德分公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "蕉城区",
+      "address": "闽东西路1号中融誉府1栋113D室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f22fab2a05be9895c536b08a6be4f627",
+      "name": "通用环球青鸟健康科技股份有限公司寿宁分公司",
+      "province": "福建省",
+      "city": "宁德市",
+      "district": "寿宁县",
+      "address": "鳌阳镇东区笔架山公馆负二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

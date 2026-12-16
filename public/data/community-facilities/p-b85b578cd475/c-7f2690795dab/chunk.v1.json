@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "东营市",
+  "recordCount": 7,
+  "records": [
+    {
+      "id": "EE36E53E7FE7CDE7E0503C0A10077544",
+      "name": "百合社区日间照料中心",
+      "province": "山东省",
+      "city": "东营市",
+      "district": "东营区",
+      "address": "辛店街道百合社区党群服务中心西邻",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7FF0CDE7E0503C0A10077544",
+      "name": "宏润居社区养老服务中心",
+      "province": "山东省",
+      "city": "东营市",
+      "district": "广饶县",
+      "address": "宏润居小区商业楼3号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7FFECDE7E0503C0A10077544",
+      "name": "官锦社区日间照料中心",
+      "province": "山东省",
+      "city": "东营市",
+      "district": "东营区",
+      "address": "文汇街道虹霞路与科研路交叉口东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E846DCDE7E0503C0A10077544",
+      "name": "红星社区日间照料中心",
+      "province": "山东省",
+      "city": "东营市",
+      "district": "广饶县",
+      "address": "大王镇盛泰名都小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E88D2CDE7E0503C0A10077544",
+      "name": "油建社区日间照料中心",
+      "province": "山东省",
+      "city": "东营市",
+      "district": "东营区",
+      "address": "文汇街道油建社区党群服务中心西邻",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8BE5CDE7E0503C0A10077544",
+      "name": "同悦社区养老服务中心",
+      "province": "山东省",
+      "city": "东营市",
+      "district": "广饶县",
+      "address": "同悦小区东门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8D3ECDE7E0503C0A10077544",
+      "name": "翠苑新区日间照料中心",
+      "province": "山东省",
+      "city": "东营市",
+      "district": "东营区",
+      "address": "淄博路翠苑新区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -99,6 +99,23 @@ test('site search preserves the institution reference area and its category entr
   assert.equal(url.searchParams.has('id'), false);
 });
 
+test('community facility search stays in its directory and retains the selected area', () => {
+  const html = renderToStaticMarkup(withNavigation('/quanguo/shequ/', 'province=p-north&city=c-harbor&q=旧词',
+    React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
+  assert.match(html, /<form\b[^>]*action="(?:\/eldercare)?\/quanguo\/shequ\/?"/);
+  assert.match(html, /aria-label="搜索社区养老设施"/);
+  assert.match(html, /输入设施名称或地区/);
+  assert.match(html, /href="\/quanguo\/shequ"[^>]*>社区养老设施<\/a>/);
+  const href = headerSearchHref('/quanguo/shequ/', ' 新设施 ', '/quanguo/shequ/',
+    '?province=p-north&city=c-harbor&page=3');
+  const url = new URL(href, 'https://example.test');
+  assert.equal(url.pathname, '/quanguo/shequ/');
+  assert.equal(url.searchParams.get('q'), '新设施');
+  assert.equal(url.searchParams.get('province'), 'p-north');
+  assert.equal(url.searchParams.get('city'), 'c-harbor');
+  assert.equal(url.searchParams.has('page'), false);
+});
+
 test('Guangzhou entry points to nationwide official records separately from candidates', () => {
   const html = renderToStaticMarkup(React.createElement(GuangzhouPage));
   assert.match(html, /查全国官方来源/);
@@ -126,7 +143,7 @@ test('home starts with nationwide search and separates source types', () => {
 
 test('home follows the observed portal order while keeping unsupported services explicit', () => {
   const home = renderToStaticMarkup(React.createElement(HomePage));
-  const order = ['id="home-hero"', 'id="home-find"', 'id="online-services"', 'id="home-policy-title"', 'id="home-verify"'];
+  const order = ['id="home-hero"', 'aria-label="常用服务"', 'id="home-find"', 'id="online-services"', 'id="home-policy-title"', 'id="home-verify"'];
   for (let index = 1; index < order.length; index++) {
     assert.ok(home.indexOf(order[index - 1]) < home.indexOf(order[index]), `wrong homepage section order: ${order[index]}`);
   }
@@ -135,6 +152,14 @@ test('home follows the observed portal order while keeping unsupported services 
   assert.match(home, /办理前查机构来源线索/);
   assert.match(home, /办理前核对资料日期/);
   assert.match(home, /role="group" aria-labelledby="home-province-heading"/);
+  for (const heading of ['养老机构', '政策资讯', '每条资料，标明来源与时间']) {
+    assert.match(home, new RegExp('<h2\\b[^>]*>' + heading + '</h2>'));
+  }
+  assert.match(home, /<h2\b[^>]*>养老指南<\/h2>[\s\S]*?<h3\b[^>]*>办事指南<\/h3>/);
+  const shortcuts = home.match(/<nav\b[^>]*aria-label="常用服务"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  for (const route of ['pingtai', 'shangmen', 'jiage', 'changhuxian', 'banshi']) {
+    assert.match(shortcuts, new RegExp('href="(?:/eldercare)?/quanguo/' + route + '/?"'));
+  }
   assert.doesNotMatch(home, /养老地图分类|elderlyCareMap|机构地图点位/);
   assert.doesNotMatch(home, /本站整理机构备案、等级评定等事项口径/);
   assert.doesNotMatch(home, /预约成功|当前空床|立即申领/);
@@ -144,8 +169,8 @@ test('header keeps institution and source verification links in their task menus
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
   assert.match(header, /<summary[^>]*>[\s\S]*?网站导航[\s\S]*?<\/summary>/);
-  assert.match(header, /查询/);
-  assert.match(header, /信源核验/);
+  assert.match(header, /找养老院/);
+  assert.match(header, /资料核验/);
   assert.match(header, /href="(?:\/eldercare)?\/quanguo\/cankao\/?"[^>]*>机构线索<\/a>/);
   assert.match(header, /href="(?:\/eldercare)?\/quanguo\/laiyuan\/?"[^>]*>官方来源目录<\/a>/);
   assert.match(header, /href="(?:\/eldercare)?\/quanguo\/zhuti\/?"[^>]*>登记主体候选<\/a>/);
@@ -158,17 +183,40 @@ test('header keeps institution and source verification links in their task menus
 test('header keeps a compact set of task categories on desktop and mobile', () => {
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
-  assert.match(header, /<nav aria-label="主导航"[\s\S]*?>[\s\S]*首页[\s\S]*查询[\s\S]*政策资讯[\s\S]*养老服务[\s\S]*信源核验/);
-  assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?(?:\?type=zhengce)?"[^>]*>政策文件<\/a>/);
-  for (const href of ['/quanguo/pingtai', '/guangzhou/jigou', '/quanguo/shangmen', '/quanguo/changhuxian',
+  const desktop = header.match(/<nav aria-label="主导航"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  const groups = [...desktop.matchAll(/<button\b(?=[^>]*aria-controls="site-menu-[^"]+")(?=[^>]*aria-label="([^"]+)更多栏目")[^>]*>/g)]
+    .map(match => match[1]);
+  assert.deepEqual(groups, ['找养老院', '居家养老', '养老指南', '政策资讯']);
+  assert.match(desktop, /^<nav\b[^>]*><a\b[^>]*>首页<\/a>/);
+  const desktopLinks = [...desktop.matchAll(/<a\b([^>]*)>([^<]*)<\/a>/g)].map(match => ({
+    attributes: match[1],
+    label: match[2],
+    href: match[1].match(/\bhref="([^"]+)"/)?.[1] ?? '',
+  }));
+  for (const [label, href] of [['找养老院', '/quanguo/cankao'], ['居家养老', '/quanguo/shequ'],
+    ['养老指南', '/quanguo/banshi'], ['政策资讯', '/zhengce?type=all']]) {
+    const expected = new URL(href, 'https://yanglaoxy.com');
+    const link = desktopLinks.find(candidate => {
+      const destination = new URL(candidate.href, 'https://yanglaoxy.com');
+      return candidate.label === label && destination.pathname === expected.pathname && destination.search === expected.search;
+    });
+    assert.ok(link, `${label} has a direct primary destination`);
+    assert.match(link.attributes, /class="[^"]*site-nav-item/);
+  }
+  assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?\?type=all"[^>]*>全部政策与资讯<\/a>/);
+  assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?\?type=zhengce"[^>]*>政策文件<\/a>/);
+  assert.match(header, /href="(?:\/eldercare)?\/zhengce\/?\?type=zixun"[^>]*>资讯动态<\/a>/);
+  for (const href of ['/quanguo/pingtai', '/guangzhou/jigou', '/quanguo/cankao', '/quanguo/shequ', '/quanguo/shangmen', '/quanguo/changhuxian',
     '/anquan', '/butie', '/rencai', '/quanguo/jiage', '/quanguo/duibi', '/quanguo/cankao', '/quanguo/laiyuan',
     '/quanguo/zhuti', '/quanguo/gongshang', '/rules', '/corrections']) {
     assert.ok(header.includes('href="' + href + '"'), href);
   }
-  assert.doesNotMatch(header, /行业新闻|\/zixun\/|榜单发布说明|全部资料/);
+  assert.doesNotMatch(header, /行业新闻|\/zixun\/|榜单发布说明/);
   assert.doesNotMatch(header, /东营|移动端 App|用户中心|href="#"/);
   assert.doesNotMatch(header, /aria-label="本站资料入口"/);
   const mobile = header.match(/<nav aria-label="移动端导航"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  const mobileGroups = [...mobile.matchAll(/<summary>([^<]+)<span/g)].map(match => match[1]);
+  assert.deepEqual(mobileGroups, groups);
   for (const href of ['/zhengce?type=zhengce', '/anquan', '/quanguo/banshi#personal-items', '/butie', '/rencai', '/corrections']) {
     assert.ok(mobile.includes('href="' + href + '"'), href);
   }
@@ -178,11 +226,11 @@ test('header groups available pages by the current task categories', () => {
   const header = renderToStaticMarkup(withNavigation('/', '',
     React.createElement(SiteHeader, { publishedAt: catalog.source.publishedAt })));
   const desktop = header.match(/<nav aria-label="主导航"[\s\S]*?<\/nav>/)?.[0] ?? '';
-  const labels = ['首页', '查询', '机构目录', '全国机构查询', '广州机构名录', '机构参考', '机构线索', '价格参考', '机构对比',
-    '政策资讯', '政策与规范', '政策文件', '法律法规', '标准规范', '公开资讯', '官方资讯动态',
-    '养老服务', '找服务', '全国上门服务', '广州服务记录', '办事与保障', '长护险指南', '个人办事事项', '养老补贴指南',
-    '人才与安全', '养老人才指南', '安全教育', '信源核验', '官方来源', '官方来源目录', '登记资料', '登记主体候选',
-    '已核对登记资料', '维护与方法', '来源与方法', '资料纠错'];
+  const labels = ['首页', '找养老院', '机构目录', '全国机构查询', '广州机构名录', '机构参考', '机构线索', '价格参考', '机构对比',
+    '资料核验', '官方来源目录', '登记主体候选', '已核对登记资料', '来源与方法', '资料纠错',
+    '居家养老', '居家服务', '全国上门服务', '广州服务记录', '社区服务与保障', '社区养老设施', '长护险指南',
+    '养老指南', '办事与保障', '个人办事事项', '养老补贴指南', '人才与安全', '养老人才指南', '安全教育', '选题规划', '全国文章选题库',
+    '政策资讯', '全部资料', '全部政策与资讯', '政策与规范', '政策文件', '法律法规', '标准规范', '公开资讯', '资讯动态'];
   for (const label of labels) {
     assert.ok(desktop.includes(label), label);
   }

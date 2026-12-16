@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.0",
+  "province": "内蒙古自治区",
+  "city": "乌兰察布市",
+  "recordCount": 8,
+  "records": [
+    {
+      "id": "00a34bacc5a6c43420a2f1cb4551a751",
+      "name": "内蒙古益信康养有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "四子王旗",
+      "address": "内蒙古乌兰察布市四子王旗卫井路社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "137fdd97433c81c1f3bec8ccc3220c37",
+      "name": "乌兰察布市集宁区虎山街道居家养老服务中心",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "集宁区",
+      "address": "友谊路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6144f47829c9ccb6033ae8fa81e3c9fe",
+      "name": "云中健康管理有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "四子王旗",
+      "address": "内蒙古乌兰察布市四子王旗卫井路社区养老服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cf745825e5200592c035d6bd8247bc0",
+      "name": "兴和县城镇养老服务驿站",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "兴和县",
+      "address": "育才北街、兴通路东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b0c461b82a4d50557e752c33785d76e",
+      "name": "内蒙古百信源物业服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "四子王旗",
+      "address": "生态小区底商1号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b62d84f9b23b3652bb3de6f38e6b3cf6",
+      "name": "内蒙古乌兰美家政服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "集宁区",
+      "address": "解放大街乌兰察布市市中心医院住院楼二楼西面乌兰美护工服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c352b31e7a3503c91d6132f19deb8b81",
+      "name": "凉城县孝慈养老服务有限公司",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "凉城县",
+      "address": "鸿茅镇残疾人康复中心1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f2837e8b9338ea947bb1f8d68567969f",
+      "name": "化德县盛福源全能家政养老服务站",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "化德县",
+      "address": "内蒙古乌兰察布市化德县长顺镇邮电路宜家名苑小区对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

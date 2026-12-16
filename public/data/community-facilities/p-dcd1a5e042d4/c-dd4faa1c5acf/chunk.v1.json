@@ -1,0 +1,4382 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖南省",
+  "city": "郴州市",
+  "recordCount": 243,
+  "records": [
+    {
+      "id": "007de680b9c74fbb8d3aaadb3fcef2b4",
+      "name": "永兴县大布江乡坪上村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡坪上村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0266a1fbea964350add33e5481cfc239",
+      "name": "永兴县七甲乡清塘村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "七甲乡清塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04384e9fdbf6454f80242d8c4150d23a",
+      "name": "永兴县樟树镇樟树社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "社区办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0449692ddac54d459aaad3579df276df",
+      "name": "桂东县四都镇东风村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇东风村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0515b0a5e2c94589a93dca708ddf3505",
+      "name": "永兴县高亭司镇金坪村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇金坪村15组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05415a8dbdf347a4a15affcfe1ddcea3",
+      "name": "桂东县四都镇西水村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇西水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "056a24243dce41b2b25ed888aeff351a",
+      "name": "桂东县东洛乡五花村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "东洛乡五花村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05c429ea15114557af70071a1686474b",
+      "name": "桂东县沤江镇琴山社区居委会居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇琴山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05ea7d90cb6a4a2fa0e14de70fd72428",
+      "name": "永兴县高亭司镇坪洞村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇坪洞村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07f27616e4ca404d88b45e7062ec0bab",
+      "name": "桂东县桥头乡侠头村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "桥头乡侠头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "081c80466e9a4661b0118afbbac0ffab",
+      "name": "桂东县青山乡宋家村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "青山乡宋家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "088b03d195143b15928dc785a4560e6e",
+      "name": "永兴县银都护理服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道建设路29号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08dd844962e94dfba72c815e2c9389af",
+      "name": "永兴县七甲乡七甲社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "七甲乡江口村曹家组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0956567e2017883649b912fcd2df2f67",
+      "name": "郴州福邻颐居养老服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "北湖区",
+      "address": "下湄桥街道下湄桥金桥社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ae1c675e7ed430b9a0a6fb6ffe85127",
+      "name": "永兴县油麻镇油麻村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "油麻村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12a53610c34a49cd9a73fb5f34e98ccd",
+      "name": "桂东县新坊乡新坊村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "新坊乡新坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "144999dc1f0448bfa30f6f70f81997c5",
+      "name": "永兴县樟树镇曹子芳村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1461e08466724390a0c1d4be3298e70a",
+      "name": "永兴县高亭司镇高堂村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇高堂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15150e97cd1344b3a97bcabbd7d64ed1",
+      "name": "桂东县四都镇东水村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇东水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "168a73d770c548d687848cbfc1d935f9",
+      "name": "桂东县四都镇新柳村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇新柳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "172928588c074857b11fc20276d236ad",
+      "name": "桂东县寨前镇新桥村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇新桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18390d24e30a46ad81cb08ca457cba1b",
+      "name": "桂东县桥头乡顺义村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "桥头乡顺义村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18dbb8fcc8044f73ac85d6c27c21e964",
+      "name": "永兴县便江街道碧塘村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "碧塘村古头冲组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18e05a86506d47ac9d6e7ead6a513bf4",
+      "name": "永兴县油麻镇油麻墟社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "油麻镇油麻政府旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a53eef934b0421386edc9662fd1bee5",
+      "name": "桂东县沤江镇罗宵社区居委会居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇罗宵社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a6116da009b4bee970769f143f28b88",
+      "name": "永兴县柏林镇洞口村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇洞口墟",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ad0908807a04dfc81bf8e283cb6179b",
+      "name": "永兴县鲤鱼塘镇株山头村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "株山头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c182a558cb1403aad999bff9ef8a3c2",
+      "name": "永兴县大布江乡东坑村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡东坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ca236c5580347ada81356739da36209",
+      "name": "桂东县普乐镇东水村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇东水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ca8cb3dfbe3454cbea164c3886a6f00",
+      "name": "桂东县桥头乡白水村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "桥头乡白水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1caac0b2d078488fa07f559e2309b6da",
+      "name": "桂东县普乐镇普乐村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇普乐村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d27b97f49d44eab86f876efe2c52943",
+      "name": "永兴县便江街道滨河路社区居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道滨河路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1daded83246c49cb8f7b96fc601281f1",
+      "name": "永兴县柏林镇扬武堂村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇扬武堂村下白沙组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e10c3e32e4042cbb6b61c991671b6c4",
+      "name": "桂东县沤江镇竹坑村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇竹坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e2fa94ba4d7478c83f579e079a54636",
+      "name": "桂东县沤江镇两水口村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇两水口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e469fef69d345febee288c23be1e03e",
+      "name": "永兴县柏林镇朝阳村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "朝阳村中心组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ecff330974442409dd22e23609b846f",
+      "name": "桂东县新坊乡荷塘村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "新坊乡荷塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ee38bfe532347daa8f12d205e91ff16",
+      "name": "桂东县清泉镇秋坪村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "清泉镇秋坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20238421957c410b897d49b11a6a6be0",
+      "name": "桂东县沤江镇羊社村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇羊社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "203f660c1d324068baef132f5d55e6be",
+      "name": "桂东县沤江镇南华老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇南华村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2288430cb9e145b793e5ba5bf9154afc",
+      "name": "桂东县沤江镇白坪村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇白坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "235e52b1785448a993dae7e99d40f1bf",
+      "name": "永兴县便江街道沙子江社区幸福家园日间照料中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江江街道沙子江小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24d80dea1a7d4b41bdee6093f5a7cefe",
+      "name": "桂东县沙田镇水庄村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇水庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2919cfd30fc346f9ba2fbe0d5ccc5082",
+      "name": "桂东县桥头乡甘坑村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "桥头乡甘坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a73c9836f7347cc869ddc538237087b",
+      "name": "永兴县便江街道军山路社区居家养老中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道军山路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a75df7239264ab4bdc03017185b4267",
+      "name": "桂东县普乐镇矮排村民委员会",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇矮排村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ac0150912a542fdbce84a159acf9166",
+      "name": "苏仙岭街道飞虹路社区养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "苏仙区",
+      "address": "杨家巷苏园农贸市场正对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b15b1e1fb91474ca40d384fda8098d8",
+      "name": "桂东县寨前镇芳村村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇芳村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d44038fa8f242d987b93567fe6750cc",
+      "name": "桂东县四都镇莲塘村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇莲塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f9a4cfdc41741b683c1739c89806784",
+      "name": "永兴县便江街道沙子江社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "沙子江社区沙子江路99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30255e8888d94327a1f69251b0da4bed",
+      "name": "永兴县便江街道城郊村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道城郊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3067da3d3469420a9ff6104708016699",
+      "name": "桂东县流源乡流源村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "流源乡流源村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30d5b24cce8b40b1acd2550ed8c8d5b8",
+      "name": "永兴县鲤鱼塘镇龙塘村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "鲤鱼塘镇龙塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30f4c7290b714439bc18571ad986b176",
+      "name": "永兴县龙形市乡刘家居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "龙形市乡刘家村学校组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "320244c9d0644133a0cd10c17355a7a4",
+      "name": "桂东县沤江镇下东村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇下东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3276cd60c95e473d856b01d271898cd7",
+      "name": "永兴县高亭司镇高亭司社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇高亭司社区三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3279cdb26d72454e8be2726e509c9740",
+      "name": "永兴县油麻镇玉兰居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "玉兰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32afbd02d9d7416b8ef0cee6be268513",
+      "name": "永兴县悦来镇悦来社区日间照料中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "悦来镇人民政府",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3325d05aea8e41e3a969671a36a8a344",
+      "name": "永兴县便江街道惠民路社区居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道惠民路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34da39dc0552497a9c291f9b6f122fff",
+      "name": "桂东县沤江镇金洞村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇金洞村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38f65997851640289a706f92aaf896c5",
+      "name": "永兴县黄泥镇晓源村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "黄泥镇晓源村圩坪组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3915c97da260428b97c2024421901d24",
+      "name": "永兴县马田镇荷叶塘社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇荷叶塘社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39fecbf391414a9187e047a98392393d",
+      "name": "永兴县洋塘乡铁龙村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "洋塘乡铁龙村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a2ad999d6714b6abd28353804601e0e",
+      "name": "永兴县黄泥镇涌水居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "黄泥镇涌水村新湾组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a564370a9314bcbb2745fa8834b06f1",
+      "name": "桂东县普乐镇文溪村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇文溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3c99d38854c0dd4f25f718f89d81916a",
+      "name": "安仁县创佳家政有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "安仁县",
+      "address": "永乐江镇七一西路307号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d0f310730e249a9b0667e79799de892",
+      "name": "桂东县普乐镇江背村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇江背村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d63dc1e2f59438b9e119d09158c8303",
+      "name": "桂东县普乐镇堡下村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇堡下村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3df540bc7e3c40c49e54f090a3e4ab21",
+      "name": "桂东县清泉镇大地村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "清泉镇大地村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e6cb56f325c49e3b2618e4a1de406ad",
+      "name": "桂东县新坊乡溪源村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "新坊乡溪源村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f14322107584611b0e3ce01952bd9ac",
+      "name": "桂东县沤江镇黄洞村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇黄洞村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f2f1494b81f4f36a92c41cca3436830",
+      "name": "桂东县沙田镇大河村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇大河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f8ee6c3a5ae402bae42288a3c5fbbe3",
+      "name": "永兴县马田镇和平路社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇和平路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "403a4a51d903476b98ced813047f21bc",
+      "name": "永兴县便江街道塘门口社区居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道塘门口社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40a74e8a5653493ab27138dfde894322",
+      "name": "桂东县新坊乡龙溪村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "新坊乡龙溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40d3e179294c474793f984868b477c0d",
+      "name": "永兴县龙行市乡龙形市社区居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "龙形市乡龙形市社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4224685580c9484d94683089d06d01a9",
+      "name": "永兴县悦来镇悦来村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "悦来镇悦来村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4308ed33f0b04fd48cab4a7548302a69",
+      "name": "桂东县沙田镇径口村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇径口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "442f0f017caa46c7beb958f4182dec29",
+      "name": "桂东县清泉镇庄川村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "清泉镇庄川村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4523a0c77f674764b74c7574bfdaa391",
+      "name": "永兴县黄泥镇板冲居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "黄泥镇板冲村石屏组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46827d272f3944a7b859efa9b0366123",
+      "name": "桂东县寨前镇白竹村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇白竹村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "474764ffa3dc481aa3e58532e98649ec",
+      "name": "永兴县高亭司镇新塔村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇新塔村4组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4833c9f9f6a6492abfdd6965e4fefe8e",
+      "name": "永兴县七甲乡龙头村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "七甲乡龙头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "485a10b9a3514695b02cae7ea7c0e341",
+      "name": "永兴县柏林镇虹桥村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇虹桥村上湾组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48768753956446e38004c446ab0e3ca1",
+      "name": "永兴县柏林镇马桥村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇马桥村谭一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4cf05dc08eee463db8e4a500e7996038",
+      "name": "永兴县马田镇兴隆社区日间照料中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇兴隆社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e133252457249d39c21c56a769ee3a5",
+      "name": "永兴县油麻镇下青村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "下青村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "518244144d874f8ca1217d9530894847",
+      "name": "永兴县大布江乡大布江社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡大布江社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "522b44883291490d817ddc776da85ee6",
+      "name": "桂东县寨前镇新桥五保之家",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇新桥",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "541c2bdf487041c18b2a8a8de2bd05ef",
+      "name": "永兴县悦来镇江华村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "悦来镇江华村江华小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55e73dffc19c49888b85726590cf69c6",
+      "name": "永兴县洋塘乡凫塘村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "洋塘乡凫塘村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57af2e7713f349e98e242fd0720cb21e",
+      "name": "桂东县四都镇角塘村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇角塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59b74c8d12c84c12a4fc529cd27df74d",
+      "name": "永兴县鲤鱼塘镇洪波村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "鲤鱼塘洪波村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a4c8426515141a899835e305effd5dd",
+      "name": "桂东县普乐镇杨岭村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇杨岭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b63648421d840999fd92a743af6fff7",
+      "name": "桂东县清泉镇中坑村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "清泉镇中坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c6d6c1c521949ebb9bcf54c9718d0b7",
+      "name": "桂东县寨前镇牛江村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇牛江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d5b7d06a64a4c60bd8ea988bad3efba",
+      "name": "永兴县龙形市乡邓家村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "龙形市乡邓家村老湾组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5df11e6f9179423baf73bf4d420a9504",
+      "name": "桂东县四都镇文阁村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇文阁村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ea3b0d9f953450eaf54e75df5311e28",
+      "name": "桂东县沤江镇侃大村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇侃大村郭因组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ebf272c29f1403187fc18bd67e3cf42",
+      "name": "永兴县悦来镇尹家村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "悦来镇尹家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f3d22fe14d840568c372520b625064e",
+      "name": "湖南省郴州市桂东县大塘镇春风村村民委员会",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "大塘镇春风村塘喉组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f598ca7a9eb4fa38d76ea826c1a0c0c",
+      "name": "桂东县沤江镇禾坪村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇禾坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "602625ca32d9479d842a826f92e4b17c",
+      "name": "永兴县樟树镇洋佳村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "洋佳村小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60a1fa1fb4324ac889635e6081b7998d",
+      "name": "桂东县东洛乡下洞村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "东洛乡下洞村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62327eb348884c959bab4df9d9bf5e8d",
+      "name": "永兴县洋塘乡羊乌村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "羊乌村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "639bbc582fdb4c63a01e04e5d7162286",
+      "name": "永兴县柏林镇口泉村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇口泉村口泉组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64086af47432a90ea45514d9fefe5b6d",
+      "name": "湖南省颐真家庭服务管理有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "北湖区",
+      "address": "9号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "679f7221a86540be92c3fba30bb70656",
+      "name": "永兴县黄泥镇姜冲村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "黄泥镇姜冲村姜冲组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67e7050ea35848ed8d80e4fdba354075",
+      "name": "桂东县四都镇溪莲村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇溪莲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68026027f080c0ae483dbdf13981bca8",
+      "name": "安仁县福巢养老服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "安仁县",
+      "address": "永乐江镇新安村谭家洲谭上组成部分号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "682da2ee17d443b88c6d3ea15bd60b12",
+      "name": "桂东县沤江镇光明村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇光明村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "685cfb295cc44e6ea77a08f888083042",
+      "name": "永兴县龙形市乡三河洲村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "龙形市乡三河洲村铺子组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6887178baa9a48adb88efbade119ca94",
+      "name": "桂东县寨前镇新坑村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇新坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6962526bdd544e12924f20eea9325ae8",
+      "name": "永兴县湘阴渡街道牛雅村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "湘阴渡街道牛雅村肖家组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ad004957b9347b6925cac91d65d2559",
+      "name": "永兴县马田镇宋家村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇宋家村8组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b3fd4b367c0470596c85943741cb340",
+      "name": "桂东县普乐镇上进村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇上进村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b40a34db6a94cbdafa2c20178ceb674",
+      "name": "永兴县便江镇破塘村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道破塘村板二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6beaf790a32c4ff8b7e6cda0f0254c0f",
+      "name": "桂东县沤江镇上东村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇上东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d8e22d68b294fc6908277fd2889dbc6",
+      "name": "永兴县湘阴渡街道田心村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "湘阴渡街道田心村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f476d78278b4657ba733f3936e6cbc7",
+      "name": "桂东县沤江镇增口村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇增口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f8d1c0858184466921253a9277255c6",
+      "name": "永兴县马田镇上桥村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇上桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "716da691dbea4daaa5a655d979b53ac2",
+      "name": "永兴县柏林镇杜泥村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇杜泥村竹山组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71ed0db6e7ba404daf8bca2a7069fd8c",
+      "name": "永兴县湘阴渡街道湘阴渡社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "云河小区一栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73ba77296dbb4977a78451b319ffaca6",
+      "name": "永兴县黄泥镇羊冲村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "黄泥镇羊冲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75ed7ced6ab642f38782bcdb442edd8f",
+      "name": "永兴县悦来镇鸦鹊村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "悦来镇鸦鹊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76c6527602a7450282fbaa729e6c82d3",
+      "name": "桂东县宋坪林场八面山村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "宋坪林场八面山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78980c8c661f405ab83622103b58a9ba",
+      "name": "永兴县油麻镇北岸村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "油麻镇北岸村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7907ca69c29448129d4743f164e25c04",
+      "name": "桂东县四都镇东水村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇东水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7913499e46c44138a1b56988f1265367",
+      "name": "永兴县便江街道牌楼村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道牌楼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79395deb40e14b98923c99a54a56a475",
+      "name": "永兴县湘阴渡街道滩洞居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "湘阴渡街道滩洞村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a42f202f873428287e84b334947dce5",
+      "name": "桂东县青山乡彩洞村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "青村山乡彩洞",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a5c40849ea94aa39521c430d71a9b66",
+      "name": "桂东县沤江镇秋里村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇秋里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bea83e7836743af975749fbd7745c68",
+      "name": "永兴县金祥物业服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道园丁路297号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d331be9d0b84abbbb4f37af15d87a3c",
+      "name": "桂东县四都镇莲塘村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇莲塘村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d44ac4cb6234f21af242304851937c8",
+      "name": "桂东县寨前镇砂坑村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇砂坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d8a5fb0321843b49e8a095630d6b03f",
+      "name": "永兴县便江街道塘下村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道塘下村原同意村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dae71c3d3524e48ab98007c40d31a0d",
+      "name": "永兴县马田镇金华村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇金华村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80525f36ad8048359356f85f592a137b",
+      "name": "桂东县沤江镇东华社区居委会居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇东华社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80d6e5527e4d4a42b2006011caa8413b",
+      "name": "永兴县高亭司镇油市社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇油市社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8145edf038e14d799a583b64260522de",
+      "name": "桂东县沤江镇敖山村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇敖山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84512902ca4847a2a65a0bf361c7d84e",
+      "name": "永兴县油麻镇土桥居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "油麻镇土桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84ef65b8b21345c6a594d587e6e2cad0",
+      "name": "永兴县高亭司镇永华村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "永华村15组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8651de52d9504589a09858f573f211e5",
+      "name": "桂东县沙田镇大坑村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇大坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88328625a5344761b359c0fadc2c594d",
+      "name": "永兴县黄泥镇东泽村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "黄泥镇东泽村埔上组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88a5e24b1d0e49a8990607f004b3abe4",
+      "name": "桂东县沙田镇龙头村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇龙头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89c8b9d6993247e1bab870b50a0cd387",
+      "name": "永兴县樟树镇上应村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "上应村小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b89f06382ef4e00b14cd53c37997e45",
+      "name": "桂东县寨前镇中心村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇中心村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c591f89308548d7975bf427cbd2c2af",
+      "name": "永兴县樟树镇天堂村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "天堂村小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e2df357a5424193ac85701bf33f87ce",
+      "name": "永兴县鲤鱼塘镇长冲村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "鲤鱼塘镇长冲村三湾组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e7c9e996ace4f818e37a0a8b523f245",
+      "name": "永兴县洋塘乡文明村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "洋塘乡文明村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e80f18968934165972e4d8098d16198",
+      "name": "永兴县太和镇仁忠村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "太和镇双合村仁忠组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f07bb6b3dc648e9aa62b21ae6810521",
+      "name": "永兴县马田镇丹江村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇丹江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8fddaf07927548c0ab82a32afb21d4ae",
+      "name": "永兴县柏林镇荷塘村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇荷塘村龙门一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90f11e434b6746518fbfb347e143f2ac",
+      "name": "永兴县龙形市乡大枧村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "龙形市乡大枧村下街组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91522d0981934174b2bcfe52e398d655",
+      "name": "永兴县马田镇塘前居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "塘前村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9183591bf5734f62b696e7aecae990ad",
+      "name": "永兴县大布江乡沅洲村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡沅洲村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91e8b3f3c5f9fd88d9934bde3e638ebb",
+      "name": "安仁县福巢养老服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "安仁县",
+      "address": "永乐江镇松山村下湾组07号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "928c3e65945d45e188336c58d38893ad",
+      "name": "永兴县湘阴渡街道滩头村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "湘阴渡街道滩头村牛眠组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "974139d17fbc48e48772ad0ef4a58018",
+      "name": "永兴县大布江乡较头村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡较头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9771edc0933c45e8970ec6df4e261005",
+      "name": "桂东县沤江镇茅柳村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇茅柳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97aba797033b45f1a1f83f9f0e5ec706",
+      "name": "永兴县马田镇大坡村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇大坡村7组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9926f023ecb2edf44c55a616022f9e7a",
+      "name": "郴州市尚一咨询服务有限责任公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "资兴市",
+      "address": "唐洞街道资兴大道504-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a023e7297674cd683aed838bbda7c9a",
+      "name": "永兴县大布江乡江头村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡江头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ccd37c2e83649409d06708447d2f3bf",
+      "name": "永兴县龙形市乡龙形市村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "龙形市乡龙形市村上街组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ccfbb6b6256430ab80fc5d03ca9a254",
+      "name": "桂东县寨前镇槐村村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇槐村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ce48a810d624a3c9c8fbbd11f7d88ab",
+      "name": "桂东县沙田镇开山村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇开山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d04e8489ab129b19f29db4783cea4da",
+      "name": "嘉禾县满意家政服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "嘉禾县",
+      "address": "珠泉镇金田东路神农滨谷湾小区27栋1单元401房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9da3d2f7854643a48c5e10a6237dd67b",
+      "name": "桂东县沙田镇江湾村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇江湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9dc66a30b46848088d537bd3d5045f23",
+      "name": "永兴县樟树镇树头村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "树头村小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fbd4484088b495fa467d10d88dfa2e8",
+      "name": "桂东县寨前镇英峰村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇英峰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0090344dabdbed5f6eca0239138ec11",
+      "name": "郴州嘉禾悦享安居养老服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "嘉禾县",
+      "address": "珠泉镇禾仓路5栋一单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a03eb76e6603428f9c4e257341ddbc41",
+      "name": "西水路社区碧桂园居家养老服务中",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街西水路社区碧桂园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a19edbb4b40b46cb9b1ef85fe00a65cb",
+      "name": "永兴县高亭司镇大源村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇大源村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1c56b15a4c74e9e84e2f20b28506c5c",
+      "name": "桂东县沙田镇大湖村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇大湖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a30706f68e0c4cf4b5d97d10f8fff581",
+      "name": "永兴县黄泥镇毫山居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "黄泥镇毫山村高冲组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a354faf892a54731af4485f6c3ab1401",
+      "name": "永兴县高亭镇承上村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "高亭司镇承上村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4cde701fc70421491af52a3e56e73f2",
+      "name": "桂东县沤江镇沤菜村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇沤菜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a53794d84a8e43168ab0bfd76b3c8054",
+      "name": "永兴县七甲乡南湾村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "南湾村早禾组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5b8e4672b1a4543a1c53f6fb4ca5597",
+      "name": "永兴县便江街道塘门口西河村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道西河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8668fe5d2b24715a2caac25d4c68b2d",
+      "name": "桂东县沙田镇南边村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇南边村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a92928942b0a418593153c362427fd94",
+      "name": "永兴县七甲乡石枧村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "七甲乡石枧村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a92d71294e7e4af58797c755aa59f021",
+      "name": "永兴县马田镇胡碑下社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇胡碑下社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a9e47d562d5249c19c7bc9186037800f",
+      "name": "永兴县马田镇和平村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇和平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aaf47e60be9d4f1a951d112665f1c678",
+      "name": "永兴县大布江乡山田村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡山田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad67a460fe1846df99c6d5802b5039ad",
+      "name": "永兴县湘阴渡街道燕尾村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "湘阴渡街道燕尾村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aea3230eaba0497b8d28040a3f15bb87",
+      "name": "桂东县沙田镇大水村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇大水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af9dc5a90a934d808f8be2f67188b429",
+      "name": "桂东县四都镇长青村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇长青村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b3d3bb56e6a6478b88a8ebb4bf5eb78f",
+      "name": "永兴县樟树镇腾头村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6727c3db85d4602946e7ac5fd801c2f",
+      "name": "永兴县湘阴渡社区居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "湘阴渡社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6fe045c1b8c46ca93f347edd928aa5c",
+      "name": "临武县汾市镇兴隆社区日间照料中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "临武县",
+      "address": "汾市镇兴隆社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b728236b25af4e4e9622e02937016b0e",
+      "name": "桂东县沤江镇坪水村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇坪水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b741da8255bd43e0aea3a1575720f0c6",
+      "name": "桂东县清泉镇里地村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "清泉镇里地村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd5e274359264abfa652634f88e4d47b",
+      "name": "桂东县青山乡罗家村农村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "青山乡罗家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd76265fa5594ce5b12cf991d9e6a875",
+      "name": "永兴县马田镇梓木村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇梓木村5组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd929760de204a0489043bfa403fb2be",
+      "name": "桂东县寨前镇山田村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇山田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be2ff9bad7644313a1f030e452c883e7",
+      "name": "桂东县沤江镇江山村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇江山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf53f95207e64fc799941e425cd16ee4",
+      "name": "永兴县大布江乡深洞村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡深洞村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf7c264ee4b54a12a29f659b0e4a9d30",
+      "name": "桂东县沙田镇豪里村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇豪里村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c231aaa9e47c4dc68a5c24826ed9d6d7",
+      "name": "桂东县沤江镇大坪村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇大坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c27653ba759c454c8ce8a3c8dda2d8b6",
+      "name": "永兴县七甲乡龙头村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "七甲乡老龙头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c32f8ca0eb3e4cd9be5a874a7143a7df",
+      "name": "永兴县油麻镇浪石村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "浪石村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3b4e2c627fa48438090f4e4113d347c",
+      "name": "永兴县便江街道便江村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江村服务中心大楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c702a88f0c95448fa04b2194c24075dc",
+      "name": "桂东县沙田镇周江村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇周江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c939a822bda3411784e047939e512f73",
+      "name": "桂东县沤江镇寒口村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇寒口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb3e20d797a1439a8f466759caa3ab19",
+      "name": "永兴县樟树镇界江村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "界江村小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb59599c8d3d445092ab55ba8f3f9d64",
+      "name": "永兴县便江镇塘门村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道塘门村桐木一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd3d1815111e46abb693bfe56aa94c86",
+      "name": "桂东县四都镇双溪村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "四都镇双溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cea5973a6d6d4088a869407d3e3c7172",
+      "name": "永兴县马田镇寨下村幸福院",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇寨下村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3909e8d97d34a8d8543ea95c489d295",
+      "name": "永兴县便江街道人民路社区江山府居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街人民路社区江山府",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d53de3fb929748639716d55f39a97602",
+      "name": "永兴县湘阴渡街道荷叶村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "湘阴渡街道荷叶村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d589c0f8f50446f8aa69ca628e524a79",
+      "name": "桂东县沙田镇胜利村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇胜利村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d60b7cc5429b416eb258836784a3730b",
+      "name": "永兴县柏林镇高山村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林镇高山村山下三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d76ba6a954fb4e3cb8e3fda00076ea70",
+      "name": "桂东县普乐镇小江村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "普乐镇小江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7c3fdfec8e9487b861f8bef40de3239",
+      "name": "桂东县寨前镇水湾村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "寨前镇水湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dcffb570a0014bdda2642e06baaf23b2",
+      "name": "桂东县沤江镇马坊村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇马坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de7da18fa651490fa582ee2f88f5680c",
+      "name": "永兴县樟树镇坦泉村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "坦泉村小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "deb7994aa1fa49be9277671316e2bbfd",
+      "name": "永兴县大布江乡中洞村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡中洞村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dfbdda4c6abb4ee0abe1f54ca29e8a7b",
+      "name": "桂东县青山乡寨坪村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "青山乡寨坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0086082f97bc92c5476a20db37ca673",
+      "name": "湖南银嫂洁美家庭服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道凤凰岭路156号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e160a15f47b55c1b736c332cfde5e53f",
+      "name": "郴州嘉家兴家政服务有限公司",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "嘉禾县",
+      "address": "珠泉珠泉镇东塔",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e25943bd9bba4a08b140449d8a3486e4",
+      "name": "永兴县太和镇连鱼村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "太和镇连鱼村曾家组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e537a3a6d22c4149a9672fa64a4653c1",
+      "name": "永兴县便江街道寿祝村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道办同古形组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e66816d1b82a4e77b9b16ff99808437c",
+      "name": "永兴县鲤鱼塘镇鲤综合养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "鲤鱼塘镇敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6ccf0bb33a64d3aa3adb7b158b59b69",
+      "name": "永兴县便江街道橙香路社区誉城桃源居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街橙香路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7327a7aa215456895eb17be601560b3",
+      "name": "桂东县沤江镇青竹村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇青竹村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e97cd49402ad4587aec275646da55c46",
+      "name": "永兴县马田镇老马田社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇和平路老马田社区文化楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb79e53ee914436fa9302ce7379aa426",
+      "name": "永兴县柏林镇柏林社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "柏林村横板桥组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb9e06daaafc43e0acc94b9dd3e1bc01",
+      "name": "永兴县太和镇太和村居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "太和镇太和村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eca6bef294fd40859776f789ad9620b6",
+      "name": "桂东县沙田镇贝溪村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇贝溪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee1bf6e04a0f40d1ada56fcc175f459b",
+      "name": "永兴县大布江乡虎居坑村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "大布江乡虎居坑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee442a126cb945279ac96d64910462f4",
+      "name": "永兴县便江街道井凉街社区汇邦日间照料中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道井凉街社区汇邦小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef649c61a4d1469f990209a58449356d",
+      "name": "永兴县七甲乡深洞村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "七甲乡深洞村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efd54960ffff4578b584b203812b7268",
+      "name": "永兴县洋塘乡洋塘社区老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "洋塘社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f00f4b4cf84744078a8f67c7e808a406",
+      "name": "桂东县沙田镇文昌村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沙田镇文昌村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f35540b70db3462a92569d4c1dd4e723",
+      "name": "永兴县便江街道永康路社区龙山名抵居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街永康路社区龙山名抵",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3ecf8da391748878ef8dabea924cc82",
+      "name": "桂东县东洛乡东洛村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "东洛乡东洛村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f447f524bf2a413ab39b421ba2bf4cd7",
+      "name": "桂东县桥头乡尚义村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "桥头乡尚义村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4785a94e9864c57a79c39e816159279",
+      "name": "永兴县马田镇罗尾居家养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "马田镇罗尾村8组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f756169fc1ce42c89d21b01dd859a2c7",
+      "name": "桂东县桥头乡横店村老年人活动中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "桥头乡横店村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9ad39ad762048bfbca33cc16f5b56a6",
+      "name": "永兴县便江街道茶园日间照料中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "便江街道茶园村连心组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fba48613fcdb488db53a6e849d2f190f",
+      "name": "桂东县沤江镇草堂村居家和社区养老服务中心",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "桂东县",
+      "address": "沤江镇草堂村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc1d4e16f7bc40a4a322ee55ab8170cd",
+      "name": "永兴县洋塘乡西禅村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "洋塘乡西禅村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff5b5d74043e4043a9ee7a70455c4103",
+      "name": "永兴县洋塘乡八公分村老年活动室",
+      "province": "湖南省",
+      "city": "郴州市",
+      "district": "永兴县",
+      "address": "洋塘乡八公分村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

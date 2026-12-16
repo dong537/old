@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "汕头市",
+  "recordCount": 76,
+  "records": [
+    {
+      "id": "0852f7e1353eede6a3722bf34ce064ef",
+      "name": "汕头市夕阳情养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "岐山街道下岐路33号之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08c6b916fcccf8989dfb2a854af123b3",
+      "name": "智颐养老产业服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "潮南区峡山街道桃溪管区金光南路北汕头市合洋冷链食品有限公司办公楼4楼42201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08cb0788b69ad26b1b427410cb94a368",
+      "name": "汕头市鲜橙养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "濠江区",
+      "address": "金砂路111号粤海大厦2603",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0aa4e85f8a88d4528ff2323d51cbe273",
+      "name": "汕头潮阳易得康阳悦养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "棉北街道快通智能科创园 2 楼 202、203 房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c5929b5c534ae9b0d1eb913746b3b07",
+      "name": "广东汐康健康医疗管理有限公司综合门诊部",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "珠城路19号数码港大厦东塔2101-2110、2112-2121号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "180ca0e9a4be0ecd0c0c1e8dee414590",
+      "name": "汕头市潮阳区海门镇莲新社区老年人活动中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "海门镇莲新社区迎宾路（原计划生育服务站）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1cbfd9e6915c354775a876479a278513",
+      "name": "汕头市潮阳区海门镇湖边村老年人活动中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28406949f68be85f48189c53175635b7",
+      "name": "汕头市坤泰养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "棉北街道平南工业区第12栋第三层301号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "285639df31cbe00f908dea5bebe4a2bf",
+      "name": "汕头金平福寿康申阖养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "海滨路29号嘉泰雅园2幢109、209号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28648666877acb248c0aa4c595624871",
+      "name": "汕头市澄海区民久家政服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "澄海区",
+      "address": "澄华街道华冠社区文冠路南侧、南田路东侧凯祥大厦五楼A4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29cff00d93a1076b318af0b11b5fda2a",
+      "name": "汕头市佳贝爱家政服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "天山路17号天山大厦3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a9315514210bf7015124db518f8281a",
+      "name": "广东汐康健康医疗管理有限公司综合门诊部",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮南区",
+      "address": "珠城路19号数码港大厦东塔2101-2110、2112-2121号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b42ae7a70848c60e55a648db2797fd4",
+      "name": "汕头福瑞养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "澄海区",
+      "address": "澄华街道西门玉亭北街45号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2effe25bf3a3272ee0c71bced8e39a21",
+      "name": "汕头市潮阳区金灶镇灶市老年人活动中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "金灶镇灶市社区南兴里26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "303baf8761723d9f5f7ab7af41200648",
+      "name": "汕头市悦年养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "金平区金湖路146号金湖大厦七楼704之11",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31d6375f8000425bab718654248a7e8f",
+      "name": "珠池街道世贸社区星光老年之家",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "328179305785852322",
+      "name": "鮀莲街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "鮀莲街道莲塘路东1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "328179314375786588",
+      "name": "外砂街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "李厝村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337532507605958866",
+      "name": "石炮台街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "中平街11号2座1-2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "337855003815313586",
+      "name": "广厦街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "广厦街道红荔园一期老年人活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "344bfe60b674ce9c72f386814f3f4792",
+      "name": "广东宜安健康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "时代广场龙光世纪大厦东座1506房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231382465020244",
+      "name": "鮀江街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "安居社区长兴苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231391054954873",
+      "name": "金砂街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "金砂街道大窖村池尾一横2号对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231412529791310",
+      "name": "月浦街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "月浦街道湖头中街21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231421119726008",
+      "name": "岐山街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "下岐路33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35a2e8d6477a5834c708eb79af2f00cb",
+      "name": "广东省诚森健康管理服务有限公司汕头分公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "东方街道松园7幢104号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "362082188482576785",
+      "name": "光华街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "光华北三路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37e3746d5245ae7b00c1ff1ae1a1b22c",
+      "name": "汕头福瑞养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "澄海区澄华街道西门玉亭北街45号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3cbe0a8f96452aba7e192a9dab4e5adf",
+      "name": "汕头市悦安养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "金平区金湖路146号金湖大厦7楼706",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3dd7ec40807e4cab966e637f7ae460f6",
+      "name": "东方街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "东厦路5号龙光世纪海岸雅园5栋2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4174680b94cb12bb030784b6e6de5f4c",
+      "name": "汕头市金平区平安铃养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "中平街11号2栋105、106房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45520d3ad4bb4e16a47cc30a4b6ef8c6",
+      "name": "大华街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "共和路19号2座",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a64e9b5b93f2d237d7170e9e24f8546",
+      "name": "红榴屿养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "文光街道旷园居委棉西路297号之一3楼305、306",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d7c57c22f2d2a2c3bbe4959098f67e3",
+      "name": "智颐养老产业有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮南区",
+      "address": "峡山街道桃溪管区金光南路北汕头市合洋冷链食品有限公司办公楼4楼42201室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50ddade0c0214bdcfc40e62ee060b41a",
+      "name": "汕头市潮阳区海门镇新地村老年人活动中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "海门镇新地村村委会隔壁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581ff8bf89f94aae226a238f37322ea3",
+      "name": "汕头市福祥养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮南区",
+      "address": "金光南路北汕头市合洋冷链食品有限公司办公楼2楼201房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5982d3c9bc83060832b19e0ea9b8dd55",
+      "name": "汕头市佳贝爱家政服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "龙湖区华美庄天山大厦301号房之二",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c126a586ad647098b1ba225471826b1",
+      "name": "金平区金东街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "金东街道百合花园内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ca622786fa22f65870be892076aa86a",
+      "name": "汕头市悦航新程养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "龙湖区金砂路111号汕头粤海大厦2615号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66509a50784b14672d0cd4c68a282ed4",
+      "name": "汕头龙湖福寿康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "蓝田庄龙珠花园1，11幢1/107号房全套",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6aa61ed7ac3a19ddcca2297b2000d3eb",
+      "name": "汕头市悦年养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "濠江区",
+      "address": "金平区金湖路146号金湖大厦七楼704之11",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b23970237908412f5f2030a9a2fd5f7",
+      "name": "汕头市悦航新程养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "金砂路111号汕头粤海大厦2615号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f01aa1a19f940b19e0427504b4acb8c",
+      "name": "小公园街道综合养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "新风左巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7041a0aedce98c3c4fdd2401c250576f",
+      "name": "南澳县欣铭家政服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "南澳县",
+      "address": "后宅镇龙地路头龙地渔村办公楼附属楼二楼201之八（自编）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "712cecb1aa393565706dabe1ce58e9a1",
+      "name": "上海吉晨卫生后勤服务管理有限公司汕头市分公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "长江路189号102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7259da8f3c16dffb77b0e55e04300e5f",
+      "name": "汕头市鲜橙养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "金砂东路111号汕头粤海大厦2603号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7461f9a9664315c474ab7dc204e9bd20",
+      "name": "汕头市鲜橙养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "金砂东路111号汕头粤海大厦2603号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "790609043b6a39abf45b6b22ab643fb6",
+      "name": "汕头市朝夕岁悦养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "澄海区",
+      "address": "工人文化宫新综合楼6层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d34778c0a2fcd29deaf688878591087",
+      "name": "汕头关爱养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "龙湖区丽水庄西区41幢601号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d9ed102feb52c05e291b25481358b3e",
+      "name": "汕头市鲜橙养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮南区",
+      "address": "龙湖区金砂路111号汕头粤海大厦2603号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c619878c1dceb3364109588c038b2af",
+      "name": "汕头市福祥养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "潮南区峡山街道桃溪管区金光南路北汕 头市合洋冷链食品有限公司办公楼2楼201房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8dbfca1337df278cdb6744df1ae60489",
+      "name": "金平区光华街道社区卫生服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "光华街道北海旁路1号A座3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a52d458e0de8a3c7ee8b7bfcd441bef4",
+      "name": "寸草心居家养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "黄河路7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa25c7ea1d161fb293a3e5c1741494f4",
+      "name": "汕头市逸家后勤服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "濠江区达濠街道磊广公路旁龙湫菀3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aab2974425168b4bb8f0833c1673427f",
+      "name": "汕头市潮阳区金灶镇港内老年人活动中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "金灶镇港内村向阳围",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae69c6e2fd9c744bd23563f66aed3d54",
+      "name": "汕头市悦年养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "金湖路146号金湖大厦七楼704之11",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b039bb940c73642de357b753efb50945",
+      "name": "汕头市宜安健康养老管理有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "金湖路95号金紫世家综合楼302号F302-3、F302-4",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b163f945f1c4104fac371f6b7a079caf",
+      "name": "汕头易得康养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "汕头高新区科技东路7号901房之913单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1945d32a9ecd437f6e18aa95d5ea026",
+      "name": "汕头市卫鑫物业管理有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "关埠镇下三联村关金公路下一排7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6f153b4fe299feed368b6a44781378b",
+      "name": "汕头市鲜橙养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "龙湖区金砂路111号汕头粤海大厦2603号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b772db186d838394500540810d39b211",
+      "name": "汕头市凯利源养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "棉北街道城北五路联诚公司南向西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b77ef23665342e9e4f7d507486eb37e6",
+      "name": "汕头市逸家后勤服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "濠江区达濠街道磊广公路旁龙湫菀3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb947f9751c6496e86894efe51e32fd0",
+      "name": "汕头市龙湖区南丁居家养老服务中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "大南山路10号长江公寓32幢6楼A2（创客中心）写字楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbea97bb32f47f04e44188d0e4db6bb5",
+      "name": "汕头市悦安养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "金湖路146号金湖大厦七楼7062.03",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c221507cc4fe2e201b1d82179565f77e",
+      "name": "汕头市鲜橙养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "澄海区",
+      "address": "龙湖区金砂路111号汕头粤海大厦2603号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd732f5a75e7ef16b4090766fe08fee0",
+      "name": "汕头市共济综合门诊有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "金霞街道榕江路12号金湖花园8幢、9幢102之一、103之一、201之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6e1012902d2f4c2bd6297d363c514b4",
+      "name": "广东汐康健康医疗管理有限公司综合门诊部",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "澄海区",
+      "address": "珠城路19号数码港大厦东塔2101-2110、2112-2121号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7aed27c046de357989dc248052133d4",
+      "name": "汕头金平易得康金悦养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "外金砂路97号君华商务酒店1901-1902",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd0c8384abac9fd9a1a68b33fce83af4",
+      "name": "汕头市潮南区英睿家政服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮南区",
+      "address": "两英镇西新村金和路中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0de8992e68b2de3488eb51c2459cfa2",
+      "name": "汕头市潮阳区金灶镇华岗村老年人活动中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "华岗村党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5bb4f23aa5dc41994ef0a19e4cb99ea",
+      "name": "汕头福瑞养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮南区",
+      "address": "澄海区澄华街道西门玉亭北街45号三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e92bc9bc6a499d87b9c6e229ed228167",
+      "name": "汕头市潮阳区海门镇西南门老年人活动中心",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "海门镇莲峰南路南晖园西南门居委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb208bffee7b62860d675fbbbd4ca959",
+      "name": "汕头市职得陪护服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "金平区",
+      "address": "金湖路146号汕头市人力资源服务产业园9楼05房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f52a1f75c0dc38082603e6453ac4d721",
+      "name": "汕头关爱养老服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "丽水庄西区41幢中煤大厦601号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb97d1907fb068d58f7da4e380a6c6a3",
+      "name": "汕头市职得陪护服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "龙湖区",
+      "address": "金砂东路金龙大厦B座202之2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe7d0eccfa1a30603b6529d41a68839c",
+      "name": "汕头市天恩健康管理服务有限公司",
+      "province": "广东省",
+      "city": "汕头市",
+      "district": "潮阳区",
+      "address": "文光街道鸿泰华府六栋105铺面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

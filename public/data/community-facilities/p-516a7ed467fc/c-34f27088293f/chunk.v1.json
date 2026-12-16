@@ -1,0 +1,638 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "达州市",
+  "recordCount": 35,
+  "records": [
+    {
+      "id": "10ec77d670ea4ce8bb0ace9956321a31",
+      "name": "达州市达川区亭子镇老街社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "亭子镇文昌宫社区大西街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "117ccdbbe69d040d2cb782760fca4992",
+      "name": "四川亲护康健康管理有限公司",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "大竹县",
+      "address": "白塔街道沙桥路244号附3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14f86c11153feed322c63f4c785a0564",
+      "name": "宣汉县东乡街道综合为老服务中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "宣汉县",
+      "address": "东乡街道项山路14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "192ea643ca8d453093a7192ed8b38da1",
+      "name": "四川省达州市渠县宝城镇宝城社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "宝城镇宝城社区（原宝城村办公室）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ac62bb5255544a3bbebd6e8b2cee0c9",
+      "name": "达州市达川区亭子镇回龙社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "亭子镇达万路388-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ad2a79737364f63b366ed2e502623ae",
+      "name": "宣汉县安护家养老服务有限公司",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "宣汉县",
+      "address": "映河街20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e2fd78edbe548ed9c7522bfe6189402",
+      "name": "四川省达州市渠县巨光乡蔡和社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "巨光乡蔡和社区石河街20-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "335ed6caf5c44ff5962c9a24a2b59db3",
+      "name": "达州市达川区亭子镇大风社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "亭子镇大风社区二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40d7611cddef4a69ba08dd396c311f29",
+      "name": "达州市达川区安仁乡龙头桥日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "安仁社区安开路114号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45058efd023d423a9e19cdf18c707ba0",
+      "name": "四川省达洲市渠县三板镇福城村日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "三板镇福城村1组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45b5a6b5d1e0dd6962659d9172a55caf",
+      "name": "开江县任市镇综合为老服务中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "开江县",
+      "address": "任市镇靖安社永安街258号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47cb92032e8247cbb2212c95979de744",
+      "name": "四川省达州市渠县巨光乡八庙社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "巨光乡八庙社区1组新生街7-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47ce2c92254546a7edc86c716a7bf2cc",
+      "name": "巴山妹子家政服务有限公司",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "宣汉县",
+      "address": "蒲江街道周桥社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48c77f6705d3464393984be92defe717",
+      "name": "四川省达洲市渠县宝城镇观龙社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "宝城镇观龙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "600b0efea1ff4d01bea3a1cb9b0965b3",
+      "name": "四川省达洲市渠县鲜渡镇少愚社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "鲜渡镇少愚社区81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "683e6091358f4b9280cdf7c010936fca",
+      "name": "四川省达州市渠县丰乐镇丰乐社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "丰乐镇丰乐社区建设街268号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76f8eba654944a5ebad37f217fa5387b",
+      "name": "达州市达川区麻柳镇葫芦社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "葫芦社区明月街141号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82ced0e3c17e4cd889917914eac096e1",
+      "name": "达州市达川区麻柳镇新街社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "麻柳镇达万路171号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9015670099fc20018f462c74b15ea395",
+      "name": "宣汉县胡家镇社区养老服务综合体",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "宣汉县",
+      "address": "宣汉先胡家镇北龙路342号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e6d8d2b487547f3890367fd7f169e5e",
+      "name": "达州市达川区麻柳镇东兴社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "东兴社区新华街17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af132268fcc709e431f617b65cfab549",
+      "name": "四川温馨之家第三方评估咨询有限公司",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "大竹县",
+      "address": "竹阳街道北大街鑫牧综合楼34号（绝味鸭脖楼上）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b1bcb92a269045e6bbcba58f05a1a428",
+      "name": "四川省达州市渠县临巴镇临巴社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "临巴镇临巴社区18组1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2eab91cd091444aae4cb46b961f6038",
+      "name": "四川省达洲市渠县土溪镇人和社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "土溪镇人和社区二组新村路3号41栋附1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bcd812c7341c455bb94cad92c3475daf",
+      "name": "峰城镇天府社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "宣汉县",
+      "address": "峰城镇金榜街69号附1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6215b0350f046289493706c41aaf40d",
+      "name": "达州市达川区麻柳镇大滩社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "大滩社区1组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb5d6e047846c6734be2b34afedbc190",
+      "name": "四川清风人力资源服务有限公司",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "宣汉县",
+      "address": "蒲江街道.观池公园金城1栋1层29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc8787ae8fb84e769d79886731112ba6",
+      "name": "达州市达川区麻柳镇檀木街道社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "檀木社区十字街45号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd852bb3e2b24ad1b6521608f87f725c",
+      "name": "四川省达州市渠县渠江街道胜利社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "渠江街道后溪街258-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7226cfa3b0044e3acd17013db1e56e8",
+      "name": "四川省达州市渠县渠江街道两路社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "渠江街道两路社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d779d05f84864f12a8b24f828f557bec",
+      "name": "四川省达洲市渠县贵福镇花石村日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "贵福镇花石村1组89号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d95e0013e2b04dc7a1f5f41122101b5a",
+      "name": "万源市青花镇二龙沟村日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "万源市",
+      "address": "青花镇二龙沟村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e67f328476a941948be67e2545217c05",
+      "name": "四川省达洲市渠县有庆镇屏西社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "有庆镇屏西社区2组66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee3626cde4bc427a9650952cfddada1d",
+      "name": "达州市达川区麻柳镇沿江社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "达川区",
+      "address": "建设街16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef06c3ef264941559fa190c248a96a63",
+      "name": "四川省达洲市渠县三板镇三板社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "三板镇三板社区6组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7ebabb75ad847d89917878e8150b16c",
+      "name": "渠县中滩镇五四社区日间照料中心",
+      "province": "四川省",
+      "city": "达州市",
+      "district": "渠县",
+      "address": "中滩镇五四社区街道168号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

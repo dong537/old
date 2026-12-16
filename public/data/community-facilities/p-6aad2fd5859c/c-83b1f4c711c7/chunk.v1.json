@@ -1,0 +1,1628 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江西省",
+  "city": "吉安市",
+  "recordCount": 90,
+  "records": [
+    {
+      "id": "05283e796a2d63e25535419b6cf16c77",
+      "name": "万安县佳乐康养有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "万安县",
+      "address": "园区社区创业就业培训中心内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ae96a52dc0ed9731f5ce01ffc2d7722",
+      "name": "吉安市万安县弹前乡卫生院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "万安县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d471b2ef4305948f7b41e8d1d3cb0b9",
+      "name": "井冈山市康养中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "井冈山市",
+      "address": "红星街道桐木岭大道96号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e0953ff907959ddd7e80365154f99b3",
+      "name": "永新县暖心家政有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "秀水大道100号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1387133b2eaccabda0b9846470c83ada",
+      "name": "江西八纲物业管理有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永丰县",
+      "address": "欧阳修大道201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18779d6cc7a9c5d9d3e4cdc45a89b434",
+      "name": "江西娘子军家政服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "吉州区庐陵乐街地下一层1-08号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a5be1652d0766002026df2d580de7a5",
+      "name": "重庆凯弘工程咨询有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "青原区",
+      "address": "中央福邸B座",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "20c439569ff5463d674ed28bc1ea66a7",
+      "name": "泰和老白养老服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "泰和县",
+      "address": "澄江镇嘉禾大道8号泰鑫台湾文化公园商业区11栋216号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28c113112f5aecf67ecb532d416d77cd",
+      "name": "社会组织培育发展中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "民政局",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ec12514668f7cdee5cc3d8ab190338a",
+      "name": "吉安市逸居养老服务中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "禾川镇新世纪广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33194d170880636a6bfe1564db344185",
+      "name": "怡护银发养老产业有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "青原区",
+      "address": "庐陵新区吉安南大道17号福建大厦4层401号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3627aed5766223db7678ea91dc5a1826",
+      "name": "峡江县宝华康养服务中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "峡江县",
+      "address": "直案窯江馫夸边镇玉峡大道以西承天路以南",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e0b7962ac0d91a5a5a281564fee3ce8",
+      "name": "仁文社区日间照料中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "文化中路162号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5180eb5151cf8c7d56c3bdc0a7ce679c",
+      "name": "江西娘子军家政服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "青原区",
+      "address": "吉州区庐陵乐街西区M栋1-08号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "552924c453aeb4ea30cc344adb613941",
+      "name": "江西奥瑞建筑劳务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "万安县",
+      "address": "五丰镇鹏华江南府售楼部旁107-108商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "591e0f504afa1aa1c729b256a34d8ed5",
+      "name": "江西国晗运营管理有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "赣州市赣州经济技术开发区香江大道北侧、华坚北路西侧赣州国际企业中心B4号楼7层5A#",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "615e950cdb80ba9a0943524cd4fa204f",
+      "name": "永新县易达家政服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "禾川镇湘赣街秀水村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "64aee5b400ef7f624e5c52e298f68305",
+      "name": "永新县鹊桥杜鹃家政服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "禾川镇城北工业小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "665dde1503b02367195debbefa161a6b",
+      "name": "江西吉安市井冈红社工服务中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永丰县",
+      "address": "德顺望江府小区（适老化展厅）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6824442eb1bfebff3094005da6565f55",
+      "name": "井冈山市新城区邻我他家政中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "井冈山市",
+      "address": "新城区商业步行街A、B幢-105",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fa91465a645e93ec653fd85460b65a4",
+      "name": "永新县善护养老服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "鑫鼎商业广场4幢F-201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "85cac22ee7f201ddabb539e28e98c64a",
+      "name": "永丰县温馨居家养老托管中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永丰县",
+      "address": "佐龙乡庙下村委会野鸡岭",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87c503c5f97bbdacc02a1526172c8c45",
+      "name": "吉安县北源乡峨田村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "北源乡峨田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "937ada3910b00320deef0724e8e1945b",
+      "name": "吉安市康祥阁养老服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "万安县",
+      "address": "万糖路阳光佳苑1栋103铺-2号店面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9627b983908532d94660c472adc9b6c9",
+      "name": "永丰县洁源保洁服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永丰县",
+      "address": "欧阳修大道201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775719",
+      "name": "白沙飞行互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "白沙镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775732",
+      "name": "丁江塘边村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "丁江镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775733",
+      "name": "丁江双橹村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "丁江镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775755",
+      "name": "醪桥元石村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "醪桥镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775789",
+      "name": "友联村委互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "盘谷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775792",
+      "name": "杨家边村委互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "盘谷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775796",
+      "name": "松城村委互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "盘谷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775797",
+      "name": "同江村委互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "盘谷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775798",
+      "name": "上曾家村委互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "盘谷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775799",
+      "name": "坛山园村委互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "盘谷镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775802",
+      "name": "尚贤乡丰山村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "尚贤乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775803",
+      "name": "尚贤乡华山村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "尚贤乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "964472332257775804",
+      "name": "尚贤乡桥头村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "尚贤乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986285818006138942",
+      "name": "敦厚镇店下村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "敦厚镇店下村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986285818006138959",
+      "name": "凤凰镇村前村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "凤凰镇村前村委会互助养老之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986285818006138962",
+      "name": "凤凰镇康家村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "凤凰镇康家村委会互助养老之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986285818006138973",
+      "name": "固江镇红星村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "固江镇红星村委会互助养老之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986285818010333240",
+      "name": "吉安县登龙乡龙冈村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "登龙乡龙冈村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986285818010333245",
+      "name": "吉安县桐坪镇下田村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "桐坪镇下田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986285818010333293",
+      "name": "永和镇锦源村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "永和镇锦源村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986307952065150993",
+      "name": "万安县恒祥源养老院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "万安县",
+      "address": "崇文路103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061211",
+      "name": "江西兵管家养老服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉州区",
+      "address": "金岸银座广场商业楼109号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061225",
+      "name": "江西娘子军家政服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉州区",
+      "address": "庐陵乐街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061237",
+      "name": "怡护银发养老产业有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉州区",
+      "address": "庐陵新区吉安南大道17号福建大厦4层401号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061247",
+      "name": "江西城市管家居民服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉州区",
+      "address": "庐陵商业街西地块地下室商铺1-02商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061333",
+      "name": "吉安市吉州区志仁养老服务中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉州区",
+      "address": "北门街道北门街50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061347",
+      "name": "福建居敬之家健康科技有限公司吉安分公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉州区",
+      "address": "吉安县庐陵大道46号附1号（华盛名邸）302商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061488",
+      "name": "江西志仁养老有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "青原区",
+      "address": "油库路尹家村旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061490",
+      "name": "吉安市颐乐康养服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "青原区",
+      "address": "白云山路董家庵芫下社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061647",
+      "name": "吉安县横江镇仕洲村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "头村委会互助养老之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061660",
+      "name": "吉安县浬田镇仙峰村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "浬田镇濯田村颐养之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061669",
+      "name": "吉安县梅塘镇栗塘村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "溪村委会互助养老之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061731",
+      "name": "吉安县万福镇麻陂村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "塘村委会互助养老之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061759",
+      "name": "吉安县永阳镇东园村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "永阳镇渡头村幸福院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061776",
+      "name": "吉安县油田镇大江下村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "前村委会互助养老之家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061810",
+      "name": "吉安县日间照料中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "社区居家养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061815",
+      "name": "吉安县天河镇天河社区一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "天河镇天河社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061842",
+      "name": "安塘乡广化村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "安塘乡广化村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061854",
+      "name": "敖城镇功阁村委一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "敖城镇功阁村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061882",
+      "name": "大冲乡冻头村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "大冲乡冻头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061911",
+      "name": "敦厚镇罗家村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "敦厚镇罗家村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000061978",
+      "name": "浬田镇清水村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "浬田镇清水村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000062009",
+      "name": "天河镇窑棚村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "天河镇窑棚村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000062060",
+      "name": "永和镇五星村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "五星村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000062096",
+      "name": "油田镇桥边村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "油田镇桥边村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000062109",
+      "name": "指阳乡石坑村一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "指阳乡石坑村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000062132",
+      "name": "文峰镇井头村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "文峰镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000062159",
+      "name": "乌江镇凫冲互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "乌江镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000070654",
+      "name": "吉阳社区居家养老日间照料中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "文峰镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "990000000000070659",
+      "name": "文峰社区居家养老日间照料服务中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "文峰镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ec0e7c2ced456d2cebd82bf2eeb4fd2",
+      "name": "江西卓恒家政养老服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "遂川县",
+      "address": "吉安大道与友善路交汇处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b143c55ac9745f5a44d9b1e00d10c608",
+      "name": "水南社区一老一小幸福院",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "水南社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb1a2e463b0fc5e28b381b2a92c475d8",
+      "name": "永丰县洁妙家政服务中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永丰县",
+      "address": "欧阳修广场馨竹苑23栋205号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc4b19bfb645a64b2d0be95da28480bf",
+      "name": "吉安育聪母婴服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "庐陵大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdcb2ea3e7c748622af7c12655c877c6",
+      "name": "吉水县杜鹃红家政服务中心",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "龙华北大道141-66/67号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3fb61d714149684e3083443c86b1921",
+      "name": "江西德济护理机构服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "青原区",
+      "address": "吉州区井冈山大道120号第十一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da091233d372355c13703dc9301f068e",
+      "name": "泥田村互助养老之家",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉水县",
+      "address": "盘谷镇泥田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da598b5147373c419fb64e1758d9fb77",
+      "name": "吉安辰悦养老服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "城北新区吉安大道68号亿都家居博览城1-405",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd9568d07343ebd23de62aecefbd25d4",
+      "name": "福建居敬之家健康科技有限公司吉安分公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "庐陵大道46号附1号（华盛名邸）302商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7f6434fdbb807779796a601c5e4edf2",
+      "name": "峡江县心桥社会服务协会",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "峡江县",
+      "address": "玉华路54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8e644966ddc48c95c7068be1cd489c7",
+      "name": "江西娘子军家政服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永丰县",
+      "address": "庐陵乐街M栋地下一层1-08号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea779b59c9f6eb06fa9753edd489f138",
+      "name": "江西娘子军家政服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "泰和县",
+      "address": "庐陵乐街M栋负一楼1-08",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f680ed180c1a8b419f62aee1c6b3668f",
+      "name": "永新县宏养找个月嫂",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "禾川镇茗园街中段",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f955c5be0e639fec16f02c05f0c29f34",
+      "name": "永新县云领汇网络有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "永新县",
+      "address": "禾川镇袍田新区龙湾华庭11#08商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9f8c1e733ef4be500e47f3934abf68f",
+      "name": "吉安县安然养老服务有限公司",
+      "province": "江西省",
+      "city": "吉安市",
+      "district": "吉安县",
+      "address": "天祥路658小区6-109商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

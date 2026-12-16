@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0",
+  "province": "江苏省",
+  "city": "苏州市",
+  "recordCount": 11,
+  "records": [
+    {
+      "id": "0cc1c478c4517e04ed0400d8b5a5ad1e",
+      "name": "太保家园养老服务有限公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "吴中区",
+      "address": "太湖街道昌谷街16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23be68982d25473ca45fe54cc3ee0255",
+      "name": "常熟市琴川街道综合为老服务中心",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "常熟市",
+      "address": "莲花路8号阜湖苑二区4幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fa551c66ade7ba44ab7b70b6bd1b7ba",
+      "name": "北京米粒中康养老科技有限公司苏州分公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "吴江区",
+      "address": "苏州思恬农业发展有限公司二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f6e0539d28cd8d81e538f67bc8209a",
+      "name": "太仓友谊医院有限公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "太仓市",
+      "address": "城厢镇东仓路（郑和路口）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "338d656b52398fce0244082ec465e6bf",
+      "name": "江苏禾康养老产业有限公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "吴江区",
+      "address": "江陵街道227省道西侧龙桥路1368号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359bbff2d5e26d32e57edb5899a8f3b1",
+      "name": "横山社区综合为老服务中心",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "虎丘区",
+      "address": "苏州横山社区综合服务中心（苏州市虎丘区黄浦街12号9幢101室 活力ok+二楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d1b8016bd8328ed2f4b375df353068a",
+      "name": "太仓市沙溪人民医院",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "太仓市",
+      "address": "沙溪镇归庄路14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63a44228081ca0e5ff5b4d8ff8af8ca8",
+      "name": "太仓元华璜泾护理站有限公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "太仓市",
+      "address": "璜泾镇荡茜路58号知青家园商业2#105室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fbb79ebd5590d6e48865cb7a4933d77",
+      "name": "太仓元华浮桥护理站有限公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "太仓市",
+      "address": "港区中兴街185幢104室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec76283377bcf67b74b81486f51fcc3d",
+      "name": "太仓长安医院有限公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "太仓市",
+      "address": "上海西路48号太仓长安医院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff2b5cb6c74df55893eac9209327bb4a",
+      "name": "太仓元华双凤护理站有限公司",
+      "province": "江苏省",
+      "city": "苏州市",
+      "district": "太仓市",
+      "address": "双凤镇凤北路275号108",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

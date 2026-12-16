@@ -1,0 +1,2402 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "深圳市",
+  "recordCount": 133,
+  "records": [
+    {
+      "id": "05ecb26ac1d2390f65e9ad935a59cb45",
+      "name": "安宏基天曜广场小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "民治街道大岭社区安宏基天曜广场小区1栋E座1-2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "072de1567a9749758fcf2d7caa9ede0e",
+      "name": "深圳市宝安区福海街道塘尾社区华强城小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "福海街道塘尾社区华强城公配物业二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0743e1e1149f49a3bc80fc4727c286ea",
+      "name": "深圳市宝安区新安街道文汇社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道宝民一路一巷2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "080ba2490e40a804d735c78d6e2622e7",
+      "name": "深圳市宝安区永泰养老服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "西乡街道富华社区宝运达物流园4号厂房602室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0833de213e51ef6d2321aa87f6cdc683",
+      "name": "深圳祈康养老服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "公明街道风景路49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b9b3be9887247f3b632d9ee78c698af",
+      "name": "深圳市宝安区新安街道龙井社区湖滨花园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道宝城2区湖滨花园老年人活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "14e8705435ef46618fac31adc82c08bd",
+      "name": "深圳市宝安区沙井街道沙头社区香莎公馆小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "香莎公馆1栋商业及公共配套1层83号、2层87号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "155f8509f9871c162b8c4ef2615aa4fe",
+      "name": "滨江社区长者综合服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "东园路滨河新村26栋103号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1962db76824fca027757bf3788ed15ef",
+      "name": "深圳市宝安区新桥街道黄埔社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新桥街道黄埔社区沙井东环路229号仁恒乐都荟大厦2栋配套01层03号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1aa8be03e8c94fbc9810fa48245d6d29",
+      "name": "新桥街道上星社区中心公园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新沙路166号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24e163fe28a60ea33a77f3222cef0859",
+      "name": "深圳市宝田管家家政有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "马田街道薯田埔社区福庄路6号201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c28842ca54b7e33c0e1e3c0ad1ab753",
+      "name": "上林社区长者综合服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "八卦四路意馨居A栋1楼长者服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c79c3cc3a35337a549934aab3c4a1de",
+      "name": "观澜街道君子布社区北宸之光长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "观澜街道君子布社区北宸之光家园1栋一、二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e57afa335b7e6b47418786740dbc1ff",
+      "name": "深圳光明凤润玖健康服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "光源二路凤凰玖龙台一期2栋A座",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ecd51323dca476ebb0a7abb4bd5252c",
+      "name": "深圳市宝安区福永街道白石厦社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "福永街道白石厦社区兴益路与海丰二路交界处凤凰领寓1栋配套01层P01号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "327467a32f48d8dc4e80d52ddc2fd04b",
+      "name": "深圳市宝安区福永人民医院",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "福永街道德丰路81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32cde8fdf9975a648360d5ee6f3efb58",
+      "name": "深圳市宝安区松岗街道朗下社区中海西岸华府小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "松岗街道朗下社区中海西岸华府北区4栋2楼长者服务点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "334915bb184535778b9500d204ca65d5",
+      "name": "深圳市宝安区沙井街道和一社区恒兴御景园长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "沙井街道和一社区锦程路1016号恒兴御景园1栋配套1-01层P01号房、02层P01号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "351706221805306338",
+      "name": "滨海社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "盐田区",
+      "address": "梅沙街道盐梅路北星都梅沙天邸社区配套物业",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "351706221805306346",
+      "name": "海山街道田东社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "盐田区",
+      "address": "海山街道办上梧桐路西湖梧桐居-1层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231335220379730",
+      "name": "深圳市宝安区新安街道布心社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道布心社区尖岗山壹号花园6栋01层01号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231343810314262",
+      "name": "深圳市宝安区新安街道海裕社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道83区宝安体育中心游泳馆北102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231343810314561",
+      "name": "深圳市宝安区新安街道新安湖社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道六区龙江二巷3号运恒大厦一楼（商务楼内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231343810314624",
+      "name": "深圳市宝安区西乡街道盐田社区金港华庭小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "西乡街道金港华庭G栋3楼304-305",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231343810314747",
+      "name": "深圳市宝安区沙井街道辛养社区卓越誉珑豪轩小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "卓越誉珑小区3栋3C卓越誉珑小区长者服务点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "359231348105281576",
+      "name": "深圳市宝安区燕罗街道山门社区翡翠阳光名苑小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "燕罗街道山门社区松柏路与山铭路交界处翡翠阳光名苑1栋裙楼配套01层23号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35d7c5826bf74d07abf8d68ee11ad2d9",
+      "name": "葵涌街道葵丰社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": null,
+      "address": "葵涌街道葵福嘉园3、4栋裙楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "364600194664235115",
+      "name": "深圳市宝安区石岩街道塘头社区塘头新村小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "塘头大道68号塘头村129号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36b55800c659de7bfb581ad21581a3cb",
+      "name": "深圳仁脊科技有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "南山街道学府社区桂庙路22号向南瑞峰花园425",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "414408453654577429",
+      "name": "深圳市宝安区石岩街道宝源社区麻布新村小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "石岩街道宝源社区麻布新村东边大道一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "414408453654577431",
+      "name": "深圳市宝安区新安街道新乐社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道新乐社区38区龙井一路79号海岸悦府1栋4单元61号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "414408453654577443",
+      "name": "深圳市宝安区松岗街道红星社区松风明月花园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "松岗街道红星社区新世界松风明月花园小区5栋商业及配套01层01号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "441f02be57704bfb63441ed6842aa4b3",
+      "name": "深圳市深汕特别合作区鲘门卫生院",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "鲘门街道通港路33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46e5d52101db444191e2d754f419b5d9",
+      "name": "新桥街道上星社区万科星城名邸小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新桥街道上星工业区上星路与创成路交界处万科星城名邸1栋配套01层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "488497769086976377",
+      "name": "龙岗区平湖街道新南社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙岗区",
+      "address": "平湖街道安居禧龙苑2栋外围103商铺二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ad4d3655a2b064422b936a9ecee8aa8",
+      "name": "深圳康瑞欣中医诊所",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "深汕特别合作区鹅埠镇深汕大道北侧深汕西文体中心体育馆临街部分商业（1-1至1-6号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "530938402523054460",
+      "name": "深圳市宝安区新安街道海滨社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道新安六路1099号前海人寿幸福之家养老院A栋A201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "530938479832465439",
+      "name": "深圳市宝安区石岩街道石龙社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "汇裕名都花园（三期）4 栋半地下 01 层 P06 号房旁文 化活动室（2-3 楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "530938673105994164",
+      "name": "深圳市宝安区航城街道簕竹角社区樾伴山小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "航城街道黄麻布社区佳兆业樾伴山花园1栋配套01层P02号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "530938677400961068",
+      "name": "深圳市宝安区松岗街道东方社区联投东方世家花园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "松岗街道东方社区东方大道 55 号联 投东方世家花园（A417-1811）2 栋裙楼配套 01 层 P02 号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53ff37595d5b0cb68a68d89df69ffc54",
+      "name": "深圳市宝安区松岗街道溪头社区宏发君域小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "松岗街道溪头社区宏发君域3栋2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "556467580756295944",
+      "name": "深圳市福田区圩镇社区庆宁居家养老服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "福田路22号福滨苑B座三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "556467580756295962",
+      "name": "深圳市福田区莲花街道群爱乐居家养老服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "莲花街道梅富社区梅富村82号201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "558627317945991238",
+      "name": "深圳市福田区梅林街道福源居家养老服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "梅林街道梅丽路上梅林工业区工业厂房(东方星大厦)1栋第3层西311室、西305室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "558627429615141330",
+      "name": "福田区园岭街道园东桂花居家养老服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "园岭新村8栋东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "558627511219519508",
+      "name": "深圳市湃恩养老健康服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "园岭街道八卦一路鹏基商务时空大厦1407a",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571457480475803983",
+      "name": "深圳市福田区园岭街道老有福居家养老服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "八卦路78号老友福大厦三楼3008",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458077476258075",
+      "name": "深圳市瑞芝康健医养有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "莲花街道福中社区金田路4028号荣超经贸中心B2309",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458107541028982",
+      "name": "深圳市龙华区厚德居家养老服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "福城街道大水坑社区大三村196号8138房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458120425930820",
+      "name": "龙华街道和联社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "龙华街道和联社区长者服务站（龙祥路33号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458120425930875",
+      "name": "福城街道丹湖社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "福城街道四里路9号万科启城家园7栋202",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458163375603897",
+      "name": "禾湾社区光明荟",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "马田街道禾湾社区振兴路612号明汇府1栋3单元GP-001号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458171965538724",
+      "name": "秀馨苑小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "坪山区",
+      "address": "龙田街道老坑社区安居秀馨苑一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458227800113580",
+      "name": "深圳市钧鑫健康科技有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "坪山区",
+      "address": "坑梓街道梓横西路118号2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458438253511120",
+      "name": "深圳市南山区百瑞社会综合服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "前海花园三期36栋1楼g",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458451138412647",
+      "name": "深圳市爱馨居家养老服务社",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "环东路西环北路北滨海之窗花园8栋1401A-27",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571458451138412669",
+      "name": "深圳市南山区三至阳光居家养老服务社",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "白石洲金三角609",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57fce5f5a840d4db4bb47e300dbbe6af",
+      "name": "深圳市宝安区西乡街道流塘社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "西乡街道流塘社区榕树路68号流塘置地大厦119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581135613751722161",
+      "name": "深圳市创乐福居家养老服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "园岭5街八角楼托养中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581135648111460698",
+      "name": "深业健康产业投资运营有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "香蜜湖街道东海社区红荔西路8089号深业中城7号楼118(1层18号房，3层05号房)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581135652406428028",
+      "name": "大浪街道水围社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "大浪北路与大船坑路交叉处口东北锦顺名居2栋A座二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581135652406428129",
+      "name": "民治街道红山社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "尚龙苑一栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581135656701395089",
+      "name": "观湖街道观城社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "观湖街道观城社区观城苑蓝球场旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581135699651068006",
+      "name": "云谷社区光明荟",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "圳园路云科府9栋二楼商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581135712535969835",
+      "name": "田心社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "盐田区",
+      "address": "沙头角街道田心社区鹏瑞尚府南区1栋A座1P02",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581136124852830536",
+      "name": "深圳市瑞芝康健从善养护服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "粤海街道龙城社区龙城路5号后海花园6栋5-11",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "587333b0921d59a949e1515675596eb1",
+      "name": "深圳市宝安区西乡街道凤凰岗社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "西乡街道凤凰岗社区海峦坊158号(前进二路4-5单元中间)",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5972a174b1a744f2908a31996f9703a3",
+      "name": "深圳市宝安区航城街道三围社区南区小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "航城街道三围社区工业路B栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59851bb9344acaf264373bfc2133812c",
+      "name": "福城街道丹湖社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "福城街道丹湖社区福水路3号丰盛懿园G单G201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c22c62df70ad06c6a937ad36a88b827",
+      "name": "深圳市宝安区慧家社会事务服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "石岩街道塘坑路1号恒泰产业大厦703室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c9276b7907dc247d996b41eb4c912cd",
+      "name": "深圳市宝安区新安街道海旺社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道海旺社区新锦安壹号公馆1栋商业及配套C号房1、2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5cc639c98243423b9351aff776c24127",
+      "name": "深圳市宝安区燕罗街道塘下涌社区一村小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "塘下涌社区洋涌路56号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c0c9700a487f98c762aa38532b4d164",
+      "name": "福城街道长者服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "福城街道丹湖社区碧澜路21号B区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "707b65c21219e2005f83e604f3d5aa9b",
+      "name": "深圳市宝安区鑫梓润养老服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "碧海中心区西乡商会大厦1801-1802",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74d480ff7edd4016933f3b9ca6c024e4",
+      "name": "深圳市宝安区新安街道灵芝园社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道中粮紫云花园商住楼2栋裙楼配套01层P03号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "771f2d9c4b23023225c8747f18791016",
+      "name": "深圳市宝安区红心老年日间照料服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "福永街道白石厦社区长者服务站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7820bdd6e8924ca392ad6126ceef0ebf",
+      "name": "深圳市宝安区石岩街道三祝里社区三祝里小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "石岩街道三祝里社区三祝里村工业区4号一单元一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c0c0c9b4826c4de9ff7bd997ddea10b",
+      "name": "深圳市宝安区福海街道桥头社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "福海街道桥头社区富桥大道与福山路交汇处安居福汇阁2栋裙楼配套01层40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c4c1a5573eb42c6b13dbd3806b2456e",
+      "name": "大鹏新区新大社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": null,
+      "address": "南澳办事处新大社区新大路54-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e029d2717e53e813dbe103efe44b2bb",
+      "name": "深圳市一刻艾健康产业有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "沙河街道东方社区深南大道9017号东方花园桂花苑金辉阁1D",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f19810322f26c068079bebab8d82504",
+      "name": "玉塘社区光明荟",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "玉塘街道玉塘社区银塘路336号润曦府5栋-106",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "807673c24aeb9f26c52ddd5da2c20f4c",
+      "name": "同心家护康养产业有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "粤海街道海珠社区滨海大道3369号有线信息传输大厦13层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80ab8743aa4e8b2927c42c7a6d5016b6",
+      "name": "幸福港湾御品居小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "西乡街道兴业路幸福港湾御品居3003号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8438c5352fde425391ba9158d474902f",
+      "name": "深圳市宝安区福海街道展城社区会展湾东城小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "福海街道展城社区会展湾东城广场(一期)1栋配套01层04号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "846dc0b461a3fd6607b253fcb9ed46ab",
+      "name": "深圳梧桐暖居生活服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "莲花街道景华社区莲花路2005号文博大厦1405",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88ccdd0c056e351a1048eb295cbc263d",
+      "name": "民强社区一老一小综合服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "民治街道民强社区龙华大道与民旺路交汇处1栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b66b298fc48b2aed3c58be4a45dfe0c",
+      "name": "深圳市瑞芝康健龙善养护服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙岗区",
+      "address": "龙城街道紫薇社区清林中路77号海关大厦西101号房2号铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b7985560a50db98745afded6af52d32",
+      "name": "景新社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "龙华街道壹城时尚花园2栋一单元M层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91c8c0189466f6998d3dd580e7983942",
+      "name": "深圳市厚德世家科技有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "福城街道大水坑社区大三村196号8115（一照多址企业）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "987b49ab2b935ea59c26b52df6f8d155",
+      "name": "深圳市深汕特别合作区赤石卫生院",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "深汕特别合作区赤石镇赤石教师村2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a70e566665649518b19a42d3cfc20d4",
+      "name": "深圳市坪山区彩虹日间照料中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "坪山区",
+      "address": "坪山街道深汕公路246号顺发大厦9楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c7da70154b94960891de275d9927b8a",
+      "name": "深圳市宝安区石岩街道官田社区羊台苑小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "石岩街道羊台苑二期2号楼配套半地下01层32号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cb44321e811bca896d263d449e19879",
+      "name": "深圳市仁德健康管理有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "南头街道前海社区桃李路287号西部城建大厦桃李花园6号综合楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0222a647f20f3f5e59d2adc02af2cae",
+      "name": "玖龙玺小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "民泰社区玖龙玺小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a022fa8ee7da1549211b7a1b191e001b",
+      "name": "福深圳市宝安区福海街道新田社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "福海街道新田社区新塘路78-6号二楼A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a324d324721b4abdb29b64d3d017ec56",
+      "name": "光明社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "光明社区明安花园一栋一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5351cb37fb35fe7d75eb0785c30379d",
+      "name": "深圳市宝安区新安街道宝民社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道创业二路7号万科大都会家园1栋配套01层30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a55387d2cafb89415b3dee283707ab57",
+      "name": "深圳市宝安区航城街道后瑞社区泰福名苑小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "航城街道后瑞社区金围路3号1栋一单元102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a62b05e7e4074abe907ab2ef1da5a8aa",
+      "name": "深圳市宝安区燕罗街道燕川社区旧村小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "燕罗街道燕川一区135号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8278f393e7dcb478f6aa68733c04a07",
+      "name": "深圳市宝安区石岩街道罗租社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "石岩街道罗租社区石清大道108号宏发悦云花园1栋102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a955b12db8bc4cbdac1e45142b2035fa",
+      "name": "新羌社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "新湖街道新羌社区新羌投资大厦五楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad284ecfca3ea251aa78e197e6019989",
+      "name": "深圳市宝信医康养健康管理有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙岗区",
+      "address": "横岗街道塘坑社区宸和路26号宝兴医院中医楼101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ada29d892c7e6f82c5e6fdc75135630e",
+      "name": "沙头社区星河荣御小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "沙井街道沙中路与沙井路交汇处星河荣御(一期)3栋配套01层P0号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b19b384a9c8848a3956ec2e956cdc75d",
+      "name": "西乡街道劳动社区御龙湾小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "松茂御龙湾一期3座201层G10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4e9c17a5d1e5cdfe2d4499236c91a8b",
+      "name": "深圳市宝安区松岗街道溪头社区松河瑞园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "松岗街道溪头工业四路2号松河瑞园2栋C座首层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b51a0f3bd8a6e234c10c4de30a376981",
+      "name": "深圳市助康后勤服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "南山街道登良社区南山大道1088号南园枫叶大厦12D",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b88ecae929a24ab79d35f44c169d5108",
+      "name": "深圳市宝安区沙井街道沙二社区怡安花园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "民主大道4号沙二社区怡安花园B1栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bef383b4b52e49e1811c6604a7680cb8",
+      "name": "公明社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "民生大道宏发上域1#楼A栋501",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c276220d3913439485f2df19f06c8172",
+      "name": "深圳市宝安区燕罗街道山门社区中闽花园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "山门社区中闽花园小区内C栋一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ccb11844ce9b2286460466ecb391196e",
+      "name": "公明社区光明荟",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "公明街道金辉路1号悦见公园里3号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cee4068455d4ce456d51c867ca80f355",
+      "name": "深圳市怡康顺养老服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙岗区",
+      "address": "龙城街道吉祥社区雅商3号303",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2220cc021b756b8e6925c207be752de",
+      "name": "深圳市瑞芝康健上善养护服务有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道新乐社区38区龙井一路79号海岸悦府1栋4单元61号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2415facd50f515962cc71bf7aefcd97",
+      "name": "深圳市宝安区西乡街道居家养老服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "西乡街道凤田中心区办公楼一楼老人活动室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d310c2a449f14f9f8b63e78086aaf1eb",
+      "name": "大鹏新区下沙社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": null,
+      "address": "下沙社区山海苑C区4号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d9d651a903544c40ac93b8a2980e98b3",
+      "name": "航城街道利锦社区华苑小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "利锦社区华苑A区A座2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc35d6f44ea683ab0da4a05916690645",
+      "name": "深业健康产业投资运营有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "沙河街道沙河街2号金三角大厦十楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de29a53ecc9f2e2652a1789de02bbae1",
+      "name": "华联发长者综合服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "华强北街道荔村社区华强北路2006号华联发大厦华强北路2006号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e1151a0bf1b283a8f6bbf0af6ec80004",
+      "name": "深圳市颐安陪护有限责任公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙岗区",
+      "address": "龙城街道爱龙路东方御花园1、2栋2栋爱龙路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e267e0b3e6f83d096367e3b40eb5d8ea",
+      "name": "石厦社区长者综合服务中心",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "石厦西村98号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e509c8db7b114a288d2030d56653a77d",
+      "name": "深圳市宝安区沙井街道壆岗社区盛芳园小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "壆岗社区盛芳园老人公寓二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5b3aa3db8d145bf982de170d7b82882",
+      "name": "狮岭社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "福田区",
+      "address": "商报路80号天健天骄南苑A座配套半地下01层01号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e71c427927dec143e14685f070b07009",
+      "name": "深圳市深汕特别合作区小漠卫生院",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "深汕特别合作区小漠卫生院丁字街50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebc6518a5e4a8c72529f1f05b3e47f11",
+      "name": "深圳中投福安养老产业有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙岗区",
+      "address": "阳光第五季花园1栋02层207-213",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eca59a9dd89545efbfb40f2cc41f73a6",
+      "name": "深圳市宝安区新安街道甲岸社区9区小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "新安街道宝城9区14栋1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecec13cf25b8b2d5a34fbca0b9e2a55b",
+      "name": "深圳市大鹏新区高源长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": null,
+      "address": "葵涌街道高源社区安居东湾半岛花园一栋一层一号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee7f3b52abdf497cb11d2de25241bc49",
+      "name": "鹭湖社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "金地鹭湖1号北区小区3栋2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eea6353485fb323dac07e4fae7d581dc",
+      "name": "华瑞颐康医疗护理有限公司",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "address": "南山街道登良社区南山大道1088号南园枫叶大厦12E",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef7215e7bdbe49028224f097d24c1d91",
+      "name": "坝光社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": null,
+      "address": "葵涌街道坝光社区丰树山路10-29",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efa724904cac453291c40cbd58a69724",
+      "name": "深圳市宝安区沙井街道沙一社区京基御景珑庭小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "沙井街道沙一社区新沙路与新民南路交界处京基御景珑庭7栋配套01层26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f273c8f9a9be54ab0a35584046e10bde",
+      "name": "民康社区一老一小综合服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "address": "民治街道民康社区中海明德里1栋201-207",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3a05a55958b469db21e12018cb74462",
+      "name": "塘尾社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "光明区",
+      "address": "凤凰街道塘尾社区塘祠路19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "facebd4e2d3f444593dc08deefbca8c9",
+      "name": "深圳市宝安区航城街道三围社区长者服务站",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "航城街道三围社区航城大道175号南航明珠花园7栋201一、二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ffb53531baed4db7b5aaa1347a7d339f",
+      "name": "航城街道黄田社区黄田小区长者服务点",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "宝安区",
+      "address": "黄田林屋路30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

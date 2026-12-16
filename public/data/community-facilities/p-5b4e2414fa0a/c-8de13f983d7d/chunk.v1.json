@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "丽江市",
+  "recordCount": 4,
+  "records": [
+    {
+      "id": "1117978791065567240",
+      "name": "丽江纳禧养老服务中心",
+      "province": "云南省",
+      "city": "丽江市",
+      "district": "古城区",
+      "address": "吉祥路139号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "41f0df8181e1108361c1081dfdfa19e0",
+      "name": "云南七彩颐年养老服务有限公司",
+      "province": "云南省",
+      "city": "丽江市",
+      "district": "玉龙纳西族自治县",
+      "address": "黄山街道鸿升汽车产业园3号楼6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "497e4a81ec3a14c60844562ca9a09c01",
+      "name": "云南海智颐养老服务有限公司",
+      "province": "云南省",
+      "city": "丽江市",
+      "district": "玉龙纳西族自治县",
+      "address": "古城区七星街西门延长线福鑫花园门口六楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cea6467fefdd43adfbee982d0f7078d8",
+      "name": "玉龙县晖晖养老管理有限公司",
+      "province": "云南省",
+      "city": "丽江市",
+      "district": "玉龙纳西族自治县",
+      "address": "黄山街道五台路中和汽贸城E栋10号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

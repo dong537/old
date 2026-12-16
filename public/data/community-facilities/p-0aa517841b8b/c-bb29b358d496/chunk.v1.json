@@ -1,0 +1,836 @@
+{
+  "schemaVersion": "1.0",
+  "province": "黑龙江省",
+  "city": "鹤岗市",
+  "recordCount": 46,
+  "records": [
+    {
+      "id": "000277e3973d41d082b7de73c12fe1f2",
+      "name": "兴山区沟北街道办事处育英社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴山区",
+      "address": "道畅心街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "03857363b82647c5967796a3bc2e71d4",
+      "name": "萝北县凤翔镇友谊社区居家和社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "凤翔镇迎宾街与育苗路交口东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05fde09b9d0b4846a2a5cfe5a7cf1f61",
+      "name": "鹤岗市福年康居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "文鼎路126号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07bafcfea8b74f42ae4d618d948518d7",
+      "name": "向阳区红军街道友谊社区老年人活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "向阳区",
+      "address": "七马路33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ddd9fa4a5b146e9b4cc7c49372fb60b",
+      "name": "工农区新南街道胜利社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "工农区",
+      "address": "新南街道胜利社区振鹤小区4号楼5单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0eebb024e146457a873bf0ef64ee164a",
+      "name": "绥滨县忠仁镇黎明村老年日间照料室(由乡/镇政府建设负责管理运营)",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1299595a4d71490cad8d6c28cb11ff92",
+      "name": "向阳区红军街道办事处老年人活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "向阳区",
+      "address": "七马路33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17a628748c704a6694432e0b91504677",
+      "name": "兴山区沟南街道办事处利民社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴山区",
+      "address": "光荣小区B1楼前面的二层楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1800d90b8dcd47f69f789dc576dbc4f4",
+      "name": "绥滨县连生乡长山村老年日间照料室(由乡/镇政府建设负责管理运营)",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1907445EA12947A485B02AA3416D71D6",
+      "name": "萝北县团结镇林海村养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "团结镇林海村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "19d6d9663ba84175bfcb188d48e2e1c5",
+      "name": "工农区育才街道铁西社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "工农区",
+      "address": "育才街道铁西社区龙宇小区育才社区公共服务中心（龙宇小区正门 锦江春宾馆后身）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2A748289F4A64F9B9AFA5FEA5C2BDAC2",
+      "name": "萝北县名山镇名山村养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "名山镇名山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2acafab8bd284dd1938fa5568418702a",
+      "name": "萝北县凤翔镇永泰社区居家和社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "凤翔镇永泰路书香园一期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2cc23475cc482fc00e653c1f06c47cd1",
+      "name": "绥滨县常青乐居养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "绥滨镇01委北极商贸城一号综合住宅楼西侧二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38c47296e14e4a27a58482a9e79a39eb",
+      "name": "萝北县凤翔镇凤南社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "凤翔镇商贸小区对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3E16D6638A26440E8AAA9283FB949E77",
+      "name": "萝北县肇兴镇先锋村养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "肇兴镇先锋村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3efa51deb7c843afa71c9c3fe9e9a8df",
+      "name": "兴安区河东街道滨河社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "松鹤BC4号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4592467F762F4E5E954E0DFA302F8176",
+      "name": "名山镇山江村老年活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "名山镇山江村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d41efa33c7845deaaee6c0a39a00950",
+      "name": "兴山区沟北街道办事处兴发社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴山区",
+      "address": "兴山路37-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "50e819d10321469b8dea0f6c5f7522fa",
+      "name": "南山区六号街道六吉社区老年活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "南山区",
+      "address": "九州松鹤A小区松鹤A5号楼六吉社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5407d5b02519455caa37a2f87417221c",
+      "name": "工农区团结街道利民社区居民家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "工农区",
+      "address": "团结街道利民社区北二道街步行街2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59f79bf4366e4d0aba8aefa3e7954d1c",
+      "name": "绥滨县绥东镇大兴村老年日间照料室(由乡/镇政府建设负责管理运营)",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5C9AA4A0E4BC48DEAC2ECB9AF410CEF5",
+      "name": "萝北县养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "凤翔镇外环西路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66b17233a4ef4c3dba7e0525f5908ded",
+      "name": "红军办事处煤城社区老年人活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "向阳区",
+      "address": "益民街47号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "679047c3c69442d290d002c5f7af1533",
+      "name": "绥滨县绥滨镇民主村老年日间照料室(由乡/镇政府建设负责管理运营)",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67c754d0f956461bb24ede6818e9c2b6",
+      "name": "绥滨县绥滨镇庆发村老年日间照料室(由乡/镇政府建设负责管理运营)",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6956338b2a684a1f8521a2ad5409610c",
+      "name": "兴山区沟南街道办事处为民社区日间照料室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴山区",
+      "address": "红卫小区10号楼右侧二层楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d1485113e24428f82c4cfeafd690e5d",
+      "name": "红旗镇长胜村委会老年活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "长胜村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d2ab34b5823493e8c539b03eddd4539",
+      "name": "南山区铁东铁西街道西联社区老年活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "南山区",
+      "address": "南山路23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78bc0feb626c487f81629342ecf34b9d",
+      "name": "绥滨县忠仁镇东兴村老年日间照料室(由乡/镇政府建设负责管理运营)",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "97db3d6b10ee4d4c82be80148dffaba4",
+      "name": "兴安区河东街道锦绣社区日间照料服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "鹤翔小区20号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9dd4462f756e0642587cd63bbbc1cc1d",
+      "name": "绥滨县康源养老服务有限公司",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "绥滨县",
+      "address": "绥滨镇2委幸福家园棚户区改造项目A栋000101·000201号门市",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ACDC4D2983F84D9EAFF489A93E129E13",
+      "name": "萝北县东明朝鲜族乡红光村养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "东明朝鲜族乡红光村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "BAFE19EEBF204392B587CE6A5E16A609",
+      "name": "萝北县太平沟乡兴东村养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "太平沟乡兴东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "D3797BCA18C647CC8C123D3B24DBA818",
+      "name": "团结镇工农兵村助老餐厅",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "团结镇工农兵村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a47974655f2942138ee1189eb8ed340f",
+      "name": "兴安区峻德街道峻昌社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "峻德路北三道街1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b7305e0fa38e48508191f371a57b5690",
+      "name": "兴安区兴长街道兴旺社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "兴盛小区兴旺社区居民委员会办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c299fb1c3d8346e28bd94312ed5a9d2e",
+      "name": "兴安区光宇街道宇安社区日间照料服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "安中街39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4a783b4aa43488282345249d7cf2b74",
+      "name": "东山区工人村街道益新社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "东山区",
+      "address": "宏瑞小区12号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8175bff3f78447481f1ca0027ee3b96",
+      "name": "萝北县凤翔镇凤明社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "凤翔镇景观路兴粮小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cce9d7c1df7c4913ba682547d65eb47c",
+      "name": "工农区团结街道宇龙社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "工农区",
+      "address": "团结街道宇龙社区南二道街8号昌盛22号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dcf9c6b1f9514605938c4e54c1975d83",
+      "name": "萝北县凤翔镇景观社区居家和社区养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "萝北县",
+      "address": "凤翔镇幸福新区景观社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dfe2163df36f45a78c205162af5ae66f",
+      "name": "光明办事处和平社区老年人活动室",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "向阳区",
+      "address": "光明路97号光明办和平社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e2ce14ab8cc5415e838d25057ed4d0de",
+      "name": "南山区铁东街道铁东社区日间照料中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "南山区",
+      "address": "三峡大道2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ea82a89d44ba46a4bb7344a00b336cc1",
+      "name": "兴安区兴建街道祥和社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "滨河南小区I10-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecc6480473cd4801968953fc6ab80f83",
+      "name": "兴安区兴建街道沿河社区居家养老服务中心",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": "兴安区",
+      "address": "通村路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

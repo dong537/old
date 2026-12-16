@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "辽阳市",
+  "recordCount": 7,
+  "records": [
+    {
+      "id": "1d872c819afdffa1791fd233cf47f0bd",
+      "name": "辽宁恒家生活服务有限公司",
+      "province": "辽宁省",
+      "city": "辽阳市",
+      "district": "文圣区",
+      "address": "晟宝龙广场A区一期17#楼74-6、74-2-474-1-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bf016e4609988119b5d1cb178b86cdc",
+      "name": "辽阳助万家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "辽阳市",
+      "district": "文圣区",
+      "address": "白塔区湖畔家园小区10栋3单元84-6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4aca993829624efface1dc6b33f5a203",
+      "name": "辽阳市弓长岭区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "辽阳市",
+      "district": "弓长岭区",
+      "address": "苏家街道泉眼背社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f293cea292c38aa2386dcfe7c0d6036",
+      "name": "辽阳市宜楦养老服务有限公司",
+      "province": "辽宁省",
+      "city": "辽阳市",
+      "district": "文圣区",
+      "address": "北翰林路18-50号楼东2单元2层19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8dc5bcb508cce2d3fcfbf6281d13d2c7",
+      "name": "辽阳市奕福养老服务有限公司",
+      "province": "辽宁省",
+      "city": "辽阳市",
+      "district": "弓长岭区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9471aeeaaa51cd5b72deb07c2bb6319b",
+      "name": "辽阳众倚护理站有限公司",
+      "province": "辽宁省",
+      "city": "辽阳市",
+      "district": "弓长岭区",
+      "address": "汤泉谷回迁住宅15号楼2-1-34",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d01ce26e403b1ce1b7d901eb0ba47593",
+      "name": "辽阳众倚护理站有限公司",
+      "province": "辽宁省",
+      "city": "辽阳市",
+      "district": "文圣区",
+      "address": "弓长岭区汤泉谷回迁住宅15号楼2-1-34",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

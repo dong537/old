@@ -1,0 +1,2384 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "临汾市",
+  "recordCount": 132,
+  "records": [
+    {
+      "id": "0153e765fac652eca5e2a36e7e742417",
+      "name": "山西康顺宁养老服务有限公司",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "洪洞县",
+      "address": "广胜寺镇飞虹市场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "029834fc53874835a4678992211021e2",
+      "name": "唐兴镇封比村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "封比村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "036a6f96ed271880552b1d566f797404",
+      "name": "洪洞县弯里社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "洪洞县",
+      "address": "大槐树镇晋槐农贸市场原古玩城一层二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "073fef316d664addb0dbaf700ff2f931",
+      "name": "襄汾县颐润养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "襄汾县",
+      "address": "南关路原文化体育局院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a3f69d5087af98470d02e4694919fd2",
+      "name": "山西兰众养老服务有限公司",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "尧都区",
+      "address": "鼓楼南大街40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0cd3fc51bc64ff50fa077808fc5ba00b",
+      "name": "乔家湾村区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "蒲县",
+      "address": "乔家湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dbac8f1cd8b410ab1ae41a1ebc1233f",
+      "name": "浍吉日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "115ee4803ee64ee1b47a51f18a4ec04c",
+      "name": "翼城县红泉社区日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "南梁镇红泉社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "118642addc76427097874e0c754e3399",
+      "name": "幸福社区日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "大宁县",
+      "address": "幸福社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16e89191b6dc45b8a6700d5672c18623",
+      "name": "浮图区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16f5bf40482e49de8a53fa6081d7bc51",
+      "name": "尧都日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "172d0a9ad133448c95136087a16d50bb",
+      "name": "复兴村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "186af92882fa455a8f6d2f2916594850",
+      "name": "东下坪日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e3ee285e7694d698aa7a9aa81d1cb0a",
+      "name": "南常日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "228389995f4d4722a9da85b4b7a3f009",
+      "name": "里砦镇吉比村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "吉比村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24eecb16dbe6ae37e584ca68a5d82c5f",
+      "name": "古县惠泽居家养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "古县",
+      "address": "岳阳镇屏风路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "293b0713d5c9fb027e55c8b4f98b635a",
+      "name": "蒲县东岳社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "蒲县",
+      "address": "东大街街心公园内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b42a0196dea4cac96504d17217e2631",
+      "name": "翟北垣村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f0268e4add46a982354b3d52f1ed2e",
+      "name": "唐兴镇南寿城村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "寿城村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f60b7dd45f440ebbc135483c86c320",
+      "name": "东午寄日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3420ee9fac4201b2bdf88071d52cb6a9",
+      "name": "永和县康宁养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "永和县",
+      "address": "芝河镇药家湾社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35aa681a48f54cee9ba5029453690ca7",
+      "name": "中卫乡西浮图日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "西浮图村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36ca35444684f9cdef4a08d57118fd95",
+      "name": "山西养善渊居家养老服务有限公司",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "洪洞县",
+      "address": "城东村泽瑞家园东门面54号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "373368414ecd4759846844fa24ab4ac3",
+      "name": "侯马市颐居阁社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "侯马市",
+      "address": "浍滨街道新田路南七巷（原502宾馆）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3809900192927e140d4581e981623251",
+      "name": "汾西县勍香区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "汾西县",
+      "address": "勍香",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ac3113aee7fc8fe255d9089232c15ca",
+      "name": "汾西县对竹区域养老中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "汾西县",
+      "address": "对竹",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d073bf09d5b21d068ee347c06f3b4f5",
+      "name": "汾西县后加楼区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "汾西县",
+      "address": "永安镇后加楼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3dbe8f19db8947c3870dc52c15c1219b",
+      "name": "南梁镇南梁村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "南梁村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f7e9271f7a2fb196cef6709e02bac88",
+      "name": "山西康伦健康管理有限公司",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "安泽县",
+      "address": "尧都高新技术产业开发区滨河南路3号新能源大厦3楼318",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4013f5d147dc41e3ac99100e89dc3ad7",
+      "name": "里砦镇里砦村区域养老",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "里砦村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42dbf22025234dd096ec7e1d24dc5130",
+      "name": "神沟日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46e498a9fffb4f94bc8e9bd21848a9be",
+      "name": "唐兴镇下高社区日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "下高社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "473380c989f0482d98d0591cae8b781c",
+      "name": "下阳日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a1ab0c21229f4ec139bf198dcc2b201",
+      "name": "西关社区养老中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "吉县",
+      "address": "吉昌镇西关村（原社会福利院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d3993fc2c514e7eb16458ea42225ebc",
+      "name": "四平日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "511031425d1a45eb90477550bf116084",
+      "name": "西石桥日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54350f8a488354982fcb4c6c9fb27c98",
+      "name": "隰县黄土镇谙正村村民委员会",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "隰县",
+      "address": "黄土镇谙正村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54e7d18e6a91c3060e923fb738a76e89",
+      "name": "安泽县天乙养老综合服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "安泽县",
+      "address": "泽民南路199号康养御园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55c03bf36f1f436fbaee4c5b3a0a8a95",
+      "name": "冶南日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "566c20317e6748aa9caf94c1f3cad34b",
+      "name": "隆化镇北卫村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "北卫村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "573d7662ca4a4dfba0f09ec4be245189",
+      "name": "堡子日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "堡子村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ab498cfcb670d259a5cd19a3f36913e",
+      "name": "乡东社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "尧都区",
+      "address": "五一东路还迁小区15号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5abed3f5c581b965bb644623141f8efd",
+      "name": "霍州市温馨养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "霍州市",
+      "address": "赵家庄内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b4b103d1cab4b7fa663cd40020f8eb9",
+      "name": "岳阳镇张庄社区老年人服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "古县",
+      "address": "岳阳镇张庄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b7d7bfbfb8ae098ce6f946a3f4897a8",
+      "name": "白马村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "南梁镇白马村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b960942eb534445a66a651956e0403c",
+      "name": "里砦感军村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "感军村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60fe8ca5ed0e4c91b88e42bb6dcd34ca",
+      "name": "西阎镇西阎村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "西阎村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6319662eabed2110579ebafacecd92e9",
+      "name": "翼城县意园养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "南唐乡南唐村翔翼西街888号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6af8c2fcd47329e50223506fd3ceedae",
+      "name": "汾西县团柏区域养老中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "汾西县",
+      "address": "团柏",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b2543efb81f4348055fad78197b498b",
+      "name": "洪洞舒悦养老服务有限公司",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "洪洞县",
+      "address": "大槐树镇湾里村 138 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c236515f16c42bf97d15d48fa7520c6",
+      "name": "北撖村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c83f61ff40b4057a2058df49f61e265",
+      "name": "隆化镇紫琴村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "紫琴村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d2280e38bc8427cbed878ffa5e8f264",
+      "name": "中卫乡甘泉新村村民委员会",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "甘泉新村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f6c4d48e63b4654b83850822dd2f46f",
+      "name": "唐兴镇上高村老年人日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "上高村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6febce7a66b9401fb204013f01086eae",
+      "name": "隆化镇石门村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "石门村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "779f068f17ec49198b9c23862de68c13",
+      "name": "黄家铺日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77f732094d544f008b8cd3595fdfe818",
+      "name": "翼城县文昌社区养老幸福工程",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "翔翼西街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "790cedb3e5842e563324da5e6e4d9098",
+      "name": "山西省蒲县幸福家园托养中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "蒲县",
+      "address": "蒲城镇东关奶牛场2号楼东院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ade56a7956dd660ae21fe61231d5618",
+      "name": "临汾市尧都区泓颐养老中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "尧都区",
+      "address": "恒安新东城A1雅园13号楼02号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ccb9572aec263accf6b3229eed70573",
+      "name": "临汾市尧都区香河养老中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "尧都区",
+      "address": "汾河办事处盘龙社区未来城门面房6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ef0b7cfc6804247a6b50315f45d5ffb",
+      "name": "上吴西日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "上吴西村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7fec9bfaefd858b1cfc3498140bd26cc",
+      "name": "城东社区居家养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "洪洞县",
+      "address": "朝阳东街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8010664fdf0fd24a277ff9d7f085ccda",
+      "name": "隰县颐居阁居家养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "隰县",
+      "address": "北大街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81cb7d8551104d5e9304e84001c8a4b5",
+      "name": "唐城日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "822297ad8e804b83b3e4d828b03dd2fb",
+      "name": "曲沃县乐昌镇西南街社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "曲沃县",
+      "address": "西南街社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "875ac5cd519b4c5d9c097f684e0317ca",
+      "name": "中卫乡辛庄村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "辛庄村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8860367139cf4e4bb1d481b36f687d68",
+      "name": "王庄乡郑庄村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "郑庄村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b70ae1b6056626c17df417cc3c39a47",
+      "name": "文昌社区幸福养老中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "浮山县",
+      "address": "尧天街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c6e451dbe01e587924ef5c8e8ceec82",
+      "name": "乡宁孝馨养老服务有限公司",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "乡宁县",
+      "address": "台头镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "911623bc79a347778461133472529dea",
+      "name": "南史村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "南史村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "911a765a8ee0437cb8eb9f7e4b3aaa1b",
+      "name": "王庄乡弃里村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "弃里村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9946515f4cd7eb6694e91859b6cd4798",
+      "name": "古县初心社会工作服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "古县",
+      "address": "岳阳镇屏风北路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9bd9de04be3a452ebce6bcc6b4fed577",
+      "name": "南唐乡东唐村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "东唐村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d0be15426914ec7836a11ed822c592d",
+      "name": "桥上镇桥上村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "桥上村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9d843836b21f4fdd969ec02590959d93",
+      "name": "翼城县北关社区日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "桐封北路176号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f5bbaf0e3104e319cf7b1428ea6a9cb",
+      "name": "南北坡日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "南北坡村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2c2c1177e4545da8cc78fe93d1902ee",
+      "name": "下石门日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a304bc58d90b4106bfaf90ef05fd72de",
+      "name": "王庄乡王庄村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "王庄村西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aae481826ce5469a889f13b0cf995acc",
+      "name": "王庄乡东庄村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "东庄村西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adb27c4328124456b069cc23e18628f9",
+      "name": "南上卫日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "add0b77214ec453daef8cfb48874c902",
+      "name": "河沄日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae200547f2f236ef5622deb1f4d18085",
+      "name": "黑龙关村区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "蒲县",
+      "address": "黑龙关镇黑龙关村西街联通东50米老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aed0733e10b1457790c32141f59e2e95",
+      "name": "曹村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "曹村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b193865503294591bc0a44d07babf361",
+      "name": "孝义日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b40a4857dd03447e9dcf0452a897577f",
+      "name": "上韩日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5a35212ba5a49abb02d7b5eeff124e6",
+      "name": "王庄乡鄢里村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "鄢里村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b759c9145b4cbc961f6b86f3c15cda06",
+      "name": "大宁县颐康园居家养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "大宁县",
+      "address": "新城区印刷厂后院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc5031890468fb9b4ae080bd60dcd1d3",
+      "name": "洪洞县赵城镇侯村村民委员会社区食堂",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "洪洞县",
+      "address": "赵城镇侯村青年路老年活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bdff4e43a4c44e33a8cbba2331fe3969",
+      "name": "隆化镇牢寨村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "牢寨村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf4b5a6785234ad29d297b3bf78336f6",
+      "name": "东寿城日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3699a4c496e4570f7ad054a8ee17305",
+      "name": "汾西县佃坪区域养老中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "汾西县",
+      "address": "佃坪",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c41e9b88c69f4a52a388395b6e469794",
+      "name": "浮山县天坛镇西街社区居民委员会",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "浮山县",
+      "address": "天坛西路75号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c4eb876513fd48afae5f0ab173a74b45",
+      "name": "云唐日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c69dfb6a356eeb5ac7136b8eba8a5c7f",
+      "name": "乡宁县双鹤乡区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "乡宁县",
+      "address": "双鹤乡双凤渰村街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c72bdbc56e51484eaa6a2ab2b10b8774",
+      "name": "中卫乡浍史村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "浍史村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c91da2f4ad7c63daf2dd52789291a24e",
+      "name": "临钢社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "尧都区",
+      "address": "桥东街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c940992addf5720515854926ed073a32",
+      "name": "曲沃县东关社区居家养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "曲沃县",
+      "address": "乐昌镇东关党群服务中心对面往西20米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9bde7e321ce2440455a4396c1ad3b5d",
+      "name": "翼城县古城吉园养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "唐兴镇古城社区原东关村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd32c7fd34934f46a3b135d2dc8bc3ab",
+      "name": "南唐乡原村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "原村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cd70272939574729a1f44d92018dc6a8",
+      "name": "隆化镇史村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "史村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cee9366a5b776dfb354c7d2c92a67b57",
+      "name": "翼城县唐尧社区老年人食堂",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "唐尧社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfb45bdc17514fe9bdf9da23516c8597",
+      "name": "史伯日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1904dd1b84547878493c2a8b8f1c04d",
+      "name": "中卫村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3e2246371be4cb9be1e62670fbd0bce",
+      "name": "东西郑日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "东西郑村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d50c823ac0e94bdd8732c306bfb037de",
+      "name": "南北庙日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5a4d6ccf37c47bbab9e15583e663814",
+      "name": "中卫乡东上卫村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "东上卫村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d5e7ed3395dc1201979d23abc5ef918b",
+      "name": "翼城县丹阳社区幸福养老工程",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "上高村5401单身公寓",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d719ec565ca71edbe5486fd12eb002fc",
+      "name": "翼城县西关区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "西关村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dbb0a6e9a17b4f46943919106516b82e",
+      "name": "唐兴镇石桥村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "石桥村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc22a23432c64dd88bb5bc4d4d210dbf",
+      "name": "辛史日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc4962e1aa7e4be1b92ec59e097efd42",
+      "name": "北唐日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e08f6ae0f562422486e56c37b880a11c",
+      "name": "南梁镇故城村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "故城村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e44ae8a3f103c7a67f594af693b9d78a",
+      "name": "乡宁县下园子社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "乡宁县",
+      "address": "罗星佳苑西区4号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e454382c23b5bd01d0137789c298e3fb",
+      "name": "古县湾里社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "古县",
+      "address": "湾里社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e78c3b0b5a9b4632982ceb7d01841122",
+      "name": "栖凤社区日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "浮山县",
+      "address": "栖凤台西北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e83e71a1a31a138864f225c9274e9315",
+      "name": "洪洞县前坡底社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "洪洞县",
+      "address": "大槐树镇前坡底社区楼北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9eb0ae1d42148c9a14e082907a6b954",
+      "name": "涧峡日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed371b450a894f069a5272bad24412ca",
+      "name": "南梁镇北常村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "北常村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee5d0eaa287bfff508718389e5186333",
+      "name": "东河村区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "蒲县",
+      "address": "太林乡东河村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eee16457de4241f683386e91c4b69d0e",
+      "name": "隆化镇两坂村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "两坂枣园村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0ad7c40af0c61064400133ec76cc697",
+      "name": "乡宁县台头区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "乡宁县",
+      "address": "台头镇台头村加油站附近",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1b1988c9e3846bab18b26ea4ca13098",
+      "name": "开化日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3d51956e8cc43bd98f9ea56907bb2ce",
+      "name": "南唐乡符册村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "符册村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f481eb8c43334a49b10a06b92d93cfe3",
+      "name": "王庄乡曹家坡日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "曹家坡村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f63ed0cd20aa42bd94b914bfe9ffd3ce",
+      "name": "北张村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f670041f08204ef0a46e423f9ab985a6",
+      "name": "程公区域养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "程公村村委会对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6fc203798964cf885ebff74f2a95524",
+      "name": "南卫日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8810ab9f46f4aa2afce86532cee27d2",
+      "name": "唐兴镇北冶村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "北冶村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f88cc55a717e4d1d94c82f3d88fae042",
+      "name": "隆化镇南吴村日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "南吴村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f88fb7ae5d814e4aa0453f348b22756e",
+      "name": "上交日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff8ebb5b5e8d40998d745568433be384",
+      "name": "岳庄日间照料中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "翼城县",
+      "address": "村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff9fd1a4bc1a4ae2b67fd4adaacacbef",
+      "name": "汾西县晨熙社区养老服务中心",
+      "province": "山西省",
+      "city": "临汾市",
+      "district": "汾西县",
+      "address": "晨熙社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

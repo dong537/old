@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.0",
+  "province": "四川省",
+  "city": "资阳市",
+  "recordCount": 19,
+  "records": [
+    {
+      "id": "03cabdef67ab4013be7db1e3323db97c",
+      "name": "雁江区四三一社区综合为老服务中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "雁江区",
+      "address": "车城大道三段363号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d53f9159dba44d58e10a6b5fac12047",
+      "name": "岳城街道龙王庙社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "铁西街84号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39773d518a62494698d5381169eea2b7",
+      "name": "驯龙镇菩提农村社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "菩堤社区居民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f67f4c9eb31bcbc61a5cc447e480a68",
+      "name": "乐至县天池社区综合为老服务中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "乐至县",
+      "address": "公园路70号乐至县老人民医院原住院部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "767fdf374f96a520d45b2c34837511b5",
+      "name": "资阳高新区狮子山街道综合为老服务中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "雁江区",
+      "address": "外环路西一段235-20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7937f052b9df4353a73a03ff08bcc1a3",
+      "name": "姚市镇桂花社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "姚市镇杨柳街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81408da5fe2d49d48e82c5dde6eb7ab8",
+      "name": "石桥街道广惠桥社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "广惠桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87eb7baa60c804374290c4f2746e3ca8",
+      "name": "资阳汀娜健康管理有限公司",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "雁江区",
+      "address": "松涛路一段熙苑小区Z-5幢21、22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e8672169f184eaca83de0495378ef7d",
+      "name": "乐至县南塔街道北街社区综合为老服务中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "乐至县",
+      "address": "胜利街47号（原妇幼保健站住院楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a313eb1e340149b3b1d3ec2372d243cd",
+      "name": "岳城街道奎星阁社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "岳阳路31号附6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adb6c48a43d2444ab1131661ed3ff2f5",
+      "name": "白塔寺乡白塔农村社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "白塔寺乡天灯街31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adbbbf993d32470cbe3ac3895db718c9",
+      "name": "石桥街道石兴社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "石桥街道石兴社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba9ee83713f7448ea70994dd23f1c9bb",
+      "name": "李家镇汪家坝社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "汪家坝社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c513bca108254b70aadf8b6ff04a51e8",
+      "name": "岳城街道龙井社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "贾岛路西段123号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c92ea3b1ba248f3f6d40259a30937d43",
+      "name": "四川派特舒心诊所有限公司",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "雁江区",
+      "address": "仁德西路329-331号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cea33eea3427705e274847b8a2f62cdb",
+      "name": "资阳市爱君巧姐妹家庭服务有限公司",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "雁江区",
+      "address": "和平中路48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e23b07d55510410eabad9556c99a6cf6",
+      "name": "岳城街道洗墨池社区日间照料中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "安岳县",
+      "address": "羊市路巷41号附一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4b5ae0b9e4b459cbf685a994d37c07a",
+      "name": "雁江区拱城社区综合为老服务中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "雁江区",
+      "address": "中兴路3段188号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8a061797e1b8740f350e10319338465",
+      "name": "乐至县良安镇综合为老服务中心",
+      "province": "四川省",
+      "city": "资阳市",
+      "district": "乐至县",
+      "address": "良安镇幸福街43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

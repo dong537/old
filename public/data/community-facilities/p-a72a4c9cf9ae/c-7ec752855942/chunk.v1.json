@@ -1,0 +1,2564 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山西省",
+  "city": "吕梁市",
+  "recordCount": 142,
+  "records": [
+    {
+      "id": "00348a68518dda132e4e3667d44cfbc2",
+      "name": "西城乡新立村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "新立村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "01f309f8f3879d46ab9d90d8094e2438",
+      "name": "南安镇南安村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇南安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "042ce4b37eafafe5880bbf4a869f885b",
+      "name": "南安镇东郭村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇东郭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0793e27b49da45d68b4bd76cb570fc8c",
+      "name": "大武镇西相王村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇西相王村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08447321d46fb8dd8e47915b9fd96332",
+      "name": "凤城镇章多社区幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇章多社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "097edbeb7010461696bc220b99e5dfba",
+      "name": "开栅镇中舍村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇中舍村中舍学校",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a76c479b97240f8afc0a61bf4c0d88e",
+      "name": "凤城镇方园村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "方园村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0bf76c2672f175c3e6fa0780a64d3c90",
+      "name": "南安镇北白村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇北白村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0d1db8e080a1425987b3a6d1cba7cc4b",
+      "name": "方山县峪口镇圪针湾村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇圪针湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dc1cf1c084dcf221fa70058d6cb7219",
+      "name": "北武当镇新民村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "北武当镇新民村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0dd37bb0595842d99c2921b7b82f3e36",
+      "name": "下曲镇下曲村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲村村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e3e1c295cd77c95861d4549cd8037e1",
+      "name": "下曲镇南齐日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇南齐村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0fb03ea4b28d40e88dab24915051ec6f",
+      "name": "开栅镇文倚村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇文倚村村委院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1211411782ea6deaa2fc382f178e9d0a",
+      "name": "南安镇孟家庄幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇孟家庄",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15295289d24930ee1093411fc99091ec",
+      "name": "凤城镇南徐村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇南徐村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "153407c91fdd1c7ce8e10a9041b2cf43",
+      "name": "南安镇高车村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇高车村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17146f1c186f4dc79530d3f4129fa3f2",
+      "name": "西槽头乡裴会村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "西槽头乡裴会村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1c64cb9ec2ae55f90b35b683c65f81d6",
+      "name": "南安镇杨乐堡村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇杨乐堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e03a943190bd13c30bf09864633899f",
+      "name": "贺昌社区幸福养老中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "柳林县",
+      "address": "柳林镇田家沟新建梁98号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e39a33e8628099677f1b4a36cf9c079",
+      "name": "大武镇大武三村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇大武三村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "221c5ba47b9d4a93bfe0c378add6a7e9",
+      "name": "大武镇郭家沟村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇郭家沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "222bc38f2bc8484eb24598dcfba6344d",
+      "name": "马坊镇马坊村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "马坊镇马坊村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24e764848c5e4910819f4f938ec7c729",
+      "name": "方山县峪口镇峪口村民委员会",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇峪口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a50a0a00f8f4c1db81cd1519a36cc2f",
+      "name": "下曲镇北辛店村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "北辛店村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b2613a1df1b448ca3f56a6ea1c5e5a5",
+      "name": "积翠镇水沟湾村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "积翠镇水沟湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bdd025b4d459cb9bae4f9e5def7ec85",
+      "name": "北武当镇武当村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "北武当镇武当村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2bfd258b119e85645256d15b973a9561",
+      "name": "大武镇大武一村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武四区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c340744e90f4375ad2f59e139b53aab",
+      "name": "方山县峪口镇兴隆湾村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇兴隆湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2cfdb8072c8a16654038fc7f77aef84e",
+      "name": "峪口镇土福则村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇土福则村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ebc1706bcff7bff328ec56a69bb14f3",
+      "name": "大武镇大武二村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇大武七区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ee49f9e5703030418d54c4c176bc65f",
+      "name": "刘胡兰镇刘胡兰村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "刘胡兰镇刘胡兰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f55f88095704edda8fd93881032fdfa",
+      "name": "大武镇新洞上村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇新洞上村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "329263c5c5c07c7318134aaa97f8ab55",
+      "name": "南安镇北安庄幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇北安庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d40e9ad1a094d018ee599775f963c99",
+      "name": "西槽头乡王家社村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "王家社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ea35fb7e8be4d64bd47ede7c3bf3aef",
+      "name": "马坊镇开府村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "马坊镇开府村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ec709915f0b43498fff54010e41f6f4",
+      "name": "南安镇蔚家堡村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇蔚家堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f82897aa2c8419aa7a95b7a50c14129",
+      "name": "下曲镇徐家镇日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "徐家镇村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "40d952d780e8d49a7104eebc3e5d7f17",
+      "name": "山西温善美养老服务有限公司",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "交城县",
+      "address": "天宁镇规划九路泽泰御景湾3幢1单元2201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43074cc71144da00a8ae019f25a6d617",
+      "name": "沙麻沟社区养老幸福中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "离石区",
+      "address": "城北街道沙麻沟社区股份经济合作社",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4356fedd7c00429cb1260d12a3580fbe",
+      "name": "北武当镇来堡村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "北武当镇来堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "438348b43f422546cd5389685f4b0156",
+      "name": "南安镇西韩村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇西韩村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45515ed4750e4b8384048c57bdf6f0cd",
+      "name": "方山县峪口镇张家塔村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇张家塔村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "477d2323e5efdbc6617d84a1d42fab88",
+      "name": "南安镇北胡村日照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇北胡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "47c05dacdbe499660327da1d8e9e87f7",
+      "name": "凤城镇旧城庄幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇旧城庄村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4aaa1af380defa7e7a5328e92219d762",
+      "name": "开栅镇崖底村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇崖底村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4da6f40a21264c1eb42accebb87db950",
+      "name": "北武当镇韩庄村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "北武当镇韩庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ee11a74b5dd89744a200a9181636713",
+      "name": "圪洞镇安居苑小区老年人日间照料",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "圪洞镇安居苑小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4f00bedeba79c2d2fc3ec1b6c58f8eea",
+      "name": "下曲镇田家堡幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇田家堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "545b14d83b14453e4841476065c4f7c6",
+      "name": "安居小区幸福养老中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "离石区",
+      "address": "兴盛路安居小区院内安居小区幸福养老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "548fb32c30886b46c27f85bc1bfa0ad7",
+      "name": "凤城镇大城南村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇大城南村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5977975eac3b5c680040713f55345e19",
+      "name": "峪口镇常家山村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇常家山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e3042dfc997d6eef2e755f1b9cfd9eb",
+      "name": "西槽头乡狄家社村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "西槽头乡狄家社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f2b6707be5a427685aebddb47f8830d",
+      "name": "北武当镇下昔村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "北武当镇下昔村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "657db3556989460c3184d6634f9d359d",
+      "name": "开栅镇苍儿会村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇苍儿会村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "661669eb864645fb6b4208d4b9ad8d2f",
+      "name": "交城昊景颐年养老服务有限公司",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "交城县",
+      "address": "迎宾小区南区c座10号门市二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66186a72a82d494689c603bf91e0613d",
+      "name": "积翠镇赤红村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "积翠镇赤红村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "671e0696f14ff38da0bcc5eae75288e2",
+      "name": "峪口镇安上村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇安上村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "685e34b57ae866d23ca56ab4454f6326",
+      "name": "中阳县南悦颐养养老服务有限公司",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "中阳县",
+      "address": "宁乡镇凤城南街靳家巷7号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68d3774e3a634d8b8626a3d482312636",
+      "name": "开栅镇北徐村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇北徐村村委二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b8b4ce8315300a6f85c5d25e9e907ca",
+      "name": "山西省兴县蔚汾镇河南社区鑫德养老院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "兴县",
+      "address": "蔚汾镇西关村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d1c9664635090508faa022962e931bd",
+      "name": "交城县东街社区食堂",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "交城县",
+      "address": "天宁镇坡底幼儿园对面社区餐厅",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e0054d352903cd19604a098da2797af",
+      "name": "凤城镇宜儿村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇宜儿村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fc983f7614ec836c381fcdf4c56c031",
+      "name": "圪洞镇建军庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "圪洞镇建军庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "715a68026c3c18a399f56c0c0161af5f",
+      "name": "西城乡杭城村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "杭城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71ecc23d6de5b8bf7a504bcd6ae7280e",
+      "name": "凤城镇龙泉村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "龙泉村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "72ce354844141ee1da4a933f00936030",
+      "name": "石楼县颐悦康养中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "石楼县",
+      "address": "灵泉镇郭村残联大楼颐悦康养中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "731c5b2c9bae27822321c1139fc4defd",
+      "name": "西城乡东石侯村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "东石侯村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "757adf6e42e89f2f99c94dc084c0831c",
+      "name": "下曲镇寄谷庄幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇寄谷庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76df24a97c686b429504017addd651c2",
+      "name": "南安镇谢家寨幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇谢家寨",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "773bbcd9638940eab69290ce733af3b5",
+      "name": "开栅镇北峪口村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇北峪口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c606d7d16564d4db8ea89d87cbe6017",
+      "name": "北武当镇庙底村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "北武当镇庙底村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e40c2b317c9427bb3694ddaa6c6455d",
+      "name": "西城乡西城村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "西城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f3bbd7a4add83872334bbdbaec54d47",
+      "name": "大武镇新房移民小区安置点老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "新房移民小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "841171116f479566d7625cb599e69df4",
+      "name": "石楼县爱馨养老服务有限责任公司",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "石楼县",
+      "address": "石楼小镇A区3栋二单元102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8426a4878ddbedea2bf3e0a9964748e0",
+      "name": "西城乡武良村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "武良村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84333b612fc68dff5a8c03bd424b7e05",
+      "name": "大武镇新洞上移民小区安置点老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "新洞上移民小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8511af021e904c31b5531b2907243f0e",
+      "name": "西槽头乡闫家社村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "西槽头乡闫家社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86c1230d7c704f17984bf2efb7bfaa04",
+      "name": "下曲镇梁家堡日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "梁家堡旧村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "870796fc54264ceecfdd8512afb03318",
+      "name": "峪口镇新庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇新庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "885e3a049752396533dc296e6e13a20b",
+      "name": "北武当镇河庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "北武当镇河庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8e22a96738ac42839b391c100eb3b50a",
+      "name": "积翠镇郝家庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "郝家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8fcdea7d39254847561e9cc91bfdc682",
+      "name": "下曲镇南贤日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇南贤村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "908b3bb1e4753dae1351d0ed149255c8",
+      "name": "下曲镇南辛店日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇南辛店村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "963e30cac44fd54a91ae729a7cb9ce6a",
+      "name": "积翠镇赵庄村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "积翠镇赵庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9641cb9c6bbf492aa5e5819ce1893aad",
+      "name": "马坊镇温家庄村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "马坊镇温家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96c130e715e2f1f10e0c623ebf960546",
+      "name": "大武镇阳和沟村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇阳和沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "983a130c556d4e11063030452278f36a",
+      "name": "北张乡苏家堡村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "苏家堡村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99e42bbdf36ddda9540462039ca70a78",
+      "name": "大武镇店坪村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇店坪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c9bbda3d4b20eb5f0861ed4bc682522",
+      "name": "西槽头乡百金堡村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "百金堡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9df21953c90ce91968f183f674db5c50",
+      "name": "南安镇榆林村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇榆林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a09a5b69d95b08012e75598eeac5351b",
+      "name": "南安镇西社日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇西社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a147b1e679d87ffd65046b15053e9bf9",
+      "name": "峪口镇呼家湾村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇呼家湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1887727142342fab396121b5684b407",
+      "name": "大武镇杨家会日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇杨家会村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2d4053e41850a97d8bdc032d1ac6a58",
+      "name": "南安镇西北安村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇西北安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3a25eaa614a8e50ecb2afe300f2b849",
+      "name": "下曲镇忠义幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇忠义村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab66355d6f284961944ae41dbd2cbd82",
+      "name": "中阳县城区幸福养老中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "中阳县",
+      "address": "宁乡镇雷家沟中阳县城区幸福养老中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae05581bbc255500a62537fc45fee286",
+      "name": "开栅镇宋家庄村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇宋家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aedb8bb73c521c1092b53a5a7a72907f",
+      "name": "开栅镇上王家社村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇上王家社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b36e86bd86df497c86859ba58d1001ec",
+      "name": "方山县峪口镇南村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇南村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5def434ecb94508978dc1ae370c94c6",
+      "name": "下曲镇杜村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇杜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bac2f346cb854d8cb24ec4e7606b12ca",
+      "name": "西槽头乡尹家社村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "西槽头乡尹家社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb42c1c184ac907c5e911188614e0543",
+      "name": "峪口镇花家坡村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "花家坡村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc39f6a41dd1a061cc587283b3ee07ff",
+      "name": "南安镇东北安村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇东北安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd4228caa7d44181b7edf79a6dac507d",
+      "name": "开栅镇武陵村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇武陵村村西水塔东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd9d3abd3773ac287d9c9dda0bc18ba5",
+      "name": "兴县润康温馨养老服务有限公司",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "兴县",
+      "address": "蔚汾镇南大街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bec1ee3daea05bff755d8899c2402d08",
+      "name": "大武镇大武四村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武九区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf11af550c04453d81a51442d7974a0e",
+      "name": "方山县峪口镇东湾村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇东湾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf420f63e6f34a7fa46e76edc49f2712",
+      "name": "开栅镇开栅村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇开栅村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c01661cbcaf60a6728079cb36249c6e8",
+      "name": "大武镇东相王村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇东相王村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c034858e72ba48de92ba7c97531f4cb7",
+      "name": "西槽头乡西槽头日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "西槽头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c809b889152a46a7a41daa0fb223483c",
+      "name": "南安镇闫家堡村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇闫家堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce10c162598849a847721611e684504e",
+      "name": "下曲镇青高幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇青高村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf793192581d4023eeb58f1f0a16bf21",
+      "name": "南安镇小南安幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇小南安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0e8050adfe74e7ab23716b58588c9d8",
+      "name": "大武镇东坡日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇东坡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d252d90e548832fbf50e3b35b86528aa",
+      "name": "大武镇杨家塔村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "长申坪小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d56879d3f0f7b25765b86ff8cb751817",
+      "name": "文水县凤城镇韩村社区居民委员会日间照料中心食堂",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "韩村社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d628a69dd7904d359c45eddfc93d4b40",
+      "name": "圪洞镇横沟村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "圪洞镇横沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d7ffd5868bf8a5e490a16d071c07237f",
+      "name": "西城乡新庄村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "新庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dab2af620060116465f745d5f1c06b61",
+      "name": "开栅镇樊家庄村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "开栅镇樊家庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db166f0394d8569772bd4c1b5a661eac",
+      "name": "峪口镇韩家山村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇韩家山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd71adc9641d97c2b2c778b430fcbb2b",
+      "name": "大武镇水源村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇水源村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0f468c112d1ff63828584f7ac50d0f2",
+      "name": "大武镇相当村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇相当村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3a4ef5bf7e44efdb13c76f9bae8a6bb",
+      "name": "大武镇举人头村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "大武镇举人头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e40478f8858172189ebbfc593485f80f",
+      "name": "南安镇西南社幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇西南社村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e416b1ffc0954570bfc5bb2a3459aa6b",
+      "name": "下曲镇朱家堡日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "朱家堡旧村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e44fd4cae6754576b8940822f55402c8",
+      "name": "方山县峪口镇峪口村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇峪口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e5984b7871c9f0713a856545ee944b0f",
+      "name": "下曲镇北齐日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇北齐村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e6882ed08cd5efd9300c668670430e89",
+      "name": "峪口镇郝家墕村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "峪口镇郝家墕村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb7bdc72afac1ba549dca4d3f04126a3",
+      "name": "凤城镇东旧幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇东旧村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebadcb02877f178a83855f7d97a0c095",
+      "name": "马坊镇红崖湾村老年人日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "方山县",
+      "address": "马坊镇红崖湾村村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecf37a220ff54363a6982f756fb922f5",
+      "name": "下曲镇永乐村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "永乐村村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed667e23dac3b1d49d20a16ecdf6a3ce",
+      "name": "下曲镇石家堡幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇石家堡村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0757230c64bf8d9532d561241aec932",
+      "name": "北大街公租房幸福养老服务中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "柳林县",
+      "address": "柳林镇北大街毛家庄小区5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f15bf8ff30f18039b0ad2921dacde2c9",
+      "name": "南安镇南白村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "南安镇南白村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f174cf117ce2a8bf285ce6105695e00d",
+      "name": "交城县晓红家政服务中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "交城县",
+      "address": "北关商业街海信旁二楼晓红家政",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3b9f0814451c00f2824825d39fedeca",
+      "name": "凤城镇沟口村幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇沟口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4c307121790a96e534db9629c23e964",
+      "name": "西城乡东城村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "东城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5b9186c3bf24daab41abdb6d7605e0c",
+      "name": "北张乡武村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "武村村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6f45c8f7af4474eaa6075adf01e533d",
+      "name": "下曲镇石永村日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "石永村村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f99bcfcd8be2ef0b532f66aecbbf74d9",
+      "name": "下曲镇下曲庄幸福小院",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "下曲镇下曲庄",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe7ac201c8d36bffc26ea10a9d4483ea",
+      "name": "山西太行家政服务有限公司",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "交城县",
+      "address": "平阳路426号大和昌业2406室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ffd9d65664c8f8c8e5403be92e67722a",
+      "name": "凤城镇南街日间照料中心",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": "文水县",
+      "address": "凤城镇南街南大街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

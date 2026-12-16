@@ -1,0 +1,2978 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖北省",
+  "city": "荆州市",
+  "recordCount": 165,
+  "records": [
+    {
+      "id": "005e163083114c4388ba88677363e01f",
+      "name": "津东新村社区养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道安居路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "06fce0e9b427c7c488b5c7129a0c9006",
+      "name": "石首市绣林街道办事处卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "太平坊大道 91号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08c534532d5143c2e2ce4eaade489c89",
+      "name": "石首市长平敬老院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "团山寺镇长山村6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08e5574657764e01b854e579dfc0c198",
+      "name": "玉龙桥社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "江汉路107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "09fd4ffbf80e29773ea515b3b3c9df7b",
+      "name": "石首市九九养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "高陵镇晏家巷村12组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0a1b61fb80fcf2a5bd2c88382bb30062",
+      "name": "公安县章田寺乡联台村日间照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "章田寺乡联台村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c9f705d435b43e2b40ebc3f2ca468f3",
+      "name": "东苑社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "北京东路133号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ea884c86afa457db418ae94b96244b5",
+      "name": "荆沙河社区老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "武德路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "103be54c5c6b453eb319e0aa3748b624",
+      "name": "民主社区居家养老中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "荆州区",
+      "address": "便河路92号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10ff2d6ca58c0f3609bd2c1dbaa8fe0f",
+      "name": "石首市团山寺镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "团山寺镇解放路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "123a09ba11234e5790dcdc61b6801e43",
+      "name": "季家台社区养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道东港家园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1264b871008346c68862ffd5da556690",
+      "name": "园艺场老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道园艺场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13657a53c33e4dfeb1b49ef9746c4ec0",
+      "name": "渔龙桥社区老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "鱼农桥街道渔龙桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "171ce708bf6f6ba9ecd6c54e2323039e",
+      "name": "石首市东升镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东升镇平安路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "189da3e64f1f4856b08df8808a44daae",
+      "name": "宿驾村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "宿驾转盘",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "197530fb33a0639210290c0c183f9522",
+      "name": "石首市桃花山镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "桃花山镇桃花路226号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1af9bc89c074470dbe8eaf3b06b009b2",
+      "name": "松滋市杨林市镇杨林市社区居老年人日间照料中心民委员会",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "杨林市镇杨林市社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ee793a9554b4554bf80fb79b363d0d8",
+      "name": "松滋市斯家场镇姜家岭村农村老年人互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "斯家场镇姜家岭村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21d9ec52f1c59a102057ef120b389643",
+      "name": "湖北省常顺颐年科技有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "绣林街道金银垱社区四组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2348a885cf8d4c18a9c567f3368bb5c4",
+      "name": "城发康养人民路社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "荆州区",
+      "address": "东城街道玄妙观社区人民路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "23c7ab2079974493bca90949b4c9def7",
+      "name": "三湾路社区养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道恒隆四季城一期北门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "250b3b40d3a7422fb086a4aa5ae08d9f",
+      "name": "白云桥社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "共青路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26ba86170aaefe0c65d0f23a69024126",
+      "name": "公安县杨家厂镇红胜村村民委员会",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "杨家厂镇红胜村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27a3bd110998432481bf54d5cd134673",
+      "name": "白渎村老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "白渎村村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2891fefd2583a16ab0fa2e997f31a803",
+      "name": "石首市康福敬老院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东升镇东升村五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2936d42ff4b54f178cefa067d6abd4e1",
+      "name": "岑河村老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "岑河村四组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a31031bad424ca5831a07ceabd21d69",
+      "name": "麻林村养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "麻林村6组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b4be38354dc093c304464e199a059f4",
+      "name": "石首市久合垸乡卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "久合垸乡西江波渡街4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2df01c35579444adb657e401036589c0",
+      "name": "东城安心桥社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "荆州区",
+      "address": "北京西路508号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2ed48f9f51cc40cca0e8dda4d2ce8e9c",
+      "name": "北湖路社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "北湖路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f13d53dcb07271f933973a938e985fa",
+      "name": "湖北省洪湖市和合社会工作服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "洪湖市",
+      "address": "新堤春雨亭社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "306d7ec99ec840b296c249fdc0d9158f",
+      "name": "斗湖堤荆江社区日间照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "斗湖堤荆江社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "315cb3964b614d809fad37916f21b55e",
+      "name": "松滋市乐乡街道全心社区老年人日间照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32ab5a7819a21424f47fb37e250dc193",
+      "name": "石首市大垸镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "大垸镇保丰街36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33571bae27e243bd8398c6102a9f584d",
+      "name": "黄港村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "沙市农场黄港村3组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34acf73c5241111035311e0cc3c47a1a",
+      "name": "石首市甜露老年服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "笔架山街道办事处滨江巷12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38b1823e353c357e3d2bf3ff1f6af567",
+      "name": "石首市亦雪敬老院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东升镇王海村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39f0b3e58241487ba07ffec1145df700",
+      "name": "范家台社区养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "金源3区32栋108S",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ec402d3abb04a44b09fb912599a65e9",
+      "name": "五三村老年儿童欢乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "五三村2组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ee33207cf07e56d65059fc8eb692af0",
+      "name": "石首市新厂镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "新厂镇民主街88号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f2ea0ef35f64c48ac4c38b54789aae5",
+      "name": "松滋市纸厂河镇纸金社区老年人日间照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "纸厂河镇纸金社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "410d455257b94cd818076ecca45d5d1d",
+      "name": "石首市笔架山街道办处卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东方大道新建路153号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4218f35a48a549298fd0e5adc3425672",
+      "name": "江津西路社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "立新街道德馨园别墅区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "434d7fab9ec24f0c88db2b9bf295a8ab",
+      "name": "太岳路社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "太岳路附8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "435e2b310d38402291d37ed8b12fea27",
+      "name": "石首市恩祺居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东方大道282-28",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "460e472d9792c22d1ad9381d83512646",
+      "name": "公安县斑竹垱镇福寿苑养老中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "斑竹垱镇永新街85号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46e8eef201754ce2aa45a5ea554e1ed4",
+      "name": "工农村社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "丹凤小巷6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4ae92dede5124dc3a98fd985ebf92703",
+      "name": "湖北省荆州市荆州经济技术开发区滩桥镇代港村老年人互助照料活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "滩桥新城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b5e4a1d4b0cb773709fb895990cde83",
+      "name": "石首市城关路长青敬老院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "城关路53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4de9d036b56555f9338d974af0f50607",
+      "name": "湖北省松滋市新江口街道爱晚晴为老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "新江口镇街道和平街3号3单元206室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e23c7384cf622851be79bfa844fa8bf",
+      "name": "公安县孝为先养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "斗湖堤镇东风村村部",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53e5b459d25f4a3b9392ee6848c5dff7",
+      "name": "江陵县中医医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "江陵县",
+      "address": "郝穴镇新园社区五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54bfb8b8e24f4787b2f1ff82b428ff5e",
+      "name": "松滋市老城镇老城社区老年人日间照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "老城镇老城社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "59100f1589fa47c2100d5f3d6518992f",
+      "name": "洪湖市妇幼保健院(洪湖市妇幼保健计划生育服务中心)",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "洪湖市",
+      "address": "宏伟南路38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5a387ec99dc2424d914a8647640147f4",
+      "name": "新桥社区老年儿童欢乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "新桥社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b43cfe9dbff462e95dba818209a5a9d",
+      "name": "湖北百善健康养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "解放大道92-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b7a02a300a148aab251cfe780a1292b",
+      "name": "松滋市陈店镇陈家店社区老年人日间照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "陈店镇陈家店社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5cbab11b6e41d4fade749dd04e1914dd",
+      "name": "石首市仁安养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "笔架山街道建设路香港城A3幢A-38二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5f1b6049efc824602bfa8ff8f97ab7ca",
+      "name": "石首市天使养老院服务部",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "高陵镇宰相路7-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60bfefd06119fa99779dd21497491315",
+      "name": "松滋市南海镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "南海镇建设街120号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60dcf8bbb42ac0a8db198e609b96fe91",
+      "name": "湖北省松乔养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "绣林街道金盆山路626号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61502bd09810f3dc9ee3c41f13eb12a9",
+      "name": "景安康养有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东方社区八组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61b73ed5e8204cda8f0149aec1fd2a6c",
+      "name": "黄渊村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "沙市农场黄渊村黄渊大队1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62918f9a5d7d46869706fbd64e858d2b",
+      "name": "跃进村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "沙岑路与兴业路交汇处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "662a64b898534f598717ef902873a1a8",
+      "name": "竺桥村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道竺桥4组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66f97239357b4acdb60513d7c1b82cdd",
+      "name": "石闸门社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "红门路48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67494960c890496d8dd997a1a6b78ebf",
+      "name": "湖北省荆州市荆州经济技术开发区滩桥镇新龙桥村老年人互助照料活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "经开区滩桥镇新龙桥村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ab26b15193646f8ffda8104210725d7",
+      "name": "石首市调关镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "调关镇解放大道55 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6d7482b584737c73465059020c54b45d",
+      "name": "公安县玉湖安养居家养老有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "毛家港镇上沙河村9组20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fd8110771e28ce3a7018d52494021d9",
+      "name": "石首市德仁敬老院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "笔架山街道徐家铺社区德仁敬老院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70938105e8344fb48b6a624df46ad7ea",
+      "name": "湖北省荆州市荆州经济技术开发区滩桥镇五三村老年人互助照料活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "五三村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7362e2d474054483987572487783a2f5",
+      "name": "文化宫社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "园林路29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73caf51d433b39eb9aef2b2cdc23d9e4",
+      "name": "徐家铺田园老人护理服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "徐家铺小学东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7431f730c8b2483692125d81ea138cfc",
+      "name": "湖北省荆州市荆州经济技术开发区滩桥镇红卫村老年人互助照料活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "滩桥镇红卫村陈湾片区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "752012c1aed95db2cc8241ffa80b6215",
+      "name": "石首市河沟子养老服务有限责任公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "小河口镇毕家铺村六组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75894341128c43b9b16c590390463728",
+      "name": "丫角村老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "丫角村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75a40a80ee47669db55155826587471b",
+      "name": "荆州市城发物业管理有限公司沙市四分公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "解放街道北湖路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "761b9d12fca5ad1a103a854dfa6f0381",
+      "name": "石首市心怡养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东升镇东升村9组09号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "767b278c40ce98c8b1a19380916c0d79",
+      "name": "石首市鹏丽养老中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "团山寺镇长山村10组16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a27e4a768fbc44321092a3620093c3c",
+      "name": "石首市碧玉街超仁养老公寓",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "碧玉街54号阳光花园2栋三单元储藏室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7a7e27a1424149bb99c24a71586732a8",
+      "name": "红星路社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "杨林堤路24号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bced632d1b2dddbc9ccae6ab0f3fae6",
+      "name": "石首市康榆阁养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "笔架山街道东方大道508号 百盟光彩4幢1单元105商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f057ecdf420417d8430c97a4de25ca9",
+      "name": "胜利村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道三湾路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f393b8c49374a79b70da76264e570ff",
+      "name": "江汉社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "中山街道荆江大道29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7f5fc07eb902716310b5b48c103e7d4c",
+      "name": "石首市南口镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "南口镇永南街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80ddd1b9e884328c869ffce958ec0511",
+      "name": "石首市馨怡养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "小河口镇南河洲村3组47号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8175df48e6b15c35f4308b5eda5adbc0",
+      "name": "石首市天鹅洲生态旅游经济开发区卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "天鹅洲生态旅游经济开发区天鹅大道280号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8446121f728349d99a32e62c0f84152c",
+      "name": "高阳村老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "高阳村五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84afea930fb9eac9d1a3d62df929d286",
+      "name": "监利市乐康养老馆",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "监利市",
+      "address": "柘木乡姜堤村8组3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "870a46c4b36905e70eb186f64dcd61a6",
+      "name": "湖北省福瑞康养老有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "绣林街道南岳山大道18号7栋1单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ef58644bd2d80dcb29e5231cdf7361b",
+      "name": "公安县康源康养中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "黄山头镇北宫村集镇1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f1e45273bf3fc75ef1deb02b39648da",
+      "name": "公安县人民医院医养结合中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "斗湖堤文化路东与致富路北交汇处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "909c01277bba40ad9f8acfd63ef3371d",
+      "name": "新华村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "荆沙大道6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90c54a41832044758613fb41af11ff63",
+      "name": "习口村老年活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "习口村六组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91b895bcd0464b80b1ed1ce3ecccf216",
+      "name": "跃进路社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "跃进路１号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "938231af2e6a790e2fdac0f8f47a696a",
+      "name": "洪湖市血吸虫病专科医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "洪湖市",
+      "address": "茅江大道39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "93de9c3e562e48b8855d04dc1163ec0b",
+      "name": "观音寺社区老年儿童欢乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "荆州经济技术开发区滩桥镇观音寺社区169号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "95f868932ddc4ce49bf8b593b9ec350f",
+      "name": "南口镇新垸子村老年人日间照料活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "南口镇新垸子村七组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "96fbced31de549f3555401b1fdfe8780",
+      "name": "石首市安心托老中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东升镇同兴路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "973d045478a04657aedc6ad21fe40062",
+      "name": "常湾村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道常湾村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "984b8970d98378de3049b1bc7f32e531",
+      "name": "松滋市人民医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "新江口街道贺炳炎大道282号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cb118d85350b7ff00df129889487e30",
+      "name": "石首市高陵镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "高陵镇公主大道140号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9eb1c8b89ef4ffac0b3c2fa58cc1a8d8",
+      "name": "石首市艳琼老年护理中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "北门口锦州街9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9eb7fe50344184c6e9b4bb2cd04cf775",
+      "name": "松滋市陈店镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "陈店镇西街46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fa5fb33836f4674a18107c31e1473d7",
+      "name": "肉联路社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "江津东路159号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0ee3d3b1709452f8bacb601fdc2cfd8",
+      "name": "坮林村老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "坮林村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a21d4de88c50dc8ba15888ea66d6e36e",
+      "name": "湖北智颐养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "监利市",
+      "address": "容城镇玉沙大道99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2a2be7ad39b49818a090d003cd626f0",
+      "name": "章华台社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "红门路51号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2eca6c8364d47ba84a94d72ed0b1387",
+      "name": "关沮村老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "关沮村村民委员会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a8331f947460416da31120b12ba439b5",
+      "name": "连心村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道连心村2组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aa6291a6c2f01e53a6984a44e0129270",
+      "name": "荆州市公安县埠河荆童康养中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "埠河镇新建街238号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b162f6d6c3ed8de3c5f62a6ac7e2dfb5",
+      "name": "公安县毛家港镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "公安县",
+      "address": "毛家港镇茅穗里街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b18d667caab84ea1bf8a7aa06d66a9bb",
+      "name": "湖北省荆州市荆州经济技术开发区滩桥镇武当园村老年人互助照料活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "经济技术开发区滩桥镇武当园村一组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b33146593e8b4c6b8128ecd2b82c6974",
+      "name": "滩桥社区老年儿童欢乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "经济技术开发区滩桥镇新华路45号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b5724ddc4f9e40d6beaa342a0b374918",
+      "name": "庙兴村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "沙市农场庙兴村7组43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8c8ce78443e45db81f704c3100642b0",
+      "name": "西湖社区养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "建设路61号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b948627985ac40ebbfc9b68c7d837931",
+      "name": "天星观村老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "天星观村八组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9495dfa35773d73d5105b973b952e14",
+      "name": "洪湖真佑骨科医院有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "洪湖市",
+      "address": "新堤街道爱国路150号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba41dadd6d4f4f9d9150f776e8de22b7",
+      "name": "三板桥村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道沙岑路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ba774971838844159ee5d5bd410ed3d8",
+      "name": "杨林堤社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "肉联路16号附6",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd0c5195945650aa718e66db166bfcbb",
+      "name": "荆州市银发智联居家服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "笔架山街道徐东小区3-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd37b3ef5d6d48358d4733521a00ead8",
+      "name": "泗场村老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "泗场村七组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd83f75e9a90d24fafa2ebb37229c45f",
+      "name": "松滋市八宝镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "八宝镇卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be0fa557729849a98932cee4203307af",
+      "name": "石首市小河口镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "小河口镇连心大道117号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf0740018c3b4a57ad846754d79fc555",
+      "name": "天井渊社区老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "明月街23号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf5ca4e84a10e589868a03d88bde59cd",
+      "name": "洪湖市人民医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "洪湖市",
+      "address": "洪林路22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0369dc5fc94e9f2626284130a01bfd4",
+      "name": "儿女放心养老有限责任公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "绣林街道南岳山社区山水一品2栋1单元109-2商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c053e296119977f9ce3209c0c507b57f",
+      "name": "石首市人民医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "明珠大道与解放东路交汇处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c1b12b1230ec423893c0be1bdb1e85a8",
+      "name": "红卫村老年儿童欢乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "红卫村陈湾片区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c28a6adf19b2fec08442f009892344d5",
+      "name": "石首市第二人民医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "横沟市镇解放路138片",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c2a550ba07903ec5e21c8816db9f478f",
+      "name": "湖北省一佳养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "笔架办事处建设路香港城D1栋59号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c30673c312d94e79a29a1f062f746f32",
+      "name": "武德路社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "北湖路19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c32a26a6b9ad49aa9b60c10577654caf",
+      "name": "松滋市涴市镇涴市社区老年人日间照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "涴市镇涴市社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c41c7a89c4997574f13c7b5662e49fd1",
+      "name": "石首市华严街温馨老年养护之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "华严街81号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cad5c4ed2f764af796e6d673feb956ff",
+      "name": "代港村老年儿童欢乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "代港村2组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d0fcb3ad0192ae89375da11cc4280e5b",
+      "name": "石首市温馨老年服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "太平坊社区金平路76号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4795bedd5e1e7039f9766239fab4efa",
+      "name": "洪湖市孝善养老有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "洪湖市",
+      "address": "跑马路56号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6c3a538d1234536b68017bfe45f8d08",
+      "name": "定向村老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "定向村七组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d947496512404ae1a3f2b7483263a42c",
+      "name": "杨家河社区养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "北京东路17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd057e6f64f04919bf74b25feab32f4a",
+      "name": "十方庵社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "十方庵路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd8e0564351949bb871c72f60505685a",
+      "name": "翠湖苑社区养老互助照料中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "荆州去开发区联合乡红星北路东风雅苑小区A11栋商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df188e7ddc15a1b5903c2f5713de8653",
+      "name": "荆州石首市庄城敬老院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东升镇土城垸村6-12",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e0341dca8ae7e3a7be137ecb68661b50",
+      "name": "优东养老服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "监利市",
+      "address": "监利优东养老服务有限公司",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3c32447fc6f4516832f7207a838598b",
+      "name": "白云桥社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "白云桥共青路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3d310415f5ba887e468b70798e600f5",
+      "name": "监利市鸿志老年服务有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "监利市",
+      "address": "桥市镇血湖村8组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4112fab6bcec5b674139dbd95fc1c0c",
+      "name": "石首市中医医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "绣林中山路253号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e56a2c3dc99163306153f7c159414218",
+      "name": "石首市怡馨养老中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "笔架办事处东方社区九组330号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e7adca074e8c467e9e81a566862e45a7",
+      "name": "马家岗新村老年儿童欢乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "马家岗新村五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eabf7db82ecda78bee88429edcd907c8",
+      "name": "关沮镇田湖社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "田湖社区村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef45f5788d2c4eacb7227e5d3475450e",
+      "name": "文星楼社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "胜利街167号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f24a289dce6970d03c29937dd746413b",
+      "name": "石首市宏福敬老院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "东升镇同兴路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f379f699f56040469dbf3aff7b1d4559",
+      "name": "江陵县郝穴镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "江陵县",
+      "address": "郝穴镇荆江路北85号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f42c5d98ff9e4614953495e3d2943b36",
+      "name": "皇陵村老年人服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "皇陵村三组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4ec2b47b4854166957907059b8bdb30",
+      "name": "幸福村老人儿童快乐之家",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "联合街道幸福村3组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f55759a09cb5e2163474868153cbff9b",
+      "name": "荆州市城发物业管理有限公司经济开发区第一分公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "经济开发区长港路2-8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7e1cfb3bd4b4dbe8a60d3508099f70b",
+      "name": "朝阳路社区老年人活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "沙市区",
+      "address": "豉湖路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8ead8ea59e5452b918893f77184b315",
+      "name": "湖北省荆州市荆州经济技术开发区滩桥镇马家岗新村老年人互助照料活动中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "马家岗新村五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8fd2b8392f92113673d4539f57428e2",
+      "name": "石首市高基庙镇卫生院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "高基庙镇向阳路134号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f9e7f4ca44ba0e0579d3244d44e169f2",
+      "name": "洪湖市中医医院",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "洪湖市",
+      "address": "文泉西路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa56ab3d7e6b875e66eb9fd2f050f4d8",
+      "name": "石首市南岳山社区卫生服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "绣林街道办事处南岳山大道2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa8ef27a076679caeefcdbdd2751f678",
+      "name": "荆州丹方医院有限公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": null,
+      "address": "经济技术开发区江津东路30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc4086bde334f23c422430b932fa0143",
+      "name": "湖北武汉炎黄创新科技股份有限公司松滋分公司",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "松滋市",
+      "address": "新江口街道歇金台社区谢家冲路69号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc81c1ff8a514998be80da164be02ef4",
+      "name": "城发康养郢都路社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "荆州区",
+      "address": "西城街道郢都路社区西林湾二巷34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc973491d65b462b86fde16c7ad3a377",
+      "name": "解放社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "荆州区",
+      "address": "荆北路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fdd649457ac459da6931704d1dbf35a5",
+      "name": "石首市沿江路爱心老年公寓",
+      "province": "湖北省",
+      "city": "荆州市",
+      "district": "石首市",
+      "address": "沿江路180号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

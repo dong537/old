@@ -1,0 +1,638 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "中山市",
+  "recordCount": 35,
+  "records": [
+    {
+      "id": "0a4f5373e72f4eedd8512105c8116c83",
+      "name": "中山市民众街道综合养老服务中心",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "民众镇浪网大道益民路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1525ccc494dc732ddb287ef5033692c2",
+      "name": "中山福嘉康养老服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "东区街道中山三路30号一楼七卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1922615941d9cc576cb19a511922b56d",
+      "name": "中山市奔流教育科技有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐街道莲塘路42号二层205卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ce205e8d916eb275283df0302ec43c1",
+      "name": "通用环球青鸟健康科技股份有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "青岛市崂山区株洲路78号国家通信产业园2号楼20层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "241b94c72dced9d10a524bc4577ba3ea",
+      "name": "中山市乐年居民服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "南头镇升平南路23号翡丽花园16幢2401房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27ed5c3d48988011c7e52cb43739ee5d",
+      "name": "中山市幸福年华养老服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "西区翠虹路5号水悦熙园2层15卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3733f42fc8e909dfc8ce571700da2086",
+      "name": "中山市民源居家养老产业服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐区第一城祥和楼1-2幢19号、20号、21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f2c989487086b050d3cfee296f469cc",
+      "name": "中山市南区医院",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "南区城南二路37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "42a1f7a7c3def461e6a73507f152149f",
+      "name": "中山市翠美家政服务有限责任公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "南朗街道南朗村“企岭”南岐中路2号逸晋大厦1层创客驿站163卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48f4f1d4d7578631566f6c7a0eb057d6",
+      "name": "中山康宁信息服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "火炬开发区上陂头路11号濠东花园濠东翠苑4区1幢2楼C1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4cda6456db945e8c17e5fc09bfb23d5a",
+      "name": "中山市顺欣家政有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐街道东盛花园映月居6座1卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d3d3efa05685b069324c127b467f025",
+      "name": "中山市松柏康养服务管理有限公司东区分公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "东区街道起湾道盛景园10-13幢2层14、15、16、17、18、19卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e52a80b024ea17f3dcd19c241eb0f6a",
+      "name": "中山市现美家政服务有限责任公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐街道宏基路24号首层1卡2卡（1卡之一）（一照多址）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4fd26f8f7d1535e30e199dc7854f3044",
+      "name": "中山民源家政劳动服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐区博爱二路第一城6-8卡民源家政",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5427032254805ec3b4d466233910ed7a",
+      "name": "中山市松柏康养服务管理有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "西区富华道36号柏景苑4卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55c1b561fef0a9c305ae8422754d677b",
+      "name": "中山市真情家庭劳动服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐街道湖滨中路3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d952732a07edd86a974c4e2cbf889de",
+      "name": "广东爱到嘉生活服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐街道宏基路11号A幢三层A321卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62e71eabb210bedd68a81e7a39603369",
+      "name": "曜宸星晨生活服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "港口镇星晨路13号四幢首层（住所申报）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b2cd924401c4b80be911241f2605c9a",
+      "name": "中山市民源居家养老产业服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐区第一城祥和楼1-2幢19号、20号、21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bd767fb901c90f42c749f3a1eba0b2f",
+      "name": "中山安康通健康管理服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "西区街道富华道32号天悦广场办公楼1604室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81ba6ec8b514a9f78de7dc741979e8c2",
+      "name": "中山市谦谦养老服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐区豪程路8号彩云居1座403房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d1ecacee5cacf18200d31eb176da10a",
+      "name": "中山市石岐区丽华爱心婚姻介绍服务中心",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐区孙文中路60号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c3e48e09fd55e3113ff0c2bc1dc0aa8",
+      "name": "艾吉斯智能科技有限公司火炬张家边养老服务分公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "火炬开发区张家边港城花园海逸楼106、107商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cf48befc94ea234273cde5c8a65a09a",
+      "name": "中山市雅欣家政服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "三乡镇金涌大道雅居乐花园H33幢19号首层之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a34e1d93cd5b2bdbe734ca840a77a82d",
+      "name": "中山天梁智慧养老服务产业有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "小榄镇富华路135号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae5fc87d504ff412fb8438dc7ff2c973",
+      "name": "中山市金鹦到家家政服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "西区富华道42号荣隆大厦5楼金鹦到家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb1a25b838778396e4f8866c76ba8136",
+      "name": "中山市南粤家政服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "古镇镇同福北路2号9号楼首层A05卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb7a57744f79bcaeca57011cc8f433e0",
+      "name": "中山市常安悦生活服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐街道青溪路205号清溪花园10幢2卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c268a5bcb18be6efdbbcc381a59832b2",
+      "name": "中山市悦享家悦家政服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "小榄镇东区沙口东路98号二楼第1卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cab9322d8e3da05aaa4c3f5b634f4c5c",
+      "name": "中山市爱康养老服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "界狮北路32号1卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb5a82adcc8a82b69e6426e82d146007",
+      "name": "中山市喜达家政服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "东区祥竹南街12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1f1338ae04840819549476775e1667b",
+      "name": "众德养老服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "东区街道银通街3号5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d3793736e9850b8195e7ad26e84e068e",
+      "name": "中山市红意家政服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "石岐区第一城蓝宝楼4幢53号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d72e392c960db8550beb77cd26c97e5d",
+      "name": "中山市康健社区服务有限责任公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "小榄镇裕民社区裕隆二路26号首层一卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5ee05f46bd65b7cdbf266679034b35a",
+      "name": "中山市众馨养老服务有限公司",
+      "province": "广东省",
+      "city": "中山市",
+      "district": null,
+      "address": "三乡镇雅居乐新城璟峰A区1楼商铺56卡之一",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

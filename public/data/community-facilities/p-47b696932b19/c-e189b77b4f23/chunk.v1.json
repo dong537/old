@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "province": "西藏自治区",
+  "city": "阿里地区",
+  "recordCount": 4,
+  "records": [
+    {
+      "id": "5e57732c15d376eb19fce37fc9d1e545",
+      "name": "门士乡索多村农村幸福院",
+      "province": "西藏自治区",
+      "city": "阿里地区",
+      "district": "噶尔县",
+      "address": "门士乡索多村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8db7a71b678d779a38c289d50254ef21",
+      "name": "门士乡边境小康村老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "阿里地区",
+      "district": "噶尔县",
+      "address": "门士乡门士村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0e9e4af17132cdc9efdc3c5e19952db",
+      "name": "噶尔县狮泉河镇老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "阿里地区",
+      "district": "噶尔县",
+      "address": "噶尔路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bb732ed739ca3779c28e3390dabf1e84",
+      "name": "日土县老年人日间照料中心",
+      "province": "西藏自治区",
+      "city": "阿里地区",
+      "district": "日土县",
+      "address": "气象局斜对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

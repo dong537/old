@@ -1,0 +1,530 @@
+{
+  "schemaVersion": "1.0",
+  "province": "浙江省",
+  "city": "湖州市",
+  "recordCount": 29,
+  "records": [
+    {
+      "id": "00dded9e304c782de4ab21db201d0270",
+      "name": "安吉普康养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "递铺街道雾山寺路南侧雾山寺村文化礼堂三楼302室-305室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "013d504a04eafe33806a2244619e3713",
+      "name": "湖州易得康养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "南浔区",
+      "address": "练市镇新湖盐公路南侧针织品市场3幢114-115室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "05c835ae9711be6ceddcdea52d63628d",
+      "name": "温州椿龄荟健康咨询服务有限责任公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "苍南县灵溪镇华府新世界花园6幢115室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0702896d43c7e0360aa539b6fc3b0f27",
+      "name": "浙江姐妹家政服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "昌硕街道凤凰路945号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1015cb906fbdd1ace874c4e7f0a3c43b",
+      "name": "安吉乐享人生社会工作服务中心",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "昌硕街道天荒坪南路99号安吉商会大厦B座7楼805",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1303a241fc395e1e39f9228e8996ae41",
+      "name": "安吉乐好健康服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "胜利西路210号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1311161396721496064",
+      "name": "湖州慈爱社会服务中心",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "南浔区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "132b0f7fa3f32080ac1b46170d952239",
+      "name": "浙江嘉科智慧养老服务有限公司湖州分公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "梅溪镇人民东路351、353号（泗洲山小区）43幢营10室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "143efda2e9d49c74c1be8f10ae8ca4c2",
+      "name": "湖州市吴兴区幸福之家养老服务中心",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "八里店镇西山北区内街店面218幢111室二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "184fbfab86952d7e9c18b0f94de84813",
+      "name": "湖州吴岳智慧养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "爱山街道龙鼎大厦",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2774264e89e533646fbc2da9ab5bd1bf",
+      "name": "湖州市久安康养科技有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "华新大厦2幢301-2、301-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61244c4677c0003aa580369556b4c5e8",
+      "name": "湖州椿熙堂养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "月河街道环城东路235号(汇豪名都)9层907室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73a93de9b216c4102b600ce99685e8c1",
+      "name": "湖州南浔溢爱养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "南浔区",
+      "address": "和孚镇环河路73号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8850dfc7510000b64f4a7722358c3bf0",
+      "name": "湖州吴兴普康养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "八里店镇纬四路2幢9楼903室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89351de72453fe5237a49dfe31265810",
+      "name": "浙江久安公益事业有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "南浔区园林路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b6a6422c0b8160bbe500efa0d5e32b4",
+      "name": "湖州孝馨健康科技有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "高新区外溪路266号主楼C幢1001室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0defec4a444022cccb298ad949c1cc4",
+      "name": "湖州长兴易得康益禾健康管理有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "长兴县",
+      "address": "画溪街道长和路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a1bb814a4f62e4996ed88c2b3082f9b8",
+      "name": "湖州颐家养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "湖州南太湖新区康山街道星汇半岛 B3 幢港南路 533 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3cbf2ff89da3e09aad477fc5bc7727a",
+      "name": "福寿康养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "长兴县",
+      "address": "华丰小区53幢562号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac9821625439e3a12692ccb87f69eea5",
+      "name": "安吉悦享时光健康养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "昌硕街道三里亭社区丰虹路45号一楼及二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8cf0dc177cb01db1af599aba1e56916",
+      "name": "福寿康养老服务有限公司)",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "华丰小区53幢562号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0f4cb9a22bdaad3cecd7ff167a91620",
+      "name": "湖州市乐家介护养老服务有限责任公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "云鸿西路1号云鸿大厦1128室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c23fee87892993def34a3ecf2dca66cf",
+      "name": "湖州鑫颐养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "康乐路655号3幢2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c9d151ddcbd8082cdf60a79c2e4c0ca9",
+      "name": "湖州享爱养老服务有限责任公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "昌硕街道灵芝东路567号（蓝天商厦）1幢810室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d46f66fbb8ce98992874716f2e9c5960",
+      "name": "湖州天与养老有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "总部自由港H幢15楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3e2947e8a6d28ce85de559d1727a885",
+      "name": "湖州睦邻健康科技有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "报福镇报福村村民委员会2号楼4楼405室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb136c536aa54360ad35ec0abb17ed70",
+      "name": "湖州和康养老服务管理有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "吴兴区",
+      "address": "道场乡浅塘港路143号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3275e3b7ea7ff6746f3c0f6ab589a2a",
+      "name": "湖州金邻珑健康养老服务有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "南浔区",
+      "address": "双林镇和睦东路159号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f85ff9740039e1e2f589d1aa74a54cf7",
+      "name": "浙江两山康养健康管理科技有限公司",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "安吉县",
+      "address": "昌硕街道昌硕西路311号红枫苑物业楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

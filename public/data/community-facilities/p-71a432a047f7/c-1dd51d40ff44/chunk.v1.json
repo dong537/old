@@ -1,0 +1,908 @@
+{
+  "schemaVersion": "1.0",
+  "province": "辽宁省",
+  "city": "大连市",
+  "recordCount": 50,
+  "records": [
+    {
+      "id": "06fe5e5bdda361ae257635576fefb67e",
+      "name": "大连市中山区海军广场街道华乐社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "涟景园9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0af391e562e80efbd036b3df9dd3507c",
+      "name": "兰杉康复有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "沙河口区",
+      "address": "西山园中园小区公建1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e254084f328ec3e75d316828c88b585",
+      "name": "大连丰源康养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": null,
+      "address": "甘井子区软件园路新新园1号2层（部分区域）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ed192b90641532ca1bd9efbb0eb731a",
+      "name": "大连康养集团养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "西岗区",
+      "address": "北海街25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "16d06530638247d78af9dc181c4d79f6",
+      "name": "人民路街道港兴社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "滨景园38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a8dc6cc8d08e45b9826ea7b9b9c1e67",
+      "name": "大连康途信息咨询有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "瓦房店市",
+      "address": "大连瓦房店市铁东办事处东山社区水果新城小区四期13#-7",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bebd13a940e3d34777d0fe406af461a",
+      "name": "金普新区亮甲店街道居家养老服务便民中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "大连保税区亮甲店街振兴社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "204dd753ab68e7a325b96650dd45c624",
+      "name": "茵爱诺康养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "庄河市",
+      "address": "昌盛街道庄打路757号、755号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2af6bb45e8d43b147b40a7d267ba66ac",
+      "name": "大连高新区邦盛护理院有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": null,
+      "address": "大连高新技术产业园区高能街21A、21C号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33c6916ca33dea3aeaab087ff2a976f0",
+      "name": "佳护居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "沙河口区",
+      "address": "西山街36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3aab31a4b4864997b6225b2223f58101",
+      "name": "大连市甘井子区泡崖街道岭西社区和居家养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "玉学街27号4-1-1",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3da7361c65e446a2b583531b3489eeda",
+      "name": "葵英街道光华社区居家和社区养老服务示范中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "光风街20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "423bd3343c635134b303213b6ff0b0fa",
+      "name": "金普新区光中街道金山社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "金普新区光明街道社区服务协会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5920b34845455651d1cf5ffcc8306f03",
+      "name": "大连瑞颐居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": null,
+      "address": "大连高新技术产业园区高能街21B-3号4单元6层3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ab968f9ebecb6a5f7342d6089576878",
+      "name": "大连金普新区瑞泰养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "拥政街道青山村隋家沟村66-3号、66-4号1-5层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5bd3ba156d4eb5ada259379ad92d4f2e",
+      "name": "金普新区金宁社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "大连开发区金石滩街道远洋假日养生庄园 114号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "619cbef7374fc9ed2bf8c85a3f7cc7db",
+      "name": "大连小颐管家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "沙河口区",
+      "address": "成仁街375号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "641c3c1b7eb745fd91d1eb195f66fc71",
+      "name": "东居二社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "东居里14号楼、东居里1号楼5公建-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6707264ab184123312a1ffefefabcb16",
+      "name": "大连市贝思特联润养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "庄河市",
+      "address": "大连庄河市新华街道赛屯委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "670b1aa485884b1486938e0fab315919",
+      "name": "大连市甘井子区中华路街道兴民社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "秀水路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "762d6ad4c1974cfd984e936850ffeb9c",
+      "name": "大连市中山区禄盛养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "荣民街112号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dc911337dc14d40a7c00954959e628d",
+      "name": "大连市甘井子区周水子街道周西社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "高云路128-11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80241d063ba189804442b9aa40b4152c",
+      "name": "金普新区华润社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "开发区马桥子街道华润社区居委会三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8546a8d4242a0e8b051c51db621c4e20",
+      "name": "大连益民居家养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "普兰店区",
+      "address": "杨树房街道李家村卧龙屯",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "864ac7d986b743b98877b63f52b8187a",
+      "name": "大连市甘井子区辛寨子街道和合居社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "悦和东园5-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "89b844aca016c3d2956e99015b029707",
+      "name": "金普新区登沙河街道居家养老服务便民中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "金普新区登沙河街道姜家村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d85c37e00bc3c80743b7113a0a345ba",
+      "name": "大连市甘井子区泡崖街道居家养老服务站",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "泡崖街道玉情街37-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ed4ee38dcc2aee81ac795ace11d7e21",
+      "name": "泓福养老护理服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "沙河口区",
+      "address": "迎春街45号2单元10层2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ef9757cf347c03652ce904cb6364084",
+      "name": "金普新区金泰社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "金石滩鲁能泰山七号二期220-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9257778508cc42d7b8837b6b65f06fd8",
+      "name": "大连市甘井子区大连湾街道前关村居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "前关园31号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a08bf56fd8804707bc13fcf3a971a5ec",
+      "name": "大连市甘井子区士林栖社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "辛寨子街道辛和西园6-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0cdb109d52f097cfa658caf0c15331d",
+      "name": "红梅社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "大连金普新区开发区红梅中区14号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac3e62cba218e50d6a806b7304aa3e09",
+      "name": "金普新区金程社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "金港路224-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "acdeb20abe2f555541bdbbcb404ed073",
+      "name": "金普新区金山社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "金石滩明珠园4#9、10、11号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adca7fcf60594f25883f007538539985",
+      "name": "桃园社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "金普新区 先进街道 陶然居小区6号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0a95cf037823ccde094e555cdae56e3",
+      "name": "辽宁金萌泰健康产业有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "解放路471-7号3单元3层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2c8326ad0e54c558d041b92b711e6f6",
+      "name": "桃源街道高尚社区居家和社区养老服务示范中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "红旗巷4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b6d2a640d60ca426495974d2ad1cb2cc",
+      "name": "大连市普兰店区丰荣仁合居家养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "普兰店区",
+      "address": "铁西街道花儿山社区驿城堡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b915fdcf19fdf909681c15ac31d78636",
+      "name": "金普新区龙台社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "大连金普新区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c727a8ea697311066284abd64d70f8a9",
+      "name": "麦芽糖康养产业有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "沙河口区",
+      "address": "花雨街40号1跃2层2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cfa511d91be24644bf21240012fb4bdf",
+      "name": "大连市甘井子区机场街道郭东社区居家养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "郭东街5A座",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2bb2c071794271e625b00a1bb7ee65a",
+      "name": "大连瑞福祥居民服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "旅顺口区",
+      "address": "惠工街东巷10-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2d36d67944d63b180cf24c03cf47581",
+      "name": "金源名府社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "金苑玉庭83号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d38c99c9e8ae22016f934ebb568330e0",
+      "name": "大连康养集团养老服务有限公司",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "海军广场街道新柳街172号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dc1c09f5ddfcfe1b5c61f84b6301f4db",
+      "name": "大连市甘井子区机场街道圣林社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "城市印象虹彩东路500号1-3",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dde7dcf6ea01cbd321cc1f309995b6ed",
+      "name": "金普新区振兴社区居家和社区养老服务中心远东家园店",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "大连保税区亮甲店街道远东家园9号1层06号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e93b1bf50ac9e63f5949a770e1787f8b",
+      "name": "金普新区红旗社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "国防路443-9-4号公建",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebf405a2c9909d6576395929576c61be",
+      "name": "大连市甘井子区书香门第社区居家服务服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "甘井子区",
+      "address": "辛寨子街道 安居园34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f87945bbff8597cbb87cee3925f1771a",
+      "name": "金普新区环保社区居家和社区养老服务中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "金州区",
+      "address": "国防路443-9-4号公建",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "feb7e6f4100f40e5b0effd102cc3805d",
+      "name": "青泥洼桥街道望海社区居家和社区养老服务示范中心",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": "中山区",
+      "address": "枫林街26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

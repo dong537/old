@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0",
+  "province": "云南省",
+  "city": "西双版纳傣族自治州",
+  "recordCount": 12,
+  "records": [
+    {
+      "id": "014603d91f3d5cd4d28c45820f0b3d47",
+      "name": "勐腊县惠民社会工作服务中心",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "勐腊县",
+      "address": "勐腊镇曼研小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "054b9624796d51d8ed705afe76e3359e",
+      "name": "西双版纳龙峰旺家家政服务有限公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "民航路20号勐泐商业广场B1-1803",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1117681050468937730",
+      "name": "勐腊镇敬老院",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "勐腊县",
+      "address": "新城雨林大道相思路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "272808316fca4aa56a5e6776e36e18f3",
+      "name": "云南傣乡巾帼康养服务有限公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "嘎洒街道西双版纳州国际会议展览中心现代服务业创业产业园A －05",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3bcd45e2508a616fbba4157826fb7d60",
+      "name": "景洪市幼幼托育服务有限公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "清泉路21号俊达苑5栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5174aaf5257e325e9249361c65198eb8",
+      "name": "云南胜孝康养有限责任公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "勐海路100号冠嘉冠城19-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0d92d776f3a2836d46f67eb2128eee7",
+      "name": "西双版纳帮帮忙家政服务有限公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "允景洪街道么龙路28号7栋204",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b297fd0741edc4b792b970d8c7674d80",
+      "name": "勐腊县安心社会工作服务中心",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "勐腊县",
+      "address": "勐捧镇曼安村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cee5a51e5a5c31c1eded464deae4b4d0",
+      "name": "西双版纳慈爱医院景洪曼弄枫祥泰康养分中心",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "曼弄枫街道江河社区十六居民小组28号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f543889e4bd7b1d6bdeeeef464781069",
+      "name": "西双版纳百岁康健康管理有限公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "世纪金源广场风情街1栋2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f89cdc365db42042f3dbb27171cffdaa",
+      "name": "云南禾苗家庭服务有限公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "西双版纳州景洪市曼弄金湾C5栋3单元1802",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fab38cd0a5d684de21a5d7173b177e3d",
+      "name": "云南悦老养老服务有限公司",
+      "province": "云南省",
+      "city": "西双版纳傣族自治州",
+      "district": "景洪市",
+      "address": "曼弄枫街道远达雨林时光小区2栋2单元102",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

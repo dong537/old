@@ -1,0 +1,404 @@
+{
+  "schemaVersion": "1.0",
+  "province": "湖北省",
+  "city": "孝感市",
+  "recordCount": 22,
+  "records": [
+    {
+      "id": "05f9cf8960f8f792f1f827420d39306a",
+      "name": "深圳作为科技有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝昌县",
+      "address": "深圳市龙华区大浪街道新石社区颐丰华创新产业园7号2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "089e090ee57f4dacb31503170d97fdd4",
+      "name": "肖港镇金神村村民老年人互助照料中心",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝南区",
+      "address": "肖港镇金神村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "187e70f8826a38c76361bb56606b8ea1",
+      "name": "孝昌县禾安养老服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝昌县",
+      "address": "周巷镇五泉村八组一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "208fcaec180642e79e6ff6545af8fe42",
+      "name": "城关镇幸福社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "云梦县",
+      "address": "城关镇幸福社区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2112c42c41874f348c56f4974d1e120e",
+      "name": "三汊镇鹏程村农村老年人互助照料中心",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝南区",
+      "address": "三汊镇鹏程村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "511ae82f4989491e81558f2402892684",
+      "name": "城关镇睡虎社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "云梦县",
+      "address": "睡虎地社区周田村6组幸福院1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "655a6bf5f14c4d96ae1013e3b768a73c",
+      "name": "城关镇朝阳社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "云梦县",
+      "address": "城关镇朝阳社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e6a513ee5dbd46d7a018cd10843b39c",
+      "name": "大悟县阳平镇柳林村老年人互助照料活动中心",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "大悟县",
+      "address": "阳平镇柳林村柳林河",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "763aeb2407348a583d5097145ea2adcf",
+      "name": "孝昌县爱林家政服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝昌县",
+      "address": "花园镇新苑东街32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c2f544624d9d9ea2cff8790716aeee8",
+      "name": "孝感市百耀物业服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝南区",
+      "address": "湖业北省孝感市高新技术开发区孝汉大道孝天办事处七垸社区星河郡17栋2单元1205室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "837e07acd6980ed0cea28d401555938f",
+      "name": "武汉晚晴养老服务有限责任公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "应城市",
+      "address": "武汉市江岸区二七街道解放大道路2159号航天星都汉口东部购物公园C1栋2单元16层6室、20室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87d0f2f03502515f76da6eea0f090dbe",
+      "name": "应城市诚信家政房产中介有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "应城市",
+      "address": "解放街247号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b704339f737e6cb93dc5be723d7c609",
+      "name": "应城市永恒家政服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "应城市",
+      "address": "城中蒲阳大道68号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a5d13839e71fce2f74534aedb55d9e62",
+      "name": "孝感市信捷家政服务有限责任公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝南区",
+      "address": "交通西路298号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b11fd3c337d040a68be47100aebcf9be",
+      "name": "城关镇陈赵社区居家养老服务中心",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "云梦县",
+      "address": "城关镇陈赵社区凤栖路128号全洲桃源北区A7栋110室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd0470e058bd84abe58a64eedf9747f8",
+      "name": "应城市嘉洁物业管理有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "应城市",
+      "address": "杉树路小区7栋东单元东1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bfe6c11a00342d0503175ff62d0e3c65",
+      "name": "汉川市王氏家政服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "汉川市",
+      "address": "仙女山街道办事处南街官备塘35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cc26ba3296fb6f6ca17df0959e0d33f2",
+      "name": "孝昌县众信养老服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝昌县",
+      "address": "桃源社区C20",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "da3fcfe65838e11055906261f673cf6a",
+      "name": "孝昌县大堰新能源有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "孝昌县",
+      "address": "卫店镇大堰村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ddcf20a99f544999b1603dd5cc16704a",
+      "name": "安陆市仁爱养老服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "安陆市",
+      "address": "新河社区安置区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1cf9a227731b076b29c8a8b5b8b54b2",
+      "name": "湖北省乐享馨福养老服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "安陆市",
+      "address": "府城街道中山社区梅苑巷2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3a2b4ab80d377a7feefd2d46570aaa0",
+      "name": "大悟天与养老服务有限公司",
+      "province": "湖北省",
+      "city": "孝感市",
+      "district": "大悟县",
+      "address": "芳畈镇芳畈村九组红卫村9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

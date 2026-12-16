@@ -1,0 +1,2348 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "淄博市",
+  "recordCount": 130,
+  "records": [
+    {
+      "id": "00c3978dd7d658ce9795cb8f2058b363",
+      "name": "山东齐创养老服务有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "历山街道办事处和源路1号秀水湾居民小区16号楼101铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "02e317006bd011ed88dee14675a41a61",
+      "name": "高青县唐坊中心卫生院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "高青县",
+      "address": "唐坊镇政府驻地东临",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0560fbcec58b8b47c5af9605af811952",
+      "name": "博山区青龙山社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "镇东南街34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0cf7cee0708d11edb9814509e009c5b4",
+      "name": "桓台县新城镇邢庙村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "桓台县",
+      "address": "邢庙村2组44号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "160cb211cbd046c7adb48d085f60eb76",
+      "name": "燕崖镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "燕崖镇王庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17ca28cc93df5b5b168960055d527eb1",
+      "name": "山东千喜现代家政管理有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "西地尚品大厦4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a0da1403ae711ecba7f5dd784a479e2",
+      "name": "博山德润颐仁老年公寓",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "白塔镇凤凰山顶",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "202d3e869cca836d65db82c2797b5219",
+      "name": "淄博颐亨护理有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "和平街道办事处和平路通济小区沿街营业房B-14号二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "27bbd170669311eea65955bcf80f07b3",
+      "name": "周村区萌水镇中心卫生院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": null,
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29e01dd1ed8d413394e73d53f9eb4f0d",
+      "name": "张家坡镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "张家坡镇巨石崖村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2cb09c46b04af4173fb1fce0117a9637",
+      "name": "山东良知医养有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "高青县",
+      "address": "上林苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30a0d3803ae911ecba7f5dd784a479e2",
+      "name": "八陡镇区域养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "八陡镇阁子前村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "342961303aed11ecba7f5dd784a479e2",
+      "name": "博山镇综合养老中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "博山镇南博山西村21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "425ad9d0e43311ef83ae61db47d16f90",
+      "name": "之恩居家服务有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "马尚街道办事处华光路163号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "53a797704d9911ecab5b1bead2146238",
+      "name": "周村区南郊镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "周村区",
+      "address": "南郊镇尚庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5933f4a06c6411ed91b5b79c498d9994",
+      "name": "高青县黑里寨中心卫生院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "高青县",
+      "address": "黑里寨镇孟家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d6fa35d5bd3c25e8e4dad16da06d7c6",
+      "name": "山东宁智寓和养老服务有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "科苑街道办事处联通路51号丽景翠苑29号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68208ff01eae11ec9e3c9974f1f66c30",
+      "name": "桓台县果里镇孔家村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "桓台县",
+      "address": "果里镇孔家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c36a5118bdcb5ee504f485302ad12a7",
+      "name": "护乐家护理有限责任公司周村护理站",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "周村区",
+      "address": "青年路228号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6fa64370b41a11edab35d5f4b323822e",
+      "name": "桓台县果里镇万家村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "桓台县",
+      "address": "果里镇万家村西南200米东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74acf32046e511ed833f9158fbf323c8",
+      "name": "中庄镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "中庄镇河西村内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75e2edf0479c11ed805c4dc070fea5aa",
+      "name": "大张庄镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "大张庄镇北村村内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b7fa560669411eea65955bcf80f07b3",
+      "name": "淄博市周村区商家镇卫生院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": null,
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7ba17bf48cfd58cd00201edd5f4cd3a1",
+      "name": "淄博孝心养老服务有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "高青县",
+      "address": "田镇街道黄河路北侧、中心路以西（王府井商业街）8#1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87a850f6a837402b80eda0c1a74ab0e2",
+      "name": "博山区优嫂家政服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "城东街道五岭路美食园169号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473b2ca230173b2e375c400c8",
+      "name": "淄博市淄川区龙泉镇龙二村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇龙二村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473b2ca230173b31652a201a0",
+      "name": "淄博市淄川区龙泉镇龙三村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇龙三村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473b2ca230173b82dcc170850",
+      "name": "淄博市淄川区龙泉镇龙四村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇龙四村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473b2ca230173b838e006085c",
+      "name": "淄博市淄川区龙泉镇和庄村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇和庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473b2ca230173b854d01f0896",
+      "name": "淄博市淄川区龙泉镇韩庄村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇韩庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473b2ca230173b87507870990",
+      "name": "淄川区西河镇张庄村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西河镇张庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473cc2f490173eb8ac71b25fa",
+      "name": "临淄区金山镇崔碾村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "金山镇崔碾村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473cc2f490173ebb735f52802",
+      "name": "临淄区金山镇南术北村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "金山镇南术北村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879473cc2f490173ebc0db0328bc",
+      "name": "临淄区金山镇王寨西村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "金山镇王寨西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87947401613201740493dae30201",
+      "name": "淄川区钟楼街道后孟社区幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "钟楼街道后孟社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8794740161320174049a660c0208",
+      "name": "淄川区钟楼街道苗家窝社区幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "钟楼街道苗家窝社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879474016132017404b53ce60232",
+      "name": "淄川区钟楼街道郝家村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "钟楼街道郝家社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87947404f6400174058f18d300b9",
+      "name": "淄川区钟楼街道上五社区幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "钟楼街道上五社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87947404f64001740598659900d9",
+      "name": "淄川区钟楼街道北苏社区幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "钟楼街道北苏社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87967392b31b017393487c9601b2",
+      "name": "淄川区将军路街道七里村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "将军路街道七里店村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879673ccbc5f0173e11fda9b126d",
+      "name": "淄川区西河镇龙台村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西河镇龙台村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879673ccbc5f0173e12659b6126f",
+      "name": "淄川区西河镇涝洼村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西河镇涝洼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879673ccbc5f0173e12a46431271",
+      "name": "淄川区西河镇长兴村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西河镇长兴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879673ccbc5f0173e139690f127e",
+      "name": "淄川区西河镇海庙村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西河镇海庙村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879673ccbc5f0173e13cab2c1280",
+      "name": "淄川区西河镇薛家峪村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西河镇薛家峪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879773928d4e0173998027760c67",
+      "name": "淄川区罗村镇于家村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "罗村镇于家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879773928d4e01739983dcf60c76",
+      "name": "淄川区罗村镇邢家村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "罗村镇邢家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8797739a2e5801739d6a5252009e",
+      "name": "淄川区罗村镇道口村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "罗村镇道口村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8797739a2e580173a2652e8603e1",
+      "name": "淄川区罗村镇洼子村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "罗村镇洼子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879773cca6870173e07da8ec0ff5",
+      "name": "沂源县鲁村镇上头庄村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "鲁村镇上头庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987392a7a20173984e5e310693",
+      "name": "淄博市淄川区龙泉镇韩圣村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇韩圣村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987392a7a201739876680f079a",
+      "name": "淄博市淄川区龙泉镇圈子村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇圈子村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987392a7a2017399040ae50925",
+      "name": "淄博市淄川区龙泉镇台头村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇台头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987392a7a20173992b71950933",
+      "name": "淄博市淄川区龙泉镇渭一村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇渭一村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987392a7a20173999d1fe5098d",
+      "name": "淄川区昆仑镇小昆仑村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇小昆仑村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987392a7a2017399adb3e409be",
+      "name": "淄川区昆仑镇石牛埠村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇石牛埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987392a7a2017399c4220509dc",
+      "name": "淄川区昆仑镇西笠山幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇西笠山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739d4dab41007a",
+      "name": "淄川区昆仑镇磁村村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇磁村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739da1a8c500f7",
+      "name": "淄川区昆仑镇郭庄村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇郭庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739e63e9360135",
+      "name": "淄川区昆仑镇小邢村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇小邢村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739e679b1e0138",
+      "name": "淄川区昆仑镇奎三村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇奎三村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739e7c6c03013e",
+      "name": "淄川区昆仑镇东高村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇东高村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739e8741da0144",
+      "name": "淄川区昆仑镇马庄村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇马庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739e89e30f014c",
+      "name": "淄博市淄川区龙泉镇泉头村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇泉头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739ea1a4340179",
+      "name": "淄博市淄川区龙泉镇龙一村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "龙泉镇龙一村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739ea7e17a018e",
+      "name": "淄川区昆仑镇聂村村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇聂村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739eacf8970194",
+      "name": "淄川区昆仑镇西楼村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇西楼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739ec8e64c01e6",
+      "name": "淄川区昆仑镇河夹村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇河夹村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739ed9f2b20222",
+      "name": "淄川区昆仑镇洄村村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇洄村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c8501739ee18a610226",
+      "name": "淄川区昆仑镇三台村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇三台村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798739d1c850173a36bd5e50435",
+      "name": "淄川区西河镇苗峪村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西河镇苗峪村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173b330ae2b0111",
+      "name": "淄川区太河镇峨庄村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "太河镇峨庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173b342e6b30167",
+      "name": "淄川区太河镇石沟村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "太河镇石沟村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173b360180002f7",
+      "name": "淄川区太河镇东同古村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "太河镇东同古村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173b8632e1809ff",
+      "name": "淄川区太河镇北岳阴村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "太河镇北岳阴村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173b878b4180a6a",
+      "name": "淄川区太河镇聚峰村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "太河镇聚峰村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173b892200b0b19",
+      "name": "淄川区太河镇北马鹿村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "太河镇北马鹿村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173b8a48a960bc9",
+      "name": "淄川区太河镇湾头村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "太河镇湾头村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798740f7a4b0174233664eb0bd6",
+      "name": "淄川区岭子镇槲林村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "岭子镇槲林村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798740f7a4b0174233faa560bf9",
+      "name": "淄川区岭子镇宗家村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "岭子镇宗家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798740f7a4b017423450a970c03",
+      "name": "淄川区岭子镇赵家楼村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "岭子镇赵家楼村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8798740f7a4b0174235380f00cdc",
+      "name": "淄川区岭子镇北石村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "岭子镇北石村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879874338458017434213af20254",
+      "name": "淄川区昆仑镇北小庄村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑镇北小庄村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9007c1a871cfcd90da8422248b418a60",
+      "name": "淄博懿德堂养老服务有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "周村区",
+      "address": "大街街道育才路230号1号楼4楼401室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94c616c0665411ee80ffd3495b2f3c67",
+      "name": "石马镇桥西村博善颐养养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "石马镇桥西村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9dac8c04b0cf9cce86cf8cc905cb3712",
+      "name": "博山12349居家服务信息中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "沿河东路16-4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E77C4CDE7E0503C0A10077544",
+      "name": "淄博市淄川区凤凰山社区老年人日间照料服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "凤凰山社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E77C6CDE7E0503C0A10077544",
+      "name": "淄博市淄川区洪山镇洪山社区日间照料服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "淄矿路176号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E77F8CDE7E0503C0A10077544",
+      "name": "临淄区金山镇十化建社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "化建生活区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7934CDE7E0503C0A10077544",
+      "name": "沂源县康烨堂日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "城振兴路东首",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7BD7CDE7E0503C0A10077544",
+      "name": "淄川区岭子镇东泰社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "东泰社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7C6ECDE7E0503C0A10077544",
+      "name": "山水缘社区日间照务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "山水缘社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7D94CDE7E0503C0A10077544",
+      "name": "般阳社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "般阳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7E1FCDE7E0503C0A10077544",
+      "name": "临淄区金山镇蜂山社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "蜂山路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7EC7CDE7E0503C0A10077544",
+      "name": "钟楼社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "钟楼社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7EEDCDE7E0503C0A10077544",
+      "name": "沂源县康顺日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "鹏欢现代城2-18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E808CCDE7E0503C0A10077544",
+      "name": "西苑社区社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西苑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E80A9CDE7E0503C0A10077544",
+      "name": "历山街道城南社区明夷红心日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "历山街道城南社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8172CDE7E0503C0A10077544",
+      "name": "历山街道期颐综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "历山街道城北社区翡翠山居内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8231CDE7E0503C0A10077544",
+      "name": "渭二社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "渭二社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E83B9CDE7E0503C0A10077544",
+      "name": "临淄区金山镇象山社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "胶厂生活区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E860FCDE7E0503C0A10077544",
+      "name": "淄博市淄川区昆仑镇天晟社区老年人日间照料服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "天晟社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8611CDE7E0503C0A10077544",
+      "name": "华龙社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "华龙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8716CDE7E0503C0A10077544",
+      "name": "淄博市淄川区昆仑社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "昆仑社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8732CDE7E0503C0A10077544",
+      "name": "淄博市淄川区昆仑镇舜天社区老年人日间照料服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "舜天社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8835CDE7E0503C0A10077544",
+      "name": "二里社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "二里社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E89E5CDE7E0503C0A10077544",
+      "name": "西关一社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西关一社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8A6ACDE7E0503C0A10077544",
+      "name": "淄博市淄川区光正社区老年人日间照料服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "光正社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8B8BCDE7E0503C0A10077544",
+      "name": "沂源县南麻街道荆山社区幸福树日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "南麻街道西台沿街房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8CEFCDE7E0503C0A10077544",
+      "name": "西关社区日间照料中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "淄川区",
+      "address": "西关社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8837333E0503C0A11073F3D",
+      "name": "博山舒馨医养健康园",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "山头街道新博路105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F88D7333E0503C0A11073F3D",
+      "name": "淄博市张店区和平街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "南西五路祥和社区物业楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8BA7333E0503C0A11073F3D",
+      "name": "沂源历山街道锦阳综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "历山街道城中社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F8EE7333E0503C0A11073F3D",
+      "name": "城西街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "双山路14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9097333E0503C0A11073F3D",
+      "name": "田镇街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "高青县",
+      "address": "老民政局婚姻登记处内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9717333E0503C0A11073F3D",
+      "name": "淄博市张店区马尚街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "马尚街道办事处华光路163号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA227333E0503C0A11073F3D",
+      "name": "淄博市张店区体育场街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "体育场街道广场社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA367333E0503C0A11073F3D",
+      "name": "城东街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "珑山小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA507333E0503C0A11073F3D",
+      "name": "淄博市张店区湖田街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "湖田街道官庄社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA6D7333E0503C0A11073F3D",
+      "name": "淄博市张店区车站街道综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "车站街道工盛社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a492128061763beec8eadb7be4f3ed7d",
+      "name": "房镇镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "房镇镇北京路77号绿城百合兰园9号楼西耳房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a68519801d0711ec86b8a1da75d5af08",
+      "name": "临淄区敬仲镇西柳村农村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "敬仲镇西柳村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b60ba7e06c6411ed91b5b79c498d9994",
+      "name": "高青县木李卫生院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "高青县",
+      "address": "木李镇政府驻地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be52e120665511ee80ffd3495b2f3c67",
+      "name": "池上镇博善颐养养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "博山区",
+      "address": "池上镇池埠村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c29cde0a261f138d7df293af3f7de64c",
+      "name": "淄博懿德堂养老服务有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": null,
+      "address": "育才路230号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d00dd6e0477f11eda386a7555f47cc75",
+      "name": "南鲁山镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "南鲁山镇芦芽村村委",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d51b3e703c7711ec95a57993546ca6c0",
+      "name": "高青县常家镇综合养老服务机构",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "高青县",
+      "address": "常家镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d88aba684a364dcda4afdfb9274cf7b2",
+      "name": "石桥镇综合养老服务中心",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "沂源县",
+      "address": "石桥镇石桥村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e454e0b2af489ff8ba4b1afd5e98da02",
+      "name": "淄博送福到家养老服务有限公司",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "张店区",
+      "address": "车站街道办事处王舍 路90号城南社区邻里中心三楼301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1b7f4106a0811ec9e5b75cead298af9",
+      "name": "临淄区金山镇冯家村幸福院",
+      "province": "山东省",
+      "city": "淄博市",
+      "district": "临淄区",
+      "address": "金山镇冯家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

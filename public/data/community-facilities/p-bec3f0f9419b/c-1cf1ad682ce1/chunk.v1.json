@@ -1,0 +1,1430 @@
+{
+  "schemaVersion": "1.0",
+  "province": "甘肃省",
+  "city": "酒泉市",
+  "recordCount": 79,
+  "records": [
+    {
+      "id": "0197bcc024e5182f947a913bc704a628",
+      "name": "瓜州县双塔镇中心卫生院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "政府街29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0369acb240fca88d64101b7b4df82c9a",
+      "name": "瓜州县三道沟镇北滩村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "三道沟镇北滩村科教文化中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0611449555039eefb85b1eadffd9bf00",
+      "name": "瓜州县柳园镇团结巷社区互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "柳园镇团结巷社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "063f553b782953a3a7edf93318556443",
+      "name": "甘肃省宏慧科技信息推广股份有限公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃北蒙古族自治县",
+      "address": "党城湾镇城关村55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "082a96706ca60e1f14d902dcdfda633a",
+      "name": "敦煌市农村居家养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "沙州镇新敦巷90号5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0930a4bfc86b165001a18f32dd14e176",
+      "name": "瓜州县广至藏族乡临潭村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "广至藏族乡临潭村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0edee3d7d7827c586432256358e16f82",
+      "name": "肃州区米花居家养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "东南街街道东环南路9-1-19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10920979970f965d20a8f948ecb6c740",
+      "name": "敦煌市肃州镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "肃州镇魏家桥村二组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "113a2b567c55d5f093592676123cc97e",
+      "name": "西坝镇综合养老服务中心(金塔县鸿恩居家养老服务有限公司)",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "西坝镇金梧路18-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1258a831be7fa7ea2a3f8bbec6df24aa",
+      "name": "瓜州县腰站子东乡族镇辉铜村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "腰站子东乡族镇辉铜村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1333e1211ca145c4844a7900005a94c2",
+      "name": "酒泉市肃州区西南街街道综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "玉泉苑（晋城路路西100米）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "219a764b53ffde49c2e58e23397395ba",
+      "name": "甘肃省家和养老服务有限责任公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "新市区街道广宇花苑北门永吉路1032号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "235e7a6100d844408682d5cbdae76337",
+      "name": "瓜州县广至藏族乡岷县村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "广至藏族乡岷县村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "28f44d73a5149cfa372808335f949fff",
+      "name": "瓜州县南岔镇十工村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "南岔镇原十工林场小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "29446a765f244f64b7ce3e014a1fb96b",
+      "name": "莫高镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "莫高镇苏家堡村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b8529f0bec75059bc5d081faf5cfdfa",
+      "name": "大庄子镇综合养老服务中心(金塔县老来乐居家养老服务有限公司第一分公司)",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "居全市金塔县大庄子镇双新村1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2c5f3331094a747da4388f9bf840fba4",
+      "name": "肃北县党城湾镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃北蒙古族自治县",
+      "address": "肃北县党城湾镇紫亭路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3220bcc77ecb571633b5e0b4c994d207",
+      "name": "瓜州县广至藏族乡卓园村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "广至藏族乡卓园村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "323c09fa15794e41ac486a3508ead5ea",
+      "name": "酒泉市肃州区西北街街道综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "天怡雅苑",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "34b281e437269cb8cdeca7cc613ac056",
+      "name": "河东镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "河东镇六道沟村农房改造示范点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35da3a3f68d934c33ecc559775b3a5e4",
+      "name": "敦煌市城市居家养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "沙州镇北街社区原农机局办公楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ee40e70fed14dd4bdc5f1d62ba292bb",
+      "name": "酒泉市肃州区新城街道综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "敦煌路23-1-15春光丽都西门北侧商业二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "436b0d272bdc267f8e8ffac202b8e969",
+      "name": "玉门市柳湖镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "柳湖镇岷州村一组惠民路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "441d17e31b78e1c2121741992fd60ac2",
+      "name": "甘肃万城养老服务集团有限公司酒泉分公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "北大街99号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "45ec241be8112f2f43546a0538695209",
+      "name": "敦煌市天锦健康养老管理有限公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "郭家堡镇七号桥村五组109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46a475e8327d06a3e857dbac77ec5dd1",
+      "name": "金塔镇综合养老服务中心(酒泉市明康养老服务有限公司一分公司)",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "城区社区建新路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46c580f0a786a4f1ba011f1f72602465",
+      "name": "酒泉市肃州区阳光社会工作服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "福华馨苑 B6号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4e6076469c9e7a1c20acc4776a72fbdb",
+      "name": "敦煌市黄渠镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "沙州镇党河北路12号（现祁连南路971号3楼305室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "57a5f3fbc457607e7777e91e109c59e2",
+      "name": "敦煌市七里镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "沙州镇党河北路12 号（现祁连南路971号3楼305室）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5821fb563b05b0365baf8f095a67475a",
+      "name": "沙河乡综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "沙河乡集镇东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6545413f1b2fc849a49d4faa2cd605c5",
+      "name": "肃州区福安居民服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "晋城路玉泉苑西院内综合楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67500c64b408c76b910084d28ce5a898",
+      "name": "肃北蒙古族自治县启创公益发展中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃北蒙古族自治县",
+      "address": "老干部局二楼209",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "688fb6f1084ae06c99cf232511a53e5a",
+      "name": "敦煌市天元爱老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "敦七公路500号天元医药公司二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b8d028472b6e4b141011859113213d4",
+      "name": "瓜州县渊泉镇常乐社区互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "渊泉镇盛和御园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6bb369fa5a4b725b159fb802187657f0",
+      "name": "党金社区老年人日间照料中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃北蒙古族自治县",
+      "address": "党金路14号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c7f100ed9c0b0d43d34531a2ee04107",
+      "name": "瓜州县瓜州镇头工村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "瓜州镇头工村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "70630ccb6b30c64a28d1a677a21ab77b",
+      "name": "瓜州县渊泉镇榆林社区互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "渊泉镇康宁小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71942e22e4c02054627291b48e4b6f40",
+      "name": "瓜州县社区卫生服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "祁连街36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "721fe50443df72c283870bbd0b08bb4a",
+      "name": "瓜州县锁阳城镇农丰村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "锁阳城镇红色驿站院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "77442b31310724760098346e39b5a4ed",
+      "name": "羊井子湾乡综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "羊井子湾乡会水新村72号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c84df0e8a3a43cb175260fcdd0d5da4",
+      "name": "玉门市下西号镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "下西号镇川北镇村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cb8d2714bbb17f0a1328927c7f53989",
+      "name": "敦煌市月牙泉镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "沙州镇党河北路12 号（现祁连南路971号3楼305室）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81e7e3ee46794bb6a72ce3e0e56985f4",
+      "name": "玉门市黄闸湾镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "黄闸湾镇政府西北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "892e4496dc694c5cb217f615230646fd",
+      "name": "阳关镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "阳关镇寿昌村111号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b6d2501cfa5ea999ddc945310324ead",
+      "name": "瓜州县广至藏族乡新堡村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "广至藏族乡原食药监所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9001f5cd5ebda6ca8d0b40f57feb28c6",
+      "name": "瓜州县河东镇六道沟村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "河东镇原财税",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90cd8953fe0f7159746eaf104ad92d48",
+      "name": "甘肃江子为民养老服务股份有限公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "兰州市城关区佛慈大街天诚丽舍小区文教楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92457fd18bcbb372824aa0ca771f334b",
+      "name": "敦煌市郭家堡综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "郭家堡镇七号桥村五组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c04837af021a2a000d8fe30a2c2ae62",
+      "name": "瓜州县广至藏族乡卓尼村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "广至藏族乡卓尼村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a2b6f07ac2a127d6c50f2c3cc09bf0a5",
+      "name": "酒泉市肃州区惠欣社会工作服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "肃州区园林路88号幸福里小区12号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3ab1915bac642589796a873387280b1",
+      "name": "敦煌市沙州镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "红当社区党群服务中心北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "aaad745dba05b4c0f50dff915eeea098",
+      "name": "古城乡综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "古城乡古城新村村委会1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad684157b626ab9ea3d52e216dfb2bb6",
+      "name": "西湖镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "西湖镇城北村党群服务中心南侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ad99d571d017a8be124ceb3b61252500",
+      "name": "甘肃江子为民养老服务股份有限公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "兰州市城关区佛慈大街天诚丽舍小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0a32aa098f9021d4699f2fd502f6443",
+      "name": "瓜州县中医医院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "渊泉镇玄奘大道残联综合楼西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b13926cf1d5b1df269cd1330891950f3",
+      "name": "瓜州县梁湖乡岷州村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "梁湖乡岷州村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b85480f1c75a4ed78a2f7f8e5a26076f",
+      "name": "玉门市柳河镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "柳河镇集中居住区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8854815547ac228748d9b6ad519d335",
+      "name": "梁湖乡综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "梁湖乡银河村党群服务中心西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bad463a75860176278821c429a4313f2",
+      "name": "瓜州县七墩回族东乡族乡三墩村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "七墩乡原计生服务所",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bbc5b281340c4923a50681c9c16f44ee",
+      "name": "酒泉市肃州区玉门油田生活基地街道综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "肃州路40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be6c41026fbc53bba59ef269635f6293",
+      "name": "航天镇综合养老服务中心(金塔县老来乐居家养老服务有限公司第三分公司)",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "航天镇卫生院东侧1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c02ec200222f46cd734c5c5e92247585",
+      "name": "敦煌市瑞祥养老服务有限公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "月牙泉镇文博东路616号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c44bd95fcd231374f8233bfe1e7328b8",
+      "name": "南岔镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "原南岔中心小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c798145ae159f7f0fe01d63497a06e56",
+      "name": "金塔镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "金塔镇原中杰小学闲置教室距离县城三公里处",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8c99308d84e4bdfb70f409968f738aa",
+      "name": "瓜州县渊泉镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "渊泉街47-109号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cb877965ab884517ac3cc0ef3d605ff1",
+      "name": "敦煌市转渠口镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "敦煌市",
+      "address": "转渠口政府向西150米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d270243383be8d056efd6322a8cd3722",
+      "name": "甘肃东福居家养老服务有限公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "东北街街道盘旋中路1-1号楼1-1-2号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d99453786236cfbdaf37ca34d4d503fb",
+      "name": "新孝道医养服务有限公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "金塔县",
+      "address": "兰州市城关区高新街道高新飞雁街116好1702室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd4da67430ae4f69a8a4659c2d63bd83",
+      "name": "玉门市街道综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "新市区祁连东巷1018号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd9ca00b6c67721f965e0d944228a63b",
+      "name": "瓜州县渊泉镇祁连社区互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "渊泉镇祁连社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de0d201d4d60a5ea63d8720ad071b4a2",
+      "name": "瓜州县广至藏族乡洮砚村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "广至乡洮砚村党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebc6481ac26a4fd6b0283a035c37396b",
+      "name": "玉门市花海镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "玉门市",
+      "address": "花海镇广场路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edb193877ac4979405285378d7c8ccfc",
+      "name": "瓜州县梁湖乡雁湖村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "梁湖乡雁湖村村委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "edd0630facebc696bb66ec5aec5e17b1",
+      "name": "甘肃康岳养老服务有限责任公司",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "春润苑8-1-8",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f13e513b00f2955dfdb9497b4905c61e",
+      "name": "肃州区禄元康居家养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "肃州区",
+      "address": "东北街街道盘旋中路15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5e4bc6712238f05708f87cbfe69a664",
+      "name": "锁阳城镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "锁阳城镇集镇（政府对面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8b894405ec9f22867db69d86b03fe41",
+      "name": "双塔镇综合养老服务中心",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "双塔镇政府东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fe38f3dc4e8f9ff7b263851c5eb390cf",
+      "name": "瓜州县锁阳城镇堡子村互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "锁阳城镇堡子村村委会院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ffaf327fee708bbd932cf3bffe2120ba",
+      "name": "瓜州县渊泉镇渊泉社区互助幸福院",
+      "province": "甘肃省",
+      "city": "酒泉市",
+      "district": "瓜州县",
+      "address": "渊泉镇光明园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

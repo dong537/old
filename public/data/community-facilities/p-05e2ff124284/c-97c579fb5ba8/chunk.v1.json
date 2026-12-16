@@ -1,0 +1,692 @@
+{
+  "schemaVersion": "1.0",
+  "province": "福建省",
+  "city": "南平市",
+  "recordCount": 38,
+  "records": [
+    {
+      "id": "00e4421c86e5b932ae0abaef7627736c",
+      "name": "苏州久久春晖养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "松溪县",
+      "address": "北环路400号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0531f9bda2f3dd3eb862cebbc3b132fd",
+      "name": "年禧食府",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "中山中路43号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "07bee56c762284a6d8153a24f3027217",
+      "name": "邵武市馨安物业管理有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "邵武市",
+      "address": "华光路156-8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0957a96df2ba4b3bfb167e72848b2730",
+      "name": "松溪县华夏中青家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "松溪县",
+      "address": "来龙路83号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e5b19980073c069e6649e91b59d89a0",
+      "name": "光泽县康德养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "邵武市",
+      "address": "光泽县杭川镇杭中路13-46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1419f11352d58a1af7a2e791ac64a433",
+      "name": "福建雪品集团有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "武夷山市",
+      "address": "福州市晋安区鼓山镇福兴大道51号1号楼2层02#",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2a7c385f5356e4e26c0b33cfcd7be29b",
+      "name": "邵武市悦佳家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "邵武市",
+      "address": "解放中路318-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2d96da78ae824c801944ec11d0d54ce1",
+      "name": "光泽县康德养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "光泽县",
+      "address": "杭川镇杭中路13-46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f05c64f114f925b921e7ff7861488f8",
+      "name": "建瓯市金嫂家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "建瓯市",
+      "address": "中山西路582号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35a2c2ddefe4e38dd16e06cb5b666e61",
+      "name": "顺昌顺安堂中医门诊有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "中山中路29号1幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "380edb3768a29dc7378a382a0bb3185b",
+      "name": "福建顺昌大圣祖地养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "岚下乡岚下村府前路9号岚下乡政府经委楼3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "415575a4b39b4dcd151a2e19a3c3d882",
+      "name": "微尚生活服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "邵武市",
+      "address": "八一南路263号澳乡棕榈泉小区14栋106室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "43bc2ccf2b6844c6a245dbdb846fe4e0",
+      "name": "大圣佳源家政有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "文化艺术中心一层7号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4bbb4da490f6470f87bcf97c9d9f48c0",
+      "name": "建瓯市鑫达家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "建瓯市",
+      "address": "都御坪8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e7e4278aa5455b7f040f1de8eb2b551",
+      "name": "南平市建阳区佳源家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "建阳区",
+      "address": "崇阳北路13-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "938351d7fa41030e598e9a83c57e9338",
+      "name": "顺昌县双溪街道西岗社区卫生服务站",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "双溪街道华阳路1号西岗小区B区13.14号店面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9c69dda843a6e7cf99813b84efbed963",
+      "name": "南平市康颐养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "建阳区",
+      "address": "宝鼎路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e10e001b4744b7187f6ec3bfa98aba8",
+      "name": "顺昌牵询康养有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "华阳路66号(南平市顺昌武沙湾颐养园)二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012036NjlnBsdfjks",
+      "name": "东坑村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "福建南平",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012039NjlnBsdfjks",
+      "name": "下坑村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "福建南平",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012047NjlnBsdfjks",
+      "name": "上元村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "埔上镇上元村停车场旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012051NjlnBsdfjks",
+      "name": "上凤村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "福建南平",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012070NjlnBsdfjks",
+      "name": "上白村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "福建南平",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012079NjlnBsdfjks",
+      "name": "上坊村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "福建南平",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012085NjlnBsdfjks",
+      "name": "下沙村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "顺昌双溪街道下沙村八一小学",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012096NjlnBsdfjks",
+      "name": "南山村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "南山村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "Gukjhuied000000012100NjlnBsdfjks",
+      "name": "东郊村幸福院",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "元坑镇东郊村148号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3963a2f0ee2da54a92851fc46407768",
+      "name": "厦门智宇信息技术有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "建瓯市",
+      "address": "厦门市软件园二期望海路17号楼201室A单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a52f0cc2fd2b4dcb8ecab027007c06aa",
+      "name": "顺昌阿福养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "中山中路29号1幢",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a55bf3bee1a5f564332aba2e2e72cf6e",
+      "name": "顺昌县三顺康泉商贸有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "顺昌县",
+      "address": "江滨东路 392-12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8ebd30dce835fbf0e3dcb1e66bc28b5",
+      "name": "福建政和便民家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "政和县",
+      "address": "中原路62号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf64cd91f24cc35fa457f096878e33ed",
+      "name": "南平市康颐养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "武夷山市",
+      "address": "建阳区宝鼎路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d50dd058c1d8c0775093a1442a8333be",
+      "name": "光泽县清馨家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "光泽县",
+      "address": "杭川镇武林路249号皇庭丹郡小区1幢1单元1102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de1cc0cc562fa7da50aca41defc5a723",
+      "name": "南平市颐和养老服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "松溪县",
+      "address": "松源街道东大路23-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "de43974b919144220c7795e9ab2f9595",
+      "name": "福建微尚生活服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "建阳区",
+      "address": "潭城街道自强路16栋21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e4eea489135968afbfb98eca4df30e06",
+      "name": "政和辰星家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "政和县",
+      "address": "东大路111号4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb5ce08b6a1d3b7e536393c0893dda62",
+      "name": "邵武市和睦家政服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "邵武市",
+      "address": "熙春东路469-44号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ffa59530e8b58f01834abfbcf3ede581",
+      "name": "福建微尚生活服务有限公司",
+      "province": "福建省",
+      "city": "南平市",
+      "district": "武夷山市",
+      "address": "中山路10号兴夷楼5楼501室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2222 @@
+{
+  "schemaVersion": "1.0",
+  "province": "山东省",
+  "city": "烟台市",
+  "recordCount": 123,
+  "records": [
+    {
+      "id": "07990ed579cee0eb4b2422a0ab1ec1b5",
+      "name": "烟台国录养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "蓬莱区",
+      "address": "紫荆山街道南环路666号九如城综合为老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "085d7d30a07011eebb9705465e2f20e2",
+      "name": "北隍城乡山前村老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "北隍城乡山前村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0b80bba089c611eea980091ad3814e68",
+      "name": "陈家村幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "庄园街道陈家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f0b09fa6b692671569a52803c410772",
+      "name": "烟台宜云养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "金胜小区70号楼1号内6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1015dc3f4b1433d1b8bcff48e15a67c6",
+      "name": "山东厚盛康养电子科技有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "海普路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "111e01e3b05d19a5ff63fed4902163b1",
+      "name": "烟台孝之源社区服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "松霞路151-33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "11c7759ab2fd328bdb022a7a2fc70c2d",
+      "name": "烟台市福山区清洋街道社区卫生服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12f6849ffc661807daf63483b5b1ad88",
+      "name": "山东颐养健康集团新曙光康复医院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "莱山区初家街道山海路79号1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "135ced256ffb58cb6c5d73403228a2a8",
+      "name": "莱阳市德康养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱阳市",
+      "address": "富水北路039号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "157fba9a62150911f55b7080b448433a",
+      "name": "莱州市圳泰养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "三山岛街道西由大街（西由供电所对面）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15880263cd99e6ed3b35fd94086227e7",
+      "name": "山东厚盛康养电子科技有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "蓬莱区",
+      "address": "莱山区海普路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1cdca681d5a139f85111de3c6dec029e",
+      "name": "山东颐养健康集团新曙光康复医院有限公司烟台分公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "黄海路街道观海路117号鹿鸣小区43号楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21d00304a390f24af5aa6e0b7b57b881",
+      "name": "烟台宏远养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "宏远小区5号楼2号门头房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "246aff05cee58a1524301b451a373b71",
+      "name": "康力元医疗科技有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "莱山经济开发区隆昌路157号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "26f34aaa1c8771965847acbaf6416dfa",
+      "name": "山东益善通健康产业发展有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "崇文街177号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b73dc403af311ecb80e213297cce8e3",
+      "name": "亭口镇综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "亭口镇中村村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "327a7505c09bfbbb8b07a83649782f08",
+      "name": "禾睦养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "福莱山街道泰山路金光小区（东区）17号楼106网点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33f89ec818250c6977b86415decca190",
+      "name": "烟台优护家养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "蓬莱区",
+      "address": "南关路293-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b775d1e8c1cba8befce3f8c1a561f4b",
+      "name": "康力元医疗科技有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "鸿福街61号奥脉络综合楼318A",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b0372a6ab1b625c940ef223b0b3ea0b",
+      "name": "威海七福护理院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "牟平区",
+      "address": "威海经济技术开发区齐鲁大道-588-26号-101第一层、四层、五层、六层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d2a0d62af48bffd78c0a64510d28858",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "牟平区",
+      "address": "东关路505号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d40a782653413e7d9fdbf76f8ef933d",
+      "name": "栖霞市巧宴农产品加工厂",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "蛇窝泊镇大柳家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5214a7e0b2adb77eec325f533d50dcd0",
+      "name": "招远金都康复医院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "温泉路121号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56373dcfe6cc4d093c2d3f522ef13405",
+      "name": "烟台天与智慧养老服务有限责任公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "观海路465号7号楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "571e31f217fa84d1ad26f72f9a19a2ce",
+      "name": "栖霞市昊鹏养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "翠屏街道五里后村1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62d0207cabadbbc26e685faf2201a2e5",
+      "name": "康力元医疗科技有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "海港路29号2020号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6630102a1b9c8b0c0ad338ad043932b3",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "祥隆理想城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6bb75d5fdab22432d8d413a726772cc0",
+      "name": "烟台福姐社区服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "福山区消洋街道商业街5-3号二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6da76570884611efa12e2ff76f88c045",
+      "name": "招远市如海综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "中央名都S2号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ff30048d567f70bb3233f23f1d5d360",
+      "name": "烟台管家汇家政服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "迎宾路1104号（汽车站南100米）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7328d1e0299e11edb764ddaf23723270",
+      "name": "寺口镇综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "寺口镇战家村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73b64bbef618a9d4c1d44cde3d03b3c7",
+      "name": "烟台钧泽养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "温泉街道招金路58号龙泉花园A25号楼2单元501",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7568786d187c7d753208e820c509b405",
+      "name": "烟台市笑脸家庭服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "温泉路128-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7637eec3c96b344217351f84569184e0",
+      "name": "烟台金都家政服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "迎宾路69号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78aa825009d69945a7b6e72f627b7ba5",
+      "name": "烟台东海中西医结合医院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "长江路与天山路交叉150米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "78c82a8070e4ab0605768f411bee867e",
+      "name": "烟台福姐社区服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "福山区福新街道松霞路151-34号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7aceafe51ffb6a0a7d917a6c28badd29",
+      "name": "烟台宏远养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "莱山区初家街道新苑路5号办公楼501室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7be08c158c852ce14631ee6195f77e8a",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "初山路125号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c96e678957f761c2a390af4848fa92d",
+      "name": "烟台蕾娜范护理院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "高新区纬一路66号19号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7cf95ebe4c4de57bfdadf5364d00ceeb",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "闻涛山庄社区18号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7dde0742ba2e3de7e9d92dbb0ac5f5bd",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "莱山区观海路467号7号楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "857607cee19a06d20e4ffb34f96a46fe",
+      "name": "山东惠万家社区儿女康养服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "经济技术开发区古现街道南京大街2号中建悦海和园21-101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "883b2bf8f9b874d1decb74ae8c3e68e8",
+      "name": "烟台瑞诺社区养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "翠屏街道霞光路西涌泉路南雍翠小区1号楼301号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8926a3733868677d7c5df40d6e4934f6",
+      "name": "烟台净洁养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "黄务街道港城西大街35号5-8",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879573ccb2cf0173e1a353cd135d",
+      "name": "庄园街道草夼村幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "庄园街道草夼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879573ccb2cf0173e1a835ae1373",
+      "name": "庄园街道吕家村幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "庄园街道黄夼吕家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879573ecc1980173fb1f60050272",
+      "name": "前阳窝农村幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "翠屏街道前阳窝",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc8796739d26320173a2eae4ce0211",
+      "name": "莱州市沙河镇和平社区幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "沙河镇和平",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879674a121050174aff5214c04f1",
+      "name": "杜家庄村农村幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "庄园街道杜家庄",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879774a1235e0174af94d7d803de",
+      "name": "莱州市金城镇城后王家村幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "金城镇城后王家",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879873b2cec30173c27688bf2051",
+      "name": "烟台市长岛县黑山乡南庄幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "大黑山乡南庄",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc87987424171501742468e96600c0",
+      "name": "刘家河社区幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "翠屏街道刘家河",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8abc879874a124bd0174bda7b86012bb",
+      "name": "招远好姐妹家政服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "泉山路150号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8b5ff5fc5273ee7db1e230de5ad852ec",
+      "name": "烟台芝罘区福康养老有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "向阳街道北大街130号3-6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8dd91a9028614388a5582c070d38f90b",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "世嘉锦庭小区76-16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9393ad74a490bdd9767296ccf9c20b6d",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "闻涛山庄社区18号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "99f0c82f70703c92bd06dcb9e4497a69",
+      "name": "烟台通御中医世家智慧养老有限公司第七分公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "罗峰街道泉山路26-1号1号楼301号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9a960ec0a07411eebb9705465e2f20e2",
+      "name": "长岛县大钦岛乡老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "大钦岛乡东村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ef637d2519c7fc19672b08f231e8f8f",
+      "name": "烟台蕾娜范护理院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "牟平区",
+      "address": "高新区纬一路66号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7950CDE7E0503C0A10077544",
+      "name": "烟台业达城发养老产业发展有限公司中南熙悦店",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "经济技术开发区黄河路375号中南熙悦小区12号楼2单元101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7968CDE7E0503C0A10077544",
+      "name": "东莱街道日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "龙口市",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E796ACDE7E0503C0A10077544",
+      "name": "遇家日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "龙口市",
+      "address": "城北社区居民委员会老年人日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7A25CDE7E0503C0A10077544",
+      "name": "莱州黄金海岸康养社区日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "金仓街道永和路298号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7AC5CDE7E0503C0A10077544",
+      "name": "英炜社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "东山小区向阳路西1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7ADACDE7E0503C0A10077544",
+      "name": "永安路街道河滨社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "永安路街道河滨社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7AE0CDE7E0503C0A10077544",
+      "name": "莱州市城港路街道玉皇苑社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "城港路街道玉泰街5639号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7AEECDE7E0503C0A10077544",
+      "name": "东盛社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "翠新家园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7AEFCDE7E0503C0A10077544",
+      "name": "安泰社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "山水庄园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E7F25CDE7E0503C0A10077544",
+      "name": "西牟社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "魁玉路509号付47号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E800ACDE7E0503C0A10077544",
+      "name": "涌泉社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "跃进路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E80E1CDE7E0503C0A10077544",
+      "name": "龙门社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱阳市",
+      "address": "城厢街道龙门小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E81A1CDE7E0503C0A10077544",
+      "name": "海阳市东村街道北山社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "海阳市",
+      "address": "海映郦景2号网点1-2号房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E839BCDE7E0503C0A10077544",
+      "name": "烟台开发区海韵社区盛颐综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "海韵花园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E83B2CDE7E0503C0A10077544",
+      "name": "向阳社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "翠屏路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E83B3CDE7E0503C0A10077544",
+      "name": "龙腾社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "新时代广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8806CDE7E0503C0A10077544",
+      "name": "果都社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "金岭路156院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E88C3CDE7E0503C0A10077544",
+      "name": "龙口市润康日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "龙口市",
+      "address": "润康日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8C96CDE7E0503C0A10077544",
+      "name": "烟台蕾娜范护理院有限公司龙口护理站",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "龙口市",
+      "address": "龙港街道逄家村港城花园社区活动中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8D6FCDE7E0503C0A10077544",
+      "name": "文水社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "庄园街道凤翔花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8E17CDE7E0503C0A10077544",
+      "name": "烟台业达城发养老产业发展有限公司紫微台店",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "淮河路2-3号紫微台小区1号网点房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E8FBECDE7E0503C0A10077544",
+      "name": "龙口市同心日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "龙口市",
+      "address": "东莱街道同心日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9130CDE7E0503C0A10077544",
+      "name": "万达社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "庄园街道老树旺林场内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E925BCDE7E0503C0A10077544",
+      "name": "烟台业达城发养老产业发展有限公司富力湾店",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "富力湾小区17号楼1单元101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E930BCDE7E0503C0A10077544",
+      "name": "翠亭社区老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "民生路159号公路局斜对面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36E53E9324CDE7E0503C0A10077544",
+      "name": "东山社区居民委员会老年人日间照料中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "御湖名苑小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9897333E0503C0A11073F3D",
+      "name": "恒祥社区综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "恒祥小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98F9AB7333E0503C0A11073F3D",
+      "name": "庄园街道综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "御湖名园小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA067333E0503C0A11073F3D",
+      "name": "烟台业达城发养老产业发展有限公司佰和悦府店",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "佰和悦府小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA5F7333E0503C0A11073F3D",
+      "name": "招远市福康养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "温泉路80号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FA927333E0503C0A11073F3D",
+      "name": "乐居综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "文昌路街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FAF77333E0503C0A11073F3D",
+      "name": "金都居家综合养老服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱州市",
+      "address": "永安路街道金都社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "EE36EC98FB187333E0503C0A11073F3D",
+      "name": "宝云养老服务中心有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "文化二巷32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a06031226d422b2a6ffc33ee4de6a635",
+      "name": "山东云天养老科技股份有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "莱山区海普路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a70f7638bcd04b07ed3b21e0f24a9679",
+      "name": "烟台孝当先养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "汇福街颐景园小区266-38",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab7f7e9091a76102f414e8d4b7f3fd14",
+      "name": "医伴健康管理咨询有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "青年路12号8-1内一室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2cf2bdb12302d603f9c6eb6cc25dd77",
+      "name": "栖霞老兵家政服务中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "幸富茗苑A1-1-301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b43c5939724de3cbf37b7711d043ea5f",
+      "name": "烟台通御中医世家智慧养老有限公司第一分公公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "世回尧街道通世路519-3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4f230797d698dd44b10cf8b484e0c0a",
+      "name": "烟台宏远养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "烟台市莱山区初家街道新苑路5号办公楼501室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b877cb0dd0fd40f055b240d6d95033a4",
+      "name": "烟台艾美家物业管理有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "黄河路3号双美大厦601",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b87e1a2cc2c9fcd0686de5cce3302207",
+      "name": "烟台国录养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "通世南路220号11号楼1层101.102室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b98a3d5fa65d634acb16910f5b21dcca",
+      "name": "烟台宜云养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "万达广场A5-2007室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bcc89eceed5bb13149292b09bdde28a4",
+      "name": "护小理养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "黄务街道魁玉路301号-附3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5efc9a3e5578d55712a8a2de89d5e99",
+      "name": "烟台蕾娜范护理院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "高新区纬一路66号19号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdeeded0d1f511ed821cc7d34a5fb322",
+      "name": "南隍城乡老年人活动中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "南隍城乡南隍城村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d19f3210d1f411ed821cc7d34a5fb322",
+      "name": "北长山乡老年人活动中心",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "北长山乡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d26f82e7cf7289176431b22b05aecb64",
+      "name": "烟台家禾嘉养老服务管理有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "幸福路87号幸福慈善会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db11de2e43969d0793c20110b217fd26",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "栖霞市",
+      "address": "莱山区闻涛山庄18号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ddf9ae38c61d19ca3e2500c0691b0dae",
+      "name": "烟台康万家健康服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "清洋卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e3bb04a066c1aca58b4bcef8db6ef801",
+      "name": "烟台蕾娜范护理院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "纬一路66号19号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e45c0551f88c6aa7a14b2ac963fe4fce",
+      "name": "烟台市嘉泰物业管理有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "芝罘区",
+      "address": "文化五巷7-A228",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9d60230d1f611ed821cc7d34a5fb322",
+      "name": "小钦社区幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "小钦岛乡小钦岛村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e9eaedf791f7c4df3eb0a5ef82d5eb9f",
+      "name": "烟台春晖家政服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "经济技术开发区金城小区39号楼8号网点",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eca892adc2e18147894c6e03f32016e6",
+      "name": "烟台市烟泰假肢有限责任公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "莱山区三垒路16号三楼西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee47bbf0edca11ef98599111fad714b4",
+      "name": "烟台蕾娜范护理院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "福山区",
+      "address": "南山路161号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f006b1689f27b4cbc3a416dc518a93a2",
+      "name": "山东诚好康复医院有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "芝罘区初家街道山海路111号1号楼102号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5c0a4cdf05245f98e6438a89f99c4ff",
+      "name": "烟台孝之源社区服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "双河西路45号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8f91730dcc711ed9848fb9cb4b5a9e8",
+      "name": "昆嵛山保护区单耳山农村幸福院",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa68d5cd9245d6e1716318b7c2b1b5e0",
+      "name": "招远市锦安养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "招远市",
+      "address": "梦芝街道金都花园1号商业楼13号商业房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa9c0678062cb33a8b09c345dcac3a69",
+      "name": "上海天与智慧养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "莱山区观海路467号7号楼201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb22c0c2775a7db40cc236de9b28bdf3",
+      "name": "山东厚盛康养电子科技有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "海普路8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd18313d1fa1987913f242e94159e22f",
+      "name": "山东裕善养老服务有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "莱山区",
+      "address": "闻涛山庄18号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd3a62d13993268caa84e2226f8bc600",
+      "name": "烟台家禾嘉养老服务管理有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": null,
+      "address": "芝罘区幸福路87号幸福慈善会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fd75ef8d63b2b87ff9a4517bf255c10a",
+      "name": "烟台和盏堂健康管理有限公司",
+      "province": "山东省",
+      "city": "烟台市",
+      "district": "蓬莱区",
+      "address": "后东路86号海怡城一期门市704",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

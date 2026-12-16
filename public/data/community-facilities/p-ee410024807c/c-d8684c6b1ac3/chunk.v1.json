@@ -1,0 +1,2276 @@
+{
+  "schemaVersion": "1.0",
+  "province": "广东省",
+  "city": "河源市",
+  "recordCount": 126,
+  "records": [
+    {
+      "id": "0158d2903800bf740394915f6a999354",
+      "name": "龙川县新田镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "新田镇新河街17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0469de1067671834dfb7edff8e368a24",
+      "name": "紫金县华浩家政服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "仁安路七巷36号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0908f9be77a3ebc681c0f41062f54215",
+      "name": "东源县半江镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "104c16c039c81a4052a573bebbb3eadc",
+      "name": "龙川县细坳镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "细坳镇卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1214b8290f109d9f8b8ebeaa8280d8ed",
+      "name": "紫金县黄塘卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "黄塘圩镇桥头路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "12ca1a50a59713b0307a4f74d21852c5",
+      "name": "龙川县黄石镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "黄石镇黄石街道56号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "152941684277e27ce87f65d2d78bfd0f",
+      "name": "连平县三角镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "三角镇开发区阳光大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15ad825f8f5c1d009d72b9627f41db72",
+      "name": "东源县曾田镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "曾田镇街镇180号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "15e020f7fdfe2084a4db7fec9470b3b9",
+      "name": "柏埔镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "柏埔镇福田村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1818220302c89fdab4f30f70771c4be8",
+      "name": "和平县下车中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "下车镇街道居委会新街46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1a87001c7d1f0a5b56571a74a173338b",
+      "name": "紫金县九和卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "九和镇圩镇83-5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bc95581eff76bcf91b94e2636ddb749",
+      "name": "紫金县泰众家政服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "紫城镇金紫金广场商铺152号泰众家政",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1e4818f2e765e4c51240d3d502f7560c",
+      "name": "东源县涧头镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "涧头镇街镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "201aeae5c999eea34a565a493647bb06",
+      "name": "源城区东埔街道综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "东埔街道永盛路1号雅居乐御宾府7栋首层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "211f7e9e3644210e467dc8e58e1ea17f",
+      "name": "河源市源城区源西街道社区卫生服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "源西街道金沟湾市场东边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "21fcf71c4ed483a5c6043827042e65f6",
+      "name": "紫金县敬梓卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "敬梓镇联和村委会桥头",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24bf17fc4860045a688ff3188dd3b8b4",
+      "name": "河源市怡福康养老服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "老隆镇石角头9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2746b4608917b5018a61dafe3558af30",
+      "name": "龙川县丰稔镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "丰稔镇十二排街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "284901e22e78bf0a0786659dbce00807",
+      "name": "龙川县车田镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "车田镇南兴街8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b144b8a150717d74e980113bac42442",
+      "name": "紫金县水墩卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "水墩圩镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2dcfbc039366798c30d11a3ae54d4317",
+      "name": "连平县油溪镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "油溪镇官灯线",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f00c5d2b8d673847d3b894b50b815f0",
+      "name": "连平县陂头镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "陂头镇新东街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f730bc9ba546d09e638bdae3fcb57b6",
+      "name": "河源市源城区埔前镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "埔前镇埔前大道南3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30fe8c944765d742d3608d7ef9cbf896",
+      "name": "东源县黄田镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "黄田镇街镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31213eb1925d033d0f47ebcfb99a7ed7",
+      "name": "河源市源城区上城社区卫生服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "公园西路29号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "33b7cb3c115f6811eda5aa11fa992096",
+      "name": "紫金县紫城镇信誉家政服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "紫城镇香江中路19号第一层A2-2房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "35557b901bd5cfb29921a5073cacbcf6",
+      "name": "东源县柳城镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "柳城镇柳城大街119号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36be83ba9d2c719e6b4eceda961f47e5",
+      "name": "和平县大坝镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "大坝街48号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "39b36cb76ef382dd483ab6d1ce004607",
+      "name": "东源县黄村镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "黄村镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3a7ccc107af2a4b24871babf7e5145ed",
+      "name": "龙川县铁场镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "铁场镇街道下街尾",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ec7ea045a7eec9c296c83789fe1614e",
+      "name": "三个半数字健康居家养老有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "紫城镇城西村沿江路27号一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3f92c250f5f1cf2afdcad6e15aa425c1",
+      "name": "龙川县赤光镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "赤光镇龙江路46号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "437f1a3e704ddfc42fd521a2a3285fe0",
+      "name": "龙川县紫市镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "紫市镇川南大道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48134f933890c76bbf2a6b5cbe0b771e",
+      "name": "中坝镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "中坝镇乐平村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4a3c8aa08d8045e12fb8db65a64e6d8c",
+      "name": "东源县仙塘镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "仙塘镇圩镇（老街）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4b4a451687b544aa6c6fbaaff9abb159",
+      "name": "龙川县黄布镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "黄布镇金鱼村委会江院村500号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "523ab28dae073d79a7460d04d011d6a1",
+      "name": "河源市源城区源南镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "源南镇白田村河铺大道北180号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "526d60e357e02c6eb07b9901773bec39",
+      "name": "龙川县黎咀镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "黎咀镇街道沿江路50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "527829688014340544",
+      "name": "黄田镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "477乡道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "527829688014340547",
+      "name": "锡场镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "锡场镇街镇社区居委会桥东小组",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "527830388094009681",
+      "name": "双江镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "双江镇街镇街尾",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "527830388094009754",
+      "name": "顺天镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "顺天镇圩镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52cbb3f303b9f4299b4fcf28b5b583ed",
+      "name": "连平县忠信镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "忠信镇卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "52d11d3d3304e31ba05cd0a3dc948bee",
+      "name": "和平县青州镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "青州镇街镇56号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "534fd498fd2480c6a216c260bf4b6a57",
+      "name": "和平县上陵镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "上陵镇06号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "554fd89c38a082fdb91dbd7b154e4b01",
+      "name": "紫金县好义卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "好义圩镇61好",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55cf87a9412dccfcd26883b9e62ee44d",
+      "name": "紫金县义容卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "义容镇西公路6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "597f23c88a13f2c2b1c47681dcc7bddc",
+      "name": "连平县高莞镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "高莞镇丁村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5ae49fc27835d49f47f55ca981c0f41e",
+      "name": "河源市源城区新江街道办事处社区卫生服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "卫星福音堂路25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c8235a3e64e11934ac25f6ea6290f6f",
+      "name": "龙川县岩镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "岩镇街道30号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c84cdbb39027a58ea1845a9898b791a",
+      "name": "九和镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "九和镇九和村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e98d606028deb2ee6df33aa70fe21b1",
+      "name": "龙川县通衢镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "通衢镇云鹤路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "62d81d1650b185d06af8226be43da2f6",
+      "name": "和平县热水镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "热水街镇沿江路02号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "659dd07a209ef8261974d9142d6bc630",
+      "name": "源城区东埔街道永安社区居家养老服务站",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "永祥路坚基美好城8栋116-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6aaa8745c07875e5f6da211944795af7",
+      "name": "连平县田源镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "田源镇增湖塘",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c1e39466d2d4cfe1d191cdd96545102",
+      "name": "溪山镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "溪山镇马洞村路口左侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6f81ed779e154f53d2ea311400e09839",
+      "name": "和平县彭寨中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "彭寨镇德昌路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "727c4890784ea46eb616f812f4399e04",
+      "name": "连平县上坪镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "国道东街6号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7290af3294d8a4a0d886b978c2c8cf56",
+      "name": "和平县贝墩镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "贝墩镇街镇下街路19号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7559c572c370af1d1f8fe1d1a2bf1e96",
+      "name": "东源县船塘中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "船塘镇中兴路西一巷一号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b7d9dcbb6efbdd2a92c9de84a2242b8",
+      "name": "和平县林寨中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "林寨镇林星路5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "80168d4450566de4678e0078e412b2da",
+      "name": "龙川县上坪镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "上坪镇街道",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "825402bb2a6d9d762b2cbbf90bf21ef6",
+      "name": "紫菁家政服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "紫城镇沿江路62-3号第二卡",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "82bd20a9e6db99ec212048eff3e77950",
+      "name": "连平县内莞镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "内莞镇内莞街15号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8412801be277ef220cb5e0a0a05bd718",
+      "name": "紫金县上义卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "上义镇义和路95号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "86256d0e2388a37bf7ce3683daaa4bae",
+      "name": "和平县礼士镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "礼士街街道16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8645c069f0f4cbf8606f6aea3f240893",
+      "name": "连平县益众家政劳务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "元善镇新城花园101室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8816285a0503afe29a9610b8db3af49c",
+      "name": "东源县锡场镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "锡场镇卫生院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88e18b040490b31ef90aee2b57ba8d96",
+      "name": "东源县义合镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "义合镇街镇街南149号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a7f596e21571f6c0169f49942677aea",
+      "name": "东源县新回龙镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "新回龙镇街镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bae2869170b6670e766f310f8454141",
+      "name": "紫金县苏区卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "前进路12号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bec6e906c65681ad96f209ae2e741af",
+      "name": "和平县古寨镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "古寨街府前路16号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8c53d14871d263a9d9ea7bedf719c566",
+      "name": "紫金县瓦溪卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "瓦溪镇瓦溪圩镇33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8cf9e9363f16336abe14fb83c7f0b102",
+      "name": "紫金县蓝塘中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "蓝塘镇砂塘村南山水桥",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d35e58caf8e734a1c9bb827178c08c1",
+      "name": "紫金县柏埔卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "柏埔镇福田村与东方村交界处吴屋坝G355国道旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ec98043fb95f986c6d3b87633dcee35",
+      "name": "紫金县南岭卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "南岭圩",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8ecd2133c15e0943dfc39ca5d813fba4",
+      "name": "龙川县龙母镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "龙母镇富民路31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f10923afc329c0120596ef4b3b6a372",
+      "name": "苏区镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "苏区镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f84ec135571d5e2f9414a80e5665dd3",
+      "name": "龙川县四都镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "四都镇长安路22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90bb8fb29c951d8a2ee615881023d085",
+      "name": "河源市源城区高埔岗社区卫生服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "高埔岗街道商业街路口处（205国道旁）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "90c60c74add1d34b8de91fb1f4f6c0a3",
+      "name": "和平县浰源镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "浰源镇街镇中心路07号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91d25601c5c1cf938d0b21f2caa79f76",
+      "name": "龙川县贝岭镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "贝岭镇街道居委会山塘里21号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "922c640833283eeba3952819f38341f8",
+      "name": "紫金县乌石卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "紫城镇大坝桥头",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9e24774209d2e2b23607c7a202752cd1",
+      "name": "连平县元善镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "城东街39号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a02fd1a233b7f71765d9b28d3b6d0d8e",
+      "name": "紫金县好美家家政服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "金山大道37号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a51b8683f2694b99def3e512ba3c6d00",
+      "name": "和平县优胜镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "优胜镇街镇45号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "af3d34aa8836fae31c1a968187b48189",
+      "name": "瓦溪镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "瓦溪镇九树村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b06080a159e04b3aa5f23da73682f80c",
+      "name": "河源市源城区社区服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "上城街道湖滨路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b0d777bffbf12b4928e5ce6691762aca",
+      "name": "和平县长塘镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "长塘镇街镇50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b366743c62038e34aad7e90f40c7bbf3",
+      "name": "和平县合水镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "合水镇居委会街镇22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b53ba3934230e291e129d847716071c5",
+      "name": "东源县叶潭镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "叶潭镇街镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b937d3af2357c0d16ea00c76d681a3f3",
+      "name": "紫金县附城卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "新紫路285号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf4c4f8301358c5477e6f4b1478cff2c",
+      "name": "东源县灯塔中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "灯塔镇人民街114号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6853fbee57557bea316ca357b681fbd",
+      "name": "东源县康禾镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "康禾镇圩镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7bbede868e9bdc48b8a5456b4b3ea50",
+      "name": "LP连平县隆街镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "隆街镇262乡道南50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cbc2dbfe88ca281b80d52858ab2d4ada",
+      "name": "龙川县麻布岗镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "麻布岗镇隆江路26号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cdaad772594249806e8f2d0f318b8d98",
+      "name": "凤安镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "凤安镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ce837fba013b6dcf1bf9516206d1bb5c",
+      "name": "河源市勤信康养产业发展有限公司东源分公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "城规划区木京1小区C33-5地块一楼101号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d27b966401478baeb3d72f72c94dd277",
+      "name": "东源县双江镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "双江镇街南50号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d369300761a2b9ad400b19e60794b301",
+      "name": "龙川县佗城镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "佗城镇百岁街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4ca81d4c25e72a1ee65a10b8fa9d780",
+      "name": "连平县大湖镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "大湖镇福利路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d607b8791e45a220329c157a708383ce",
+      "name": "龙川县鹤市镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "鹤市镇鹤黄路32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d81c7fe86ff7e8dacd3fc006322897d1",
+      "name": "紫金县龙窝中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "龙窝镇灯光路18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d8cf3c94d6b123adf6e6d9543f9c1d15",
+      "name": "东源县漳溪畲族乡卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "漳溪乡街镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d98e53debc9f0441f4b98e7f53076d7f",
+      "name": "紫金县紫城镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "紫城镇新紫路35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dabfbdb10adebd652fa0ace0447c058e",
+      "name": "紫金县中坝卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df20a98073642bf9382fb5ed0a1c69b1",
+      "name": "龙川县廻龙镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "廻龙镇回龙街道58号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df32ee1eaa396493a04e11e39eadca3f",
+      "name": "东源县骆湖镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "骆湖镇圩镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dfbbb0ca44b0943a9722d6e454ef429a",
+      "name": "龙川县田心镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "田心镇里田路49号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e8d67a64230550c7856ea4866b03d480",
+      "name": "和平县公白镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "公白镇街镇025号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eb171799cf8047ef8ebd73c9e94c5bac",
+      "name": "东源县蓝口镇中心卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "蓝口镇新建路35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ebc63c2856a78d28be3f1d9e4ae93c9c",
+      "name": "东源县新港镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ee7d7bd54eabb94aae19089243f148aa",
+      "name": "龙川县登云镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "卫生院登云镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef469ac3e9e689fd5377751fda318f26",
+      "name": "紫金县凤安卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "凤安镇新安路44号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ef5cfde2df6a7e2b3aa7e30041c27c65",
+      "name": "龙川县义都镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "龙川县",
+      "address": "义都镇府前街63号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "efd789d7d2b75c0d71d0116174dad52f",
+      "name": "源城区源西街道综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "河源大道北西一路东25号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f17770272cc3616e7d3079d7abd93c76",
+      "name": "和平县阳明镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "和平县",
+      "address": "阳明镇东堤路51号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f29cc493e0a388f76cdf7a00d3a1941c",
+      "name": "南岭镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "南岭镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f38ca062ebaa242bea91a9e08263c989",
+      "name": "连平县绣缎镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "绣缎镇金塔路72号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4aa988e6026877b8fece8577125041b",
+      "name": "义容镇综合养老服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "义容镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f51edd7dcbb7b2cca39f327889ca15b4",
+      "name": "东源县上莞镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "上莞镇南直街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7bc1cf204b068e8845db45a2d615b70",
+      "name": "东源县银发经济服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "义合镇下屯村地块 百千万工程”人才干部培训基地10栋一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8c00390c6b11b4535211dbde9a7b471",
+      "name": "连平县颐康连乡养老服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "连平县",
+      "address": "元善镇合水桥边贸城6栋13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fadccfa8f57aa239719df69c496b6c22",
+      "name": "河源市鑫鸿福家政服务有限公司",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "紫金县",
+      "address": "紫城镇金山大道三路8号博美皇家花园5幢101-102号商铺二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fcbafb6f9b86295e0124ae1e19e2cfa1",
+      "name": "河源市源城区东埔第一社区卫生服务中心",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "源城区",
+      "address": "东埔街道华达北街18号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff1f2e2c9a14d6a5a26c15c12e03b3a6",
+      "name": "东源县顺天镇卫生院",
+      "province": "广东省",
+      "city": "河源市",
+      "district": "东源县",
+      "address": "顺天镇街镇",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

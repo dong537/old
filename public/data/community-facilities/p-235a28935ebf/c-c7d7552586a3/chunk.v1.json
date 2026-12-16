@@ -1,0 +1,584 @@
+{
+  "schemaVersion": "1.0",
+  "province": "贵州省",
+  "city": "毕节市",
+  "recordCount": 32,
+  "records": [
+    {
+      "id": "013e32c5993015ea3e8de4ca46dbf0a4",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": null,
+      "address": "毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18c5265c851c4cc187bcd8afbe3c5333",
+      "name": "九驿街道办事处幸福社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "大方县",
+      "address": "九驿街道办事处幸福社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "24573a847e1e4a899a401ded8385515a",
+      "name": "五里岗街道五里岗社区养老服务站",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "威宁彝族回族苗族自治县",
+      "address": "A区1号楼大数据中心旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3540a897010caa9f697dad73b838e2ae",
+      "name": "黔西黔灵女家政有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "黔西市",
+      "address": "黔西县莲城街道文化东路地质队旁14号门面二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "427a1c6c44bf40f087535edce0cb8e23",
+      "name": "双堰街道杨柳社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "双堰街道杨柳社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "437079e60018c80ff868b841832b1099",
+      "name": "碧阳街道大兰社区日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "七星关区",
+      "address": "碧阳大道170号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46b47aa0b765870214a72779c89f4e24",
+      "name": "苏州凯捷盛健康科技服务有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "六盘水市六枝特区人民路清水湾3号楼1单元8-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49ac62a09e5a4a788e954c63883bb7c5",
+      "name": "市西街道办安家井社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "七星关区",
+      "address": "安家井翠西苑T6栋2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58df5ac7bfff1fcabf6808e40304aaae",
+      "name": "黔西林东医院有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "黔西市",
+      "address": "莲城大道108号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5affd5756b277a84bb24dc412d3285d7",
+      "name": "毕节禾康智慧养老产业有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "七星关区东街道珠市路3号毕节市民政局社会组织孵化基地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5c29fe4078814510a0f448faee507689",
+      "name": "海边街道大洼塘社区养老服务站",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "威宁彝族回族苗族自治县",
+      "address": "海边街道迎海江畔8栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e7d5f2112c24f2a8cc0cfc6ce0fb1b9",
+      "name": "金沙县民兴街道金槐社区日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "金沙县",
+      "address": "民兴街道金槐社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "63fa3f2006ba5f5db208a058932fb27b",
+      "name": "织金逸康肾病医院",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "绮陌街道半岛国际温泉B区7栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66d68e975692e4220949d933323ffc6e",
+      "name": "毕节米乐养老产业有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "黔西市",
+      "address": "黔龙新城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "685ea6ea77c1b235b438eeb440eeedf8",
+      "name": "贵州淇淇家政服务有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "黔西市",
+      "address": "黔西县莲城办事处福临国际门面5-2",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "72d3e92300754b289fb6faba4e2b4221",
+      "name": "赫章县汉阳街道卸旗社区日间照料服务中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "赫章县",
+      "address": "汉阳街道卸旗社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "74ab526ab85e4d9387dfd93da24451cc",
+      "name": "利园街道蟠龙社区综合养老服务中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "纳雍县",
+      "address": "利园街道蟠龙社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "79438d300fa40ddf011b85022c5d9dc1",
+      "name": "黔西南州瑞祥家政服务有限公司贵阳分公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "黔西市",
+      "address": "毓秀街道合群路291号B栋1层1号、2层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7c06f7d99f6a96d92f787783bffa4b86",
+      "name": "贵州康禾家政有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "绮陌街道官塘桥旁官塘壹号3单元17层5号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7e5454aef8024b91b05a9404c2e54a77",
+      "name": "纳雍县利园社区综合养老服务中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "纳雍县",
+      "address": "利园街道利园社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "84a25025739049afade17d04a4dddcde",
+      "name": "雄山街道平山社区养老服务站",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "威宁彝族回族苗族自治县",
+      "address": "雄山街道办事处旁边",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "937eb781806319119835a4fb0ebe6feb",
+      "name": "贵州亲邻康养护理服务有限责任公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "绮陌街道半岛温泉B区大门005号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac6fbbb5ec761e702659e93c91ff168e",
+      "name": "毕节米乐养老产业有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": null,
+      "address": "明郡悦府小区7栋201",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac9b85ffcc1b4353add73e2838dcf4ec",
+      "name": "麻园街道杨家塘社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "七星关区",
+      "address": "杨家塘社区花鸟市场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ae4ab790bbef1fa425cd055a72d481fa",
+      "name": "黔西市银源流养老服务有限责任公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "黔西市",
+      "address": "莲城街道莲城社区阳光大道明德新城商区B栋三楼301号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b96e42863cdc44ea04c69f5e0c56451e",
+      "name": "贵州省布整堂养老服务有限公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "双堰街道星秀路血站旁",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d121333111a94447be25e28248a8c795",
+      "name": "赫章县汉阳街道银田社区居民委员会",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "赫章县",
+      "address": "汉阳街道银田社区1号扶贫车间1楼3、4、5号门面",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d66b97108d72428d8e530a76a108450d",
+      "name": "市西街道办翠屏社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "七星关区",
+      "address": "翠屏路创美八号地块",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ead3a70cadfbf56f9b7c679fd273430a",
+      "name": "黔西市银源流养老服务有限责任公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": null,
+      "address": "黔西市莲城街道莲城社 区阳光大道明德新城商区B栋三楼 301号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f3ba6bf8bdcc494bba5cf8b3de29f018",
+      "name": "牛场镇群裕社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "织金县",
+      "address": "牛场镇群裕社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8b10aa30cd146ae9805885b23e114a6",
+      "name": "红旗街道办事处西南社区老年人日间照料中心",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "大方县",
+      "address": "红旗街道办事处西南社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fb9bfc4084e72082f3d63302c5d0b320",
+      "name": "贵州银帆养老发展有限责任公司",
+      "province": "贵州省",
+      "city": "毕节市",
+      "district": "黔西市",
+      "address": "恭勤路115号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}

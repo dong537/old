@@ -1,0 +1,4616 @@
+{
+  "schemaVersion": "1.0",
+  "province": "河南省",
+  "city": "郑州市",
+  "recordCount": 256,
+  "records": [
+    {
+      "id": "001398c2aaf14288846905755e2ebc42",
+      "name": "寸草春晖启福尚都养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "凯旋路与兴国路交叉口向西100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "01fa3bad04764bcaa5f467a21df46827",
+      "name": "航海东路街道华钻社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "紫辰路61号正商华钻澜庭3号院2号楼东单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "043232938bbd3c5938e14d7afa703461",
+      "name": "河南康伴养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "二七区淮南街22号院19号楼东1单元9层北3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "04393b1b17c717c09511c7f67514568b",
+      "name": "郑州鸣康居家养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "滨河西路与仙航路万科七期109号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08d63f24fe089a5092dbf6a624ade047",
+      "name": "新村日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙翔嘉苑1号院2号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "08f34de827307855e53ce1db05bea4c7",
+      "name": "荥阳市索河湾社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "万山北路244号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0afc0d9388ad06dfd2d5ba3b30a8a7ff",
+      "name": "郑州满橙养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "伊河路136号综合性办公楼10层1004",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0ba44e2e193940c09a1a94a0b2c2a67d",
+      "name": "中铁社区碧桂园天悦日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "一大街经南六辅路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c296eee9aeb4a70bb38e4231d4a2174",
+      "name": "城东路街道电院社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "商城路128号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0c94d751adc68ed3243cb70ba8dbbe7c",
+      "name": "郑州悦华享悦养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "航海路北、桐柏路东啟福国际3号楼中企国弘商业座19层1909号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0de3bfe6c2dbba093fbecf3bf7e182e7",
+      "name": "郑州市中原区泉森养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "棉纺西路4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e368f8b0a2f45feac74201531f746d0",
+      "name": "人和路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "梁庄街与刺绣路东200米 荆胡五号院3栋",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e444815ed0bdf3eeacc8c5bca86fb2a",
+      "name": "郑州尚百帮科技服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "航海路与嵩山路交叉口西北角东方文化大厦B座13层1305",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0e5aed9ce7bc7e214f840f3ff7017aee",
+      "name": "索河街道兴华社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "兴华路38-5",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "0f0dbf75d8655b9eee6dbd6ea6127fd5",
+      "name": "仟泰健康产业有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "京广路街道漓江路与连云路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1010c37dad4442f69f0d753462207415",
+      "name": "润城社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "永平路15号院15号楼1501室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "10fbb50350661cc5fe8605616a3e7f06",
+      "name": "前程办事处螺蚳湖日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "螺蚳湖临时安置区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1264f5b6f6fb4d3fbf6446e11c404595",
+      "name": "康平社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "农业东路109号院14号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1312f6aa3d5291139eef70e8f0ff13d4",
+      "name": "郑州市中医院中原路院区医养结合中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "中原西路191号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "13a6ac9dbab7433088541c0f4b9ad9a9",
+      "name": "人和路街道荆胡七号院社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "大学南路荆胡7号院12号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "152e3d620466906f17a7b1fc4558c311",
+      "name": "郑州创智知年健康管理有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "建中街街道政通路66号院5号楼1单元14层1418号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "17cd9e37fdc84c4fa91bc7ae12d32d22",
+      "name": "郑州高新区梧桐办事处养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州高新技术产业开发区月桂路瓦屋李商业4楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "189fb5b1be2e4256bcbacac378b8b417",
+      "name": "龙翔嘉苑五号院南录庄日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙翔嘉苑5号院7号楼3单元1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "18d97a6129db4c3db99428da7e157dbc",
+      "name": "南岗社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "西周路与列里路交叉口向南200米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "199b433670f4495d9d05c3e201d40ec5",
+      "name": "郑州高新区枫杨办事处公园道社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "迎春街53号公园道1号南苑2号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1bd5e729fc15465b869c0e638b8ff67d",
+      "name": "国庄社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "乘风路与凌霜东路锦龙花园1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1cb5460e8762e628fc1b8034f9e5362f",
+      "name": "河南系鸿人力资源服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "伏牛路汝河路交叉口汝河小区62号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1d22ded8805617ee390a78150dfc0451",
+      "name": "郑州幸福到家家政服务有限公司分公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "建设北路中州官渡世纪花园",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1eca9b2a2740443bbc8a812827439818",
+      "name": "河沟王社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "管城回族区至德街圃田嘉园北院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "1ef360a2a5903dd0fcfce410e304260f",
+      "name": "河南维亿康护医疗服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州航空港经济综合试验区新港办事处航南新城顺之街82号一二层，81号二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "217b1518b6744cd0bb9f1048eb965d25",
+      "name": "宇通一号院日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "凌霜西路龙美街交叉口和谐家园1号院11号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "221f23fa4707496fa8f82bf778ce5ed6",
+      "name": "千宁街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "大地东方名都3号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2554bde744404e5fa82705f0fbed34a9",
+      "name": "航海东路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "灵隐路9号航海东路社区办公楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2583e69f587647c689d328c4e7f5c815",
+      "name": "丰庆路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "杲村滨河家园西院综合楼1-3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "260c0a62bd704adc8a63763c7fff6fc9",
+      "name": "大学路街道祥和社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "大学北路9号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2773ec1f68f09ce28c77a5cdf57c46ae",
+      "name": "郑州煤炭工业有限责任公司总医院医养中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "矿区西街44号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b0cfb581fa12ce11047e58104acc44c",
+      "name": "河南智慧云居家养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "瑞达路96号创业中心1号楼D608",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2b5202d8940a40caa1e77a8713a6bf17",
+      "name": "王新街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "七里河北路与圃田西路交叉口晖达新天地小区1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e1500e8c0df4b78125e83b49525d5e9",
+      "name": "河南豫橙养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑开大道71号恒通国际广场号楼9层909",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2e2758709f0ab3a1d64d02930d57b53f",
+      "name": "郑州宁合居养老有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "广惠街办事处文博路与宝峰街交叉口博士园西园二号楼二单元第6号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f55b1989f8740b394f16da937762614",
+      "name": "陇海马路街道紫薇社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "新郑路40号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f673c15dc6542cfbd117f33cb4dd222",
+      "name": "福华街街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "政通路1-73号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2f7a1f00d0194b69b0664602b96ed996",
+      "name": "杜岭街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "彭公祠街6号楼1层1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "2fed2bd581e84e61887a0b8501aed56e",
+      "name": "明德街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "薛岗街与孟庄北街交叉口西南角广电天韵27号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "30485f70991946479e29d8398f5d5e69",
+      "name": "永平路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "商都路21号财信小区6号楼1单元2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "31fd02e4146849e8a7adb7c23f856131",
+      "name": "郑州市馨家苑社区服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "嵩山南路85号院嵩山社区三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "32f4315be0c74c3388ff1beca28c2707",
+      "name": "庙张社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "中兴路与相济路交叉口向北200米路北庙张社区党群服务中心5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "334162603449af24f84003dea6e4223a",
+      "name": "郑州慧泽颐居养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "河南自贸试验区郑州片区（郑东）如意西路99号楷林大厦8层808",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "36c95e148b224a959f6e8b746fb5d480",
+      "name": "丰庆路街道观澜苑社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "文化路金水湾观澜苑北2门，丰庆路观澜苑社区养老服务中心五层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "37d6bad4a6a24fbcb29cc4f0d01fe2bc",
+      "name": "锦祥社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "锦瑞路与龙美街交叉口南100米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "384069a94dea471990e1b324b58840b4",
+      "name": "南阳新村街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "农业路南阳路交叉口向西100米路西（南阳新村街道党群中心院内）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "38d1188b2dfed7d466816b7fd3ab17bf",
+      "name": "仟泰健康产业有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "航海西路街道工人路与汝河路交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3ad383e940674538bc2abe0822ff558c",
+      "name": "榆林社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "商都路33号五洲小区12号院28号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3b78ce635b848e57fcaec50d100aac42",
+      "name": "河南康乃馨居家养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "金水区文化路与红旗路交叉口聚合大厦808B室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3bfb9be51b243e718f63aeb1f2db36ae",
+      "name": "河南尚颐丹溪健康科技有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "航空港经济综合实验区护航路以南长安路以西30号楼101.201.301.401",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3d5bf983aa0e4e1d9fc4d19cc88c64fc",
+      "name": "郑州市中原宝莱银龄养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "建设路街道中原路43号附18",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3e5a8df0dbcdb7272a3ad8d384608983",
+      "name": "河南长护养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "二七区锦绣街13号3号楼3层304号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "3fd5ad1949b24b3e82efac881d218800",
+      "name": "二里岗街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "货站街城东路铁路新村124号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "44c7b72f33574ccb95ce46b5ed622235",
+      "name": "陈三桥社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "陈三桥社区西院广场北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "453655104d994d44a42a3ca62ea5d8f4",
+      "name": "贾陈社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "贾陈社区服务中心三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "46d4291770ef4eefa23aa0ec77a9fab0",
+      "name": "豫兴路办事处有色地质家园社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "有色地质家园B区北门东侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4843732d67fc45938c340a6f9bdffad8",
+      "name": "人和路街道王胡砦社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "南溪路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "48920e22248e4e54981620d8eac6c109",
+      "name": "磨李社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "小夏街磨李社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4987216d6bfa48e593da41a587ff4575",
+      "name": "普惠社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "卢浮公馆一期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49b1a1a7fea2d19ace7ba99379b43440",
+      "name": "郑州福寿康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "祥云路1号1号楼1-2层114号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "49ec1689aa43b26ae08fcd55cb88f52e",
+      "name": "郑州旭日养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "陇海西路55号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4be4069dbc604ea8b3f777f0605e39c6",
+      "name": "郑州高新区双桥办事处养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "开元路长椿路向西郭村社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c0b3fa258d04df7994b25f4a0d1fc94",
+      "name": "小店社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "永平路东周路交叉口向北100你路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4c7a56ecc110007b1c6ad120c62b8f21",
+      "name": "中牟县涵旭照护服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "解放路人和花园3号院6号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d1ee703edaa4b28b22ef044b695083e",
+      "name": "福华街街道京广家园南社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "铁道京广家园1期12号楼2单元2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "4d8385cb490b90c35a2dc14a8a5143cd",
+      "name": "巩义市长护义康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "巩义市",
+      "address": "紫荆路街道紫荆路31号金岭大厦910号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5262a9c86f8741d689ebe05f7c41d8ce",
+      "name": "祭城社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "盛和街 2 号附 195 号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5415a5fc42207341c6428d5c1026a88f",
+      "name": "中牟县涵旭照护青年路东大街日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "青年路街道办事处养老服务中心东大街社区日间照料中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54629415ddc44762a861a6830e84cc52",
+      "name": "大平矿社区康邸综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "大平煤矿工人新村",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "54bd5794987a4dcfa93151a57d6dd98c",
+      "name": "国基路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "杓袁北路保利海德公园5号院19号楼209号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "55f3fe5f00f94333b3e99db554f6ba4d",
+      "name": "龙源路办事处养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州郑东新区龙中州大道三全路源嘉苑2期G6楼龙源路办事处养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5633d56183a545e4a23da838ffc6fa81",
+      "name": "新密市城关镇西瓦店慈祥花综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "城关镇西瓦店社区内6号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "565479e84927478fbe0c16424fa30464",
+      "name": "嵩山路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "刘砦社区2号院3号楼底层一，二层商业用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "56bc27746c0c45658b736d9090fefc87",
+      "name": "东大街街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "城东路59号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "572afc08f236d0b51ab530a5978a2c10",
+      "name": "郑州市中原区莲湖街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "阳光花园小区169号北商36-37号商铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "581bff410dd04ce5a2bb4202ff12de35",
+      "name": "郑州市中原区昊昇养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "工人路与淮河路交叉口东南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "58a19d5025cb4413ad6f9dbd007a190c",
+      "name": "龙兴嘉苑三号院日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙兴嘉苑3号院5号楼1层、2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5b775591445a4ceb93f178378d33464e",
+      "name": "裴沟矿社区惠舒苑综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "河南郑州新密市来集镇裴沟矿社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5d8ee22c8ce948f36dbf5985f9ed4dbe",
+      "name": "紫荆山南路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "管城区众城街与紫辰路交叉口紫荆山南路街道养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e344490137445a49b72bc63fb052cab",
+      "name": "恒兴嘉苑社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "博学路38号社区卫生服务中心4-6层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5e9cb33d79b29fb08cbd3825e168c3ae",
+      "name": "郑州高新区双桥办事处沟赵社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "高新技术开发区池杉街10号锦和苑B区6号楼1单元一、二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "5fcd64d73b6db9e159d8f857208fb0b5",
+      "name": "河南蓝曦健康管理服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6019c3afe00944e1b551cc1382c5b8ee",
+      "name": "小岗刘社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "秦岭路215号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "60ef271968904afe933af21cb035730d",
+      "name": "陈岗社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "熊儿河路与中兴路交叉口西北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "611fb37ccac544bdb380121337e5284b",
+      "name": "丰产路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "丰产路姚砦路党群服务中心三楼养老服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "616ee3c286734fceabd4e4a8803447a6",
+      "name": "东风路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "东风路街道东风路与文峰街交叉口向北160米路东3-3号2层8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61986884aa681767e4fbf13426f683b1",
+      "name": "河南郑小勤养老服务有限公司中原区分公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "郑上路16号院24号楼一层101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61b396f00292c8150d9889db838befa7",
+      "name": "郑州高新区梧桐办事处悦棠社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "碧桃路合欢街交叉口向北10米路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "61db5b460c61517559318c6be47ec108",
+      "name": "郑州市二七区柏裕养老服务中心(郑州市二七区五里堡街道养老服务中心)",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "嵩山北路67号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "654c9f2b7ec0b9201e96d4310a6c3424",
+      "name": "荥阳市索河养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "龙港路与滨河东路交叉口东北角瀚宇天悦湾10号院s1号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "66a12add9a624f5a8e146e320e08ede9",
+      "name": "经开区中烟社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "经开区第五大街与经南二路交叉口富田九鼎世家院内17号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "672775cf3c2f417c831b1daf0e676f39",
+      "name": "郑州高新区石佛办事处养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "电厂路以东黎明路以北香馨园9号楼5-6楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "679ae7f28a8727f01b3977d4c7f8fb9a",
+      "name": "郑州优护到家养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "西三环路289号12号楼1305",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67dca3c7b8834b6da0348f5f1411cef4",
+      "name": "白庄社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "永平路12号院白庄社区6号楼3单元",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "67f1960d4dc14472be4c44abfe21ef5d",
+      "name": "兴达路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "红宝路姚店堤社区西门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "68cc33ff427149438130a7a154b9a4b7",
+      "name": "双湖花园日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "薛岗街1号双湖花园物业中心一楼1001号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "69f60c69a275c4bbb94e6e02094f3bd9",
+      "name": "河南郑港物业服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州航空港区郑港二街郑港四路东北角郑报润园一号楼三楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6b9c81ef6be64fe0b03d9a6894a071ab",
+      "name": "南曹街道苏庄社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "豫一路苏八佳园7号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6c2327aba2af44a4a14bbc8af4902ebf",
+      "name": "中南社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "十里铺街6号院福泽门小区物业服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6e4845c8d701475391af96a6b2461631",
+      "name": "康宁社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "东方鼎盛三期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "6ed245cc9643413cb0a1476d4204bf43",
+      "name": "民祥社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "农业路与七里河路交叉口金领时代小区（3号楼 64-66号、35号楼）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "71d8ab94e7214f62b2410264b8b754b4",
+      "name": "荥阳市京城建业社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "索河路73号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7287135298fb009b72265d052415e98f",
+      "name": "郑州市中原区启福社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "孙庄北院3号楼3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73dac6cfb0cf4645ad3cf3fce74b7037",
+      "name": "十里铺社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "十里铺街8号院十里铺社区服务中心2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "73ef3db355c54a95b442abb375f230bd",
+      "name": "翡翠社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "商鼎路6号永威翡翠城",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "759f12881f384fe387249033ccbe591f",
+      "name": "大有庄社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "仁秀路高庄社区2期7栋一层、二层部分区域",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75b806985c56f1dec62a27590151ba43",
+      "name": "河南省善河健康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "广惠街街道办事处商都路与万三路交叉口向东300米七里香溪一层102铺",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "75f9017b5c874ab4a8dee711c227aaa7",
+      "name": "福禄街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "农业南路与商鼎路交叉口西北角二楼党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76a6bf49b52ac8a0101e08127e2ff508",
+      "name": "郑州市中原区四棉医院",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "棉纺西路2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "76f811c3b583487fa4f64523a3e21e28",
+      "name": "花庄社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙翔嘉苑10号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7aa5f28dd72cd4d6da1f1b5142ef6df6",
+      "name": "郑州航空港区长护医疗服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "振兴路西侧云港路北侧7幢1层107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7b970e4ba33195e4dd540126fad716aa",
+      "name": "郑州航空港郑港医院",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州航空港区雍州路与巡航路交叉口路西沃金广场",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7bcd826d6d2c4a65b4fdac6c678c131f",
+      "name": "南曹街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "豫六路滨河新居一期",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7be5082e1be64d5d886105f68ec895b7",
+      "name": "绿城百合社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "绿城百合社区绿城百合四期初阳南院、北院区社区用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "7d3eace344e0fda156b741da2477c54a",
+      "name": "郑州首慈之家养老有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "桐柏路43号院中原首慈之家护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8105167a983040c08a9f0bd920c07a21",
+      "name": "西刘庄社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "西周路与永平路交叉口向南100米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "814ace8ec7bd3353f3813798f880977a",
+      "name": "郑州航空港区臻护养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "道S102南侧5号A-2号楼3单元3层302",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "81f711dbadcf4b38b0cbf11b7ae1990f",
+      "name": "淮河路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "政通路130-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "828dad0ad6cb3317bcf9e06b7571dec6",
+      "name": "龙兴嘉苑三号院日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙兴嘉苑3号院8号楼1单元2层、3层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "836e548480dd2cb0c0c176b7664f2385",
+      "name": "新华路街道桐和社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "巩义市",
+      "address": "新华路街道桐和社区启福街2号澳龙港湾小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83ad794030b440839d130182ecd30860",
+      "name": "相济路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙子湖西路16号航院家属院物业楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "83c365bfe076c81ac1fdb6a0bcad4f9c",
+      "name": "仟泰健康产业有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "河南自贸试验区郑州片区（郑东）商务外环路28号20层04号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8484a0bd77d244678c8fd9e0c951f9dd",
+      "name": "郑州高新区梧桐办事处兰寨养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "药厂街105号兰寨新城16号楼一、二层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8597f8ed9dcd78961df0ba08c2753788",
+      "name": "龙兴嘉苑一号院花沟王社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "陈岗街与胡庄街交叉口龙兴嘉苑1号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "87ab74797c064c92bdb53d241aed6f51",
+      "name": "正弘山社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "十里铺街16号院北侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8833d699205640d4a046178d6b57e088",
+      "name": "薛岗社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "博学路与育翔路交叉口东北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "88efc3ca1945419a8b96e9f9e5242ea7",
+      "name": "南阳路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "岗杜北街15号宏益华香港城3期2号楼16-17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "898828cada84435081c26d2a2131a1e3",
+      "name": "新密市道北社区钰禄庭综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "七里岗老街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8a0ebd497bdd9a0afd4f4ec7b5ffb81c",
+      "name": "郑州亚新润康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "淮河路街道淮南街22号院19号楼东1单元5层 南1-2号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8bce5d13fb34484d911bf2e0f838afd9",
+      "name": "黄河南路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "金水东路10号阿卡迪亚东门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d0c5de2090f4984b4d68e9b7fe07a7f",
+      "name": "河南颐和智慧养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "农业东路颐和医院D座1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d662091371e6507e4eae38c4e9979fd",
+      "name": "河南康伴养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "淮南街22号院19号楼东1单元9层北3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8d75d156ee5e4eebf130ee379f46e341",
+      "name": "郑州怡护养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "煤仓北路16号61号楼1-2层105号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8dd1b1970fd5541ad506fa303e8b20df",
+      "name": "郑州首慈之家安喜养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "长江中路15号二七首慈之家安喜护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "8f71dcb6312041a49d392c4595c98626",
+      "name": "郑州百岁源养老服务有限责任公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "索华路与龙岗路交叉口西北角50米",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9144a784ca6c4bbbac71f8f6b16d39f5",
+      "name": "贾鲁街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "姚夏路77号育翔小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "91fa2d17c5094148a9e5d495daa677ae",
+      "name": "金龙社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "通泰路与商鼎路交叉口龙杰苑院内西南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92d84df2440f4c5b8c8fea8a98d17c4c",
+      "name": "人民路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "北关大街74号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "92f91bb09eb9511a91bd82acda02609b",
+      "name": "京城路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "三公路与文博路交叉口东南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9421574b5f3ac183647b706aca50d32a",
+      "name": "荥阳市五福居养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "通站路与向阳街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94311bb40f0a2ca451198f24c4d75186",
+      "name": "郑州航空港区澜舍养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "大马乡中心社区东段二期2-1-1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "948aaff940414d48acaa9f495f0615f1",
+      "name": "后贾东街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "辖区郑东新区邢庄南街1号院安和小区物业楼二层、三层201号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "949c0271dac9410592b93391ad2a82ea",
+      "name": "远大社区远大理想城日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "远大理想城59号三单元一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "94e7b9b1377b080dd3d8153f97edcda1",
+      "name": "粱湖社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州经开区第三大街梁湖社区33号楼商铺1-4号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "956f5bd38deeacc4776fd1f73f42716e",
+      "name": "瑞合大健康科技有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "河南自贸试验区郑州片区（郑东）金水东路85号雅宝东方国际广场4号楼12层1202",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "965fd7e5128b4d2e96ff6d27db01070a",
+      "name": "荥阳市火车站社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "荥阳市",
+      "address": "站北路20号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "981b724b22304cfe9c57ad8c8dcbf82b",
+      "name": "学理路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "明理路与学理路交叉口新芒果和郡小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "986bd4ec6b7b4da9960a64d7a3fa3f18",
+      "name": "海马公园社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "海马公园C区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b04618d46604acdbd51fb9df319adfa",
+      "name": "新密市西大街街道益寿苑养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "西大街街道办事处下庄河社区新庄苑小区院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9b4bb846688b41d183fa738536da31d0",
+      "name": "亚太社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "河南自贸试验区郑州片区(经开)岔河路和朝凤路交叉口向西300米路南亚太社区日间照料中心门面房107号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9cd52e0e804b3c5e8e47bad76578fb7b",
+      "name": "郑州市中原区桐柏路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "西站路62号5幢（2-4层）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9df520e84ba9481cb75b49c42b5b53d9",
+      "name": "新密市矿区办事处中康佳综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "王庄矿街东生活区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9ec74867fe4c4b15877a8b09e7acdfc6",
+      "name": "祭城路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "正光街众旺路交叉口东50米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f7c625b608fd2beda06c893b4d5d1cc",
+      "name": "郑州康悦守护养老有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "上街区",
+      "address": "登封路晨光社区16号院124-43号门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9f8a6880edeb48708e878466f40329d0",
+      "name": "郑州市金水区凤凰台街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "英协路与凤凰东路交叉口向西100米路南祥和苑小区1.2号楼3层商业裙房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "9fd21f5d08fbee5056288480e65ccdb3",
+      "name": "河南康乃馨居家养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "金水区文化路与红旗路交叉口聚合大厦808B室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a0adaf025f4548a596dce6d87670f1f4",
+      "name": "大石桥街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "金水路83号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a3125d9d919e4721b0fbb9fe19940877",
+      "name": "龙翔嘉苑8号院日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙翔嘉园8号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a40caf6b436f2febc2c9ea5c7d3eb720",
+      "name": "河南亚新润康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "康平路80号28号楼3层301",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4ca947e0fac465f9ecf153f60483939",
+      "name": "福华街街道新圃西街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "新圃西街7号3楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a4d1afea0268de5f7a205a00f112a1c5",
+      "name": "河南首慈之家健康科技有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "聚源路49号15层1504",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a59dcf975b3f764b0cc62c4910546adf",
+      "name": "郑州福寿康诚阖养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "河南自贸试验区郑州片区(郑东)商鼎路78号2单元8层818号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a637bfac0ae05349666388c0e07e6301",
+      "name": "郑州首慈之家安悦医疗服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "惠济区",
+      "address": "绿环路137号商业楼5层514号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a653c4b9492c0669d0caa9504d0f5638",
+      "name": "河南寸草春晖养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "棉纺路街道冉屯里南、朱庄大街东1号楼21层2128",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a94d7a067d4e4d7b820dda9b8c1e12c8",
+      "name": "时埂社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "时埂社区居委会六楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a96f62b46c6f450aa535932324940bc1",
+      "name": "陇海马路街道郑新里社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "新郑路111号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "a97d4aef2b5746f4a2ee5229c98a8298",
+      "name": "郑州市郑东新区馨家苑社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "博学路办事处贾岗社区党群服务中心西配楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ab8137c2eca52f9c8394204e5abe6685",
+      "name": "河南省长护医疗服务有限公司中原长护护理站",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "绿东村街道陇海路与秦岭路交叉口向南120米路西中原长护护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "abd5ae26e64e666a7355463ce3adc032",
+      "name": "郑州福寿康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "秦岭路238号院3号楼商业裙房1-2层附43号中原福寿康护理站",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ac21dfcfe05a44a6abb4f0acdf3609d7",
+      "name": "未来路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "福元路英协路交叉口向北100米路东",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "adfcb20a7ced432bb6019ca6524d692b",
+      "name": "知启街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "知启街与贾鲁街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b061f268c9c44987868e04934becbd62",
+      "name": "联盟新城社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "农业东路如意西路双河湾小区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b2793d99989fef8aac63f4a27077bf43",
+      "name": "郑州应兰家庭服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b30dc4fca458835b7f3c352eb2d86485",
+      "name": "如意湖办事处综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "农业东路与地秀街交叉口东南角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b4b5e4edd605d46f871ab8fea82a51ea",
+      "name": "郑州市满聪盈养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "兴华北街19号盛世经纬B座3层326/327号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b549d18da2ba4792b84350b8d1f8a2f7",
+      "name": "人和路街道杏苑社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "大学南路与杏苑北街宏泰建业国际城12号院22号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b8d5d3c0c7204d5aa697594168d2d2d6",
+      "name": "圃田社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "冲虚街南段圃田社区老村委会院内北楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b91569bbb8f51e62bdc66e6895f6da05",
+      "name": "龙湖办事处养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙湖中环北路与龙源东七街交叉口",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "b9c5fa56110747bc9557ee2e54161410",
+      "name": "文苑路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "文苑北路与博学路交叉口向西300米路南文苑路社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bc14a2023a2750dba420fd5b7eb79a2e",
+      "name": "新密市苟堂镇德乐苑综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "苟堂镇苟堂村31号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bd0fee8bdad143e696e3d93e352378df",
+      "name": "郑州高新区枫杨办事处万和社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "万和社区B区18号楼商铺一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "be2ea06445c40a193baca8b02f05f0f8",
+      "name": "巩义市天颐养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "巩义市",
+      "address": "建设路12号附1号3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "bf53261ae0414c26a071afbed90c3cb7",
+      "name": "侯寨街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "侯寨乡上闫垌社区",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c00eca33eb47fe5e911c9e9a0dbc034f",
+      "name": "河南瑞护达健康管理有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "高新技术企业开发区莲花街11号2号楼3单元2层35号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c0291ab05e3539cc798a13cb98e5abb1",
+      "name": "前程办事处锦绣社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州经开区前程办事处锦绣社区七号楼一楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c05124646e9d485facb38bb3855821ba",
+      "name": "姚桥社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "薛夏南街59号院14号楼与15号楼中间社区居委会",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c05fd4a8e0c7f781f81b48ab1dcaf393",
+      "name": "郑州市郑东新区舒亮养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "白沙镇康庄社区3号院北门",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c087e8b66f22434ea1509a2c560eed0a",
+      "name": "金庄社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "正光路111号金晖大厦13层、14层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c17c76038b89cf5d440986d3a0652866",
+      "name": "河南郑小勤养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "郑大南路西、南三环北12号郑飞小区综合办公楼一层郑飞物业西侧",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c31c4195281e4302bf7ab740d1982f6b",
+      "name": "八里庙社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "八里庙社区居委会一楼（宏图街6号）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3da51a0d1ee4ecfa0b9e67a3c99594b",
+      "name": "郑州市郑东新区馨家苑社区养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "财信花园6号楼1单元1、2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c3f32f7e1a4c2f73d481b9bcf03e5cf4",
+      "name": "河南道谷子大数据科技有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "郑东新区九如路51号楼6层612号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c436cfca86b41aa1ac2117e5ba6d7f87",
+      "name": "仟泰健康产业有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "惠济区",
+      "address": "三全路与长兴路交会处西北角",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c46f5fc4758c46b6ba44f2bf38048034",
+      "name": "郑州高新区梧桐办事处睿智社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "雪松路与梧桐街交叉口向南300米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c5e23d96366c4bbdb156c45ace3f3a21",
+      "name": "五州汇富社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "商都路33号4号院23号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c64aa4a834704726b62afd2bad947617",
+      "name": "李南岗社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "李南岗嘉园3号楼210-34",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c6d21dd7ea1d492791b3a14303de8af7",
+      "name": "杨金路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "杨金路街道大贺庄社区北院16号楼1-2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c741f62a9420d06847fe6133b9e24b26",
+      "name": "登封市晟康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "登封市",
+      "address": "中岳街道颍河东路与龙腾大道交叉口西北角中禾商务中心2号楼1单元6层609号、610号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c74a94db731f40d4b4d47f642f4b9991",
+      "name": "心怡路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "祥盛街60号院东方雅宝国际花园5号楼1单元1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c7ec839b1bf3467795aec198eb55a7d5",
+      "name": "北下街街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "北下街17号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8089f573c85457bb48bd4d1699255e4",
+      "name": "邢屯社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "白庄街1号附22号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c831d78b186048a7ac6c05eb826bdad0",
+      "name": "龙之梦社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "北龙湖龙翔三街与如意河东十街交叉口向北50米路东龙之梦社区党群服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "c8fe2b0f03e841768f3248f646118017",
+      "name": "郑州市中原区金桐养老院",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "西站路62号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "cf4cb53202e8f5ac8aae8e373c66e5d0",
+      "name": "馨悦苑社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "东风东路88号龙湖长城花苑物业楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d1630d8631da496e91d212a100894f66",
+      "name": "福华街街道福华南街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "京广中路90-92号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d225cf75b8f140efbffe282835c47ba0",
+      "name": "金光路办事处养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "圃田泽路良秀路尚景佳园18号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d2c26e7540a54003937beac0930e1dbc",
+      "name": "陇海马路街道陇新社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "陇海东路66号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d32fa494944418733a34107c4af885ae",
+      "name": "九如东路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "九如东路与如意河东七街交叉口北80米路东2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d4a2a34ab9004a72934ab4dc6ce93ae2",
+      "name": "花园路街道综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "花园路街道政四街3号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d6467e1ed0f2e30990ec0c1a36623131",
+      "name": "郑州友康养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "东风路街道盛世佳园一号院5号楼一层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d659a9229ba41f33caa091295d183f8c",
+      "name": "郑州德仁骨科医院医养中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "嵩山大道823号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "d89309893636c79f1c66cf00ea9f4558",
+      "name": "南关街街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "郑州管城回族区南关街道烟厂后街3号院",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "daddbba17a970731704d971d4810591a",
+      "name": "河南康宏养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "中原中路167号8号楼1层101",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "db885345d30b4598b99636d6d65535c1",
+      "name": "城东路街道郑汴路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "东明路32号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dd0848ff74d241839b4880c3dceb0dbb",
+      "name": "安平路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "康平路与永平路交叉口东南角鑫苑鑫城小区14号楼1-2层",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ddd71f48c39f4b318ac926806b64a73e",
+      "name": "新密市米村矿社区康寿馨居综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "米村镇米村街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "dec3081ad73057c395bfba19ed10c31a",
+      "name": "郑州市郑东新区关爱鹊群养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "商务外环12号绿地世纪峰会507室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "df6fdc7791e54824850b74f652a2d9cb",
+      "name": "鑫苑花园社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "金水东路7号院6号楼1楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e22893c6503167da7b545c0097612831",
+      "name": "郑州康润养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "上街区",
+      "address": "登封路晨光社区16号院124-43号门面房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e487b1a72ee2c8607c586e3d21afbde7",
+      "name": "河南康乃馨居家养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "金水区文化路与红旗路交叉口聚合大厦808B室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "e57a3647f19b59a63e9746b94e6adc80",
+      "name": "郑州科博家政服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "南溪路13号1单元901室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eadd7982ebb04904ba94eb0452330b7c",
+      "name": "中兴路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "中兴路金鹏时代",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ec38eb2adc594a3b8d34ef963dc74288",
+      "name": "如意东路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "如意东路9号蓝水岸活动用房",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eccea0ff97f2752949ccdf9fe9a1d73d",
+      "name": "郑州慧泽颐居养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "河南自贸试验区郑州片区（郑东） 如意西路99号楷林大厦8层808",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ecf7f2e6abfc40c6bf288db0e391bf6e",
+      "name": "天时路社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": null,
+      "addressStatus": "suspect",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ed7c81f2e7b7a3300bf22f034ebf07af",
+      "name": "河南长护养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "锦绣街13号 3号楼3层304号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "eef75569be1a4a56b294b573aca061b3",
+      "name": "北林路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "金水区",
+      "address": "广电南路10号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f003be0b308e98cdbbe7e052a7f0efe2",
+      "name": "郑州市郑东新区维歌社会工作服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "康平路79号1号楼8层813号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f02fdfae9ecb1cab872c5efa4c873567",
+      "name": "河南康乃馨居家养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "惠济区",
+      "address": "金水区文化路与红旗路交叉口聚合大厦808B室",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0be5e68d8563cb90d0df0d8c610208c",
+      "name": "中牟县立博社工服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "大孟镇信王村东南地",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f0cae2f200844872a33179520e49a615",
+      "name": "经开区格林社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "明湖办事处第七大街经南五路",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f165d95544104a5cb2c9a7f120a448e7",
+      "name": "新密市气象街社区秋斓居综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "气象街45号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f1d4d37a80ea71efd5bd041cc5b0f8cc",
+      "name": "郑州市汝河路社区卫生服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "航海西路1号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f40a1c5b00a44ec7bde661ac95b64ced",
+      "name": "龙文嘉苑日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州郑东新区龙文嘉苑龙文日间照料服务中心",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f42ccdb82b3d1fb7a32480a6ffb3a525",
+      "name": "郑州悦华清悦养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州航空港区长安路与桥航路交叉口郑港第二市民服务中心2楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4931b244ac04dbf823f4951077ce877",
+      "name": "陇海马路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "陇海东路61号院内",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f4b53325aebb4077b23dfa212b3240ef",
+      "name": "新密市青屏街街道佬能蔸综合养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "新密市",
+      "address": "嵩山大道西段907号后院配楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f51bec3b6da23bdacd3503a55f418bf4",
+      "name": "十八里河街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "管城回族区",
+      "address": "郑新路与贺江路交叉口向西200米路南绿都紫荆华庭雅园北门5楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f5a69825a612987046d88296f06814ea",
+      "name": "郑州七彩生活物业管理有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "郑州航空港经济综合实验区归航路33号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f61a198e5a5d562a23e7b2a6f371f391",
+      "name": "江山路街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "惠济区",
+      "address": "寸草春晖养老护理（苏屯院）",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f683676ac18441bcb604887c3453ee66",
+      "name": "正光街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "正光街众旺路交叉口东50米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f6daf4aeb0c56d8fe2478e7833ca2e24",
+      "name": "郑州阳光大姐家政服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "商都路东段北侧8号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f7e9b488ddfc4b0387afbfc9e3e49574",
+      "name": "智荟园日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "经南五路第三大街",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "f8c73f604b0a57cd7e74e6b50777a9e0",
+      "name": "新城街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "惠济区",
+      "address": "万科天伦紫台三期11号楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fa0dcc4f27e14711a286daa47dd872c7",
+      "name": "宏图街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "宏图街与黄河南路交叉口向西150米路北",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "faae5135e6f843cbb8218e83a0d684eb",
+      "name": "春华街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "龙子湖街道办事处春华街社区农大家属院物业楼二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fafeae1b2810487c9b427a1e41ee03bb",
+      "name": "万安街社区日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "万安街与祥盛街交叉口向南50米路西",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fc06cdef0177fa996649d655e63dfb7c",
+      "name": "中牟县春和养老服务有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中牟县",
+      "address": "建设路北路13号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "fed7a679955547b38b13b55327fa3cfb",
+      "name": "建中街街道养老服务中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "二七区",
+      "address": "陇海中路38号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff7c58c8261c605ae65d7971ce042eb4",
+      "name": "沃蓝厚澄健康养老管理有限公司",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": "中原区",
+      "address": "金水区花园路街道花园路85号22层A号",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    },
+    {
+      "id": "ff8b6daa3a134c0998e455e3a5ea059a",
+      "name": "尚景秀园日间照料中心",
+      "province": "河南省",
+      "city": "郑州市",
+      "district": null,
+      "address": "圃田泽路良秀路路东北角初心大食堂二楼",
+      "addressStatus": "recorded",
+      "facilityClass": "村级/社区设施",
+      "source": {
+        "id": "mca-community-20261215",
+        "publisher": "民政部全国养老服务信息平台",
+        "title": "全国养老服务信息平台-社区养老服务机构和设施全量导出",
+        "url": "https://yanglao.mca.gov.cn/#/index/communityServiceList",
+        "asOf": "2026-12-15",
+        "license": "公开可引用"
+      }
+    }
+  ]
+}
