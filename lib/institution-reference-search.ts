@@ -508,6 +508,13 @@ export function referenceListHref(params: ReferenceSearchParams): string {
 
 export function safeReferenceReturnPath(from: string | null): string {
   if (from === '/') return '/';
+  const card = from && from.length <= 1536
+    ? /^(\/quanguo\/cankao\/[^#\r\n]*)#(ref-card-[a-z0-9-]{1,120})$/.exec(from)
+    : null;
+  if (card) {
+    const validated = safeReferenceReturnPath(card[1]);
+    return validated !== listPath ? validated + '#' + card[2] : listPath;
+  }
   if (!from || from.length > 1536) return listPath;
   if (from.startsWith('/?') && !/[#\r\n]/.test(from)) {
     const params = new URLSearchParams(from.slice(2));
@@ -519,7 +526,7 @@ export function safeReferenceReturnPath(from: string | null): string {
       if (key === 'page' && (!/^[1-9]\d*$/.test(value) || !Number.isSafeInteger(Number(value)))) return listPath;
       seen.add(key);
     }
-    return seen.has('province') && seen.has('city') ? from : listPath;
+    return seen.has('province') && seen.has('city') ? listPath + '?' + params.toString() : listPath;
   }
   const provincePage = /^\/quanguo\/cankao\/sheng\/([a-z0-9]+(?:-[a-z0-9]+)*)(?:\/page\/([1-9]\d*))?\/$/.exec(from);
   if (provincePage) return !provincePage[2] || Number.isSafeInteger(Number(provincePage[2])) ? from : listPath;

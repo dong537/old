@@ -68,7 +68,7 @@ export function DirectoryView({ institutions, districts }: { institutions: Insti
     event.currentTarget.href = sitePath(compareUrl(currentSelection().ids, currentUrl));
   };
   const navigationEvents = { onClick: syncSelection, onAuxClick: syncSelection, onContextMenu: syncSelection };
-  return <DirectoryNavigation><div className="directory-flow">
+  return <DirectoryNavigation committedQuery={params.toString()}><div className="directory-flow">
     <div className="directory-filter-band">
       <DirectoryFilters key={result.q} q={result.q} district={result.district} districts={districts} counts={counts} feeFilters={result.feeFilters} feeCounts={feeCounts} compare={compare} onNavigate={syncSelection} />
     </div>

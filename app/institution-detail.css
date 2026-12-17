@@ -204,3 +204,27 @@
   .detail-photos { grid-template-columns: minmax(0, 1fr); }
   .detail-photos img { height: auto; max-height: 280px; }
 }
+
+/* Compact facts without changing body reading order or source visibility. */
+.institution-detail-page--mca { --detail-content-width: 1080px; }
+.institution-detail-page--mca .detail-hero { padding: clamp(12px, 2vw, 24px); }
+.institution-detail-page--mca .detail-hero-summary { margin-top: var(--site-space-3); }
+.institution-detail-page--mca .detail-hero-summary > div { padding-block: var(--site-space-2); }
+.institution-detail-page--mca .detail-key-facts { margin-top: var(--site-space-2); }
+@media (min-width: 768px) {
+  .institution-detail-page--mca .detail-hero-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .institution-detail-page--mca .detail-hero-actions { border-top: 0 !important; }
+  .institution-detail-page--mca .detail-summary-source { grid-column: 1 / -1; }
+  .institution-detail-page--mca .detail-key-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--site-space-4); }
+  .institution-detail-page--mca .detail-key-facts > div { display: block; }
+}
+@media (max-width: 767px) {
+  .institution-detail-page--mca .detail-shell { width: calc(100% - 24px); }
+}
+
+/* Company records keep a reading measure on wide displays. */
+.institution-detail-page--registry { --detail-content-width: 760px; }
+.institution-detail-page--registry .detail-breadcrumb { flex-wrap: wrap; gap: 0 var(--site-space-3); white-space: normal; }
+@media (max-width: 479px) {
+  .institution-detail-page--registry .detail-shell { width: calc(100% - 24px); }
+}

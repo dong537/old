@@ -105,3 +105,12 @@ export function ensureSelfCanonical(html: string, canonicalUrl: string): string 
   }
   return `<head>${link}</head>${html}`;
 }
+
+
+export function hasMetaRefreshRedirect(html: string): boolean {
+  for (const match of withoutNonMetadataMarkup(html).matchAll(META_TAG)) {
+    const attrs=attributes(match[0]);
+    if (attrs.get('http-equiv')?.trim().toLowerCase()==='refresh' && /^\s*\d+(?:\.\d+)?\s*;\s*url\s*=/i.test(attrs.get('content')??'')) return true;
+  }
+  return false;
+}

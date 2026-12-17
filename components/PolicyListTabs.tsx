@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useMemo } from 'react';
 import { DirectoryPager } from '@/components/DirectoryUi';
+import { DirectoryNavigation } from '@/components/DirectoryNavigation';
 import {
   officialPolicyLink,
   queryPolicyDirectory,
@@ -22,6 +23,30 @@ const tabs: { key: PolicyDirectoryType; label: string }[] = [
   { key: 'all', label: '全部资料' },
 ];
 
+export function PolicyDirectoryHeading({ readCurrentType = false }: { readCurrentType?: boolean }) {
+  return readCurrentType ? <CurrentPolicyDirectoryHeading /> : <PolicyHeading news={false} />;
+}
+
+function CurrentPolicyDirectoryHeading() {
+  const params = useSearchParams();
+  return <PolicyHeading news={params.get('type') === 'zixun'} />;
+}
+
+function PolicyHeading({ news }: { news: boolean }) {
+  const title = news ? '官方资讯动态' : '政策与规范';
+  return <>
+    <nav className="policy-breadcrumb" aria-label="面包屑">
+      <Link href="/">首页</Link><span aria-hidden="true">/</span><strong aria-current="page">{title}</strong>
+    </nav>
+    <header className="policy-page-head">
+      <div>
+        <h1>{title}</h1>
+        <span>{news ? '浏览养老服务领域的官方公开消息。' : '查阅养老政策、法律法规和标准规范。'}</span>
+      </div>
+      <Link href={news ? '/zhengce/' : '/zhengce/?type=zixun'}>{news ? '查看政策与规范' : '查看官方动态'}</Link>
+    </header>
+  </>;
+}
 function formatDate(value?: string) {
   return value?.slice(0, 10) ?? '';
 }
@@ -120,12 +145,12 @@ export function PolicyListTabs({
   const returnHref = directoryHref(result.type, result.q, result.page);
   const isEditorialNews = result.type === 'zixun' && !result.q && result.page === 1;
 
-  return <div className="policy-directory-workspace">
+  return <DirectoryNavigation committedQuery={searchParams.toString()}><div className="policy-directory-workspace">
     <div className="policy-directory-tools">
       <nav className="policy-category-nav" aria-label="政策咨询分类">
-        {tabs.map((tab) => <Link
+        {tabs.filter(tab => result.type === 'zixun' ? tab.key === 'zixun' : tab.key !== 'zixun' && tab.key !== 'all').map((tab) => <Link
           key={tab.key}
-          href={directoryHref(tab.key)}
+          href={directoryHref(tab.key, result.q)}
           aria-current={result.type === tab.key ? 'page' : undefined}
         >
           {tab.label}<span>{counts[tab.key] ?? 0}</span>
@@ -137,33 +162,33 @@ export function PolicyListTabs({
           <p>资料检索</p>
           <h2 id="policy-search-title">按标题、文号或发布单位查找</h2>
         </div>
-        <form action={sitePath('/zhengce/')} method="get" role="search">
+        <form action={sitePath('/zhengce/')} method="get" role="search" aria-label="搜索当前政策分类" data-search-focus-results>
           {result.type !== 'zhengce' && <input type="hidden" name="type" value={result.type} />}
           <label className="sr-only" htmlFor="policy-keyword">关键词</label>
-          <input id="policy-keyword" name="q" type="search" defaultValue={result.q} maxLength={80} placeholder="输入政策名称、文号或发布单位" />
+          <input key={result.type + ":" + result.q} id="policy-keyword" name="q" type="search" defaultValue={result.q} maxLength={80} placeholder="输入政策名称、文号或发布单位" />
           <button type="submit">查询</button>
         </form>
       </section>
     </div>
 
-    <section className="policy-directory-results" aria-label="政策资讯查询结果">
+    <section data-directory-results className="policy-directory-results" aria-label="政策资讯查询结果">
       <div className="policy-results-head">
         <div>
           <p>{result.type === 'zixun' ? '资讯动态' : '文件目录'}</p>
           <h2>{tabs.find((tab) => tab.key === result.type)?.label}</h2>
         </div>
-        <p>找到 <strong>{result.total}</strong> 条真实资料</p>
+        <p role="status">找到 <strong>{result.total}</strong> 条真实资料</p>
       </div>
 
       {result.q && <div className="policy-current-filter">
         <span>当前关键词：<strong>{result.q}</strong></span>
-        <Link href={directoryHref(result.type)}>清除关键词</Link>
+        <a href={sitePath(directoryHref(result.type))} data-search-focus-results>清除关键词</a>
       </div>}
 
       {result.total === 0 ? <div className="policy-empty" role="status">
         <h2>没有找到匹配资料</h2>
         <p>请缩短关键词，或改用标题中的核心词、文号、发布单位再次查询。</p>
-        <Link href={directoryHref(result.type)}>重置当前检索</Link>
+        {!result.q && <Link href={directoryHref(result.type)}>重置当前检索</Link>}
       </div> : isEditorialNews
         ? <NewsFeature items={result.items} returnHref={returnHref} />
         : <PolicyRows items={result.items} returnHref={returnHref} />}
@@ -171,10 +196,10 @@ export function PolicyListTabs({
       <DirectoryPager
         page={result.page}
         pageCount={result.pageCount}
-        hrefFor={(page) => directoryHref(result.type, result.q, page)}
+        hrefFor={(page) => sitePath(directoryHref(result.type, result.q, page))}
         label={`${tabs.find((tab) => tab.key === result.type)?.label}分页`}
         hint={`共 ${result.total} 条`}
       />
     </section>
-  </div>;
+  </div></DirectoryNavigation>;
 }

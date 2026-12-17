@@ -19,9 +19,9 @@ export function HomeServiceLazyFacts({ id }: { id: string }) {
       setState({ kind: 'ready', facts: mapHomeServiceDetail(await response.json(), id) });
     } catch { setState({ kind: 'error' }); }
   }
-  return <details className="home-service-lazy" onToggle={event => {
+  return <details className="home-service-lazy browse-disclosure" onToggle={event => {
     if (event.currentTarget.open && state.kind === 'idle') void load();
-  }}><summary>按需查看服务时间、范围与费用</summary>
+  }}><summary>服务时间、范围与费用</summary>
     {state.kind === 'ready' ? <dl>
       <div><dt>服务时间</dt><dd>{shown(state.facts.serviceTime)}</dd></div><div><dt>服务范围</dt><dd>{shown(state.facts.serviceRange)}</dd></div><div><dt>范围说明</dt><dd>{shown(state.facts.serviceRangeNote)}</dd></div><div><dt>上门费用</dt><dd>{shown(state.facts.feeText)}</dd></div>
     </dl> : state.kind === 'error' ? <p role="status">详情暂时无法读取，可进入机构详情或官网原页核对。</p> : <p role="status">正在读取这家机构的公开详情…</p>}

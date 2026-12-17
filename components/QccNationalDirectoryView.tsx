@@ -11,6 +11,7 @@ import { GUANGDONG_PROVINCE_SLUG, guangdongCityOptions, unifiedQccListHref } fro
 import { sitePath } from '@/lib/site-path';
 import { DirectoryPager, ListSkeleton } from './DirectoryUi';
 import { DirectoryNavigation } from './DirectoryNavigation';
+import { RegionPicker } from './RegionPicker';
 
 type LoadState =
   | { status: 'loading' }
@@ -52,11 +53,13 @@ export function QccNationalDirectoryContent({ manifest, index, guangdongIndex = 
 
   return <DirectoryNavigation><div className="directory-flow">
     <section className="directory-filter-band" aria-label="查找条件">
-      <details ref={filterRef} open className="filter-panel directory-filter-panel">
+      <details ref={filterRef} open className="filter-panel directory-filter-panel browse-disclosure qcc-filter-disclosure">
         <summary className="cursor-pointer text-[16px] font-semibold text-ink">查找条件</summary>
         <div className="mt-4 flex flex-col gap-4 border-t border-hair pt-4">
-    <form action={sitePath('/quanguo/zhuti/')} method="get" aria-label="选择省份和城市" className="flex flex-col gap-3">
-      <div className="flex min-w-0 flex-col gap-1"><label htmlFor="national-province" className="text-[13px] font-semibold">省级地区</label><select id="national-province" name="province" value={draftProvince} onChange={event => setDraftProvince(event.target.value)} className="input"><option value="">选择省份</option>{provinceOptions.map(province => <option key={province.slug} value={province.slug}>{province.name}（{province.count === null ? '独立快照' : province.count.toLocaleString('zh-CN') + ' 条'}）</option>)}</select></div>
+    <form action={sitePath('/quanguo/zhuti/')} method="get" aria-label="选择省份和城市" className="qcc-region-form">
+      <input type="hidden" name="province" value={draftProvince} />
+      <RegionPicker id="national-province" label="省级地区" value={draftProvince} placeholder="选择省份"
+        onChange={setDraftProvince} options={provinceOptions.map(province=>({value:province.slug,label:province.name+'（'+(province.count===null?'独立快照':province.count.toLocaleString('zh-CN')+' 条')+'）'}))} />
       <div className="flex min-w-0 flex-col gap-1"><label htmlFor="national-city" className="text-[13px] font-semibold">城市</label><select key={draftProvince} id="national-city" name="city" defaultValue={draftProvince === selectedProvince?.slug ? selectedCity?.slug ?? '' : ''} disabled={!draftProvince || (draftProvince === GUANGDONG_PROVINCE_SLUG && !guangdongIndex)} required={draftProvince !== GUANGDONG_PROVINCE_SLUG} className="input disabled:bg-page disabled:text-sub"><option value="">{draftProvince === GUANGDONG_PROVINCE_SLUG ? '全部城市' : '选择城市'}</option>{draftCities.map(city => <option key={city.slug} value={city.slug}>{city.name}（{city.count.toLocaleString('zh-CN')} 条）</option>)}</select></div>
       {query.q && <input type="hidden" name="q" value={query.q} />}
       <button type="submit" className="btn-primary w-full">查看候选</button>

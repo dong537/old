@@ -54,9 +54,9 @@ export function QccDetailContent({ index, record, from, verifiedSource, sourceEr
     <p>登记主体与养老服务场所的运营关系尚未确认。请先核对官方来源记录，再确认最新登记状态和实际服务。</p>
     <div><a href={sitePath('#official')}>查看官方来源核对 →</a><a href={sitePath('#sources')}>核对原始来源 →</a></div>
   </div>;
-  return <div className="institution-detail-page">
+  return <div className="institution-detail-page institution-detail-page--registry">
     <div className="detail-shell detail-page-body">
-    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-breadcrumb"><a href={sitePath('/quanguo/zhuti/')}>全国登记主体候选</a><span aria-hidden="true">›</span><span>广东省 · {record.city}</span><span aria-hidden="true">›</span><span>登记详情</span></nav>
+    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-breadcrumb"><a href={sitePath('/')}>首页</a><span aria-hidden="true">›</span><a href={sitePath(listHref)}>登记主体目录</a><span aria-hidden="true">›</span><span>广东省 · {record.city}</span><span aria-hidden="true">›</span><span>登记详情</span></nav>
         <section id="overview" tabIndex={-1} className="detail-overview qcc-detail-overview">
           <div className="detail-overview-inner"><p className="detail-kicker">登记主体候选 · {shown(record.registrationStatus)}</p><h1 className="detail-title">{record.name}</h1><p className="detail-summary-copy">这条登记主体记录来自导出快照。登记主体不等于养老机构，登记状态也不证明目前提供养老服务。</p></div>
           <div className="detail-overview-actions"><div><a href={sitePath(listHref)} className="underlink">← 返回登记主体目录{listHref !== '/guangdong/zhuti/' && listHref !== '/quanguo/zhuti/' ? '（保留筛选）' : ''}</a>{sourceHref && <a href={sitePath(sourceHref)} className="underlink">← 返回官方来源记录</a>}</div></div>

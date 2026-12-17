@@ -54,8 +54,8 @@ export function QccNationalDetailContent({ manifest, record, from, detailPath = 
       <a href={sitePath('#sources')}>核对原始来源 →</a>
     </div>
   </div>;
-  return <div className="institution-detail-page"><div className="detail-shell detail-page-body">
-    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-breadcrumb"><a href={sitePath(listHref)}>全国登记主体候选</a><span aria-hidden="true">›</span><span>{record.province} · {record.city}</span><span aria-hidden="true">›</span><span>登记详情</span></nav>
+  return <div className="institution-detail-page institution-detail-page--registry"><div className="detail-shell detail-page-body">
+    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-breadcrumb"><a href={sitePath('/')}>首页</a><span aria-hidden="true">›</span><a href={sitePath(listHref)}>登记主体目录</a><span aria-hidden="true">›</span><span>{record.province} · {record.city}</span><span aria-hidden="true">›</span><span>登记详情</span></nav>
         <section id="overview" tabIndex={-1} className="detail-overview qcc-overview-card">
           <div className="detail-overview-inner">
             <p className="detail-kicker">登记主体候选 · 企查查登记资料 · <time dateTime={manifest.exportedAt}>{manifest.exportedAt}</time></p>

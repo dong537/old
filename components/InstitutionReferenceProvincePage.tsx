@@ -38,9 +38,9 @@ export function InstitutionReferenceProvincePage({ data }: { data: ReferenceProv
       </div>
       <ul className="m-0 flex list-none flex-col gap-3 p-0" aria-label={province.name + '来源线索列表'}>
         {records.map(record => {
-          const href = referenceProvinceRecordHref(province.slug, record.citySlug, record.detailId, page);
+          const href = referenceProvinceRecordHref(province.slug, record.citySlug, record.detailId, page, record.id);
           return <li key={record.id} className="min-w-0">
-            <article className="record-card directory-result-card">
+            <article id={"ref-card-" + record.id} data-return-card className="record-card directory-result-card">
               <div className="flex flex-col gap-3 px-5 py-4 sm:py-5">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <h3 className="m-0 min-w-0 break-words text-[18px] font-semibold leading-snug"><a href={href} className="text-ink no-underline hover:text-brand">{record.name}</a></h3>

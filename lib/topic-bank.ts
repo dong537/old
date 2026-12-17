@@ -1,3 +1,4 @@
+import { compactSearchText, matchesSearchFields, searchTerms } from './search-keywords';
 import type { TopicBankCategoryKey, TopicBankManifest, TopicBankRecord, TopicBankShard } from './topic-bank-types';
 
 export type { TopicBankCategoryKey, TopicBankManifest, TopicBankRecord, TopicBankShard } from './topic-bank-types';
@@ -9,7 +10,7 @@ export function topicBankDataPath(category: TopicBankManifest['categories'][numb
 }
 
 export function normalizeTopicBankText(value: string | null | undefined): string {
-  return (value ?? '').trim().replace(/\s+/gu, '').toLocaleLowerCase('zh-CN');
+  return compactSearchText(value);
 }
 
 export function topicBankRecordSearchText(record: TopicBankRecord): string {
@@ -20,7 +21,7 @@ export function topicBankRecordSearchText(record: TopicBankRecord): string {
     record.province,
     record.city,
     record.district,
-  ].filter(Boolean).join('');
+  ].filter(Boolean).join('\n');
 }
 
 export interface TopicBankQuery {
@@ -37,7 +38,7 @@ export interface TopicBankResult {
 }
 
 function positivePage(value: string | number | undefined): number {
-  const parsed = typeof value === 'number' ? value : Number.parseInt(value ?? '1', 10);
+  const parsed = typeof value === 'number' ? value : Number(value ?? '1');
   return Number.isSafeInteger(parsed) && parsed > 0 ? parsed : 1;
 }
 
@@ -47,10 +48,11 @@ export function queryTopicBank(
   pageSize = TOPIC_BANK_PAGE_SIZE,
 ): TopicBankResult {
   if (!Number.isSafeInteger(pageSize) || pageSize < 1) throw new RangeError('pageSize must be a positive integer');
-  const q = query.q?.trim() ?? '';
-  const normalizedQ = normalizeTopicBankText(q);
-  const filtered = records.filter(record => !normalizedQ ||
-    normalizeTopicBankText(topicBankRecordSearchText(record)).includes(normalizedQ));
+  const q = (query.q?.trim() ?? '').slice(0, 100);
+  const terms = searchTerms(q);
+  const filtered = terms.length ? records.filter(record => matchesSearchFields(terms, [
+    record.title, record.question, record.topic, record.province, record.city, record.district,
+  ])) : records;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const page = Math.min(positivePage(query.page), pageCount);
   return {

@@ -16,7 +16,11 @@ function sameDirectoryUrl(href: string, currentHref: string): URL | null {
   const current = new URL(currentHref);
   let next: URL;
   try { next = new URL(href, current); } catch { return null; }
-  return next.origin === current.origin && next.pathname === current.pathname ? next : null;
+  const normalized = (path:string)=>path.endsWith('/') ? path : path+'/';
+  if (next.origin !== current.origin || next.username || next.password || normalized(next.pathname) !== normalized(current.pathname)) return null;
+  // Do not request a different export document merely because a legacy URL omits its final slash.
+  next.pathname = current.pathname;
+  return next;
 }
 
 function sameWindow(options: NavigationOptions): boolean {

@@ -67,10 +67,14 @@ export function filterHomeServices(records: readonly HomeServiceRecord[], params
   return { selected, provinces, cities, projects, total: matches.length, page, pageCount, items: matches.slice((page - 1) * 10, page * 10) };
 }
 
-export function homeServiceListHref(selected: HomeServiceSelection, page = 1): string {
+export function homeServiceListHref(selected: HomeServiceSelection, page = 1, recordsView = false): string {
   const params = new URLSearchParams();
   for (const key of ['q', 'province', 'city', 'item'] as const) if (selected[key]) params.set(key, selected[key]);
   if (page > 1) params.set('page', String(page));
+  if (recordsView) {
+    params.set('view','records');
+    if (!selected.province) params.set('province','');
+  }
   return '/quanguo/shangmen/' + (params.size ? '?' + params.toString() : '');
 }
 

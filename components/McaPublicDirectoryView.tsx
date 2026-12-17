@@ -1,15 +1,12 @@
 'use client';
 
-import { CompareToggle, CompareTray } from './McaCompareControls';
-
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { mapMcaPreviewCard } from '@/lib/mca-preview-dto';
-import type { McaPreviewResolved } from '@/lib/mca-preview-dto';
+import { NationalInstitutionCard } from './NationalInstitutionCard';
 import { filterMcaPreviewRecords, MCA_PREVIEW_PAGE_SIZE } from '@/lib/mca-preview-ui';
 import { mcaOfficialDetailHref } from '@/lib/mca-preview-ui';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
-import { directoryBudgets, directoryConditions, directoryFilterLabel, directoryServices, filterPublicDirectory, publicDirectoryHref, removeDirectoryFilter, serviceLabels } from './mca-public-directory-filters';
+import { directoryBudgets, directoryConditions, directoryFilterLabel, directoryServices, filterPublicDirectory, publicDirectoryHref, removeDirectoryFilter } from './mca-public-directory-filters';
 import type { McaCatalogIndexRecord, McaCatalogManifest } from '@/lib/mca-catalog-types';
 import { loadMcaCatalogPageShard, loadMcaCatalogRegionShard, loadMcaCatalogSearchIndex } from '@/lib/mca-catalog-client';
 import { CatalogSnapshotMismatchError, claimCatalogReload } from '@/lib/mca-catalog-release';
@@ -18,11 +15,6 @@ import { sitePath } from '@/lib/site-path';
 import { DirectoryPager, ListSkeleton } from './DirectoryUi';
 import { DirectoryNavigation, navigateDirectory } from './DirectoryNavigation';
 
-function resolvedText<T>(field: McaPreviewResolved<T>, format: (value: T) => string): string {
-  if (field.state === 'conflict') return '观察值冲突，待核对';
-  return field.value === null ? '采集快照未提供' : format(field.value);
-}
-
 function FilterForm({ records, result, globalProvinces, globalTypes, defaultCities, idPrefix }: {
   records: readonly McaPublicIndexRecord[]; result: ReturnType<typeof filterPublicDirectory<McaPublicIndexRecord>>;
   globalProvinces: string[]; globalTypes: string[]; defaultCities: Record<string, string>; idPrefix: string;
@@ -30,6 +22,11 @@ function FilterForm({ records, result, globalProvinces, globalTypes, defaultCiti
   const [province, setProvince] = useState(result.selected.province);
   const [city, setCity] = useState(result.selected.city);
   const [type, setType] = useState(result.selected.type);
+  useEffect(() => {
+    setProvince(result.selected.province);
+    setCity(result.selected.city);
+    setType(result.selected.type);
+  }, [result.selected.province, result.selected.city, result.selected.type]);
   /** 地区与查询条件保留在 URL，复用当前已校验目录。 */
   const navigate = (next: URLSearchParams) => {
     navigateDirectory(sitePath(publicDirectoryHref(next, 1)));
@@ -46,6 +43,9 @@ function FilterForm({ records, result, globalProvinces, globalTypes, defaultCiti
     if (province) draft.set('province', province);
     return filterMcaPreviewRecords(records, draft);
   }, [records, province]);
+  const cities = city && !available.cities.includes(city) ? [city, ...available.cities] : available.cities;
+  const relevantTypes = province ? available.types : globalTypes;
+  const types = type && !relevantTypes.includes(type) ? [type, ...relevantTypes] : relevantTypes;
   const chooseProvince = (value: string) => {
     const defaultCity = value ? defaultCities[value] ?? '' : '';
     setProvince(value);
@@ -77,11 +77,11 @@ function FilterForm({ records, result, globalProvinces, globalTypes, defaultCiti
       <input type="hidden" name="province" value={province} />
       <input type="hidden" name="city" value={city} />
       <div className={field + ' min-[360px]:col-span-2 lg:col-span-1'}><label htmlFor={idPrefix + '-keyword'} className="label">机构名称或地址</label>
-        <input id={idPrefix + '-keyword'} type="search" name="q" defaultValue={result.selected.q} maxLength={80} placeholder="例如：和平养老院" className={control} /></div>
+        <input key={result.selected.q} id={idPrefix + '-keyword'} type="search" name="q" defaultValue={result.selected.q} maxLength={80} placeholder="例如：和平养老院" className={control} /></div>
       <button type="submit" className="btn-primary min-h-11 w-full self-end min-[360px]:col-span-2 sm:w-auto lg:col-span-1">查询机构</button>
     </fieldset>
-    <fieldset className="directory-filter-row"><legend>省份</legend><div role="group" aria-label="省份筛选" className="directory-filter-options"><button type="button" aria-pressed={!province} className={choice(!province)} onClick={() => chooseProvince('')}>全部</button>{globalProvinces.map(value => <button key={value} type="button" aria-pressed={province === value} className={choice(province === value)} onClick={() => chooseProvince(value)}>{value}</button>)}</div></fieldset>
-    <fieldset className="directory-filter-row"><legend>城市</legend><div role="group" aria-label="城市筛选" className="directory-filter-options"><button type="button" aria-pressed={!city} className={choice(!city)} disabled={!province} onClick={() => chooseCity('')}>{province ? '全省' : '请先选择省份'}</button>{available.cities.map(value => <button key={value} type="button" aria-pressed={city === value} className={choice(city === value)} onClick={() => chooseCity(value)}>{value}</button>)}</div></fieldset>
+    <fieldset className="directory-filter-row"><legend>省份</legend><select className="input mca-mobile-region-select" aria-label="选择省份" value={province} onChange={event => chooseProvince(event.currentTarget.value)}><option value="">全部省份</option>{globalProvinces.map(value => <option key={value} value={value}>{value}</option>)}</select><div role="group" aria-label="省份筛选" className="directory-filter-options"><button type="button" aria-pressed={!province} className={choice(!province)} onClick={() => chooseProvince('')}>全部</button>{globalProvinces.map(value => <button key={value} type="button" aria-pressed={province === value} className={choice(province === value)} onClick={() => chooseProvince(value)}>{value}</button>)}</div></fieldset>
+    <fieldset className="directory-filter-row"><legend>城市</legend><select className="input mca-mobile-region-select" aria-label="选择城市" value={city} disabled={!province} onChange={event => chooseCity(event.currentTarget.value)}><option value="">{province ? '全省' : '请先选择省份'}</option>{cities.map(value => <option key={value} value={value}>{value}</option>)}</select><div role="group" aria-label="城市筛选" className="directory-filter-options"><button type="button" aria-pressed={!city} className={choice(!city)} disabled={!province} onClick={() => chooseCity('')}>{province ? '全省' : '请先选择省份'}</button>{cities.map(value => <button key={value} type="button" aria-pressed={city === value} className={choice(city === value)} onClick={() => chooseCity(value)}>{value}</button>)}</div></fieldset>
     <details className="directory-more-filters min-w-0 border-t border-line">
       <summary className="w-fit cursor-pointer py-3 text-sm font-semibold text-brand-dark">
         更多筛选
@@ -89,16 +89,16 @@ function FilterForm({ records, result, globalProvinces, globalTypes, defaultCiti
       <fieldset className={group + ' lg:grid-cols-3'}>
         <legend className="sr-only">按费用、服务和类型缩小范围</legend>
         <div className={field}><label htmlFor={idPrefix + '-budget'} className="label">参考月费上限</label>
-          <select id={idPrefix + '-budget'} name="budget" defaultValue={result.selected.budget} className={control + ' directory-budget-picker'}>
+          <select key={result.selected.budget} id={idPrefix + '-budget'} name="budget" defaultValue={result.selected.budget} className={control + ' directory-budget-picker'}>
             <option value="">不限月费</option>{directoryBudgets.map(([value,label]) => <option key={value} value={value}>{value === 'unknown' ? '缺失或待核对' : label.replace('月费上限 ', '')}</option>)}
           </select></div>
         <div className={field}><label htmlFor={idPrefix + '-service'} className="label">平台列示服务</label>
-          <select id={idPrefix + '-service'} name="service" defaultValue={result.selected.service} className={control}>
+          <select key={result.selected.service} id={idPrefix + '-service'} name="service" defaultValue={result.selected.service} className={control}>
             <option value="">不限服务</option>{directoryServices.map(([value,label]) => <option key={value} value={value}>{value === 'home' ? '上门养老服务' : label}</option>)}
           </select></div>
         <div className={field + ' min-[360px]:col-span-2 lg:col-span-1'}><label htmlFor={idPrefix + '-type'} className="label">原平台设施类型</label>
-          <select id={idPrefix + '-type'} name="type" className={control} value={(province ? available.types : globalTypes).includes(type) ? type : ''} onChange={event => setType(event.target.value)}>
-            <option value="">全部类型</option>{(province ? available.types : globalTypes).map(value => <option key={value} value={value}>{value}</option>)}
+          <select id={idPrefix + '-type'} name="type" className={control} value={type} onChange={event => setType(event.target.value)}>
+            <option value="">全部类型</option>{types.map(value => <option key={value} value={value}>{value}</option>)}
           </select></div>
       </fieldset>
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
@@ -119,13 +119,15 @@ interface DirectoryResultAdjustments {
   issues?: string[];
 }
 
-export function McaPublicDirectoryContent({ records, params, globalProvinces, globalTypes, defaultCities, adjustments }: {
+export function McaPublicDirectoryContent({ records, params, globalProvinces, globalTypes, defaultCities, adjustments, resultNotice, isLoading = false }: {
   records: readonly McaPublicIndexRecord[];
   params: URLSearchParams;
   globalProvinces?: string[];
   globalTypes?: string[];
   defaultCities?: Record<string, string>;
   adjustments?: DirectoryResultAdjustments;
+  resultNotice?: React.ReactNode;
+  isLoading?: boolean;
 }) {
   const filtered = filterPublicDirectory(records, adjustments?.filterParams ?? params);
   const provinceOptions = globalProvinces ?? filtered.provinces;
@@ -145,7 +147,15 @@ export function McaPublicDirectoryContent({ records, params, globalProvinces, gl
     if (result.selected[key]) selected.set(key, result.selected[key]);
   }
 
-  const queryKey = params.toString();
+  const filterResult = resultNotice ? {
+    ...result,
+    selected: {
+      ...result.selected,
+      province: params.get('province') ?? '',
+      city: params.get('city') ?? '',
+      type: params.get('type') ?? '',
+    },
+  } : result;
   const qccSearchHref = result.total === 0 && result.selected.q
     ? sitePath('/quanguo/cankao/?q=' + encodeURIComponent(result.selected.q))
     : null;
@@ -160,15 +170,15 @@ export function McaPublicDirectoryContent({ records, params, globalProvinces, gl
     form?.scrollIntoView({ block: 'start' });
     form?.querySelector<HTMLInputElement>('input[type="search"]')?.focus({ preventScroll: true });
   };
-  return <DirectoryNavigation><div className="mca-directory-layout mca-directory-flow">
+  return <DirectoryNavigation committedQuery={params.toString()}><div className="mca-directory-layout mca-directory-flow">
     <section className="directory-filter-panel mca-directory-filter-panel mca-directory-filter-band" aria-label="机构筛选条件">
-      <FilterForm key={queryKey} records={records} result={result} globalProvinces={provinceOptions} globalTypes={typeOptions} defaultCities={cityDefaults} idPrefix="mca-public-search" />
+      <FilterForm records={records} result={filterResult} globalProvinces={provinceOptions} globalTypes={typeOptions} defaultCities={cityDefaults} idPrefix="mca-public-search" />
     </section>
     <div className="mca-directory-results-column mca-directory-results-full">
-      <section data-directory-results className="min-w-0" aria-label="养老机构查询结果" aria-describedby="directory-result-count">
+      <section data-directory-results className="min-w-0" aria-label="养老机构查询结果" aria-busy={isLoading} aria-describedby={resultNotice ? undefined : "directory-result-count"}>
+        {resultNotice ?? <>
         {result.issues.length > 0 && <div className="notice" role="status">{result.issues.join(' ')} <a href={sitePath('/quanguo/pingtai/')} className="underlink">清除条件</a></div>}
-        <div className="mb-4 flex flex-wrap items-end justify-between gap-3 border-b border-[#dfe5de] pb-3"><h2 className="m-0 text-[20px] font-semibold text-ink">养老机构查询</h2><p id="directory-result-count" className="m-0 text-sm text-body" role="status">共 <strong className="text-[20px] text-brand-dark">{result.total.toLocaleString('zh-CN')}</strong> 家 · 第 {result.page}/{result.pageCount} 页</p><button type="button" onClick={focusFilters} className="underlink inline-flex min-h-11 items-center text-sm md:ml-auto">修改筛选 ↑</button></div>
-        <CompareTray from={publicDirectoryHref(selected, result.page)} />
+        <div className="mb-4 flex flex-wrap items-end justify-between gap-3 border-b border-[#dfe5de] pb-3"><h2 className="m-0 text-[20px] font-semibold text-ink">名录结果</h2><p id="directory-result-count" className="m-0 text-sm text-body" role="status">共 <strong className="text-[20px] text-brand-dark">{result.total.toLocaleString('zh-CN')}</strong> 条 · 第 {result.page}/{result.pageCount} 页 · 每页 10 条</p><button type="button" onClick={focusFilters} className="underlink inline-flex min-h-11 items-center text-sm md:ml-auto">修改筛选 ↑</button></div>
         {conditions.length > 0 &&
           <div className="mb-4 flex flex-wrap items-center gap-2 text-[13px] text-body"><span>当前条件：</span>
             {conditions.map(({ key, label }) => <a key={key} href={sitePath(removeDirectoryFilter(selected, key))}
@@ -179,35 +189,12 @@ export function McaPublicDirectoryContent({ records, params, globalProvinces, gl
             <a href={sitePath('/quanguo/pingtai/')} className="ml-auto inline-flex min-h-11 items-center underline-offset-4 hover:underline">清除条件</a>
           </div>}
         {result.total === 0 ? <div className="card p-6" data-directory-state="empty"><h3 className="m-0 text-lg font-semibold">当前条件未找到记录</h3><p className="mt-2 text-body">试试放宽月费或服务条件，或调整地区、关键词；未采到不代表当地没有机构。</p><button type="button" onClick={focusFilters} className="btn-primary mr-3">调整筛选</button><a href={sitePath('/quanguo/pingtai/')} className="btn-outline">清除条件</a>{qccSearchHref && <p className="mb-0 mt-4 border-t border-line pt-4 text-sm text-body">也可在企查查来源线索中查找 <a href={qccSearchHref} className="underlink font-semibold">{result.selected.q}</a></p>}</div> :
-          <ul data-result-layout="horizontal-list" className="directory-results-list mca-directory-list" aria-label="民政部平台采集快照列表">{result.items.map(record => {
-            const card = mapMcaPreviewCard(record);
-            const services = serviceLabels(record);
-            const csvRecord = 'sourceKind' in record && record.sourceKind === 'csv' ? record as Extract<McaCatalogIndexRecord, { sourceKind: 'csv' }> : null;
-            const detailHref = record.detailPath ? sitePath(mcaPublicDetailHref(record.mcaId) + '?from=' + encodeURIComponent(publicDirectoryHref(selected, result.page))) : null;
-            const feeState = !card.feeText ? 'missing' :
-              card.feeText.includes('冲突') || (record.listedMonthlyFeeMin !== null && record.listedMonthlyFeeMax !== null && record.listedMonthlyFeeMin > record.listedMonthlyFeeMax) ? 'conflict' :
-              card.feeWarning ? 'zero' : record.listedMonthlyFeeMin === null || record.listedMonthlyFeeMax === null ? 'partial' : 'complete';
-            const feeText = feeState === 'missing' ? '价格未提供' : feeState === 'conflict' ? '费用资料有冲突' : card.feeText?.replace('（平台列示）', '');
-            return <li key={record.mcaId} className="min-w-0"><article className="directory-result-card mca-directory-card mca-directory-row">
-              <div className="mca-directory-row-content flex flex-1 flex-col gap-4 p-4 sm:p-5">
-                <header className="mca-directory-row-heading min-w-0 border-b border-line pb-3">
-                  <h3 className="m-0 break-words text-xl font-semibold leading-snug text-ink">{detailHref ? <a href={detailHref} className="text-ink no-underline hover:text-brand">{card.displayName}</a> : card.displayName}</h3>
-                  <p className="mb-0 mt-1.5 text-sm text-sub">{card.displayRegion} <span aria-hidden="true">·</span> {card.displayType}</p>
-                  <p className="mb-0 mt-1 break-words text-[13px] leading-5 text-body">详细地址：{card.displayAddress}</p>
-                </header>
-                <div className="mca-directory-row-facts grid min-w-0 gap-3 min-[560px]:grid-cols-[minmax(0,4fr)_minmax(0,5fr)]">
-                  <div data-fee-state={feeState} className={'mca-directory-row-fee min-w-0 rounded border px-3 py-2.5 ' + (feeState === 'complete' ? 'border-brand-line bg-brand-tint/40' : feeState === 'missing' ? 'border-line bg-page' : 'border-caution-line bg-caution-bg')}>
-                    <span className="block text-xs font-medium text-sub">参考月费</span>
-                    <p className={'mb-0 mt-1 break-words font-semibold leading-snug ' + (feeState === 'complete' ? 'text-lg text-brand-dark' : 'text-sm text-ink')}>{feeText}</p>
-                  </div>
-                  <div className="mca-directory-row-services min-w-0 rounded border border-line px-3 py-2.5"><p className="m-0 break-words text-sm leading-6 text-body">平台列表服务类别：{services.length ? services.join('、') : resolvedText(record.serviceCategoryLabel, String)}</p></div>
-                </div>
-                <div className="mca-directory-row-bed-counts grid grid-cols-2 gap-x-3 gap-y-2 border-t border-[#edf0ec] pt-3 text-[13px] text-body"><p className="m-0">平台列示床位：<strong className="font-medium text-ink">{card.bedsText}</strong></p><p className="m-0">护理型床位：<strong className="font-medium text-ink">{card.nursingBedsText}</strong></p></div>
-              </div>
-              <footer className="mca-directory-row-actions flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-[#edf0ec] bg-[#fafcfa] px-4 py-2 sm:px-5"><span className="flex flex-wrap items-center gap-3"><CompareToggle pick={{ id: record.mcaId, name: card.displayName, source: csvRecord ? 'csv' : 'observed', detailPath: record.detailPath, observedAt: csvRecord?.csvUpdatedAtLocal ?? record.listObservedAtUtc?.latest ?? null }} />{detailHref && <a href={detailHref} className="font-semibold text-brand-dark no-underline hover:underline">查看机构详情 →</a>}</span><a href={mcaOfficialDetailHref(record.mcaId)} target="_blank" rel="noopener noreferrer" className="underlink inline-flex min-h-11 items-center whitespace-nowrap text-sm font-semibold">官网原页 ↗</a></footer>
-            </article></li>;
+          <ul data-result-layout="horizontal-list" className="directory-results-list mca-directory-list national-catalogue-list" aria-label="民政部平台采集快照列表">{result.items.map(record => {
+            const detailHref = record.detailPath ? sitePath(mcaPublicDetailHref(record.mcaId) + '?from=' + encodeURIComponent(publicDirectoryHref(selected, result.page) + '#mca-card-' + record.mcaId)) : null;
+            return <li key={record.mcaId} className="min-w-0"><NationalInstitutionCard record={record} detailHref={detailHref} /></li>;
           })}</ul>}
         {result.total > 0 && <DirectoryPager label="平台记录分页" page={result.page} pageCount={result.pageCount} hrefFor={next => sitePath(publicDirectoryHref(selected, next))} />}
+        </>}
       </section>
     </div>
   </div></DirectoryNavigation>;
@@ -352,14 +339,18 @@ export function McaPublicDirectoryView({ manifest, initialDirectory }: {
   }, [queryKey, manifest.snapshotId, attempt, initialDirectory, manifest]);
 
   const currentState = state.queryKey === queryKey ? state : { status: 'loading' as const, queryKey };
-  if (currentState.status === 'loading') return <div data-directory-state="loading" aria-busy="true"><p className="notice">正在读取当前筛选范围的机构目录，筛选条件会保留。</p><ListSkeleton label="正在加载平台采集快照…" /></div>;
-  if (currentState.status === 'snapshot-mismatch') return <div className="notice" role="alert" data-directory-state="snapshot-mismatch">
+  const lastReady = useRef<DirectoryReadyState | null>(null);
+  useEffect(() => { if (state.status === 'ready') lastReady.current = state; }, [state]);
+  const isLoading = currentState.status === 'loading';
+  let resultNotice: React.ReactNode;
+  if (isLoading) resultNotice = <div data-directory-state="loading" aria-busy="true"><p className="notice">正在读取当前筛选范围的机构目录，筛选条件会保留。</p><ListSkeleton label="正在加载平台采集快照…" /></div>;
+  if (currentState.status === 'snapshot-mismatch') resultNotice = <div className="notice" role="alert" data-directory-state="snapshot-mismatch">
     <p className="m-0 font-semibold">机构目录正在更新</p><p className="mb-0 mt-1 text-sm text-body">请刷新页面重新读取目录，原筛选条件会保留。</p>
     <div className="mt-3 flex flex-wrap items-center gap-3"><button type="button" className="btn-primary" onClick={() => window.location.reload()}>刷新页面</button>
     <a href="https://yanglao.mca.gov.cn/?#/index/institutionList" className="underlink inline-flex min-h-11 items-center" target="_blank" rel="noopener noreferrer">查看官方平台 ↗</a></div>
     <details className="mt-3 text-sm"><summary className="cursor-pointer">查看版本差异</summary><p className="m-0 mt-2 break-words">{currentState.message}</p></details>
   </div>;
-  if (currentState.status === 'error') return <div className="notice" role="alert" data-directory-state="error">
+  if (currentState.status === 'error') resultNotice = <div className="notice" role="alert" data-directory-state="error">
     <p className="m-0 font-semibold">这次没能加载机构目录</p><p className="mb-0 mt-1 text-sm text-body">可以重试，原筛选条件会保留。也可以先去官方平台查找。</p>
     <div className="mt-3 flex flex-wrap items-center gap-3"><button type="button" className="btn-primary" onClick={() => setAttempt(value => value + 1)}>重试加载</button>
     <a href="https://yanglao.mca.gov.cn/?#/index/institutionList" className="underlink inline-flex min-h-11 items-center" target="_blank" rel="noopener noreferrer">查看官方平台 ↗</a></div>
@@ -367,7 +358,8 @@ export function McaPublicDirectoryView({ manifest, initialDirectory }: {
   </div>;
   const defaultCities = Object.fromEntries(manifest.directory.regions.flatMap(reference =>
     reference.key && reference.defaultCity ? [[reference.key, reference.defaultCity]] : []));
-  return <McaPublicDirectoryContent records={currentState.records} params={new URLSearchParams(queryKey)}
+  const ready = currentState.status === "ready" ? currentState : null;
+  return <McaPublicDirectoryContent records={ready?.records ?? lastReady.current?.records ?? initialDirectory.records} params={new URLSearchParams(queryKey)}
     globalProvinces={initialDirectory.provinces} globalTypes={initialDirectory.types}
-    defaultCities={defaultCities} adjustments={currentState.adjustments} />;
+    defaultCities={defaultCities} adjustments={ready?.adjustments} resultNotice={resultNotice} isLoading={isLoading} />;
 }

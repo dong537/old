@@ -1,4 +1,5 @@
 import type { PolicyDirectoryItem } from './policy-directory';
+import { matchesSearchFields, searchTerms } from './search-keywords';
 
 export interface SafetyDirectoryResult {
   q: string;
@@ -14,9 +15,9 @@ export function querySafetyDirectory(
   pageSize = 10,
 ): SafetyDirectoryResult {
   const q = String(query.q ?? '').trim().slice(0, 80);
-  const keyword = q.toLocaleLowerCase('zh-CN');
-  const filtered = keyword
-    ? sourceItems.filter((item) => item.title.toLocaleLowerCase('zh-CN').includes(keyword))
+  const terms = searchTerms(q);
+  const filtered = terms.length
+    ? sourceItems.filter(item => matchesSearchFields(terms, [item.title]))
     : sourceItems;
   const sorted = [...filtered].sort((a, b) =>
     (b.releaseTime ?? '').localeCompare(a.releaseTime ?? '') || a.title.localeCompare(b.title, 'zh-CN'),

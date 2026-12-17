@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
+import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import type {
   CommunityFacilityCityIndex,
@@ -9,7 +9,7 @@ import type {
 } from '@/lib/community-facility-types';
 import { filterCommunityFacilities, pageCommunityFacilities } from '@/lib/community-facility-query';
 import { sitePath } from '@/lib/site-path';
-import { DirectoryNavigation } from './DirectoryNavigation';
+import { DirectoryNavigation, navigateDirectory } from './DirectoryNavigation';
 import { DirectoryPager } from './DirectoryUi';
 
 const pageSize = 10;
@@ -78,7 +78,7 @@ function writeSelectionToUrl(selection: DirectorySelection, replace = false): vo
   const next = url.pathname + url.search + url.hash;
   if (next === window.location.pathname + window.location.search + window.location.hash) return;
   if (replace) window.history.replaceState(null, '', next);
-  else window.history.pushState(null, '', next);
+  else navigateDirectory(next);
 }
 
 function displayAddress(record: CommunityFacilityRecord): string {
@@ -192,21 +192,16 @@ function CommunityFacilityDirectoryContent({
     updateSelection({ provinceSlug: selectedProvince.slug, citySlug, query: '', page: 1 });
   }
 
-  function submitSearch(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    updateSelection({ ...selection, query: queryInput.trim().slice(0, 80), page: 1 });
-  }
-
-  function pageHrefFor(nextPage: number): string {
+  function pageHrefFor(nextPage: number, keyword = selection.query): string {
     const params = new URLSearchParams();
     if (selectedProvince?.slug) params.set('province', selectedProvince.slug);
     if (selectedCity?.slug) params.set('city', selectedCity.slug);
-    if (selection.query) params.set('q', selection.query);
+    if (keyword) params.set('q', keyword);
     if (nextPage > 1) params.set('page', String(nextPage));
     return sitePath('/quanguo/shequ/' + (params.size ? '?' + params.toString() : ''));
   }
 
-  return <DirectoryNavigation><div className="flex min-w-0 flex-col gap-4">
+  return <DirectoryNavigation committedQuery={query}><div className="community-compact-directory flex min-w-0 flex-col gap-3">
     <div className="grid gap-3 sm:grid-cols-2">
       <div className="flex min-w-0 flex-col gap-1">
         <label htmlFor="community-province" className="text-[13px] font-semibold">省份</label>
@@ -224,14 +219,16 @@ function CommunityFacilityDirectoryContent({
       </div>
     </div>
 
-    <form onSubmit={submitSearch} role="search" aria-label="搜索社区养老服务设施" className="grid gap-2 sm:grid-cols-[minmax(0,1fr)_auto]">
-      <label htmlFor="community-query" className="sr-only">设施名称或地址</label>
-      <input id="community-query" type="search" value={queryInput} onChange={event => setQueryInput(event.target.value)}
-        maxLength={80} placeholder="设施名称或地址" className="min-h-11 min-w-0 rounded-md border border-line bg-white px-3 text-[15px] focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20" />
+    <form action={sitePath("/quanguo/shequ/")} method="get" role="search" aria-label="搜索所选城市的社区养老设施" data-search-focus-results className="grid gap-2 sm:grid-cols-[minmax(0,1fr)_auto]">
+      {selectedProvince && <input type="hidden" name="province" value={selectedProvince.slug} />}
+      {selectedCity && <input type="hidden" name="city" value={selectedCity.slug} />}
+      <label htmlFor="community-query" className="sr-only">设施名称、地区或地址</label>
+      <input id="community-query" name="q" type="search" value={queryInput} onChange={event => setQueryInput(event.target.value)}
+        maxLength={80} placeholder="在所选城市搜设施名称、地区或地址" className="min-h-11 min-w-0 rounded-md border border-line bg-white px-3 text-[15px] focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20" />
       <button type="submit" className="btn-primary min-h-11 px-5">搜索</button>
     </form>
 
-    <section data-directory-results aria-labelledby="community-results-title" className="min-w-0 border-t border-line">
+    <section data-directory-results aria-busy={hasSearchParams && Boolean(selectedUrl) && !activeIndex && !loadError} aria-labelledby="community-results-title" className="min-w-0 border-t border-line">
       <div className="flex flex-wrap items-baseline justify-between gap-2 py-3">
         <h2 id="community-results-title" className="m-0 break-words text-[17px] font-semibold">{selectedProvince?.name} · {selectedCity?.label}</h2>
         <span className="text-[13px] text-sub" aria-live="polite">
@@ -253,13 +250,13 @@ function CommunityFacilityDirectoryContent({
         <button type="button" onClick={() => setRetry(value => value + 1)} className="btn-outline min-h-10 px-4">重试</button>
       </div>}
 
-      {visibleRecords.length > 0 ? <ul className="m-0 list-none p-0" aria-label="社区养老服务设施记录">
-        {visibleRecords.map(record => <li key={record.id} className="border-t border-line py-3">
+      {visibleRecords.length > 0 ? <ul className="compact-directory-grid m-0 list-none p-0" aria-label="社区养老服务设施记录">
+        {visibleRecords.map(record => <li key={record.id} className="community-compact-record">
           <article className="min-w-0">
             <h3 className="m-0 break-words text-[16px] font-semibold leading-6 text-ink">{record.name}</h3>
-            <dl className="mt-2 grid min-w-0 gap-x-5 gap-y-1.5 text-[13px] leading-5 sm:grid-cols-2">
+            <dl className="mb-0 mt-1 grid min-w-0 gap-y-1 text-[13px] leading-5">
               <div className="flex min-w-0 gap-2"><dt className="shrink-0 text-sub">地区</dt><dd className="m-0 min-w-0 break-words text-body">{[record.province, record.city, record.district].filter(Boolean).join(' · ') || '来源记录未标注地区'}</dd></div>
-              <div className="flex min-w-0 gap-2 sm:col-span-2"><dt className="shrink-0 text-sub">地址</dt><dd className="m-0 min-w-0 break-words text-body">{displayAddress(record)}</dd></div>
+              <div className="flex min-w-0 gap-2"><dt className="shrink-0 text-sub">地址</dt><dd className="m-0 min-w-0 break-words text-body">{displayAddress(record)}</dd></div>
               <div className="flex min-w-0 gap-2"><dt className="shrink-0 text-sub">类别</dt><dd className="m-0 min-w-0 break-words text-body">{record.facilityClass}</dd></div>
             </dl>
           </article>
@@ -273,10 +270,7 @@ function CommunityFacilityDirectoryContent({
         hint={`每页 ${pageSize} 条`}
         hrefFor={pageHrefFor}
       />}
-      {canSearchCompleteSet && total === 0 && selection.query && <button type="button" onClick={() => {
-        setQueryInput('');
-        updateSelection({ ...selection, query: '', page: 1 });
-      }} className="btn-outline mt-3 min-h-10 px-4">清除搜索</button>}
+      {selection.query && <a href={pageHrefFor(1, '')} data-search-focus-results className="btn-outline mt-3 min-h-10 px-4">清除搜索</a>}
     </section>
 
     <p className="m-0 border-t border-line pt-3 text-[12px] leading-5 text-sub">

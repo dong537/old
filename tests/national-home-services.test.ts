@@ -97,14 +97,14 @@ test('real home service projection is complete within the locked CSV and links u
 test('home service cards show source scope, projects, detail links and a recoverable empty state', () => {
   const catalog = getNationalHomeServices();
   const html = renderToStaticMarkup(React.createElement(NationalHomeServiceContent, { catalog, query: 'province=北京市' }));
-  assert.match(html, /<legend>城市<\/legend>/);
+  assert.match(html, /for="home-service-city">城市<\/label>/);
   assert.match(html, /服务项目/);
   assert.match(html, /资料快照日期/);
   assert.doesNotMatch(html, /来源表导出日期|CSV 文件日期/);
   assert.match(html, /机构所在地不等于上门服务范围/);
   assert.match(html, /home-service-filter/);
   assert.match(html, /当前筛选/);
-  assert.match(html, /按需查看服务时间、范围与费用/);
+  assert.match(html, /服务时间、范围与费用/);
   assert.ok(html.includes('#mca-public-service'));
   assert.doesNotMatch(html, /立即预约|免费上门|可信度 [ABCD]|长护险定点（居家护理）/);
   const empty = renderToStaticMarkup(React.createElement(NationalHomeServiceContent, { catalog, query: 'q=确定不存在的名称123456789' }));
@@ -118,8 +118,8 @@ test('city choices stay collapsed until a province is selected', () => {
   const html = renderToStaticMarkup(React.createElement(NationalHomeServiceContent, {
     catalog: { snapshotId: 'test', exportDate: '2026-11-30', provinces: ['北京市'], records: [record] }, query: '',
   }));
-  const cityRow = html.match(/<fieldset class="directory-filter-row"><legend>城市<\/legend>([\s\S]*?)<\/fieldset>/)?.[1] ?? '';
-  assert.match(cityRow, /请先选择省份/);
+  const cityRow = html.match(/<select[^>]*id="home-service-city"[^>]*>([\s\S]*?)<\/select>/)?.[1] ?? '';
+  assert.match(cityRow, /先选省份/);
   assert.doesNotMatch(cityRow, /朝阳区|海淀区|门头沟区/);
 });
 
@@ -130,11 +130,11 @@ test('home service page exposes the current service routes', async () => {
   assert.match(html, /上门养老服务/);
   assert.match(html, /directory-page-heading/);
   assert.doesNotMatch(html, /directory-hero/);
-  for (const route of ['/quanguo/pingtai/', '/quanguo/shangmen/', '/quanguo/changhuxian/', '/guangzhou/shangmen/']) {
+  for (const route of ['/quanguo/pingtai/', '/quanguo/shangmen/', '/quanguo/changhuxian/', '/guangzhou/shangmen/', '/quanguo/shequ/']) {
     assert.ok(html.includes(`href="${route}"`) || html.includes(`href="${route.slice(0, -1)}"`) ||
       html.includes(`href="${sitePath(route)}"`) || html.includes(`href="${sitePath(route).replace(/\/$/, '')}"`), route);
   }
-  assert.doesNotMatch(html, /href="[^"]*(?:shequ|zhucan|meal)/);
+  assert.doesNotMatch(html, /href="[^"]*(?:zhucan|meal)/);
 });
 
 test('a category-only home service link lands on a section that exists in its real detail', async () => {

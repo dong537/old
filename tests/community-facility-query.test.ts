@@ -35,3 +35,9 @@ test('community facility pagination returns stable ten-record pages', () => {
   assert.throws(() => pageCommunityFacilities(records, 0, 10), RangeError);
   assert.throws(() => pageCommunityFacilities(records, 1, 0), RangeError);
 });
+
+test('community facility terms match city or province separately and never cross field boundaries', () => {
+  assert.deepEqual(filterCommunityFacilities(records, '广州市 幸福路'), [records[12]]);
+  assert.deepEqual(filterCommunityFacilities(records, '广东省 １２'), [records[11], records[12]]);
+  assert.deepEqual(filterCommunityFacilities(records, '号天河区'), []);
+});

@@ -1,3 +1,6 @@
+import { PortalRelated } from '@/components/PortalRelated';
+import { portalCanonical, portalPageSchema } from '@/lib/portal-seo';
+import { serializeJsonLd } from '@/lib/site-structured-data';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
@@ -7,6 +10,12 @@ import { findPolicyItem, listPolicyContent, policyManifest } from '@/lib/policy-
 import { sectionLabel } from '@/lib/policy-content-types';
 import { officialPolicyLink, sourceLooksSuspicious } from '@/lib/policy-directory';
 import { relatedPolicyItems, sanitizePolicyHtml, sectionMemberships } from '@/lib/policy-detail';
+
+function summary(item: {title:string;source?:string;releaseTime?:string}) {
+  const by=item.source && !sourceLooksSuspicious(item.source) ? item.source+'发布。' : '';
+  const date=/^\d{4}-\d{2}-\d{2}/.test(item.releaseTime??'') ? '发布时间 '+formatDate(item.releaseTime)+'。' : '';
+  return item.title+'。'+by+date+'本站为资料存档；引用和办理请核对官方原文。';
+}
 
 function formatDate(s?: string) {
   if (!s) return '';
@@ -25,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const item = findPolicyItem(id);
   if (!item) return { title: '未找到该内容' };
-  return { title: item.title };
+  return { title: item.title, description:summary(item), alternates: { canonical:portalCanonical('/zhengce/'+id+'/') } };
 }
 
 export default async function PolicyDetailPage({ params }: Props) {
@@ -41,8 +50,9 @@ export default async function PolicyDetailPage({ params }: Props) {
 
   return (
     <div className="policy-detail-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(portalPageSchema({path:'/zhengce/'+id+'/',title:item.title,description:summary(item),section:{title:'政策咨询',path:'/zhengce/'},source:official.exact?official.href:undefined}))}} />
       <nav className="policy-breadcrumb" aria-label="面包屑">
-        <Link href="/">首页</Link><span aria-hidden="true">/</span><Link href="/zhengce/">政策咨询</Link><span aria-hidden="true">/</span><strong>{sectionLabel[item.section]}</strong>
+        <Link href="/">首页</Link><span aria-hidden="true">/</span><Link href="/zhengce/">政策咨询</Link><span aria-hidden="true">/</span><strong className="policy-current-crumb" aria-current="page">{item.title}</strong>
       </nav>
       <header className="policy-detail-head">
         <div className="policy-reading-column">
@@ -80,6 +90,7 @@ export default async function PolicyDetailPage({ params }: Props) {
               {entry.releaseTime && <time dateTime={formatDate(entry.releaseTime)}>{formatDate(entry.releaseTime)}</time>}
             </li>)}</ol>
           </section>}
+          <PortalRelated links={['apply','benefit','rules']} />
         </div>
       </div>
     </div>

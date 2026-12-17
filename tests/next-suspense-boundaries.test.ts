@@ -26,7 +26,8 @@ test('search-param directories use real records as their static suspense fallbac
   assert.match(institutionFallback, /result\.items\.map\(/);
   assert.match(safetyFallback, /item\.title/);
   assert.match(policyFallback, /item\.title/);
-  assert.match(institutionFallback, /card\.displayName/);
+  assert.match(institutionFallback, /<NationalInstitutionCard record=\{record\}/);
+  assert.match(source('components/NationalInstitutionCard.tsx'), /card\.displayName/);
   assert.match(institutionFallback, /<form action=\{sitePath\('\/quanguo\/pingtai\/'\)\} method="get" role="search"/);
 });
 

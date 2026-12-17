@@ -13,8 +13,8 @@ export function TopicBankFallback({ manifest }: { manifest: TopicBankManifest })
     </nav>
     <section aria-labelledby="topic-bank-search-title" className="topic-search-band grid gap-2 border-b border-line pb-4">
       <div><h2 id="topic-bank-search-title" className="m-0 text-base">在当前分类中查找</h2><p className="m-0 mt-1 text-sm text-sub">可按标题、问题、专题和地区搜索</p></div>
-      <form action={sitePath('/xuanti/')} method="get" role="search" className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto]">
-        <label className="sr-only" htmlFor="topic-query">搜索选题</label><input id="topic-query" name="q" type="search" className="field" placeholder="输入选题标题、用户问题或地区" />
+      <form action={sitePath('/xuanti/')} method="get" role="search" aria-label="按当前分类搜索选题" className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto]">
+        <label className="sr-only" htmlFor="topic-query">搜索选题</label><input id="topic-query" name="q" type="search" maxLength={100} className="field" placeholder="输入选题标题、用户问题或地区" />
         <button type="submit" className="btn-primary">搜索</button>
       </form>
     </section>

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import HomePage from '../app/page';
+import { renderHome } from './render-home';
 import RulesPage from '../app/rules/page';
 import CorrectionPage from '../app/corrections/page';
 import { mcaCatalogLoader } from '../lib/mca-catalog-static';
@@ -27,7 +27,7 @@ test('主目录统一使用合并平台 ID 和有详情 ID 的不同口径', () 
 
 test('首页与方法论使用同一清单并解释非全量、非当前状态', () => {
   const scope = summarizeMcaCatalog(mcaCatalogLoader.getManifest());
-  const home = renderToStaticMarkup(React.createElement(HomePage));
+  const home = renderHome();
   const rules = renderToStaticMarkup(React.createElement(RulesPage));
   for (const html of [home, rules]) {
     assert.ok(html.includes(scope.recordCount.toLocaleString('zh-CN') + ' 条去重平台记录'));

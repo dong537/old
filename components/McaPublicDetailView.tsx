@@ -116,7 +116,7 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
 
   const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), navItems[4], ...(relatedArticles.length > 0 ? [{ id: 'mca-public-articles', label: '相关文章' }] : []), navItems[5]];
 
-  return <div className="institution-detail-page">
+  return <div className="institution-detail-page institution-detail-page--mca">
     <div className="detail-breadcrumb-band"><div className="detail-shell">
       <nav aria-label="返回查询" className="detail-breadcrumb">
         <a href={sitePath('/')}>首页</a><span>›</span><React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')}>养老机构</a>}><McaBreadcrumbDirectoryLink /></React.Suspense><span>›</span><strong>机构详情</strong><span className="detail-breadcrumb-separator">｜</span>

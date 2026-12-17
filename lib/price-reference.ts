@@ -1,3 +1,4 @@
+import { matchesSearchFields, searchTerms } from './search-keywords';
 import type { McaCatalogIndexRecord } from './mca-catalog-types';
 
 export interface PriceReferenceRecord {
@@ -49,10 +50,9 @@ export function filterPriceReference(records: readonly PriceReferenceRecord[], p
   const province = (params.get('province') ?? '').slice(0, 64);
   const city = (params.get('city') ?? '').slice(0, 64);
   const q = (params.get('q') ?? '').trim().slice(0, 80);
-  const keyword = q.toLocaleLowerCase('zh-CN');
+  const terms = searchTerms(q);
   const filtered = records.filter(record => (!province || record.province === province) &&
-    (!city || record.city === city) && (!keyword ||
-      [record.name, record.address, record.region].some(value => value?.toLocaleLowerCase('zh-CN').includes(keyword))));
+    (!city || record.city === city) && matchesSearchFields(terms, [record.name, record.address, record.region]));
   const pageCount = Math.max(1, Math.ceil(filtered.length / 20));
   const pageRaw = params.get('page') ?? '1';
   const page = Math.min(pageCount, /^[1-9]\d{0,4}$/.test(pageRaw) ? Number(pageRaw) : 1);

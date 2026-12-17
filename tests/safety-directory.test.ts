@@ -28,3 +28,9 @@ test('only known video records claim an exact official detail route', () => {
     exact: false,
   });
 });
+
+test('safety directory permits spaced title terms without matching an unshown transcript', () => {
+  assert.equal(querySafetyDirectory(items, { q: '消防 公开课' }).items[0]?.id, 'video');
+  const withSummary = [{ ...items[0], excerpt: '仅出现在未展示的摘要中' }];
+  assert.equal(querySafetyDirectory(withSummary, { q: '未展示的摘要' }).total, 0);
+});

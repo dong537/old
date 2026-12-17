@@ -10,24 +10,24 @@ Object.assign(globalThis, { React });
 
 const menuGroups = [
   { id: 'institutions', label: '找养老院', primaryHref: '/quanguo/cankao/', sections: [
-    { label: '机构目录', links: [['全国机构查询', '/quanguo/pingtai/'], ['广州机构名录', '/guangzhou/jigou/']] },
-    { label: '机构参考', links: [['机构线索', '/quanguo/cankao/'], ['价格参考', '/quanguo/jiage/'], ['机构对比', '/quanguo/duibi/']] },
+    { label: '机构目录', links: [['全国机构名录', '/quanguo/pingtai/']] },
+    { label: '机构参考', links: [['机构线索', '/quanguo/cankao/'], ['价格参考', '/quanguo/jiage/']] },
     { label: '资料核验', links: [['官方来源目录', '/quanguo/laiyuan/'], ['登记主体候选', '/quanguo/zhuti/'],
       ['已核对登记资料', '/quanguo/gongshang/'], ['来源与方法', '/rules/'], ['资料纠错', '/corrections/']] },
   ] },
   { id: 'services', label: '居家养老', primaryHref: '/quanguo/shequ/', sections: [
-    { label: '居家服务', links: [['全国上门服务', '/quanguo/shangmen/'], ['广州服务记录', '/guangzhou/shangmen/']] },
+    { label: '居家服务', links: [['全国上门服务', '/quanguo/shangmen/'], ['全国服务记录', '/quanguo/shangmen/?view=records']] },
     { label: '社区服务与保障', links: [['社区养老设施', '/quanguo/shequ/'], ['长护险指南', '/quanguo/changhuxian/']] },
   ] },
-  { id: 'guides', label: '养老指南', primaryHref: '/quanguo/banshi/', sections: [
-    { label: '办事与保障', links: [['个人办事事项', '/quanguo/banshi/#personal-items'], ['养老补贴指南', '/butie/']] },
+  { id: 'guides', label: '养老指南', primaryHref: '/lanmu/kepu/', sections: [
+    { label: '养老阅读', links: [['养老指南文章', '/lanmu/kepu/']] },
+    { label: '办事与保障', links: [['办事指南总览', '/quanguo/banshi/'], ['个人办事事项', '/quanguo/banshi/#personal-items'], ['机构办事事项', '/quanguo/banshi/#org-items'], ['养老补贴指南', '/butie/']] },
     { label: '人才与安全', links: [['养老人才指南', '/rencai/'], ['安全教育', '/anquan/']] },
     { label: '选题规划', links: [['全国文章选题库', '/xuanti/']] },
   ] },
-  { id: 'policy', label: '政策资讯', primaryHref: '/zhengce/?type=all', sections: [
-    { label: '全部资料', links: [['全部政策与资讯', '/zhengce/?type=all']] },
-    { label: '政策与规范', links: [['政策文件', '/zhengce/?type=zhengce'], ['法律法规', '/zhengce/?type=fagui'], ['标准规范', '/zhengce/?type=biaozhun']] },
-    { label: '公开资讯', links: [['资讯动态', '/zhengce/?type=zixun']] },
+  { id: 'policy', label: '政策资讯', primaryHref: '/zhengce/', sections: [
+    { label: '政策与规范', links: [['政策文件', '/zhengce/'], ['法律法规', '/zhengce/?type=fagui'], ['标准规范', '/zhengce/?type=biaozhun']] },
+    { label: '公开资讯', links: [['官方资讯动态', '/zhengce/?type=zixun']] },
   ] },
 ] as const;
 
@@ -130,7 +130,7 @@ test('desktop and mobile group the same real destinations by user task', () => {
 
   const desktopPolicyGroup = getDesktopGroup(desktop, 'policy');
   const mobilePolicyGroup = getMobileGroup(mobile, '政策资讯');
-  for (const [label, href] of [['全部政策与资讯', '/zhengce/?type=all'], ['资讯动态', '/zhengce/?type=zixun']]) {
+  for (const [label, href] of [['政策文件', '/zhengce/'], ['官方资讯动态', '/zhengce/?type=zixun']]) {
     for (const group of [desktopPolicyGroup, mobilePolicyGroup]) {
       assert.ok(getLinks(group).some(link => link.label === label && normalizeDestination(link.href) === normalizeDestination(href)),
         `policy navigation includes ${label}`);
@@ -152,10 +152,10 @@ test('the matching directory entry is current on its page and nested routes', ()
     { pathname: '/quanguo/pingtai/', query: '', activeHrefs: ['/quanguo/pingtai/'] },
     { pathname: '/quanguo/pingtai/record-1/', query: '', activeHrefs: ['/quanguo/pingtai/'] },
     { pathname: '/quanguo/shequ/', query: '', activeHrefs: ['/quanguo/shequ/'] },
-    { pathname: '/quanguo/banshi/', query: '', activeHrefs: ['/quanguo/banshi/', '/quanguo/banshi/#personal-items'] },
-    { pathname: '/zhengce/', query: '', activeHrefs: ['/zhengce/?type=zhengce'] },
+    { pathname: '/quanguo/banshi/', query: '', activeHrefs: ['/quanguo/banshi/'] },
+    { pathname: '/zhengce/', query: '', activeHrefs: ['/zhengce/'] },
     { pathname: '/zhengce/', query: 'type=zixun', activeHrefs: ['/zhengce/?type=zixun'] },
-    { pathname: '/zhengce/policy-1/', query: '', activeHrefs: ['/zhengce/?type=zhengce'] },
+    { pathname: '/zhengce/policy-1/', query: '', activeHrefs: ['/zhengce/'] },
   ];
 
   for (const { pathname, query, activeHrefs } of routes) {
@@ -170,4 +170,18 @@ test('the matching directory entry is current on its page and nested routes', ()
 
   const html = renderHeader('/quanguo/shequ/');
   assert.match(getNav(html, 'desktop'), /<a\b(?=[^>]*href="\/quanguo\/shequ\/?")(?=[^>]*class="[^"]*is-current")[^>]*>居家养老<\/a>/);
+});
+
+test('guest disclosure links to a local login page and keeps public tasks available', () => {
+  const html = renderHeader('/');
+  assert.match(html, /aria-controls="site-menu-account"/);
+  assert.match(html, /href="\/login\/?"[^>]*>用户登录/);
+  assert.match(html, /访客浏览/);
+  assert.doesNotMatch(html, /type="password"/);
+});
+
+test('comparison starts from selected institutions, not the site header', () => {
+  for (const path of ['/', '/quanguo/jiage/', '/quanguo/duibi/']) {
+    assert.ok(!getLinks(renderHeader(path)).some(({href}) => normalizeDestination(href) === '/quanguo/duibi'));
+  }
 });

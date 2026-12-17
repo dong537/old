@@ -2,18 +2,19 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import * as React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import HomePage from '../app/page';
+import { HomeChannelPanel } from '../components/HomeChannelPanel';
+import { renderHome } from './render-home';
 
 Object.assign(globalThis, { React });
 
 test('首页保留全国检索、费用、服务及独立来源入口', () => {
-  const html = renderToStaticMarkup(React.createElement(HomePage));
+  const html = renderHome();
   assert.equal([...html.matchAll(/role="search"/g)].length, 1);
   assert.match(html, /action="\/quanguo\/pingtai\/?"/);
   for (const route of ['banshi', 'cankao', 'laiyuan', 'zhuti']) {
     assert.match(html, new RegExp('href="/quanguo/' + route + '/?"'));
   }
-  assert.match(html, /href="\/zhengce\/?\?type=all"/);
+  assert.match(html, /href="\/zhengce\/?\?type=zixun"/);
   assert.doesNotMatch(html, /aria-label="搜索快捷入口"|class="[^"]*home-service-bar/);
   assert.doesNotMatch(html, /href="#"/);
   assert.match(html, /<input\b(?=[^>]*name="q")(?=[^>]*maxLength="80")/i);
@@ -21,8 +22,8 @@ test('首页保留全国检索、费用、服务及独立来源入口', () => {
 });
 
 test('首页地区线索与平台历史快照保持来源边界', () => {
-  const html = renderToStaticMarkup(React.createElement(HomePage));
-  assert.match(html, /href="\/quanguo\/cankao\/detail\?/);
+  const html = renderHome();
+  assert.doesNotMatch(html, /href="\/quanguo\/cankao\/detail\?/);
   assert.match(html, /非全国全量/);
   assert.match(html, /不代表当前在营、空床或实时收费/);
   assert.match(html, /资料快照日期/);
@@ -31,17 +32,17 @@ test('首页地区线索与平台历史快照保持来源边界', () => {
 });
 
 test('首页保留政策资讯栏目与可操作的办事页签', () => {
-  const html = renderToStaticMarkup(React.createElement(HomePage));
+  const html = renderHome();
   assert.doesNotMatch(html, /资料解读|longtan-zhaoru-bed-fee-source-guide/);
-  assert.match(html, /<h2 id="home-policy-title">政策资讯<\/h2>/);
-  assert.match(html, /href="\/zhengce\/?\?type=all"/);
+  assert.match(html, /<h2 id="home-policy-title">官方资讯<\/h2>/);
+  assert.match(html, /href="\/zhengce\/?\?type=zixun"/);
   assert.match(html, /href="\/quanguo\/banshi\/?"/);
-  assert.match(html, /id="online-tab-personal" role="tab"[^>]*aria-selected="true"/);
+  assert.match(renderToStaticMarkup(React.createElement(HomeChannelPanel,{channel:'jigou'})), /id="online-tab-personal" role="tab"[^>]*aria-selected="true"/);
   assert.doesNotMatch(html, /本站不接收申请/);
 });
 
 test('首页搜索之后提供查机构和费用入口', () => {
-  const html = renderToStaticMarkup(React.createElement(HomePage));
+  const html = renderHome();
   const quick = html.match(/<nav\b[^>]*aria-label="搜索快捷入口"[\s\S]*?<\/nav>/)?.[0] ?? '';
   assert.equal(quick, '');
   const searchForm = html.match(/<form\b[^>]*role="search"[^>]*>/)?.[0] ?? '';
@@ -52,7 +53,7 @@ test('首页搜索之后提供查机构和费用入口', () => {
 });
 
 test('首页按交互预览组织主任务并保留真实入口', () => {
-  const html = renderToStaticMarkup(React.createElement(HomePage));
+  const html = renderHome();
   assert.match(html, /class="[^"]*home-hero[^"]*"/);
   assert.doesNotMatch(html, /服务查询类别|home-service-bar/);
   assert.match(html, /class="[^"]*home-service-layout[^"]*"/);
@@ -66,12 +67,13 @@ test('首页按交互预览组织主任务并保留真实入口', () => {
   }
   assert.doesNotMatch(html, /来源线索，非当前在营名录|已选：/);
   assert.match(html, /每条资料，标明来源与时间/);
-  assert.match(html, /<h2 id="home-policy-title">政策资讯<\/h2>/);
+  assert.match(html, /<h2 id="home-policy-title">官方资讯<\/h2>/);
   assert.doesNotMatch(html, /href="#"/);
 });
 
-test('首页指南正文和二级标题进入初始 HTML', () => {
-  const html = renderToStaticMarkup(React.createElement(HomePage));
+
+test('生活科普内页正文和二级标题进入初始 HTML', () => {
+  const html = renderToStaticMarkup(React.createElement(HomeChannelPanel,{channel:'kepu'}));
   for (const heading of [
     '第一次去养老院，重点看什么？', '先看生活空间', '再问日常安排', '离开前带走费用清单',
     '每月预算 5000 元，怎么筛选？', '先看区间上限', '把固定费用算全', '单独问清首次付款',

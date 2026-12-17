@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import { readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { hasNoindexRobotsMeta, ensureSelfCanonical, routeFromHtml } from '../lib/static-indexing';
+import { hasNoindexRobotsMeta, hasMetaRefreshRedirect, ensureSelfCanonical, routeFromHtml } from '../lib/static-indexing';
 
 export type SitemapOptions = {
   outputDir: string;
@@ -59,7 +59,7 @@ async function collectUrls(outputDir: string, basePath: string, origin: string):
       const url = routeFromHtml(relative, basePath);
       if (!url) continue;
       const html = await readFile(full, 'utf8');
-      if (hasNoindexRobotsMeta(html)) continue;
+      if (hasNoindexRobotsMeta(html) || hasMetaRefreshRedirect(html)) continue;
       const canonicalized = ensureSelfCanonical(html, origin + url);
       if (canonicalized !== html) await writeFile(full, canonicalized);
       urls.push(url);

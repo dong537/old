@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useMemo } from 'react';
 import { DirectoryPager } from '@/components/DirectoryUi';
@@ -28,28 +27,28 @@ export function SafetyDirectory({ items }: { items: PolicyDirectoryItem[] }) {
     page: searchParams.get('page') ?? undefined,
   }, 10), [items, searchParams]);
 
-  return <DirectoryNavigation>
+  return <DirectoryNavigation committedQuery={searchParams.toString()}>
     <section className="safety-search" aria-labelledby="safety-search-title">
       <div><p>安全资料检索</p><h2 id="safety-search-title">按资料标题查找</h2></div>
-      <form key={result.q} action={sitePath('/anquan/')} method="get" role="search">
+      <form action={sitePath('/anquan/')} method="get" role="search" aria-label="搜索安全教育资料标题" data-search-focus-results>
         <label className="sr-only" htmlFor="safety-keyword">安全教育资料关键词</label>
-        <input id="safety-keyword" name="q" type="search" defaultValue={result.q} maxLength={80} placeholder="例如：消防、用电、疏散" />
+        <input key={result.q} id="safety-keyword" name="q" type="search" defaultValue={result.q} maxLength={80} placeholder="输入标题关键词，如：消防 演练" />
         <button type="submit">查询</button>
       </form>
     </section>
 
-    <div data-directory-results className="safety-results-head">
+    <section data-directory-results className="flex min-w-0 flex-col gap-4" aria-label="安全教育资料查询结果"><div className="safety-results-head">
       <div><p>养老机构安全教育</p><h2>公开资料目录</h2></div>
-      <p>找到 <strong>{result.total}</strong> 条资料</p>
+      <p role="status">找到 <strong>{result.total}</strong> 条资料</p>
     </div>
 
     {result.q && <div className="policy-current-filter">
       <span>当前关键词：<strong>{result.q}</strong></span>
-      <Link href="/anquan/">清除关键词</Link>
+      <a href={sitePath("/anquan/")} data-search-focus-results>清除关键词</a>
     </div>}
 
     {result.total === 0 ? <div className="policy-empty" role="status">
-      <h2>没有找到匹配资料</h2><p>请改用更短的安全主题关键词。</p><Link href="/anquan/">重置检索</Link>
+      <h2>没有找到匹配资料</h2><p>只检索资料标题，请改用更短的标题关键词。</p>
     </div> : <ol className="safety-directory-list" aria-label="安全教育内容列表" start={(result.page - 1) * 10 + 1}>
       {result.items.map((item, index) => {
         const official = officialSafetyLink(item);
@@ -72,5 +71,6 @@ export function SafetyDirectory({ items }: { items: PolicyDirectoryItem[] }) {
       label="安全教育资料分页"
       hint={`共 ${result.total} 条`}
     />
+    </section>
   </DirectoryNavigation>;
 }

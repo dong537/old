@@ -76,8 +76,8 @@ test('公开目录区分已采详情和仅列表观察，后者不产生本地�
   }));
   assert.match(html, /\/quanguo\/pingtai\/AD3777D91F431D21E053E897A6C077E1\//);
   assert.doesNotMatch(html, /\/quanguo\/pingtai\/BA7E6A754BB0A66AE053E897A6C0B507\//);
-  assert.match(html, /平台列表服务类别：机构养老/);
-  assert.match(html, /详细地址：/);
+  assert.match(html, /<dt>平台列示服务<\/dt><dd>机构养老<\/dd>/);
+  assert.match(html, /<dt>详细地址<\/dt><dd>[^<]+<\/dd>/);
   assert.match(html, /参考月费/);
   assert.match(html, /href="https:\/\/yanglao\.mca\.gov\.cn\/\?\#\/index\/orgServicesDetail/);
   assert.doesNotMatch(html, /更多快照字段|该机构列表最晚采集|平台列表联系电话原值|时效待核/);

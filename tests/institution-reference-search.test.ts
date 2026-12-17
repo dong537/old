@@ -144,7 +144,7 @@ test('reference URLs preserve only local bounded search state', () => {
   assert.equal(safeReferenceReturnPath(from), from);
   assert.equal(safeReferenceReturnPath('/'), '/');
   const homepageReturn = '/?province=hebei&city=shijiazhuang&page=3';
-  assert.equal(safeReferenceReturnPath(homepageReturn), homepageReturn);
+  assert.equal(safeReferenceReturnPath(homepageReturn), '/quanguo/cankao/?province=hebei&city=shijiazhuang&page=3');
   const provinceOnly = referenceListHref({ province: 'hebei', q: '养老', page: 2 });
   assert.equal(provinceOnly, '/quanguo/cankao/?province=hebei&q=%E5%85%BB%E8%80%81&page=2');
   assert.equal(safeReferenceReturnPath(provinceOnly), provinceOnly);
@@ -227,7 +227,8 @@ test('reference area selection keeps a keyword entered before choosing a provinc
   assert.ok(selectionForm);
   assert.ok(selectionForm.includes('action="' + sitePath('/quanguo/cankao/') + '"'));
   assert.match(selectionForm, /<input type="hidden" name="q" value="养老"\/>/);
-  assert.match(html, /也可直接输入机构名称或地址检索全国线索/);
+  assert.match(html, /aria-label="检索养老机构来源线索"/);
+  assert.doesNotMatch(html, /id="reference-source-notes"|<h2[^>]*>选择省份<\/h2>/);
   assert.match(selectionForm, /<option value=""[^>]*>全部地区<\/option>/);
 });
 
@@ -327,7 +328,7 @@ test('reference directory and detail state the source limits and missing fields'
   assert.match(detail, /来源表未涵盖此项/);
   assert.doesNotMatch(detail, /地图导航/);
   assert.match(detail, /统一社会信用代码.*原表代码未通过校验/);
-  assert.match(detail, /保留筛选/);
+  assert.match(detail, /href="[^"]*province=hebei[^"]*city=shijiazhuang[^"]*q=[^"]*"[^>]*>[^<]*返回线索目录/);
   assert.doesNotMatch(detail, /52110101MJ0189463E|可立即预约|当前空床 58/);
 });
 

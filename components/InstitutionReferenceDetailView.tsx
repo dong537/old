@@ -74,7 +74,7 @@ export function InstitutionReferenceDetailContent({ manifest, record: inputRecor
   const group = inputGroup ?? aggregateReferenceRecords([inputRecord]);
   const record = group.primary;
   const listHref = safeReferenceReturnPath(from);
-  const returnsHome = listHref === '/' || listHref.startsWith('/?');
+  const returnsHome = listHref === '/';
   const dto = mapReferenceInstitutionDetail(record);
   const district = sourceText(record, '区县');
   const rawAdminCode = record.sourceFields['行政区划代码'];
@@ -87,33 +87,23 @@ export function InstitutionReferenceDetailContent({ manifest, record: inputRecor
   const addressComesFromMergedRow = group.addressVariants.length > 0 &&
     !group.addressVariants.some(item => item.sourceRow === record.sourceRow);
   const addressNode = addressConflict || questionableAddressRows.length > 0 || addressComesFromMergedRow
-    ? <span>{[
-      ...group.addressVariants.map(item => ({ key: 'address-' + item.sourceRow, text: `${item.value}（来源行 ${item.sourceRow}）` })),
-      ...questionableAddressRows.map(item => ({
-        key: 'address-status-' + item.sourceRow,
-        text: `地址存疑（${item.addressStatus === 'fragment' ? '源表不完整' : '源表错位'}）（来源行 ${item.sourceRow}）`,
-      })),
-    ].map((item, at) => <span key={item.key}>{at > 0 && ' / '}{item.text}</span>)}</span> : undefined;
-  const bedRowsByValue = new Map<number, number[]>();
-  for (const item of group.bedVariants) {
-    if (!Number.isFinite(item.value) || item.value < 0) continue;
-    const rows = bedRowsByValue.get(item.value) ?? [];
-    rows.push(item.sourceRow);
-    bedRowsByValue.set(item.value, rows);
-  }
-  const bedsComeFromAnotherRow = bedRowsByValue.size === 1 && !bedRowsByValue.has(record.beds);
-  const bedsNode = bedRowsByValue.size > 1 || bedsComeFromAnotherRow
-    ? <span>{[...bedRowsByValue].sort(([a], [b]) => a - b).map(([value, sourceRows], at) =>
-      <span key={value}>{at > 0 && ' / '}来源记录 {value} 床（来源行 {sourceRows.sort((a, b) => a - b).join('、')}）</span>)}</span> : undefined;
+    ? <span>{[...new Set([
+      ...group.addressVariants.map(item => item.value),
+      ...questionableAddressRows.map(item => item.addressStatus === 'fragment' ? '原表地址不完整' : '原表地址存疑'),
+    ])].join(' / ')}</span> : undefined;
+  const bedValues = [...new Set(group.bedVariants.map(item => item.value)
+    .filter(value => Number.isFinite(value) && value >= 0))].sort((a, b) => a - b);
+  const bedsComeFromAnotherRow = bedValues.length === 1 && !bedValues.includes(record.beds);
+  const bedsNode = bedValues.length > 1 || bedsComeFromAnotherRow
+    ? <span>{bedValues.map(value => '来源记录 ' + value + ' 床').join(' / ')}</span> : undefined;
   const codeObservations = group.records.flatMap(item => [
-    { id: item.id, sourceRow: item.sourceRow, value: codeLabel(item) },
+    codeLabel(item),
     ...(item.mergedFrom ?? []).flatMap(observation => typeof observation.creditCode === 'string' && observation.creditCode.trim()
-      ? [{ id: observation.id, sourceRow: observation.sourceRow, value: observation.creditCode.trim() }]
-      : []),
+      ? [observation.creditCode.trim()] : []),
   ]);
-  const codesDiffer = new Set(codeObservations.map(item => item.value)).size > 1;
+  const codesDiffer = new Set(codeObservations).size > 1;
   const codeNode = codesDiffer
-    ? codeObservations.map(item => <div key={item.id}>{item.value}（来源行 {item.sourceRow}）</div>)
+    ? [...new Set(codeObservations)].map(value => <div key={value}>{value}</div>)
     : codeLabel(record);
   const toc = [
     { id: 'overview', label: '概况' },
@@ -133,10 +123,10 @@ export function InstitutionReferenceDetailContent({ manifest, record: inputRecor
     </div>
   </div>;
   return <div className="institution-detail-page detail-page-body">
-    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-shell detail-breadcrumb"><a href={sitePath(listHref)}>{returnsHome ? '首页' : '全国养老机构来源线索'}</a><span aria-hidden="true">›</span><span>{provinceName} · {cityName}</span><span aria-hidden="true">›</span><span>机构线索详情</span></nav>
+    <nav id="top" tabIndex={-1} aria-label="面包屑" className="detail-shell detail-breadcrumb"><a href={sitePath('/')}>首页</a><span aria-hidden="true">›</span><a href={sitePath(listHref)}>{provinceName} · {cityName}</a><span aria-hidden="true">›</span><span aria-current="page">机构线索详情</span></nav>
     <div className="detail-content-stack">
-    <PublicInstitutionHero dto={dto} addressNode={addressNode} sourceLabel="机构线索 · 资料时点未知" sourceTitle={manifest.source.title} sourceDate={null} returnHref={listHref} returnLabel={returnsHome ? '返回首页' : '返回线索目录' + (listHref !== '/quanguo/cankao/' ? '（保留筛选）' : '')}>
-      {group.sourceRows.length > 1 && <p className="mb-0 mt-4 break-words text-[14px] font-semibold">该主体在来源表中有 {group.sourceRows.length} 条记录，本页合并展示。来源行 {group.sourceRows.join('、')}。按名称与地区归组，冲突值保留各行记录。</p>}
+    <PublicInstitutionHero dto={dto} addressNode={addressNode} sourceLabel="机构线索 · 资料时点未知" sourceTitle={manifest.source.title} sourceDate={null} returnHref={listHref} returnLabel={returnsHome ? '返回首页' : '返回线索目录'}>
+      {group.sourceRows.length > 1 && <p className="mb-0 mt-4 break-words text-[14px] font-semibold">来源记录不止一条。地址、床位等存在差异时，请核对资料来源。</p>}
       <p className="mb-0 mt-3 max-w-[850px] text-[13px] leading-6 text-body">来源表线索供核对参考，机构当前运营与备案情况请向主管部门及机构确认。</p>
     </PublicInstitutionHero>
     <PublicInstitutionSummary dto={dto} bedsNode={bedsNode} />
@@ -144,8 +134,6 @@ export function InstitutionReferenceDetailContent({ manifest, record: inputRecor
     <PublicInstitutionDetailSections dto={dto} addressNode={addressNode} bedsNode={bedsNode} extraBasic={<dl className="detail-facts-grid">
       <div><dt>统一社会信用代码</dt><dd className="font-mono">{codeNode}</dd></div>
       {district && <div><dt>原表区县（未核实）</dt><dd>{district}</dd></div>}
-      {adminCode && <div><dt>原表行政区划代码</dt><dd className="font-mono">{adminCode}</dd></div>}
-      {coordinates && <div><dt>原表坐标（未核实）</dt><dd className="tabular-nums">经度 {coordinates.longitude}，纬度 {coordinates.latitude}</dd></div>}
     </dl>} />
     {hasRegistry && <div className="detail-extra-block">
       {registryLoading && <p id="registry-snapshots" className="notice text-[14px]" role="status">正在读取关联工商登记信息…</p>}
@@ -160,7 +148,7 @@ export function InstitutionReferenceDetailContent({ manifest, record: inputRecor
         associationSourceRow={match.sourceRow} mergedAlias={match.mergedAlias} />)}
     </div>}
     <div className="detail-verification">{verification}</div>
-    <section id="sources" tabIndex={-1} className="detail-section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: manifest.source.title, sourceDate: manifest.source.asOf ?? '原文未说明', detailPath }} /><dl className="detail-facts-grid"><div><dt>真实资料来源</dt><dd>{manifest.source.title}</dd></div><div><dt>资料日期</dt><dd>{manifest.source.asOf ?? '原文未说明'}</dd></div></dl><ReferenceSourceFields records={group.records} /><p className="mb-0 mt-4 text-sm text-sub">原始资料未说明逐条公开链接及资料日期。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/rules/#sources')}>查看本站来源与核验方法 →</a></p></section>
+    <section id="sources" tabIndex={-1} className="detail-section"><SectionTitle title="资料来源" /><InstitutionCitationPanel citation={{ name: record.name, sourceName: manifest.source.title, sourceDate: manifest.source.asOf ?? '原文未说明', detailPath }} /><dl className="detail-facts-grid"><div><dt>真实资料来源</dt><dd>{manifest.source.title}</dd></div><div><dt>资料日期</dt><dd>{manifest.source.asOf ?? '原文未说明'}</dd></div></dl><details className="mt-4 border-t border-hair pt-4 text-sm"><summary className="cursor-pointer font-medium">展开资料核验明细</summary><dl className="detail-facts-grid">{group.sourceRows.length > 1 && <div><dt>合并记录</dt><dd>来源行 {group.sourceRows.join('、')}</dd></div>}{adminCode && <div><dt>原表行政区划代码</dt><dd>{adminCode}</dd></div>}{coordinates && <div><dt>原表坐标（未核实）</dt><dd>经度 {coordinates.longitude}，纬度 {coordinates.latitude}</dd></div>}</dl><ReferenceSourceFields records={group.records} /></details><p className="mb-0 mt-4 text-sm text-sub">原始资料未说明逐条公开链接及资料日期。</p><p className="mb-0 mt-3 text-sm">发现资料有误？<a href={correctionFormHref({ institutionName: record.name, recordId: record.id, pageUrl: detailPath })} className="underlink">填写资料纠错表单 →</a></p><p className="mb-0 mt-3 text-[13px]"><a href={sitePath('/rules/#sources')}>查看本站来源与核验方法 →</a></p></section>
     <section id="checklist" tabIndex={-1} className="detail-section"><SectionTitle title="联系与探访前，建议核对" /><ul className="m-0 list-disc space-y-2 pl-5 text-body"><li>当前是否在营、能否提供所需照护服务，以及是否有合适床位。</li><li>实际服务场所、登记及签约主体是否一致，费用与退费如何书面约定。</li></ul></section>
     </div>
   </div>;

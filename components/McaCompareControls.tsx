@@ -42,13 +42,14 @@ export function CompareToggle({ pick }: { pick: ComparePick }) {
   return <button type="button" data-compare-id={pick.id}
     aria-pressed={selected} aria-label={(selected ? '移出对比：' : '加入对比：') + pick.name}
     disabled={!selected && picks.length >= compareLimit} onClick={() => update(toggleComparePick(current, pick))}
-    className={'inline-flex min-h-11 items-center rounded border px-3 py-1.5 text-sm font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:opacity-50 ' +
+    className={'compare-pick-button inline-flex min-h-11 items-center rounded border px-3 py-1.5 text-sm font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:opacity-50 ' +
       (selected ? 'border-brand bg-brand-tint text-brand-dark' : 'border-line bg-white text-brand-dark hover:border-brand')}>
-    {selected ? '已选 · 移出' : '加入对比'}
+    <span aria-hidden="true" className="compare-pick-icon">{selected ? '✓' : '+'}</span>
+    {selected ? '已加入对比' : '加入对比'}
   </button>;
 }
 
-export function CompareTray({ from }: { from: string | null }) {
+export function CompareTray({ from, compact=false }: { from: string | null;compact?:boolean }) {
   const picks = useComparePicks();
   const trayRef = useRef<HTMLElement>(null);
   const [showDock, setShowDock] = useState(false);
@@ -77,11 +78,13 @@ export function CompareTray({ from }: { from: string | null }) {
   }, [hasPicks]);
 
 
-  return <><section ref={trayRef} aria-label="机构对比选择" className="card min-w-0 p-4" id="mca-compare-tray">
+  return <><section ref={trayRef} aria-label="机构对比选择" className={'card min-w-0 p-4' + (compact ? ' price-flow-tray' + (hasPicks ? ' compact-compare-tray' : '') : '')} id="mca-compare-tray">
     <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
-      <div><h2 className="m-0 text-base font-semibold text-ink">对比养老机构</h2>
-        <p className="m-0 mt-1 text-sm text-sub" role="status">已选 {picks.length}/{compareLimit} 家。{picks.length >= compareLimit ? '已达上限，可先移除一家。' : '选满两家即可对比月费、服务和资料来源。'}</p></div>
-      {picks.length >= 2 && <Link href={compareHref(from)} className="btn-primary">查看对比 →</Link>}
+      <div>
+        <div className="price-flow-label">{compact && <span aria-hidden="true">02</span>}<h2 className="m-0 text-base font-semibold text-ink">挑选想对比的机构</h2></div>
+        <p className="m-0 mt-1 text-sm text-sub" role="status">已选 {picks.length}/{compareLimit} 家 · {picks.length === 0 ? '从下方名单选 2–3 家' : picks.length === 1 ? '再选 1 家即可查看对比' : picks.length === 2 ? '可以开始对比，也可以再加 1 家' : '已达上限，可先移除一家'}</p>
+      </div>
+      {picks.length >= 2 && <Link href={compareHref(from)} className="btn-primary compare-open">查看 {picks.length} 家对比 <span aria-hidden="true">→</span></Link>}
     </div>
     {!!picks.length && <ul className="mb-0 mt-3 flex list-none flex-wrap gap-2 p-0">
       {picks.map(pick => <li key={pick.id} className="flex min-w-0 max-w-full items-center gap-1 rounded border border-line bg-brand-tint pl-2 text-sm">

@@ -1,3 +1,4 @@
+import { compactSearchText, searchTerms } from './search-keywords';
 import type { McaPreviewIndexRecord } from './mca-preview-types';
 
 type SearchableRecord = Pick<McaPreviewIndexRecord, 'mcaId' | 'name' | 'address' | 'regionPath' | 'facilityTypeLabel'>;
@@ -32,6 +33,7 @@ interface PrecomputedRow {
   /** name / address 已分别转小写，供关键词匹配直接使用。 */
   searchName: string;
   searchAddress: string;
+  searchRegion: string;
 }
 
 interface PrecomputedIndex {
@@ -66,8 +68,9 @@ function precompute(records: readonly SearchableRecord[]): PrecomputedIndex {
     const type = row.facilityTypeLabel ?? '';
     rows[index] = {
       province, city, type,
-      searchName: (row.name ?? '').toLocaleLowerCase('zh-CN'),
-      searchAddress: (row.address ?? '').toLocaleLowerCase('zh-CN'),
+      searchName: compactSearchText(row.name),
+      searchAddress: compactSearchText(row.address),
+      searchRegion: compactSearchText(parts.join('/')),
     };
     if (province) {
       provinceValues.add(province);
@@ -128,14 +131,14 @@ export function filterMcaPreviewRecords<T extends SearchableRecord>(
     q = [...q].slice(0, 80).join('');
     issues.push('关键词超过 80 字，已截取。');
   }
-  const words = q.toLocaleLowerCase('zh-CN').split(' ').filter(Boolean);
+  const words = searchTerms(q);
   const matched: T[] = [];
   for (let index = 0; index < records.length; index++) {
     const row = precomputed.rows[index];
     if (province && row.province !== province) continue;
     if (city && row.city !== city) continue;
     if (type && row.type !== type) continue;
-    if (words.length > 0 && !words.every(word => row.searchName.includes(word) || row.searchAddress.includes(word))) continue;
+    if (words.length > 0 && !words.every(word => row.searchName.includes(word) || row.searchAddress.includes(word) || row.searchRegion.includes(word))) continue;
     if (acceptRecord && !acceptRecord(records[index])) continue;
     matched.push(records[index]);
   }

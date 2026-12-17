@@ -20,10 +20,12 @@ export function mcaPublicReturnHref(raw: string | null): string {
   if (!raw || !raw.startsWith('/quanguo/')) return fallback;
   let url: URL;
   try { url = new URL(raw, 'https://eldercare.local'); } catch { return fallback; }
-  if (url.origin !== 'https://eldercare.local' || url.hash) return fallback;
+  if (url.origin !== 'https://eldercare.local' ||
+      (url.hash && (url.pathname !== fallback || !/^#mca-card-[a-z0-9_-]{1,120}$/i.test(url.hash)))) return fallback;
   const routeKeys: Record<string, readonly string[]> = {
     '/quanguo/pingtai/': ['province', 'city', 'type', 'q', 'page'],
-    '/quanguo/shangmen/': ['province', 'city', 'item', 'q', 'page'],
+    '/quanguo/shangmen/': ['province', 'city', 'item', 'q', 'page', 'view'],
+    '/quanguo/fuwu/': ['province', 'city', 'item', 'q', 'page'],
     '/quanguo/jiage/': ['province', 'city', 'q', 'page'],
   };
   const keys = routeKeys[url.pathname];
@@ -32,13 +34,14 @@ export function mcaPublicReturnHref(raw: string | null): string {
   for (const [key, value] of url.searchParams) {
     if (!allowed.has(key) || url.searchParams.getAll(key).length !== 1 || value.length > (key === 'q' ? 80 : 64)) return fallback;
   }
+  if (url.searchParams.has('view') && url.searchParams.get('view') !== 'records') return fallback;
   const pageRaw = url.searchParams.get('page');
   if (pageRaw !== null && !/^[1-9][0-9]{0,4}$/.test(pageRaw)) return fallback;
-  if (url.pathname === fallback) return mcaPublicListHref(url.searchParams, pageRaw === null ? 1 : Number(pageRaw));
+  if (url.pathname === fallback) return mcaPublicListHref(url.searchParams, pageRaw === null ? 1 : Number(pageRaw)) + url.hash;
   const query = new URLSearchParams();
   for (const key of keys) {
     const value = url.searchParams.get(key);
-    if (value && !(key === 'page' && value === '1')) query.set(key, value);
+    if ((value && !(key === 'page' && value === '1')) || (url.pathname === '/quanguo/shangmen/' && url.searchParams.get('view') === 'records' && key === 'province' && value === '')) query.set(key, value ?? '');
   }
   return url.pathname + (query.size ? '?' + query.toString() : '');
 }

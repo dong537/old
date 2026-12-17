@@ -1,3 +1,4 @@
+import { matchesSearchFields, searchTerms } from './search-keywords';
 import { policySections, type PolicyItem, type PolicySectionKey } from './policy-content-types';
 
 export type PolicyDirectoryType = 'all' | (typeof policySections)[number];
@@ -97,6 +98,10 @@ function normalizedType(value?: string): PolicyDirectoryType {
     : 'zhengce';
 }
 
+function normalizeDocumentBrackets(value: string): string {
+  return value.replace(/[〔【［]/gu, '[').replace(/[〕】］]/gu, ']');
+}
+
 export function queryPolicyDirectory(
   sourceItems: PolicyDirectoryItem[],
   query: PolicyDirectoryQuery,
@@ -107,16 +112,12 @@ export function queryPolicyDirectory(
   const categoryItems = type === 'all'
     ? mergeForAllView(sourceItems)
     : sourceItems.filter((item) => item.section === type);
-  const normalizedKeyword = q.toLocaleLowerCase('zh-CN');
-  const filtered = normalizedKeyword
-    ? categoryItems.filter((item) => [
-        item.title,
-        item.source,
-        item.docNo,
-        item.theme,
-        item.standardType,
-        item.excerpt,
-      ].some((value) => value?.toLocaleLowerCase('zh-CN').includes(normalizedKeyword)))
+  const terms = searchTerms(normalizeDocumentBrackets(q));
+  const filtered = terms.length
+    ? categoryItems.filter((item) => matchesSearchFields(terms, [
+        item.title, item.source, normalizeDocumentBrackets(item.docNo ?? ''),
+        item.theme, item.standardType, item.excerpt,
+      ]))
     : categoryItems;
   const sorted = [...filtered].sort((a, b) => {
     const dateOrder = (b.releaseTime ?? '').localeCompare(a.releaseTime ?? '');

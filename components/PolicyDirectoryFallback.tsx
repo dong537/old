@@ -7,8 +7,6 @@ const categories: { type: PolicyDirectoryType; label: string }[] = [
   { type: 'zhengce', label: '政策文件' },
   { type: 'fagui', label: '法律法规' },
   { type: 'biaozhun', label: '标准规范' },
-  { type: 'zixun', label: '资讯动态' },
-  { type: 'all', label: '全部资料' },
 ];
 
 function categoryHref(type: PolicyDirectoryType): string {
@@ -27,7 +25,7 @@ export function PolicyDirectoryFallback({
   return <div className="policy-directory-fallback policy-directory-workspace">
     <div className="policy-directory-tools">
       <nav className="policy-category-nav" aria-label="政策咨询分类">
-        {categories.map(({ type, label }) => <Link key={type} href={sitePath(categoryHref(type))}
+        {categories.map(({ type, label }) => <Link key={type} href={categoryHref(type)}
           aria-current={type === 'zhengce' ? 'page' : undefined}>
           {label}<span>{counts[type] ?? 0}</span>
         </Link>)}
@@ -49,7 +47,7 @@ export function PolicyDirectoryFallback({
       <ol className="policy-document-list" aria-label="政策文件目录">
         {result.items.map((item) => {
           const official = officialPolicyLink(item);
-          const detail = sitePath(`/zhengce/${encodeURIComponent(item.id)}/`);
+          const detail = `/zhengce/${encodeURIComponent(item.id)}/`;
           return <li key={item.id} className="policy-document-row">
             <div className="policy-document-type"><span className="policy-section-marks"><span>{sectionLabel[item.section]}</span></span></div>
             <article>

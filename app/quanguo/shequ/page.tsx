@@ -1,3 +1,5 @@
+import { PortalCollection } from '@/components/PortalCollection';
+import { portalCanonical } from '@/lib/portal-seo';
 import Link from 'next/link';
 import { CommunityFacilityDirectory } from '@/components/CommunityFacilityDirectory';
 import { PageTitle } from '@/components/DirectoryUi';
@@ -8,6 +10,7 @@ import manifestData from '@/public/data/community-facilities/manifest.v1.json';
 import initialData from '@/public/data/community-facilities/initial.v1.json';
 
 export const metadata = {
+  alternates: { canonical: portalCanonical('/quanguo/shequ/') },
   title: '全国社区养老服务设施目录',
   description: '按省市查询民政部全国养老服务信息平台社区养老服务设施资料快照，核对名称、地区、可展示地址与来源时间。资料不代表当前运营或养老机构备案状态。',
 };
@@ -56,7 +59,7 @@ const datasetJsonLd = serializeJsonLd({
 });
 
 export default function CommunityFacilitiesPage() {
-  return <div className="directory-page flex min-w-0 flex-col gap-5">
+  return <div className="directory-page community-compact-page flex min-w-0 flex-col gap-5">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: datasetJsonLd }} />
     <nav aria-label="当前位置" className="flex flex-wrap items-center gap-2 text-[13px] text-sub">
       <Link href="/" className="no-underline hover:underline">首页</Link>
@@ -69,5 +72,6 @@ export default function CommunityFacilitiesPage() {
       extra={<span className="text-[14px] text-sub">{manifest.recordCount.toLocaleString('zh-CN')} 条</span>}
     />
     <CommunityFacilityDirectory manifest={manifest} initialRecords={initial.records} />
+    <PortalCollection path="/quanguo/shequ/" name={metadata.title} description={metadata.description} links={['home','benefit','apply']} />
   </div>;
 }

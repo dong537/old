@@ -21,7 +21,7 @@ const initialShard = generalKnowledgeData as {
 };
 
 export default function TopicBankPage() {
-  return <div className="flex min-w-0 flex-col gap-5">
+  return <div className="topic-planning-page flex min-w-0 flex-col gap-5">
     <nav aria-label="当前位置" className="flex flex-wrap items-center gap-2 text-[13px] text-sub">
       <Link href="/" className="no-underline hover:underline">首页</Link><span aria-hidden="true">/</span><span>文章选题库</span>
     </nav>

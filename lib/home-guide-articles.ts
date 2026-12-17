@@ -111,4 +111,26 @@ export const homeGuideArticles: HomeGuideArticle[] = [
       { label: '查看广州长护险公开记录', href: '/guangzhou/shangmen/' },
     ],
   },
+
+  {
+    id:'before-signing',
+    topic:'入住准备',
+    title:'入住前要把哪些事项问清？',
+    sections:[
+      {heading:'把承诺写进清单',body:'问清探视时段、夜间响应和外出陪同的安排。若有特殊饮食、行动辅助或协助洗漱的需求，逐项问清由谁提供、是否另外收费。'},
+      {heading:'记录离院时怎么算',body:'把请假、短期离院、退住、结算与押金退还的条件记下来，签约时与合同逐条核对。'},
+    ],
+    links:[{label:'查月费并挑选机构',href:'/quanguo/jiage/'}],
+  },
+  {
+    id:'home-service-questions',
+    topic:'上门服务',
+    title:'预约上门照护前，先确认什么？',
+    sections:[
+      {heading:'先确认要做什么',body:'写下需要协助的事项、地址范围和合适的时段，再向服务方确认上门范围、人员安排、最低服务时长和取消规则。'},
+      {heading:'留好联系和改约方式',body:'确认服务人员迟到、请假或不能上门时由谁通知和替班，保存业务单据，便于核对与反馈。'},
+    ],
+    links:[{label:'查看上门服务目录',href:'/quanguo/shangmen/'}],
+  },
+
 ];

@@ -85,7 +85,7 @@ export function publicDirectoryReturnHref(raw: string | null): string {
   if (!raw?.startsWith(root)) return mcaPublicReturnHref(raw);
   let url: URL;
   try { url = new URL(raw, 'https://eldercare.local'); } catch { return root; }
-  if (url.origin !== 'https://eldercare.local' || url.pathname !== root || url.hash) return root;
+  if (url.origin !== 'https://eldercare.local' || url.pathname !== root || (url.hash && !/^#mca-card-[a-z0-9_-]{1,120}$/i.test(url.hash))) return root;
   for (const [key, value] of url.searchParams) {
     if (![...baseKeys, ...directoryFilterKeys].some(allowed => allowed === key) ||
         url.searchParams.getAll(key).length !== 1 || value.length > (key === 'q' ? 80 : 64)) return root;
@@ -95,7 +95,7 @@ export function publicDirectoryReturnHref(raw: string | null): string {
   for (const key of directoryFilterKeys) {
     if (url.searchParams.has(key) && !directoryFilterValue(url.searchParams, key)) return root;
   }
-  return publicDirectoryHref(url.searchParams, page ? Number(page) : 1);
+  return publicDirectoryHref(url.searchParams, page ? Number(page) : 1) + url.hash;
 }
 
 export const directoryConditions = ['province','city','type','q',...directoryFilterKeys] as const;

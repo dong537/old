@@ -8,9 +8,9 @@ export function SafetyDirectoryFallback({ items }: { items: PolicyDirectoryItem[
   return <div className="safety-directory-fallback">
     <section className="safety-search" aria-labelledby="safety-fallback-search-title">
       <div><p>安全资料检索</p><h2 id="safety-fallback-search-title">按资料标题查找</h2></div>
-      <form action={sitePath('/anquan/')} method="get" role="search">
+      <form action={sitePath('/anquan/')} method="get" role="search" aria-label="搜索安全教育资料标题">
         <label className="sr-only" htmlFor="safety-fallback-keyword">安全教育资料关键词</label>
-        <input id="safety-fallback-keyword" name="q" type="search" maxLength={80} placeholder="例如：消防、用电、疏散" />
+        <input id="safety-fallback-keyword" name="q" type="search" maxLength={80} placeholder="输入标题关键词，如：消防 演练" />
         <button type="submit">查询</button>
       </form>
     </section>

@@ -220,12 +220,12 @@ export function referenceProvincePageHref(provinceSlug: string, page: number): s
   return sitePath('/quanguo/cankao/sheng/' + provinceSlug + (page === 1 ? '/' : '/page/' + page + '/'));
 }
 
-export function referenceProvinceRecordHref(provinceSlug: string, citySlug: string, id: string, page: number): string {
+export function referenceProvinceRecordHref(provinceSlug: string, citySlug: string, id: string, page: number, cardId?: string): string {
   if (!slugPattern.test(provinceSlug) || !slugPattern.test(citySlug) || !slugPattern.test(id) || !Number.isSafeInteger(page) || page < 1) {
     throw new Error('省市或记录参数无效。');
   }
   const from = '/quanguo/cankao/sheng/' + provinceSlug + (page === 1 ? '/' : '/page/' + page + '/');
-  const query = new URLSearchParams({ province: provinceSlug, city: citySlug, id, from });
+  const query = new URLSearchParams({ province: provinceSlug, city: citySlug, id, from: from + (cardId && slugPattern.test(cardId) ? "#ref-card-" + cardId : "") });
   return sitePath('/quanguo/cankao/detail/?' + query.toString());
 }
 

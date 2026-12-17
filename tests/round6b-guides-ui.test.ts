@@ -36,7 +36,9 @@ test('办事、人才和补贴页使用各自内容结构而非重复卡片栈',
   const service = render(PersonGuidePage);
   const talent = render(TalentPage);
   const subsidy = render(SubsidyPage);
-  assert.match(service, /class="[^"]*guide-document-list/);
+  assert.match(service, /<ol class="banshi-card-list" aria-label="机构事项列表"/);
+  assert.match(service, /<ol class="banshi-card-list" aria-label="个人事项列表"/);
+  assert.match(service, /<details class="banshi-detail"><summary>/);
   assert.match(service, /事项编号/);
   assert.match(talent, /class="[^"]*skill-ladder/);
   assert.match(talent, /2019版/);

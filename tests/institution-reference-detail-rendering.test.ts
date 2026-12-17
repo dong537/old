@@ -26,16 +26,19 @@ function render(records: ReferenceDetailRecord[], extra = {}) {
   }));
 }
 
-test('detail shows every conflicting address and bed observation with source rows in all summaries', () => {
+test('detail preserves conflicting facts and limits row identifiers to evidence', () => {
   const html = render([base, { ...base, id: 'qi-test-3', sourceRow: 3, address: '乙路2号', beds: 50,
     sourceFields: { ...base.sourceFields, 地址: '乙路2号', 床位数: 50 } }]);
   const text = html.replace(/<[^>]+>/g, '');
-  assert.match(text, /该主体在来源表中有 2 条记录，本页合并展示/);
-  assert.match(text, /来源行 2、3/);
-  assert.match(text, /来源记录 0 床（来源行 2） \/ 来源记录 50 床（来源行 3）/);
-  assert.match(text, /甲路1号（来源行 2） \/ 乙路2号（来源行 3）/);
-  assert.equal((text.match(/来源记录 0 床/g) ?? []).length, 2, 'summary and care section keep the same observations');
-  assert.equal((text.match(/甲路1号（来源行 2） \/ 乙路2号/g) ?? []).length, 2, 'hero and basic information keep both addresses');
+  const ordinary = html.split('<section id="sources"')[0].replace(/<[^>]+>/g, '');
+  const evidence = html.split('<section id="sources"')[1]?.replace(/<[^>]+>/g, '') ?? '';
+  assert.match(ordinary, /来源记录 0 床 \/ 来源记录 50 床/);
+  assert.equal((ordinary.match(/甲路1号 \/ 乙路2号/g) ?? []).length, 2);
+  assert.doesNotMatch(ordinary, /来源行 [23]|原表行政区划代码|原表坐标/);
+  assert.match(evidence, /来源行 2/);
+  assert.match(evidence, /来源行 3/);
+  assert.match(evidence, /甲路1号/);
+  assert.match(evidence, /乙路2号/);
   assert.doesNotMatch(html, /href="#(?:services|reviews)"|id="(?:services|reviews)"/);
   assert.doesNotMatch(text, /原表区县（未核实）\[\]/);
 });

@@ -131,7 +131,7 @@ test('directory and detail show provenance, candidate limits and base-path links
     assert.match(list, /class="directory-flow"/);
     assert.doesNotMatch(list, /qcc-national-directory-workspace/);
     assert.ok(list.includes('href="/eldercare/quanguo/zhuti/detail/?province=beijing&amp;city=beijing-city&amp;id=national-6'));
-    assert.ok(list.includes('<option value="guangdong">广东省（独立快照）</option>'));
+    assert.ok(list.includes('<button type="button" data-region-value="guangdong">广东省（独立快照）</button>'));
     assert.ok(!list.includes('href="/eldercare/guangdong/zhuti/"'));
     const content = renderToStaticMarkup(React.createElement(QccNationalDetailContent, { manifest, record: detail, from: nationalListHref(query) }));
     const hero = content.slice(content.indexOf('<section id="overview"'), content.indexOf('<section id="fields"'));
@@ -187,7 +187,7 @@ test('frozen national snapshot resolves first, middle and last city records to m
   assert.equal(actual.provinces.length, 30);
   const landing = renderToStaticMarkup(React.createElement(QccNationalDirectoryContent, { manifest: actual, index: null, query: {} }));
   const selectorAt = landing.indexOf('aria-label="选择省份和城市"');
-  const guangdongAt = landing.indexOf('<option value="guangdong">广东省（独立快照）</option>');
+  const guangdongAt = landing.indexOf('<button type="button" data-region-value="guangdong">广东省（独立快照）</button>');
   assert.ok(guangdongAt > selectorAt, 'Guangdong must be selectable in the nationwide province selector');
   assert.ok(landing.indexOf('按省市查登记主体') > selectorAt, 'the area selector should precede the source explanation');
   assert.match(landing, /可选大陆 31 个省级地区/);

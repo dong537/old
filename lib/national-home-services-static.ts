@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import { mcaCatalogLoader } from './mca-catalog-static';
 import { projectHomeService, type NationalHomeServiceCatalog } from './national-home-services';
 
@@ -7,6 +9,18 @@ let cache: NationalHomeServiceCatalog | undefined;
 export function getNationalHomeServices(): NationalHomeServiceCatalog {
   if (cache) return cache;
   const manifest = mcaCatalogLoader.getManifest();
+  // Keep development preview from reading tens of thousands of public detail files on each cold reload.
+  // The optional local cache is generated with the same projection and never substitutes another snapshot.
+  if (process.env.NODE_ENV === 'development') {
+    try {
+      const saved = JSON.parse(readFileSync(path.join(process.cwd(), '.next', 'cache', 'national-home-services-preview.json'), 'utf8')) as NationalHomeServiceCatalog;
+      if (saved.snapshotId === manifest.snapshotId && saved.exportDate === manifest.csvExportDate
+        && Array.isArray(saved.provinces) && Array.isArray(saved.records) && saved.records.length > 0) {
+        cache = saved;
+        return cache;
+      }
+    } catch { /* cold or invalid cache: use the original validated projection */ }
+  }
   const records = mcaCatalogLoader.getIndex().records.flatMap(index => {
     if (index.sourceKind !== 'csv') return [];
     const detail = mcaCatalogLoader.getCsvDetail(index.mcaId);

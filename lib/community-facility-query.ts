@@ -1,19 +1,16 @@
 import type { CommunityFacilityRecord } from './community-facility-types';
-
-function normalize(value: string): string {
-  return value.trim().replace(/\s+/gu, '').toLocaleLowerCase('zh-CN');
-}
+import { matchesSearchFields, searchTerms } from './search-keywords';
 
 export function filterCommunityFacilities(
   records: CommunityFacilityRecord[],
   query: string,
 ): CommunityFacilityRecord[] {
-  const normalizedQuery = normalize(query);
-  if (!normalizedQuery) return records;
-
-  return records.filter(record => normalize(
-    [record.name, record.address, record.district].filter(Boolean).join(''),
-  ).includes(normalizedQuery));
+  const terms = searchTerms(query);
+  if (!terms.length) return records;
+  return records.filter(record => matchesSearchFields(terms, [
+    record.name, record.addressStatus === 'suspect' ? null : record.address,
+    record.province, record.city, record.district,
+  ]));
 }
 
 export function pageCommunityFacilities<T>(records: T[], page: number, pageSize: number): T[] {
