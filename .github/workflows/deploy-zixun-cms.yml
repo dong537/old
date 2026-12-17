@@ -66,14 +66,14 @@ jobs:
           package_dir="$RUNNER_TEMP/zixun-cms-package"
           migration_dir="$RUNNER_TEMP/zixun-cms-migration-runtime"
           mkdir -p "$package_dir/app/.next" "$package_dir/migration-runtime"
-          cp -a cms/.next/standalone/. "$package_dir/app/"
+          cp -aL cms/.next/standalone/. "$package_dir/app/"
           cp -a cms/.next/static "$package_dir/app/.next/static"
           if [[ -d cms/public ]]; then cp -a cms/public "$package_dir/app/public"; fi
           mkdir -p "$migration_dir"
           cp cms/package.json cms/package-lock.json cms/tsconfig.json "$migration_dir/"
           cp -a cms/src "$migration_dir/src"
           npm ci --prefix "$migration_dir"
-          cp -a "$migration_dir/." "$package_dir/migration-runtime/"
+          cp -aL "$migration_dir/." "$package_dir/migration-runtime/"
           rm -rf -- "$package_dir/migration-runtime/node_modules/.bin"
           printf '%s\n' "$GITHUB_SHA" > "$package_dir/release.txt"
           if find "$package_dir" -type l -print -quit | grep -q .; then
