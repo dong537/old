@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "choose-eldercare-home-by-care-needs",
+  "slug": "choose-eldercare-home-by-care-needs",
+  "kind": "knowledge",
+  "status": "draft",
+  "title": "给父母选养老机构，先从照护需求开始",
+  "summary": "根据提供的科普资料整理。文章中的法规条文和比较建议仍需编辑复核，当前仅作为管理端草稿。",
+  "authorLabel": null,
+  "publishedAt": null,
+  "updatedAt": null,
+  "evidenceAsOf": null,
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "机构选择",
+    "照护需求",
+    "家庭决策"
+  ],
+  "sections": [
+    {
+      "heading": "先梳理日常需要的帮助",
+      "paragraphs": [
+        {
+          "text": "比较房间、环境和报价之前，可以先记录老人日常在吃饭、穿衣、洗漱、如厕、夜间求助和外出方面需要哪些帮助，也要了解老人对作息、独处和社交的偏好。这样的记录用于向机构说明需求，不等同于自行评定护理等级。",
+          "sourceIds": [
+            "choose-eldercare-home-by-care-needs-source"
+          ]
+        },
+        {
+          "text": "资料稿引用《养老机构管理办法》关于入院评估、照料护理等级及变更评估的条文。具体条款和现行有效状态需要编辑在发布前对照政府原文复核。",
+          "sourceIds": [
+            "choose-eldercare-home-by-care-needs-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把服务承诺问成具体安排",
+      "paragraphs": [
+        {
+          "text": "参观或咨询时，可以询问洗浴协助如何安排、夜间求助如何响应、照护情况如何向家属反馈，以及老人身体状况变化后由谁沟通。问题越具体，越容易把口头介绍与书面服务内容对应起来。",
+          "sourceIds": [
+            "choose-eldercare-home-by-care-needs-source"
+          ]
+        },
+        {
+          "text": "生活照料、护理支持和医疗服务需要分别了解。机构周边有医院、与医院合作或设有医疗服务，并不自动说明所有医疗需求都能在院内解决，应继续核对实际流程和服务边界。",
+          "sourceIds": [
+            "choose-eldercare-home-by-care-needs-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "比较书面服务与费用",
+      "paragraphs": [
+        {
+          "text": "房型、护理方案、用餐安排、可选服务和付款条件都可能影响最终支出。家庭可请机构提供与当前需求对应的书面报价，并核实哪些项目包含在费用中、哪些另行收费，以及需求变化、暂停服务或退住时如何处理。",
+          "sourceIds": [
+            "choose-eldercare-home-by-care-needs-source"
+          ]
+        },
+        {
+          "text": "让老人参与参观，走一遍居室到餐厅和活动空间的路线，并了解探望、用餐与活动安排。最终选择还要结合老人自己的意愿、家庭探望便利和持续支付能力。",
+          "sourceIds": [
+            "choose-eldercare-home-by-care-needs-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给参观准备一张记录表",
+      "paragraphs": [
+        {
+          "text": "把“日常需要的帮助、不能妥协的条件、可承受的持续支出”分别记录下来。参观后将机构已明确回答的事项和仍需补充核实的事项分开整理，再比较服务是否匹配。",
+          "sourceIds": [
+            "choose-eldercare-home-by-care-needs-source"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "choose-eldercare-home-by-care-needs-source",
+      "title": "给父母选养老机构：科普资料稿",
+      "type": "reference",
+      "url": null,
+      "observedAt": null,
+      "referenceFileName": "科普类_给父母选养老机构.pdf"
+    }
+  ]
+}

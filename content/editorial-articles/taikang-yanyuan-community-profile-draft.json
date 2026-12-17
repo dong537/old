@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "taikang-yanyuan-community-profile-draft",
+  "slug": "taikang-yanyuan-community-profile-draft",
+  "kind": "product",
+  "status": "draft",
+  "title": "泰康之家·燕园资料稿：了解居住业态与照护安排",
+  "summary": "依据提供的品牌资料整理，未进行实地测评。开业时间、地址、服务和入住安排需向官方页面或社区当前书面材料核实。",
+  "authorLabel": null,
+  "publishedAt": null,
+  "updatedAt": null,
+  "evidenceAsOf": null,
+  "region": "北京市昌平区",
+  "institutionId": null,
+  "tags": [
+    "泰康之家燕园",
+    "持续照料退休社区",
+    "品牌资料待核验"
+  ],
+  "sections": [
+    {
+      "heading": "产品资料概况",
+      "paragraphs": [
+        {
+          "text": "用户提供的品牌资料将泰康之家·燕园介绍为位于北京市昌平区的持续照料退休社区，并列出独立生活、协助生活、专业护理和记忆照护等居住业态。本文依据品牌资料整理，没有进行实地测评，信息尚未独立核验。",
+          "sourceIds": [
+            "taikang-yanyuan-community-profile-draft-source"
+          ]
+        },
+        {
+          "text": "资料中还列有开业日期和具体地址。编辑发布前应逐项与泰康之家官方社区页面或社区当前书面材料核对，并确认名称、地址和服务状态是否发生变化。",
+          "sourceIds": [
+            "taikang-yanyuan-community-profile-draft-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "了解不同居住业态的衔接条件",
+      "paragraphs": [
+        {
+          "text": "拥有多种居住业态，并不代表居民可以不附带条件地转换。咨询时应了解各业态的接收范围、评估方式、房型选择、服务衔接和费用安排，并请社区针对老人的实际需要说明。",
+          "sourceIds": [
+            "taikang-yanyuan-community-profile-draft-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把社区生活落实到日常安排",
+      "paragraphs": [
+        {
+          "text": "品牌资料介绍了课程、居民社团和生活支持服务。家庭可查看近期活动安排，询问用餐、清洁、维修、外出和家属探访的实际规则，并让老人判断这些生活方式是否合适。",
+          "sourceIds": [
+            "taikang-yanyuan-community-profile-draft-source"
+          ]
+        },
+        {
+          "text": "资料所述的入住评估和照护方案也需要结合个人情况确认。家庭应了解评估结论对应的具体服务项目、调整流程及相关医疗支持的边界，不能据此推断个体服务效果。",
+          "sourceIds": [
+            "taikang-yanyuan-community-profile-draft-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "索取针对个人情况的书面方案",
+      "paragraphs": [
+        {
+          "text": "本文不引用网络流传的起步价代表完整支出。咨询时可请社区针对意向业态、房型和服务提供书面方案，分别说明费用、付款、入住条件、服务调整和退出安排。最终决定应以当前正式材料及双方合同为准。",
+          "sourceIds": [
+            "taikang-yanyuan-community-profile-draft-source"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "taikang-yanyuan-community-profile-draft-source",
+      "title": "泰康之家燕园：产品资料稿（品牌信息待核验）",
+      "type": "reference",
+      "url": null,
+      "observedAt": "2026-12-10",
+      "referenceFileName": "产品类_泰康之家燕园.pdf"
+    }
+  ]
+}

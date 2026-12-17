@@ -61,6 +61,9 @@ const categoryGroups = [
     { name: '公开资讯', links: [
       { href: '/zhengce/?type=zixun', name: '资讯动态' },
     ] },
+    { name: '平台文章', links: [
+      { href: '/zixun/wenzhang/', name: '养老科普与机构文章' },
+    ] },
   ] },
 ] as const;
 
@@ -135,7 +138,7 @@ export function headerSearchHref(searchRoute: string, q: string, currentPathname
   return searchRoute + (next.size ? '?' + next : '');
 }
 
-function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { publishedAt: string; searchKeyword: string; currentSearch: string; showMcaPreview: boolean }) {
+function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview, hasPublishedEditorialArticles }: { publishedAt: string; searchKeyword: string; currentSearch: string; showMcaPreview: boolean; hasPublishedEditorialArticles: boolean }) {
   const pathname = logicalPathname(usePathname());
   const isServiceRoute = pathname === '/guangzhou/shangmen' || pathname.startsWith('/guangzhou/shangmen/');
   const isCommunityRoute = pathname === '/quanguo/shequ' || pathname.startsWith('/quanguo/shequ/');
@@ -154,11 +157,14 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
   const sectionsForGroup = (groupId: string) => {
     const group = categoryGroups.find(candidate => candidate.id === groupId);
     if (!group) return [];
+    const sections = group.id === 'policy' && !hasPublishedEditorialArticles
+      ? group.sections.filter(section => section.name !== '平台文章')
+      : group.sections;
     return group.id === 'institutions' && showMcaPreview
-      ? group.sections.map((section, index) => index === 0
+      ? sections.map((section, index) => index === 0
         ? { ...section, links: [...section.links, { href: '/quanguo/mca-preview/', name: '全国平台本机预览' }] }
         : section)
-      : group.sections;
+      : sections;
   };
   const linksForGroup = (groupId: string) => sectionsForGroup(groupId).flatMap(section => section.links);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
@@ -269,7 +275,7 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
   };
   const navLink = (item: { href: string; name: string }, mobile = false) => {
     const current = isCurrent(item.href);
-    return <Link key={item.href} href={sitePath(item.href)} aria-current={current ? 'page' : undefined}
+    return <Link key={item.href} href={item.href} aria-current={current ? 'page' : undefined}
       onClick={event => {
         event.currentTarget.blur();
         clearHover(); hoverOpened.current = null; setOpenMenu(null);
@@ -284,18 +290,18 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
     <header ref={headerRef} className="site-header">
       <div className="site-brand-row site-shell">
         <Logo />
-        <Link href={sitePath('/quanguo/cankao/')} className="site-region-entry">选择地区</Link>
+        <Link href="/quanguo/cankao/" className="site-region-entry">选择地区</Link>
         <nav ref={navRef} aria-label="主导航" className="site-desktop-nav" onBlur={event => {
           if (!event.currentTarget.contains(event.relatedTarget as Node | null)) { clearHover(); hoverOpened.current = null; setOpenMenu(null); }
         }}>
-          <Link href={sitePath('/')} aria-current={pathname === '/' ? 'page' : undefined} className="site-nav-item site-nav-feedback">首页</Link>
+          <Link href="/" aria-current={pathname === '/' ? 'page' : undefined} className="site-nav-item site-nav-feedback">首页</Link>
           {categoryGroups.map(group => {
             const primary = primaryNav.find(item => 'groupId' in item && item.groupId === group.id);
             if (!primary || !('groupId' in primary)) return null;
             const links = linksForGroup(group.id);
             const active = isCurrent(primary.href) || links.some(item => isCurrent(item.href));
             return <div key={group.id} {...hoverBoundary(group.id)} className={'site-nav-group' + (active ? ' is-current' : '')}>
-              <Link href={sitePath(primary.href)} aria-current={isCurrent(primary.href) ? 'page' : undefined}
+              <Link href={primary.href} aria-current={isCurrent(primary.href) ? 'page' : undefined}
                 onClick={() => { clearHover(); hoverOpened.current = null; setOpenMenu(null); }}
                 className={'site-nav-item site-nav-feedback' + (active ? ' is-current' : '')}>{group.name}</Link>
               <button type="button" ref={node => { triggerRefs.current[group.id] = node; }} aria-label={`${group.name}更多栏目`}
@@ -354,16 +360,16 @@ function SiteHeaderContent({ searchKeyword, currentSearch, showMcaPreview }: { p
   </>;
 }
 
-function SiteHeaderWithParams({ publishedAt, showMcaPreview }: { publishedAt: string; showMcaPreview: boolean }) {
+function SiteHeaderWithParams({ publishedAt, showMcaPreview, hasPublishedEditorialArticles }: { publishedAt: string; showMcaPreview: boolean; hasPublishedEditorialArticles: boolean }) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const searchKeyword = searchParams.get('q') ?? '';
   const currentSearch = searchParams.toString();
-  return <SiteHeaderContent key={pathname + ':' + currentSearch} publishedAt={publishedAt} searchKeyword={searchKeyword} currentSearch={currentSearch} showMcaPreview={showMcaPreview} />;
+  return <SiteHeaderContent key={pathname + ':' + currentSearch} publishedAt={publishedAt} searchKeyword={searchKeyword} currentSearch={currentSearch} showMcaPreview={showMcaPreview} hasPublishedEditorialArticles={hasPublishedEditorialArticles} />;
 }
 
-export function SiteHeader({ publishedAt, showMcaPreview = false }: { publishedAt: string; showMcaPreview?: boolean }) {
-  return <Suspense fallback={<SiteHeaderContent publishedAt={publishedAt} searchKeyword="" currentSearch="" showMcaPreview={showMcaPreview} />}>
-    <SiteHeaderWithParams publishedAt={publishedAt} showMcaPreview={showMcaPreview} />
+export function SiteHeader({ publishedAt, showMcaPreview = false, hasPublishedEditorialArticles = false }: { publishedAt: string; showMcaPreview?: boolean; hasPublishedEditorialArticles?: boolean }) {
+  return <Suspense fallback={<SiteHeaderContent publishedAt={publishedAt} searchKeyword="" currentSearch="" showMcaPreview={showMcaPreview} hasPublishedEditorialArticles={hasPublishedEditorialArticles} />}>
+    <SiteHeaderWithParams publishedAt={publishedAt} showMcaPreview={showMcaPreview} hasPublishedEditorialArticles={hasPublishedEditorialArticles} />
   </Suspense>;
 }

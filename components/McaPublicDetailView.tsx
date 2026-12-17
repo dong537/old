@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import { InstitutionCitationPanel } from './InstitutionCitationPanel';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
 import { DetailCompareActions } from './McaCompareControls';
@@ -10,6 +11,7 @@ import type { McaCatalogCsvDetail, McaCatalogIndexRecord, McaCatalogManifest } f
 import { sitePath } from '@/lib/site-path';
 import { correctionFormHref } from '@/lib/correction-channel';
 import { McaBreadcrumbDirectoryLink, McaDetailReturnLink } from './McaDetailReturnLink';
+import { editorialArticleHref, listPublishedEditorialArticlesForInstitution } from '@/lib/editorial-content';
 
 function valueText<T>(field: McaPreviewResolved<T>, format: (value: T) => string): string {
   if (field.state === 'conflict') return '多次观察值冲突，待核对';
@@ -96,6 +98,7 @@ export function McaCatalogDetailView({ record, detail, manifest }: {
 
 function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto | McaCatalogDisplayDto; detailPath: string | null }) {
   const { overview, capacity, source } = dto;
+  const relatedArticles = listPublishedEditorialArticlesForInstitution(source.mcaId);
   const csvSource = 'sourceKind' in source ? source : null;
   const observedSource = 'sourceKind' in source ? null : source;
   const monthlyTotal = dto.monthlyFees.find(item => item.code === '04')?.range;
@@ -111,7 +114,7 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
     : observedSource?.detailObservedAtUtc.earliest.slice(0, 10) ?? '原文未说明';
   const sourceDate = sourceDateValue === '原文未说明' ? sourceDateValue : sourceDateValue + '（资料快照日期）';
 
-  const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), navItems[4], navItems[5]];
+  const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), navItems[4], ...(relatedArticles.length > 0 ? [{ id: 'mca-public-articles', label: '相关文章' }] : []), navItems[5]];
 
   return <div className="institution-detail-page">
     <div className="detail-breadcrumb-band"><div className="detail-shell">
@@ -236,6 +239,15 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
           <p className="mb-0 mt-4 text-sm text-caution">资料日期用于判断时效性；快照不代表实时在营、实时空床或最新报价，请联系机构并核对原始来源。</p>
           <p className="mb-0 mt-3 text-sm"><a href={sitePath('/rules/#sources')} className="underlink">查看本站来源与核验方法 →</a></p>
         </section>
+        {relatedArticles.length > 0 && <section id="mca-public-articles" className="detail-section">
+          <h2>相关文章</h2>
+          <ul className="mb-0 mt-3 list-none border-t border-hair p-0">
+            {relatedArticles.map(article => <li key={article.id} className="border-b border-hair py-3">
+              <Link href={editorialArticleHref(article.slug)} className="font-medium text-brand-dark hover:underline">{article.title}</Link>
+              <p className="mb-0 mt-1 text-sm leading-6 text-body">{article.summary}</p>
+            </li>)}
+          </ul>
+        </section>}
       </section>
       <aside aria-label="机构联系与核对" className="detail-contact-aside">
         <section id="mca-public-contact" className="detail-contact-panel">

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-service-price-policy-guide",
+  "slug": "eldercare-service-price-policy-guide",
+  "kind": "news",
+  "status": "draft",
+  "title": "养老服务价格政策资料稿：分类管理与收费清单",
+  "summary": "由提供的政策资讯稿整理，文件名称、发文主体、日期和分类规则尚未与政府原文核对，保持为待审核草稿。",
+  "authorLabel": null,
+  "publishedAt": null,
+  "updatedAt": null,
+  "evidenceAsOf": null,
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老服务价格",
+    "收费目录",
+    "政策待核验"
+  ],
+  "sections": [
+    {
+      "heading": "先核对政策原文与适用范围",
+      "paragraphs": [
+        {
+          "text": "所提供的资料稿称，国家发展改革委、民政部、国家卫生健康委于 2026 年 10 月 16 日公开发布《关于进一步完善价格形成机制 推动普惠养老服务提质扩面的指导意见》。上述标题、发文主体、发布日期和具体要求均需与政府原文及配套答记者问逐项核对，核对完成前不应作为已确认政策发布。",
+          "sourceIds": [
+            "eldercare-service-price-policy-guide-source"
+          ]
+        },
+        {
+          "text": "资料稿将养老机构分为兜底保障型、普惠支持型和完全市场型，并分别概述基本服务费的价格管理方式。机构分类认定和当地执行安排也需要结合正式文件及所在地配套政策确认。",
+          "sourceIds": [
+            "eldercare-service-price-policy-guide-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "区分费用项目",
+      "paragraphs": [
+        {
+          "text": "资料稿将费用分为床位费、护理费等基本服务费，餐费等其他费用，以及面向居家老人的上门服务费。家庭在比较报价时，应逐项确认服务内容、收费依据、适用条件和计费方式，不要把某一费用项目的规则直接套用到整张账单。",
+          "sourceIds": [
+            "eldercare-service-price-policy-guide-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查看收费目录与书面说明",
+      "paragraphs": [
+        {
+          "text": "资料稿称，机构应通过经营场所或门户网站公示收费目录，说明项目、标准、服务内容、依据及减免政策。该要求及“清单外不得收费”等表述需要对照政府原文确认后再发布。",
+          "sourceIds": [
+            "eldercare-service-price-policy-guide-source"
+          ]
+        },
+        {
+          "text": "咨询时可索取机构当前收费目录及与意向服务对应的书面方案。具体收费数额、机构分类和参考区间应查看所在地主管部门及机构依法公开的信息。",
+          "sourceIds": [
+            "eldercare-service-price-policy-guide-source"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "发布前复核清单",
+      "paragraphs": [
+        {
+          "text": "编辑需补核正式文件与答记者问的原文链接、发布日期、适用对象、术语定义和地方政策衔接，并确认政策没有被后续文件调整。完成复核后，再将已核实信息与家庭咨询建议分开呈现。",
+          "sourceIds": [
+            "eldercare-service-price-policy-guide-source"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "eldercare-service-price-policy-guide-source",
+      "title": "养老服务价格政策：资讯资料稿（政府原文待核对）",
+      "type": "reference",
+      "url": null,
+      "observedAt": "2026-12-10",
+      "referenceFileName": "资讯类_养老服务价格政策.pdf"
+    }
+  ]
+}

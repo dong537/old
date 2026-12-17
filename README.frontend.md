@@ -17,6 +17,8 @@ npm run dev
 
 主站是 **Next.js 15 + React 19 + TypeScript + Tailwind CSS** 的只读静态目录，`next.config.mjs` 使用 `output: 'export'` 和尾斜杠。浏览器读取仓库的公开 JSON；生产页面没有实时后端 API、账户、预约、商家入驻或实时价格／空床。独立的 `prototype/` 是虚构数据演示，不是正式页面的视觉或业务权威。
 
+文章通过 `content/editorial-articles/*.json` 在仓库中维护。合并到 `main` 后由腾讯云静态站 CD 发布；没有网页管理端或在线写入接口。字段、发布校验和流程见[内容文件维护与发布](docs/operations/repository-content-publishing.md)。
+
 四类结果必须分清：民政部平台**部分采集快照**、企查查**机构来源线索**、地方**官方来源观察记录**、企查查**登记主体候选**。它们不是同一份已核验机构名录，不能相加、自动合并或据同名推断在营关系。广州 235 家名单是独立的官方历史快照。备案床位不等于当前空床；预收费“是／否／未知”不是金额；未知也不等于 0。页面上的来源、资料期和原文出口是核心内容，不能被视觉改版移到难找的位置。
 
 公开路由 `/quanguo/pingtai/` 消费 `public/data/mca-catalog/` 主目录：当前 6,520 个不重复平台 ID，3,597 条有详情、2,923 条仅有索引；其中 CSV 导入 3,497 行，3 条待刷新。计数和导出日期以 `manifest.v1.json` 为准，不表示全国全量或逐家当前在营。旧 `public/data/mca-observed/` 观察快照是主目录的输入子集，不能另加。详情按平台 ID 查找，不把同名的企查查表行自动认作同一家。重建 CSV 批次前必须核对来源、授权、哈希、字段和投影差异；旧观察快照的构建说明见 [接入方案](docs/research/mca-partial-public-integration-2026-11-21.md)，更新与复核步骤见 [操作规程](docs/operations/source-review.md)。
@@ -33,6 +35,7 @@ npm run dev
 | 全国机构线索 | `app/quanguo/cankao/`、`components/InstitutionReference*`、`lib/institution-reference-*` |
 | 民政部平台部分采集快照 | `app/quanguo/pingtai/`、`components/McaPublic*`、`lib/mca-catalog-*`、`public/data/mca-catalog/` |
 | 全国官方来源 | `app/quanguo/laiyuan/`、`components/NationalOfficial*`、`lib/national-official-*` |
+| 科普、行业资讯和机构资料文章 | `content/editorial-articles/`、`lib/editorial-content.ts`、`app/zixun/wenzhang/` |
 | 全国平台已观察记录（仅本机） | `app/quanguo/mca-preview/`、`components/McaPreview*`、`lib/mca-preview-*`、`scripts/build-mca-observed-catalog.py` |
 | 登记主体候选 | `app/quanguo/zhuti/`、`app/guangdong/zhuti/`、`components/Qcc*`、`lib/qcc-*` |
 | 广东官方来源 | `app/guangdong/jigou/`、`components/Province*`、`lib/province-*` |
