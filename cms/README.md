@@ -7,9 +7,9 @@
 - 当前锁定 Node 24.22.3、Payload 3.96.0、Next 16.4.5，依赖以本目录 `package-lock.json` 为准。不要用根项目依赖替代，也不要为此升级根项目的 Next。
 - PostgreSQL 16；生产必须有独立数据库、最小权限账号和备份。
 - 私有 S3 兼容桶；应用账号需要当前桶内上传、读取、列举所需的权限，不能把桶或原件配置为公开。
-- Next 的 `basePath` 固定为 `/zixun`。`CMS_SERVER_URL`、`PUBLIC_SITE_URL` **只填 origin，不含 `/zixun`**。前者用于独立管理域名，后者用于主站 canonical。
-- 管理入口为 `${CMS_SERVER_URL}/zixun/admin/`；公开入口为 `${PUBLIC_SITE_URL}/zixun/`。管理域名应整站代理至 CMS，主站只使用仓库的公开路由白名单。
-- 默认开发及 `npm start` 仅监听 `127.0.0.1:3100`。生产进程由部署宿主负责托管；本次没有创建生产资源、配置 DNS/TLS 或正式部署。
+- Next 的 `basePath` 固定为 `/zixun`。`CMS_SERVER_URL`、`PUBLIC_SITE_URL` **只填 origin，不含 `/zixun`**，生产同域部署均为 `https://yanglaoxy.com`。
+- 生产管理入口为 `https://yanglaoxy.com/zixun/admin/`；公开入口为 `https://yanglaoxy.com/zixun/`。主站 Nginx 仅为认证管理路由和明确的公开路由白名单代理。
+- 默认开发及 `npm start` 仅监听 `127.0.0.1:3100`。生产进程由现有腾讯云主机的 systemd 托管，与静态站共用主机和域名。
 
 ## 安装与本地启动
 
@@ -121,11 +121,55 @@ node --env-file=.env.local --import tsx --test --test-concurrency=1 tests/*.inte
 
 `users.integration.ts` 另外创建随机命名的本机临时数据库，应用正式迁移后验证并发权限；结束时关闭连接并删除该临时数据库，不修改原测试库中的既有账号。运行此项的本机测试账号需要创建数据库权限；该权限不应授予生产应用账号。
 
+## 腾讯云同域部署
+
+CMS 与静态机构站共用现有腾讯云主机、Nginx 和主域名，管理入口为 `https://yanglaoxy.com/zixun/admin/`。Payload 仅监听 `127.0.0.1:3100`。PostgreSQL 使用该主机上的独立数据库和最小权限账号，媒体及参考原件使用专用私有 COS 桶。
+
+首次发布前在服务器完成一次初始化。以下命令以 Ubuntu/Debian 主机为例，执行前确认当前 Nginx 主配置、用户及目录没有同名冲突：
+
+```sh
+sudo groupadd --system eldercare-cms
+sudo groupadd --system eldercare-cms-deploy
+sudo useradd --system --no-create-home --home-dir /var/lib/eldercare-zixun --shell /usr/sbin/nologin --gid eldercare-cms --groups eldercare-cms-deploy eldercare-cms
+sudo install -d -o root -g eldercare-cms-deploy -m 2770 /var/www/eldercare-zixun /var/www/eldercare-zixun/releases
+sudo install -d -o eldercare-cms -g eldercare-cms -m 0700 /var/backups/eldercare-zixun
+sudo install -d -o root -g root -m 0700 /etc/eldercare-zixun
+sudo install -o root -g root -m 0755 deploy/zixun-cms-release.sh /usr/local/sbin/zixun-cms-release
+sudo install -o root -g root -m 0644 deploy/zixun-cms.service /etc/systemd/system/eldercare-zixun.service
+sudo install -o root -g root -m 0644 deploy/nginx-zixun-public.conf /etc/nginx/snippets/zixun-public.conf
+sudo systemctl daemon-reload
+```
+
+创建 root 所有、权限为 `0600` 的 `/etc/eldercare-zixun/cms.env`，只在该文件填入真实生产值：
+
+```dotenv
+DATABASE_URL=postgresql://eldercare_cms:替换为强密码@127.0.0.1:5432/eldercare_cms?sslmode=disable
+PAYLOAD_SECRET=替换为至少32字符的随机秘密
+CMS_SERVER_URL=https://yanglaoxy.com
+PUBLIC_SITE_URL=https://yanglaoxy.com
+S3_ENDPOINT=https://cos.ap-guangzhou.myqcloud.com
+S3_REGION=ap-guangzhou
+S3_BUCKET=专用私有桶名称-腾讯云APPID
+S3_ACCESS_KEY_ID=该私有桶的最小权限访问密钥ID
+S3_SECRET_ACCESS_KEY=该私有桶的最小权限访问密钥
+S3_FORCE_PATH_STYLE=true
+```
+
+先在本机生成 PostgreSQL 独立数据库和仅供应用使用的账号，并通过本机受控方式写入数据库密码。COS 凭据只授权该专用桶内 CMS 所需的读、写和列举对象操作；不要复用公开静态站桶凭据，也不要开放原件匿名访问。安装并启动 PostgreSQL 16，安装 `pg_dump`、`pg_restore`、`systemd` 和 Nginx。备份目录必须可由 `eldercare-cms` 写入且仅限该账号和 root 读取。
+
+将现有腾讯云部署账号加入 `eldercare-cms-deploy` 组，并仅授予其无密码调用 `/usr/local/sbin/zixun-cms-release` 的 sudo 权限。GitHub 仓库的 `tencent-preview` Environment 需要已有的 `ELDERCARE_SSH_USER`、`ELDERCARE_SSH_PORT`、`ELDERCARE_SSH_PRIVATE_KEY` 和受信任的 `ELDERCARE_SSH_KNOWN_HOSTS`。workflow 不上传或覆盖服务器 `cms.env`，也不会创建数据库、COS 桶、系统用户或 Nginx 配置。
+
+把 snippet include 到现有 `yanglaoxy.com` HTTPS server block，并在现有 `robots.txt` 响应中加入 CMS sitemap 行。先备份当前 Nginx 配置，运行 `sudo nginx -t` 成功后再 reload。可参考 `deploy/nginx-yanglaoxy.conf` 的 include 与 sitemap 变化，避免覆盖服务器上其他站点配置。
+
+首次应用发布会在运行迁移前验证 COS、使用 `pg_dump` 生成并校验数据库备份，再执行 Payload migration，最后切换版本并检查管理路由。首次部署前的数据库和 COS 应为空且已完成独立恢复测试。首次所有者必须由管理员通过一次性 root-only 环境文件注入 `CMS_BOOTSTRAP_EMAIL`、`CMS_BOOTSTRAP_PASSWORD`（至少 16 字符）和可选的 `CMS_BOOTSTRAP_NAME`，从当前版本的 `migration-runtime` 执行 README 前文的 bootstrap 脚本，成功后立即删除一次性文件。GitHub Actions 不创建账号，也不存储初始管理员密码。
+
+GitHub push 到 `main` 且改动命中 workflow 路径后自动构建、测试并部署；工作流也可手动运行。工作流首先检查上述服务器前置条件，缺项会在迁移前停止。部署产物按 commit 与 Actions run/attempt 独立版本化，同一提交可以在新的 workflow run 中安全重试。
+
 ## 主站接入
 
-将 `../deploy/nginx-zixun-public.conf` 作为 snippet include 到主站现有 TLS server block，保留 `/eldercare/`、根路径重定向和现有 robots 规则。该 snippet 只转发列表、文章、sitemap、UUID 图片与 Next 静态资源；拒绝管理/API/预览路径和公开写请求，清除访客 Cookie/Authorization，保留主站 Host。
+`../deploy/nginx-zixun-public.conf` 作为 snippet include 到主站现有 TLS server block，保留 `/eldercare/` 与根路径重定向。该 snippet 将管理/API/预览路由保留认证 Cookie 并代理到 loopback；公开列表、文章、sitemap、UUID 图片与 Next 静态资源仅允许匿名 GET/HEAD。
 
-上线前在目标宿主用实际 Nginx 配置执行 `nginx -t`，再 reload。独立 CMS 域需要单独 TLS、整站反向代理和进程托管；不要把公开 snippet 用作管理域配置，也不要把整个 CMS 暴露到主站。生产 process/bucket/数据库未就绪时公开请求会失败，不能通过返回空列表伪装成功。
+上线前在目标宿主用实际 Nginx 配置执行 `nginx -t`，再 reload。生产进程、私有桶和数据库未就绪时公开请求会失败，不能通过返回空列表伪装成功。
 
 主站的 `NEXT_PUBLIC_NEWS_ENABLED` 默认关闭。首篇真实内容完成部署及公开访问验收后，再为根项目构建设置 `NEXT_PUBLIC_NEWS_ENABLED=true`，并在主站 robots 现有机构 sitemap 下追加 `Sitemap: https://yanglaoxy.com/zixun/sitemap.xml`。资讯新增和编辑不需要重建机构站；只有修改静态导航开关时需要走原有主站发布流程。
 
@@ -133,7 +177,7 @@ node --env-file=.env.local --import tsx --test --test-concurrency=1 tests/*.inte
 
 维护数据库快照、私有对象全量/增量快照、配置版本及应用构建版本的一致备份；它们共同组成可恢复的版本。先暂停管理写入，确认正在进行的上传已结束，再备份数据库和对象，记录完成时间和对象清单。不要只备份 PostgreSQL 而丢失图片/原件。
 
-数据库工具可用 `pg_dump --format=custom --file=cms.dump`；通过受控 `PGHOST/PGPORT/PGUSER/PGDATABASE/PGPASSWORD` 环境或 PostgreSQL secret 文件注入连接，不在命令行拼含密码的 `DATABASE_URL`。对象备份使用实际供应商已验证的桶备份/版本保留方案；本次没有选定生产对象供应商，也没有声称完成生产恢复演练。
+每次自动迁移前，发布脚本以 `eldercare-cms` 身份对 `DATABASE_URL` 执行 `pg_dump --format=custom`，生成权限为 `0600` 的快照及 SHA-256 校验文件到 `/var/backups/eldercare-zixun/`。需定期将加密备份复制到独立故障域，并为私有 COS 配置对象版本保留或经验证的备份。发布前要演练数据库和对象恢复，目录快照不能替代异地备份。
 
 恢复时先恢复到新的隔离数据库和桶，检查文章/版本/对象数量、图片读取及权限，再切换运行时绑定。无 schema 变更时可以切回上一构建；有 schema 变更时使用验证过的恢复点及兼容构建，不能直接假定旧程序能读取新 schema，也不能盲跑 down。主站既有机构目录发布版本独立回滚。
 

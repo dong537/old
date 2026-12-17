@@ -1,0 +1,187 @@
+name: Deploy same-origin eldercare CMS
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'cms/**'
+      - 'deploy/nginx-zixun-public.conf'
+      - 'deploy/nginx-yanglaoxy.conf'
+      - 'deploy/zixun-cms-*'
+      - 'tests/zixun-deploy-config.test.ts'
+      - '.github/workflows/deploy-zixun-cms.yml'
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Upload and switch the CMS release after verification
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eldercare-zixun-cms
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CMS_SERVER_URL: https://yanglaoxy.com
+      PUBLIC_SITE_URL: https://yanglaoxy.com
+      DATABASE_URL: postgresql://cms_build:cms_build@127.0.0.1:5432/cms_build
+      PAYLOAD_SECRET: build-only-placeholder-secret-never-used-by-production
+      S3_ENDPOINT: https://cos.ap-guangzhou.myqcloud.com
+      S3_REGION: ap-guangzhou
+      S3_BUCKET: build-placeholder-1000000000
+      S3_ACCESS_KEY_ID: build-only-placeholder
+      S3_SECRET_ACCESS_KEY: build-only-placeholder
+      S3_FORCE_PATH_STYLE: 'true'
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: cms/package-lock.json
+      - name: Validate the CMS and same-origin Nginx boundary
+        run: |
+          set -euo pipefail
+          node --test tests/zixun-deploy-config.test.ts
+          cd cms
+          npm ci
+          npm run typecheck
+          npm test
+          npm run build
+      - name: Assemble standalone app and production migration runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          package_dir="$RUNNER_TEMP/zixun-cms-package"
+          migration_dir="$RUNNER_TEMP/zixun-cms-migration-runtime"
+          mkdir -p "$package_dir/app/.next" "$package_dir/migration-runtime"
+          cp -a cms/.next/standalone/. "$package_dir/app/"
+          cp -a cms/.next/static "$package_dir/app/.next/static"
+          if [[ -d cms/public ]]; then cp -a cms/public "$package_dir/app/public"; fi
+          mkdir -p "$migration_dir"
+          cp cms/package.json cms/package-lock.json cms/tsconfig.json "$migration_dir/"
+          cp -a cms/src "$migration_dir/src"
+          npm ci --prefix "$migration_dir"
+          cp -a "$migration_dir/." "$package_dir/migration-runtime/"
+          rm -rf -- "$package_dir/migration-runtime/node_modules/.bin"
+          printf '%s\n' "$GITHUB_SHA" > "$package_dir/release.txt"
+          if find "$package_dir" -type l -print -quit | grep -q .; then
+            echo 'The CMS release may not contain symlinks.' >&2
+            exit 1
+          fi
+          (cd "$package_dir" && {
+            find app migration-runtime -type f -print0 | sort -z | xargs -0 sha256sum
+            sha256sum release.txt
+          } > manifest.sha256)
+          (cd "$package_dir" && tar -czf "$RUNNER_TEMP/zixun-cms-release.tar.gz" app migration-runtime release.txt manifest.sha256)
+          (cd "$RUNNER_TEMP" && sha256sum zixun-cms-release.tar.gz > zixun-cms-release.tar.gz.sha256)
+          tar -tzf "$RUNNER_TEMP/zixun-cms-release.tar.gz" | grep -Fx 'release.txt' >/dev/null
+          tar -tzf "$RUNNER_TEMP/zixun-cms-release.tar.gz" | grep -Fx 'app/server.js' >/dev/null
+          tar -tzf "$RUNNER_TEMP/zixun-cms-release.tar.gz" | grep -Fx 'migration-runtime/node_modules/payload/bin.js' >/dev/null
+      - id: upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: zixun-cms-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/zixun-cms-release.tar.gz
+            ${{ runner.temp }}/zixun-cms-release.tar.gz.sha256
+          if-no-files-found: error
+          retention-days: 14
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push' || inputs.deploy == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: tencent-preview
+      url: https://yanglaoxy.com/zixun/admin/
+    env:
+      DEPLOY_HOST: 124.223.86.157
+      DEPLOY_PORT: ${{ vars.ELDERCARE_SSH_PORT || '22' }}
+      DEPLOY_USER: ${{ vars.ELDERCARE_SSH_USER }}
+      RELEASE_KEY: ${{ github.run_id }}-${{ github.run_attempt }}
+      COMMIT_SHA: ${{ github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: zixun-cms-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/zixun-cms-artifact
+      - name: Verify production host identity and CMS bootstrap
+        env:
+          DEPLOY_KEY: ${{ secrets.ELDERCARE_SSH_PRIVATE_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.ELDERCARE_SSH_KNOWN_HOSTS }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! "$DEPLOY_USER" =~ ^[a-zA-Z_][a-zA-Z0-9_.-]*$ || ! "$DEPLOY_PORT" =~ ^[0-9]{1,5}$ || -z "$DEPLOY_KEY" || -z "$DEPLOY_KNOWN_HOSTS" ]]; then
+            echo 'Configure the existing Tencent SSH user, private key and trusted known_hosts in the tencent-preview environment.' >&2
+            exit 1
+          fi
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$DEPLOY_KEY" > "$HOME/.ssh/id_deploy"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          chmod 600 "$HOME/.ssh/id_deploy" "$HOME/.ssh/known_hosts"
+          ssh-keygen -y -f "$HOME/.ssh/id_deploy" > /dev/null
+          host_lookup="$DEPLOY_HOST"
+          if [[ "$DEPLOY_PORT" != 22 ]]; then host_lookup="[$DEPLOY_HOST]:$DEPLOY_PORT"; fi
+          ssh-keygen -F "$host_lookup" -f "$HOME/.ssh/known_hosts" > /dev/null
+          cat > "$HOME/.ssh/config" <<EOF
+          Host eldercare-target
+            HostName $DEPLOY_HOST
+            User $DEPLOY_USER
+            Port $DEPLOY_PORT
+            IdentityFile $HOME/.ssh/id_deploy
+            IdentitiesOnly yes
+            StrictHostKeyChecking yes
+            UserKnownHostsFile $HOME/.ssh/known_hosts
+            BatchMode yes
+            ConnectTimeout 15
+            ServerAliveInterval 15
+            ServerAliveCountMax 4
+          EOF
+          chmod 600 "$HOME/.ssh/config"
+          ssh eldercare-target 'sudo -n test -r /etc/eldercare-zixun/cms.env && sudo -n test -x /usr/local/sbin/zixun-cms-release && sudo -n systemctl cat eldercare-zixun.service >/dev/null && test -d /var/www/eldercare-zixun/releases && sudo -n nginx -t >/dev/null 2>&1 && sudo -n nginx -T 2>/dev/null | grep -Fq "include snippets/zixun-public.conf;"'
+      - name: Verify artifact and upload versioned release
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/zixun-cms-artifact"
+          sha256sum -c zixun-cms-release.tar.gz.sha256
+          tar -tzf zixun-cms-release.tar.gz | grep -Fxq "release.txt"
+          remote_home="$(ssh eldercare-target 'printf %s "$HOME"')"
+          if [[ ! "$remote_home" =~ ^/[a-zA-Z0-9_./-]+$ ]]; then
+            echo 'The deployment account returned an invalid home directory.' >&2
+            exit 1
+          fi
+          remote_dir="$remote_home/eldercare-zixun-actions/$RELEASE_KEY"
+          ssh eldercare-target "mkdir -p '$remote_dir'"
+          scp "$RUNNER_TEMP/zixun-cms-artifact/zixun-cms-release.tar.gz" "$RUNNER_TEMP/zixun-cms-artifact/zixun-cms-release.tar.gz.sha256" "eldercare-target:$remote_dir/"
+          ssh eldercare-target "cd '$remote_dir' && sha256sum -c zixun-cms-release.tar.gz.sha256 && sudo -n /usr/local/sbin/zixun-cms-release deploy '$COMMIT_SHA' '$RELEASE_KEY' '$remote_dir/zixun-cms-release.tar.gz'"
+      - name: Verify the same-origin management route
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            if curl --fail --silent --show-error --location --max-time 30 --output "$RUNNER_TEMP/zixun-admin.html" https://yanglaoxy.com/zixun/admin/; then
+              if grep -Eiq 'payload|登录|log in|sign in' "$RUNNER_TEMP/zixun-admin.html"; then
+                echo 'The CMS management login route is reachable.'
+                exit 0
+              fi
+            fi
+            echo "CMS route smoke check attempt $attempt failed; retrying." >&2
+            sleep 3
+          done
+          exit 1
