@@ -1,6 +1,6 @@
 # 前端接手指南
 
-> 更新：2026-11-23。给接手公开网站的前端开发者；数据采集、清洗和公开投影由后端／数据开发者负责。先读本页，再按需查 [设计契约](docs/superpowers/specs/2026-11-18-source-led-frontend-redesign.md) 和 [来源与发布说明](README.md)。
+> 更新：2026-11-30。给接手公开网站的前端开发者；数据采集、清洗和公开投影由后端／数据开发者负责。先读本页，再按需查 [设计契约](docs/superpowers/specs/2026-11-18-source-led-frontend-redesign.md) 和 [来源与发布说明](README.md)。
 
 ## 30 分钟启动
 
@@ -21,7 +21,7 @@ npm run dev
 
 四类结果必须分清：民政部平台**部分采集快照**、企查查**机构来源线索**、地方**官方来源观察记录**、企查查**登记主体候选**。它们不是同一份已核验机构名录，不能相加、自动合并或据同名推断在营关系。广州 235 家名单是独立的官方历史快照。备案床位不等于当前空床；预收费“是／否／未知”不是金额；未知也不等于 0。页面上的来源、资料期和原文出口是核心内容，不能被视觉改版移到难找的位置。
 
-公开路由 `/quanguo/pingtai/` 消费 `public/data/mca-catalog/` 主目录：当前 6,520 个不重复平台 ID，3,597 条有详情、2,923 条仅有索引；其中 CSV 导入 3,497 行，3 条待刷新。计数和导出日期以 `manifest.v1.json` 为准，不表示全国全量或逐家当前在营。旧 `public/data/mca-observed/` 观察快照是主目录的输入子集，不能另加。详情按平台 ID 查找，不把同名的企查查表行自动认作同一家。重建 CSV 批次前必须核对来源、授权、哈希、字段和投影差异；旧观察快照的构建说明见 [接入方案](docs/research/mca-partial-public-integration-2026-11-21.md)，更新与复核步骤见 [操作规程](docs/operations/source-review.md)。
+公开路由 `/quanguo/pingtai/` 消费 `public/data/mca-catalog/` 主目录：截至 2026-11-30 有 31,582 个不重复平台 ID，30,814 条有详情、768 条仅有索引；其中 CSV 导入 30,789 行，3 条待刷新。目录同时合并 3,726 条观察记录，重叠 2,933 条。计数和导出日期以 `manifest.v1.json` 为准，不表示全国全量或逐家当前在营。旧 `public/data/mca-observed/` 观察快照已合并进主目录，不能另加。详情按平台 ID 查找，不把同名的企查查表行自动认作同一家。重建 CSV 批次前必须核对来源、授权、哈希、字段和投影差异；旧观察快照的构建说明见 [接入方案](docs/research/mca-partial-public-integration-2026-11-21.md)，更新与复核步骤见 [操作规程](docs/operations/source-review.md)。
 
 本机私有开发预览另有 `/quanguo/mca-preview/`：消费已封存的全国养老服务信息平台观察快照，按平台 ID 显示列表、可用详情、原字段与采集证据。它不并入上述公开目录，当前快照固定 `publishable=false`，不代表全国全量或当前在营。镜像更新后运行 `python scripts/build-mca-observed-catalog.py --mirror "镜像目录绝对路径"`，再用 `npm run dev:private` 在 loopback 开发服务器查看；私有快照仅在 `data/private/generated/mca-observed-catalog/`，不能复制到 `public/data/`。缺详情的记录只显示已取得的列表字段。
 

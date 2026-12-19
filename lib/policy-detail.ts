@@ -1,19 +1,31 @@
+import sanitizeHtml from 'sanitize-html';
 import { policySections, type PolicyItem, type PolicySectionKey } from './policy-content-types';
 
 export function sanitizePolicyHtml(html?: string): string {
   if (!html) return '';
-  return html
-    .replace(/<(script|style|iframe|object|embed)\b[\s\S]*?<\/\1>/gi, '')
-    .replace(/<(script|style|iframe|object|embed)\b[^>]*\/?\s*>/gi, '')
-    .replace(/\s+on\w+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
-    .replace(/(href|src)\s*=\s*(["'])\s*javascript:[\s\S]*?\2/gi, '$1="#"')
-    .replace(/<a\b([^>]*)>/gi, (_match, attributes: string) => {
-      const clean = attributes
-        .replace(/\s+target\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
-        .replace(/\s+rel\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '');
-      return `<a${clean} target="_blank" rel="noopener noreferrer">`;
-    })
-    .replace(/<img\b(?![^>]*\bloading=)([^>]*)>/gi, '<img loading="lazy"$1>');
+  return sanitizeHtml(html, {
+    allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img'],
+    allowedAttributes: {
+      '*': ['class', 'id', 'title'],
+      a: ['href', 'name', 'target', 'rel'],
+      img: ['src', 'alt', 'width', 'height', 'loading'],
+      th: ['colspan', 'rowspan', 'scope'],
+      td: ['colspan', 'rowspan'],
+    },
+    allowedSchemes: ['http', 'https', 'mailto', 'tel'],
+    allowedSchemesByTag: { img: ['http', 'https'] },
+    allowProtocolRelative: false,
+    transformTags: {
+      a: (_tagName, attributes) => ({
+        tagName: 'a',
+        attribs: { ...attributes, target: '_blank', rel: 'noopener noreferrer' },
+      }),
+      img: (_tagName, attributes) => ({
+        tagName: 'img',
+        attribs: { ...attributes, loading: 'lazy' },
+      }),
+    },
+  });
 }
 
 export function sectionMemberships(items: PolicyItem[], id: string): PolicySectionKey[] {

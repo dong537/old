@@ -20,6 +20,21 @@ test('policy HTML removes executable markup while preserving document structure'
   assert.match(value, /rel="noopener noreferrer"/);
 });
 
+test('policy HTML rejects entity-encoded and non-web link schemes', () => {
+  const value = sanitizePolicyHtml(
+    '<a href="java&#x73;cript:alert(1)">编码脚本</a>' +
+    '<a href="data:text/html,alert(1)">数据链接</a>' +
+    '<a href="https://example.com/policy">安全链接</a>' +
+    '<img src="data:image/svg+xml,<svg onload=alert(1)>" onerror="bad()">',
+  );
+
+  assert.doesNotMatch(value, /javascript:|data:/i);
+  assert.match(value, /编码脚本/);
+  assert.match(value, /数据链接/);
+  assert.match(value, /href="https:\/\/example\.com\/policy"/);
+  assert.doesNotMatch(value, /onerror|onload/i);
+});
+
 test('detail reports every true section membership for duplicate IDs', () => {
   assert.deepEqual(sectionMemberships(items, 'a'), ['zhengce', 'zixun']);
 });
