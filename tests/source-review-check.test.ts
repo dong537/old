@@ -29,12 +29,12 @@ function run(register: unknown, asOf = '2026-11-23', extra: string[] = []) {
   }
 }
 
-test('来源台账真实标记十五组未复核，不冒称未指派或已经核验', () => {
+test('来源台账真实标记十六组未复核，不冒称未指派或已经核验', () => {
   const result = run(original);
   assert.equal(result.status, 2);
   const report = JSON.parse(result.stdout);
-  assert.equal(report.sourceCount, 15);
-  assert.equal(report.pendingCount, 15);
+  assert.equal(report.sourceCount, 16);
+  assert.equal(report.pendingCount, 16);
   assert.equal(report.rows[0].ownerRole, '项目所有者（用户本人）');
   assert.deepEqual(report.rows[0].issues, ['未复核']);
   const topicBank = original.sources.find((source: { id: string }) => source.id === 'topic-bank');
@@ -43,6 +43,13 @@ test('来源台账真实标记十五组未复核，不冒称未指派或已经�
   assert.equal(topicBank.lastReviewedOn, null);
   assert.equal(topicBank.reviewedRevision, null);
   assert.deepEqual(topicBank.evidenceRefs, []);
+  const industryChain = original.sources.find((source: { id: string }) => source.id === 'industry-chain');
+  assert.ok(industryChain);
+  assert.equal(industryChain.manifestPath, 'public/data/industry-chain/manifest.v1.json');
+  assert.equal(industryChain.revisionField, 'generatedAt');
+  assert.equal(industryChain.lastReviewedOn, null);
+  assert.equal(industryChain.reviewedRevision, null);
+  assert.deepEqual(industryChain.evidenceRefs, []);
   assert.ok(result.summary);
   assert.match(result.summary, /不证明逐家机构当前在营/);
   assert.match(result.summary, /2026-11-30/);

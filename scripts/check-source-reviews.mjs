@@ -43,7 +43,7 @@ function validateRecord(record, index, root, asOf) {
   assert(typeof record.manifestPath === 'string' && /^public\/data\/[a-zA-Z0-9/_.-]+\.json$/.test(record.manifestPath), where + ' manifestPath 无效');
   const manifestFile = path.resolve(root, record.manifestPath);
   assert(manifestFile.startsWith(path.join(root, 'public', 'data') + path.sep) && !record.manifestPath.split('/').includes('..'), where + ' manifestPath 越界');
-  assert(record.revisionField === 'snapshotId' || record.revisionField === 'capturedAt', where + ' revisionField 无效');
+  assert(['snapshotId', 'capturedAt', 'generatedAt'].includes(record.revisionField), where + ' revisionField 无效');
   assert(record.ownerRole === null || typeof record.ownerRole === 'string' && record.ownerRole.trim().length > 0 && record.ownerRole.length <= 100, where + ' ownerRole 无效');
   assert(record.lastReviewedOn === null || isDay(record.lastReviewedOn), where + ' lastReviewedOn 无效');
   assert(record.nextReviewDueOn === null || isDay(record.nextReviewDueOn), where + ' nextReviewDueOn 无效');

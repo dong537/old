@@ -225,6 +225,21 @@
       "decision": null,
       "releaseSha": null,
       "reviewedManifestSha256": null
+    },
+    {
+      "id": "industry-chain",
+      "label": "养老产业链公开资料快照",
+      "manifestPath": "public/data/industry-chain/manifest.v1.json",
+      "revisionField": "generatedAt",
+      "reviewScope": "核对63项细分领域、公开资料来源及资料时点；逐项确认事实口径和公开使用范围",
+      "ownerRole": "项目所有者（用户本人）",
+      "lastReviewedOn": null,
+      "nextReviewDueOn": "2026-12-31",
+      "reviewedRevision": null,
+      "evidenceRefs": [],
+      "decision": null,
+      "releaseSha": null,
+      "reviewedManifestSha256": null
     }
   ]
 }
