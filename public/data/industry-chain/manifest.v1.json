@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T15:45:45Z",
+  "recordCount": 515,
+  "coverage": {
+    "collectionReportSourceIds": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G23",
+      "G24",
+      "G25"
+    ],
+    "recordSourceIds": [
+      "G07",
+      "G11",
+      "G17",
+      "G18",
+      "G20",
+      "G23",
+      "G24"
+    ],
+    "scope": "selected records extracted from successful public-source receipts in the persisted collection report; cached receipts may be included"
+  },
+  "sources": [
+    {
+      "id": "G07",
+      "name": "上海市2026养老机构三级及以上评定",
+      "url": "https://mzj.sh.gov.cn/MZ_zhuzhan23_0-2-8/20260831/3729c7f8d18d4b52b76bd070a319cce2.html",
+      "access": "public"
+    },
+    {
+      "id": "G11",
+      "name": "第二批全国医养结合示范机构名单",
+      "url": "https://www.nhc.gov.cn/lljks/c100158/202611/096a3f919eb64c8d9a6eee02876ed31b/files/%E7%AC%AC%E4%BA%8C%E6%89%B9%E5%85%A8%E5%9B%BD%E5%8C%BB%E5%85%BB%E7%BB%93%E5%90%88%E7%A4%BA%E8%8C%83%E6%9C%BA%E6%9E%84%E5%90%8D%E5%8D%95-20261123152201680.pdf",
+      "access": "public"
+    },
+    {
+      "id": "G12",
+      "name": "中国政府采购网",
+      "url": "https://www.ccgp.gov.cn/",
+      "access": "public"
+    },
+    {
+      "id": "G17",
+      "name": "上海长护险拟新增定点服务机构公示",
+      "url": "https://ybj.sh.gov.cn/gsgg/20261201/5d7c776ad555437589682aa88ac8e89e.html",
+      "access": "public"
+    },
+    {
+      "id": "G18",
+      "name": "中国国际福祉博览会展商列表",
+      "url": "https://www.crexpo.cn/exhibition?cate_id=7",
+      "access": "public"
+    },
+    {
+      "id": "G20",
+      "name": "上海康复辅助器具社区租赁点信息",
+      "url": "https://mzj.sh.gov.cn/MZ_zhuzhan34_0-2-6/20210416/53ec802c2554445d80acd01574648634.html",
+      "access": "public"
+    },
+    {
+      "id": "G23",
+      "name": "养老机构设施标准化适老化设备采购实例",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261105_27627779.htm",
+      "access": "public"
+    },
+    {
+      "id": "G24",
+      "name": "2025年度国家老龄事业发展公报报道",
+      "url": "https://www.cncaprc.gov.cn/xwllxw/772364.jhtml",
+      "access": "public"
+    }
+  ]
+}

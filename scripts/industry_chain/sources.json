@@ -1,0 +1,815 @@
+{
+  "sources": [
+    {
+      "id": "G01",
+      "name": "全国养老服务信息平台",
+      "url": "https://yanglao.mca.gov.cn/",
+      "access": "public"
+    },
+    {
+      "id": "G02",
+      "name": "全国养老机构信息查询",
+      "url": "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html",
+      "access": "manual"
+    },
+    {
+      "id": "G03",
+      "name": "深圳市养老机构基本信息",
+      "url": "https://www.sz.gov.cn/szzt2010/zdlyzl/ggsy/mzxx/yljg/yljgjs/content/mpost_1312479.html",
+      "access": "public"
+    },
+    {
+      "id": "G04",
+      "name": "养老信息网",
+      "url": "https://www.yanglaocn.com/",
+      "access": "manual"
+    },
+    {
+      "id": "G05",
+      "name": "上海市养老服务平台",
+      "url": "https://shyl.mzj.sh.gov.cn/",
+      "access": "public"
+    },
+    {
+      "id": "G06",
+      "name": "深圳市2026年度星级初评",
+      "url": "https://mzj.sz.gov.cn/szmz/pc/zwgk/jcxxgk/tzgg/content/post_13113931.html",
+      "access": "public"
+    },
+    {
+      "id": "G07",
+      "name": "上海市2026养老机构三级及以上评定",
+      "url": "https://mzj.sh.gov.cn/MZ_zhuzhan23_0-2-8/20260831/3729c7f8d18d4b52b76bd070a319cce2.html",
+      "access": "public"
+    },
+    {
+      "id": "G08",
+      "name": "深圳市社区老年人日间照料中心",
+      "url": "https://mzj.sz.gov.cn/szmz/pc/bmxx/cyfwzy/content/post_2948898.html",
+      "access": "public"
+    },
+    {
+      "id": "G09",
+      "name": "深圳市居家养老消费券定点服务机构",
+      "url": "https://mzj.sz.gov.cn/szmz/pc/bmxx/cyfwzy/content/post_2948994.html",
+      "access": "public"
+    },
+    {
+      "id": "G10",
+      "name": "深圳市长者饭堂和助餐点",
+      "url": "https://www.sz.gov.cn/szzt2010/szyl/ylfw/ylzcdcx/",
+      "access": "public"
+    },
+    {
+      "id": "G11",
+      "name": "第二批全国医养结合示范机构名单",
+      "url": "https://www.nhc.gov.cn/lljks/c100158/202611/096a3f919eb64c8d9a6eee02876ed31b/files/%E7%AC%AC%E4%BA%8C%E6%89%B9%E5%85%A8%E5%9B%BD%E5%8C%BB%E5%85%BB%E7%BB%93%E5%90%88%E7%A4%BA%E8%8C%83%E6%9C%BA%E6%9E%84%E5%90%8D%E5%8D%95-20261123152201680.pdf",
+      "access": "public"
+    },
+    {
+      "id": "G12",
+      "name": "中国政府采购网",
+      "url": "https://www.ccgp.gov.cn/",
+      "access": "public"
+    },
+    {
+      "id": "G13",
+      "name": "全国公共资源交易平台数据服务",
+      "url": "https://data.ggzy.gov.cn/",
+      "access": "manual"
+    },
+    {
+      "id": "G14",
+      "name": "国家企业信用信息公示系统",
+      "url": "https://www.gsxt.gov.cn/index.html",
+      "access": "manual"
+    },
+    {
+      "id": "G15",
+      "name": "机构及品牌自有官网/地方主管部门公开栏目",
+      "url": null,
+      "access": "manual"
+    },
+    {
+      "id": "G16",
+      "name": "上海长护险定点评估及护理服务机构名单",
+      "url": "https://ybj.sh.gov.cn/ybdt/20260814/d2bb1c1a07c64c5881ba1c0c92679363.html",
+      "access": "public"
+    },
+    {
+      "id": "G17",
+      "name": "上海长护险拟新增定点服务机构公示",
+      "url": "https://ybj.sh.gov.cn/gsgg/20261201/5d7c776ad555437589682aa88ac8e89e.html",
+      "access": "public"
+    },
+    {
+      "id": "G18",
+      "name": "中国国际福祉博览会展商列表",
+      "url": "https://www.crexpo.cn/exhibition?cate_id=7",
+      "access": "public"
+    },
+    {
+      "id": "G19",
+      "name": "国家药监局政务服务窗口",
+      "url": "https://www.nmpa.gov.cn/zwfwqjd/index.html",
+      "access": "public"
+    },
+    {
+      "id": "G20",
+      "name": "上海康复辅助器具社区租赁点信息",
+      "url": "https://mzj.sh.gov.cn/MZ_zhuzhan34_0-2-6/20210416/53ec802c2554445d80acd01574648634.html",
+      "access": "public"
+    },
+    {
+      "id": "G21",
+      "name": "上海养老护理员培训机构核验说明",
+      "url": "https://mzj.sh.gov.cn/MZ_zhuzhan874_0-2-7-27/20260523/8df165b3878542a2ba9f18221f84ea79.html",
+      "access": "public"
+    },
+    {
+      "id": "G22",
+      "name": "国家老年大学设立通知",
+      "url": "https://www.moe.gov.cn/srcsite/A04/s7051/202211/t20221117_994250.html",
+      "access": "public"
+    },
+    {
+      "id": "G23",
+      "name": "养老机构设施标准化适老化设备采购实例",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261105_27627779.htm",
+      "access": "public"
+    },
+    {
+      "id": "G24",
+      "name": "2025年度国家老龄事业发展公报报道",
+      "url": "https://www.cncaprc.gov.cn/xwllxw/772364.jhtml",
+      "access": "public"
+    },
+    {
+      "id": "G25",
+      "name": "此前14个细分方向养老商业采集表",
+      "url": null,
+      "access": "excluded"
+    }
+  ],
+  "items": [
+    {
+      "id": "EL-001",
+      "sector": "机构住宿",
+      "priority": "S",
+      "objectLabel": "民办养老院",
+      "sourceIds": [
+        "G01",
+        "G02",
+        "G03",
+        "G04"
+      ]
+    },
+    {
+      "id": "EL-002",
+      "sector": "机构住宿",
+      "priority": "S",
+      "objectLabel": "公办养老院、敬老院",
+      "sourceIds": [
+        "G01",
+        "G02",
+        "G03",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-003",
+      "sector": "机构住宿",
+      "priority": "S",
+      "objectLabel": "公建民营养老机构",
+      "sourceIds": [
+        "G01",
+        "G03",
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-004",
+      "sector": "机构住宿",
+      "priority": "S",
+      "objectLabel": "护理型养老机构",
+      "sourceIds": [
+        "G01",
+        "G03",
+        "G04"
+      ]
+    },
+    {
+      "id": "EL-005",
+      "sector": "机构住宿",
+      "priority": "S",
+      "objectLabel": "失智、认知障碍照护专区",
+      "sourceIds": [
+        "G01",
+        "G05",
+        "G04"
+      ]
+    },
+    {
+      "id": "EL-006",
+      "sector": "机构住宿",
+      "priority": "A",
+      "objectLabel": "短期托养、喘息照护",
+      "sourceIds": [
+        "G01",
+        "G05"
+      ]
+    },
+    {
+      "id": "EL-007",
+      "sector": "机构住宿",
+      "priority": "A",
+      "objectLabel": "养老公寓、高端养老社区、CCRC",
+      "sourceIds": [
+        "G01",
+        "G04",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-008",
+      "sector": "机构住宿",
+      "priority": "A",
+      "objectLabel": "旅居养老基地",
+      "sourceIds": [
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-009",
+      "sector": "机构住宿",
+      "priority": "S",
+      "objectLabel": "机构备案、注册及存续信息",
+      "sourceIds": [
+        "G01",
+        "G02",
+        "G03",
+        "G14"
+      ]
+    },
+    {
+      "id": "EL-010",
+      "sector": "机构住宿",
+      "priority": "S",
+      "objectLabel": "养老机构等级评定及更新",
+      "sourceIds": [
+        "G06",
+        "G07"
+      ]
+    },
+    {
+      "id": "EL-011",
+      "sector": "社区居家",
+      "priority": "S",
+      "objectLabel": "街道/乡镇区域养老服务中心",
+      "sourceIds": [
+        "G01",
+        "G05",
+        "G08"
+      ]
+    },
+    {
+      "id": "EL-012",
+      "sector": "社区居家",
+      "priority": "S",
+      "objectLabel": "社区日间照料中心",
+      "sourceIds": [
+        "G01",
+        "G05",
+        "G08"
+      ]
+    },
+    {
+      "id": "EL-013",
+      "sector": "社区居家",
+      "priority": "S",
+      "objectLabel": "社区嵌入式养老设施、长者之家",
+      "sourceIds": [
+        "G01",
+        "G08",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-014",
+      "sector": "社区居家",
+      "priority": "A",
+      "objectLabel": "农村互助养老、幸福院",
+      "sourceIds": [
+        "G01",
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-015",
+      "sector": "社区居家",
+      "priority": "S",
+      "objectLabel": "居家养老综合服务商",
+      "sourceIds": [
+        "G01",
+        "G05",
+        "G09"
+      ]
+    },
+    {
+      "id": "EL-016",
+      "sector": "社区居家",
+      "priority": "S",
+      "objectLabel": "居家上门生活照护",
+      "sourceIds": [
+        "G05",
+        "G09"
+      ]
+    },
+    {
+      "id": "EL-017",
+      "sector": "社区居家",
+      "priority": "S",
+      "objectLabel": "机构护工、居家护工服务公司",
+      "sourceIds": [
+        "G09",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-018",
+      "sector": "社区居家",
+      "priority": "S",
+      "objectLabel": "陪诊、代办服务机构",
+      "sourceIds": [
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-019",
+      "sector": "社区居家",
+      "priority": "A",
+      "objectLabel": "助浴、上门洗浴服务",
+      "sourceIds": [
+        "G05",
+        "G09",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-020",
+      "sector": "社区居家",
+      "priority": "A",
+      "objectLabel": "家庭养老床位建设与运营",
+      "sourceIds": [
+        "G01",
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-021",
+      "sector": "社区居家",
+      "priority": "A",
+      "objectLabel": "老年助餐点、长者食堂",
+      "sourceIds": [
+        "G01",
+        "G05",
+        "G10"
+      ]
+    },
+    {
+      "id": "EL-022",
+      "sector": "社区居家",
+      "priority": "A",
+      "objectLabel": "送餐、中央厨房、养老配餐",
+      "sourceIds": [
+        "G10",
+        "G12",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-023",
+      "sector": "医疗康复",
+      "priority": "S",
+      "objectLabel": "医养结合机构",
+      "sourceIds": [
+        "G01",
+        "G11"
+      ]
+    },
+    {
+      "id": "EL-024",
+      "sector": "医疗康复",
+      "priority": "S",
+      "objectLabel": "护理院、护理站",
+      "sourceIds": [
+        "G11",
+        "G16"
+      ]
+    },
+    {
+      "id": "EL-025",
+      "sector": "医疗康复",
+      "priority": "S",
+      "objectLabel": "康复医院、康复医疗中心",
+      "sourceIds": [
+        "G11",
+        "G12",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-026",
+      "sector": "医疗康复",
+      "priority": "A",
+      "objectLabel": "老年病专科、老年医学科",
+      "sourceIds": [
+        "G11",
+        "G12",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-027",
+      "sector": "医疗康复",
+      "priority": "A",
+      "objectLabel": "安宁疗护机构",
+      "sourceIds": [
+        "G11",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-028",
+      "sector": "医疗康复",
+      "priority": "S",
+      "objectLabel": "居家康复服务机构",
+      "sourceIds": [
+        "G11",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-029",
+      "sector": "支付保障",
+      "priority": "S",
+      "objectLabel": "长期护理保险定点护理服务机构",
+      "sourceIds": [
+        "G16",
+        "G17"
+      ]
+    },
+    {
+      "id": "EL-030",
+      "sector": "支付保障",
+      "priority": "S",
+      "objectLabel": "长护险定点评估机构",
+      "sourceIds": [
+        "G16"
+      ]
+    },
+    {
+      "id": "EL-031",
+      "sector": "支付保障",
+      "priority": "S",
+      "objectLabel": "长护险待遇政策与支付规则",
+      "sourceIds": [
+        "G16",
+        "G05"
+      ]
+    },
+    {
+      "id": "EL-032",
+      "sector": "支付保障",
+      "priority": "S",
+      "objectLabel": "养老补贴、养老服务消费券定点机构",
+      "sourceIds": [
+        "G09",
+        "G05"
+      ]
+    },
+    {
+      "id": "EL-033",
+      "sector": "设备辅具",
+      "priority": "S",
+      "objectLabel": "电动/手动护理床及床垫",
+      "sourceIds": [
+        "G18",
+        "G19",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-034",
+      "sector": "设备辅具",
+      "priority": "S",
+      "objectLabel": "轮椅、电动轮椅与代步设备",
+      "sourceIds": [
+        "G18",
+        "G19"
+      ]
+    },
+    {
+      "id": "EL-035",
+      "sector": "设备辅具",
+      "priority": "S",
+      "objectLabel": "助行器、拐杖、移位辅助",
+      "sourceIds": [
+        "G18",
+        "G19"
+      ]
+    },
+    {
+      "id": "EL-036",
+      "sector": "设备辅具",
+      "priority": "S",
+      "objectLabel": "移位机、起身辅助、转运设施",
+      "sourceIds": [
+        "G18",
+        "G19",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-037",
+      "sector": "设备辅具",
+      "priority": "S",
+      "objectLabel": "康复训练设备与治疗器械",
+      "sourceIds": [
+        "G18",
+        "G19",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-038",
+      "sector": "设备辅具",
+      "priority": "A",
+      "objectLabel": "听力辅具、低视力辅具",
+      "sourceIds": [
+        "G18",
+        "G19"
+      ]
+    },
+    {
+      "id": "EL-039",
+      "sector": "设备辅具",
+      "priority": "S",
+      "objectLabel": "社区辅具租赁服务点与企业",
+      "sourceIds": [
+        "G20",
+        "G18"
+      ]
+    },
+    {
+      "id": "EL-040",
+      "sector": "护理耗材",
+      "priority": "S",
+      "objectLabel": "成人纸尿裤、拉拉裤、护理垫",
+      "sourceIds": [
+        "G18",
+        "G12",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-041",
+      "sector": "护理耗材",
+      "priority": "S",
+      "objectLabel": "防压疮护理用品、体位辅助",
+      "sourceIds": [
+        "G18",
+        "G19",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-042",
+      "sector": "护理耗材",
+      "priority": "A",
+      "objectLabel": "清洁消毒、助浴及卫生用品",
+      "sourceIds": [
+        "G18",
+        "G12",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-043",
+      "sector": "护理耗材",
+      "priority": "A",
+      "objectLabel": "养老营养配餐、老年食品",
+      "sourceIds": [
+        "G12",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-044",
+      "sector": "适老工程",
+      "priority": "S",
+      "objectLabel": "居家适老化改造服务商",
+      "sourceIds": [
+        "G12",
+        "G13",
+        "G18"
+      ]
+    },
+    {
+      "id": "EL-045",
+      "sector": "适老工程",
+      "priority": "S",
+      "objectLabel": "无障碍坡道、扶手、防滑施工",
+      "sourceIds": [
+        "G12",
+        "G18"
+      ]
+    },
+    {
+      "id": "EL-046",
+      "sector": "适老工程",
+      "priority": "S",
+      "objectLabel": "适老卫浴、洗浴设备",
+      "sourceIds": [
+        "G18",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-047",
+      "sector": "适老工程",
+      "priority": "S",
+      "objectLabel": "适老家具、养老机构家具",
+      "sourceIds": [
+        "G12",
+        "G18"
+      ]
+    },
+    {
+      "id": "EL-048",
+      "sector": "适老工程",
+      "priority": "A",
+      "objectLabel": "消防、应急照明、机构安防工程",
+      "sourceIds": [
+        "G12",
+        "G13",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-049",
+      "sector": "智慧养老",
+      "priority": "S",
+      "objectLabel": "养老机构管理SaaS",
+      "sourceIds": [
+        "G12",
+        "G18",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-050",
+      "sector": "智慧养老",
+      "priority": "S",
+      "objectLabel": "呼叫、紧急报警、护理工单系统",
+      "sourceIds": [
+        "G12",
+        "G18"
+      ]
+    },
+    {
+      "id": "EL-051",
+      "sector": "智慧养老",
+      "priority": "S",
+      "objectLabel": "跌倒监测、生命体征设备",
+      "sourceIds": [
+        "G18",
+        "G19",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-052",
+      "sector": "智慧养老",
+      "priority": "S",
+      "objectLabel": "社区居家养老数字化平台",
+      "sourceIds": [
+        "G12",
+        "G13",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-053",
+      "sector": "智慧养老",
+      "priority": "A",
+      "objectLabel": "陪伴机器人、智慧家居、认知支持产品",
+      "sourceIds": [
+        "G18",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-054",
+      "sector": "采购情报",
+      "priority": "S",
+      "objectLabel": "养老设备、家具、辅具采购项目",
+      "sourceIds": [
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-055",
+      "sector": "采购情报",
+      "priority": "S",
+      "objectLabel": "智慧养老信息化与硬件项目",
+      "sourceIds": [
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-056",
+      "sector": "采购情报",
+      "priority": "S",
+      "objectLabel": "养老机构建设、改造、运维项目",
+      "sourceIds": [
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-057",
+      "sector": "采购情报",
+      "priority": "S",
+      "objectLabel": "社区、居家养老服务采购项目",
+      "sourceIds": [
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-058",
+      "sector": "采购情报",
+      "priority": "S",
+      "objectLabel": "养老服务项目中标、成交记录",
+      "sourceIds": [
+        "G12",
+        "G13"
+      ]
+    },
+    {
+      "id": "EL-059",
+      "sector": "人才与其他",
+      "priority": "A",
+      "objectLabel": "养老护理员培训与评价机构",
+      "sourceIds": [
+        "G21",
+        "G15"
+      ]
+    },
+    {
+      "id": "EL-060",
+      "sector": "人才与其他",
+      "priority": "A",
+      "objectLabel": "护理与养老机构招聘服务公司",
+      "sourceIds": [
+        "G15",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-061",
+      "sector": "人才与其他",
+      "priority": "B",
+      "objectLabel": "养老机构咨询、质量管理与培训",
+      "sourceIds": [
+        "G15",
+        "G12"
+      ]
+    },
+    {
+      "id": "EL-062",
+      "sector": "人才与其他",
+      "priority": "B",
+      "objectLabel": "老年大学、社区兴趣课程",
+      "sourceIds": [
+        "G22",
+        "G05"
+      ]
+    },
+    {
+      "id": "EL-063",
+      "sector": "人才与其他",
+      "priority": "B",
+      "objectLabel": "老年旅游、银发文娱活动",
+      "sourceIds": [
+        "G15"
+      ]
+    }
+  ]
+}

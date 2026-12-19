@@ -12,6 +12,8 @@ import { privatePreview } from '@company-data';
 import { catalog } from '@/lib/catalog';
 import { SITE_NAME } from '@/lib/site-brand';
 import { listPublishedEditorialArticles } from '@/lib/editorial-content';
+import { industryChainPath } from '@/lib/industry-chain';
+import { publishedIndustryChainRecords } from '@/lib/industry-chain-static';
 import './globals.css';
 import './public-pages.css';
 import './content-pages.css';
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const regionCities = cityMenuItems(getReferenceProvinceManifest().provinces);
+  const hasPublishedIndustryChainRecords = publishedIndustryChainRecords().length > 0;
   const organizationJsonLd = serializeJsonLd(organizationSchema());
   return <html lang="zh-CN" data-scroll-behavior="smooth"><body><div id="page-top" tabIndex={-1} className="flex min-h-screen flex-col outline-none">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: organizationJsonLd }} />
@@ -39,7 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <nav aria-label="相关政务入口" className="site-footer-band"><div className="site-shell"><a href="https://www.mca.gov.cn/" target="_blank" rel="noopener noreferrer">中华人民共和国民政部</a><a href="https://yanglao.mca.gov.cn/#/homePage" target="_blank" rel="noopener noreferrer">全国养老服务信息平台</a><Link href={'/quanguo/laiyuan/'}>本站地方官方来源</Link><Link href={'/rules/'}>本站来源与方法</Link></div></nav>
       <div className="site-footer-main site-shell">
         <div><Link href={'/'} className="site-footer-brand">{SITE_NAME}</Link><p>整理养老机构线索、地方官方来源与登记主体候选。<br />入住前，请核对实际服务、费用与签约主体。</p><p className="site-footer-note">本站为独立资料整理项目；机构状态、床位和收费请以机构及主管部门最新信息为准。</p></div>
-        <nav aria-label="页脚导航"><Link href={'/'}>返回首页</Link><Link href={'/quanguo/cankao/'}>全国机构线索</Link><Link href={'/quanguo/laiyuan/'}>官方来源</Link><Link href={'/quanguo/zhuti/'}>登记主体</Link><Link href={'/quanguo/gongshang/'}>可信工商</Link><Link href={'/rules/'}>来源与方法</Link><Link href={'/corrections/'}>资料纠错</Link></nav>
+        <nav aria-label="页脚导航"><Link href={'/'}>返回首页</Link><Link href={'/quanguo/cankao/'}>全国机构线索</Link><Link href={'/quanguo/laiyuan/'}>官方来源</Link><Link href={'/quanguo/zhuti/'}>登记主体</Link><Link href={'/quanguo/gongshang/'}>可信工商</Link>{hasPublishedIndustryChainRecords && <Link href={industryChainPath}>养老产业链资料</Link>}<Link href={'/rules/'}>来源与方法</Link><Link href={'/corrections/'}>资料纠错</Link></nav>
       </div>
     </footer>
     <BackToTop />

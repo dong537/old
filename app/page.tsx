@@ -10,6 +10,8 @@ import { HomeSearchTabs } from '@/components/HomeSearchTabs';
 import { mcaCatalogLoader } from '@/lib/mca-catalog-static';
 import { summarizeMcaCatalog } from '@/lib/mca-catalog-scope';
 import { getReferenceProvinceManifest } from '@/lib/institution-reference-static';
+import { industryChainPath } from '@/lib/industry-chain';
+import { publishedIndustryChainRecords } from '@/lib/industry-chain-static';
 import { homeChannels, type HomeChannel } from '@/lib/home-channels';
 import { sectionLabel } from '@/lib/policy-content-types';
 import { sitePath } from '@/lib/site-path';
@@ -21,6 +23,7 @@ export default function HomePage() {
   const courtyardImage = sitePath('/images/eldercare-courtyard.webp');
   preload(courtyardImage, { as: 'image', fetchPriority: 'high' });
   const platform = summarizeMcaCatalog(mcaCatalogLoader.getManifest());
+  const hasPublishedIndustryChainRecords = publishedIndustryChainRecords().length > 0;
   const referenceManifest = getReferenceProvinceManifest();
   const defaultProvince = referenceManifest.provinces.find(item => item.name === '广东省') ?? referenceManifest.provinces[0];
   const popularCityNames = ['北京市', '上海市', '广州市', '深圳市', '杭州市', '成都市', '武汉市', '南京市'];
@@ -50,6 +53,6 @@ export default function HomePage() {
         <HomeContentNav panels={panels} sidebar={<HomeEditorialSidebar />} />
       </section>
     </div>
-    <section id="home-verify" className="home-source-band" aria-labelledby="home-verify-title"><div className="home-shell home-source-content"><div><h2 id="home-verify-title">每条资料，标明来源与时间</h2><p>民政部平台部分采集快照，非全国全量，不代表当前在营、空床或实时收费。</p></div><p className="sr-only">{platform.recordCount.toLocaleString('zh-CN')} 条去重平台记录，{platform.detailCount.toLocaleString('zh-CN')} 条有详情，{platform.indexOnlyCount.toLocaleString('zh-CN')} 条仅有索引。</p><div className="home-source-stats"><strong>{platform.recordCount.toLocaleString('zh-CN')}<small>条去重平台记录</small></strong><strong>{platform.detailCount.toLocaleString('zh-CN')}<small>条有详情记录</small></strong></div></div><div className="home-shell home-source-foot"><span>资料快照日期 {platform.csvExportDate} · {platform.indexOnlyCount.toLocaleString('zh-CN')} 条仅有索引</span><nav aria-label="本站资料入口"><Link href={'/quanguo/laiyuan/'}>地方官方来源</Link><Link href={'/quanguo/zhuti/'}>登记主体候选</Link><Link href={'/rules/'}>收录范围与方法 →</Link></nav></div></section>
+    <section id="home-verify" className="home-source-band" aria-labelledby="home-verify-title"><div className="home-shell home-source-content"><div><h2 id="home-verify-title">每条资料，标明来源与时间</h2><p>民政部平台部分采集快照，非全国全量，不代表当前在营、空床或实时收费。</p></div><p className="sr-only">{platform.recordCount.toLocaleString('zh-CN')} 条去重平台记录，{platform.detailCount.toLocaleString('zh-CN')} 条有详情，{platform.indexOnlyCount.toLocaleString('zh-CN')} 条仅有索引。</p><div className="home-source-stats"><strong>{platform.recordCount.toLocaleString('zh-CN')}<small>条去重平台记录</small></strong><strong>{platform.detailCount.toLocaleString('zh-CN')}<small>条有详情记录</small></strong></div></div><div className="home-shell home-source-foot"><span>资料快照日期 {platform.csvExportDate} · {platform.indexOnlyCount.toLocaleString('zh-CN')} 条仅有索引</span><nav aria-label="本站资料入口"><Link href={'/quanguo/laiyuan/'}>地方官方来源</Link><Link href={'/quanguo/zhuti/'}>登记主体候选</Link>{hasPublishedIndustryChainRecords && <Link href={industryChainPath}>养老产业链资料</Link>}<Link href={'/rules/'}>收录范围与方法 →</Link></nav></div></section>
   </div>;
 }
