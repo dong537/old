@@ -8,4 +8,5 @@ test('preview deployment runs for main pushes and opted-in manual dispatches', a
   assert.match(workflow, /push:\s+branches:\s+- main/);
   assert.match(workflow, /if: github\.event_name == 'push' \|\| inputs\.deploy == true/);
   assert.match(workflow, /if \[\[ "\$GITHUB_REF" != refs\/heads\/main \]\]/);
+  assert.match(workflow, /artifact-ids: \$\{\{ needs\.build\.outputs\.artifact_id \}\}/);
 });
