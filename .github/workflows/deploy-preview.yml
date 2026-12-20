@@ -101,6 +101,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          merge-multiple: true
       - name: Verify and unpack build artifact
         run: |
           set -euo pipefail
