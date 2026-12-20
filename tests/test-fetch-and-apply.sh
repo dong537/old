@@ -39,6 +39,7 @@ old_tree="$work/old"
 new_tree="$work/new"
 mkdir -p "$old_tree/quanguo/alpha" "$old_tree/quanguo/legacy" "$old_tree/data"
 mkdir -p "$new_tree/quanguo/alpha" "$new_tree/quanguo/fresh" "$new_tree/data"
+mkdir -p "$new_tree/industry-chain/g07-3-institution"
 
 sha_old='1111111111111111111111111111111111111111'
 sha_new='2222222222222222222222222222222222222222'
@@ -56,6 +57,8 @@ printf '<html>404</html>\n' > "$new_tree/404.html"
 printf '%s\n' "$sha_new" > "$new_tree/release.txt"
 printf '<html>alpha v2 updated</html>\n' > "$new_tree/quanguo/alpha/index.html"
 printf '<html>fresh</html>\n' > "$new_tree/quanguo/fresh/index.html"
+printf '<html>new source detail</html>\n' > "$new_tree/industry-chain/g07-3-institution/index.html"
+printf 'source detail index\n' > "$new_tree/industry-chain/g07-3-institution/index.txt"
 printf '{"v":2}\n' > "$new_tree/data/list.v1.json"
 printf 'shared asset\n' > "$new_tree/static.css"
 # 让产物超过一个分片，覆盖多路 Range 拼接的路径。
@@ -170,6 +173,7 @@ tree="$current/eldercare"
 grep -q 'home v2 updated' "$tree/index.html" || fail 'the changed homepage was not applied'
 grep -q 'alpha v2 updated' "$tree/quanguo/alpha/index.html" || fail 'the changed detail page was not applied'
 [[ -f "$tree/quanguo/fresh/index.html" ]] || fail 'the added page is missing'
+[[ "$(cat "$tree/industry-chain/g07-3-institution/index.txt")" == 'source detail index' ]] || fail 'the new directory tree was not applied'
 [[ ! -e "$tree/quanguo/legacy" ]] || fail 'the removed page is still present'
 [[ "$(cat "$tree/data/list.v1.json")" == '{"v":2}' ]] || fail 'the changed data file was not applied'
 [[ "$(wc -c < "$tree/data/large.bin")" == '2621440' ]] || fail 'the multi-range payload is incomplete'
