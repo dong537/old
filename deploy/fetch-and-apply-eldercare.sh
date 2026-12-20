@@ -230,6 +230,11 @@ if [[ -s "$delta/changed.paths.nul" ]]; then
       exit 1
     fi
   done < "$delta/changed.list"
+  # --no-recursion excludes directory entries, so prepare every changed file's parent.
+  while IFS= read -r rel || [[ -n "$rel" ]]; do
+    parent="${rel%/*}"
+    mkdir -p -- "$release_tree/${parent#./}"
+  done < "$delta/changed.list"
   echo "Extracting $(wc -l < "$delta/changed.list") changed file(s) from the archive."
   tar --zstd --extract --file="$archive" --directory="$release_tree" \
       --no-recursion --unlink-first --no-same-owner --no-same-permissions \
