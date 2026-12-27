@@ -1,0 +1,37 @@
+name: Validate direct editorial file submissions
+
+on:
+  pull_request:
+    paths:
+      - content/editorial-articles/**
+      - lib/editorial-content.ts
+      - lib/mca-catalog-*.ts
+      - scripts/check-editorial-content.ts
+      - package.json
+      - package-lock.json
+  push:
+    branches:
+      - main
+    paths:
+      - content/editorial-articles/**
+      - lib/editorial-content.ts
+      - lib/mca-catalog-*.ts
+      - scripts/check-editorial-content.ts
+      - package.json
+      - package-lock.json
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run editorial:check
