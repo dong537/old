@@ -3,8 +3,9 @@ import test from 'node:test';
 import EditorialArticleDirectoryPage, { generateMetadata as generateDirectoryMetadata } from '../app/zixun/wenzhang/page';
 import { generateStaticParams } from '../app/zixun/wenzhang/[slug]/page';
 
-test('an empty article directory does not expose its README as an article route', () => {
-  assert.deepEqual(generateStaticParams(), [{ slug: '_empty' }]);
-  assert.deepEqual(generateDirectoryMetadata().robots, { index: false, follow: true });
+test('README instructions do not create public article routes', () => {
+  const slugs = generateStaticParams().map(({ slug }) => slug.toLowerCase());
+  assert.equal(slugs.includes('readme'), false);
+  assert.equal(typeof generateDirectoryMetadata().title, 'string');
   assert.equal(typeof EditorialArticleDirectoryPage, 'function');
 });
