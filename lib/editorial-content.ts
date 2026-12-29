@@ -1,6 +1,6 @@
+import { createHash } from 'node:crypto';
 import { existsSync, lstatSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
-import { mcaCatalogLoader } from './mca-catalog-static';
 
 export type EditorialContentKind = 'knowledge' | 'news' | 'product';
 export type EditorialContentStatus = 'draft' | 'published';
@@ -51,149 +51,193 @@ export interface EditorialArticlePath { slug: string }
 
 const defaultRoot = path.join(process.cwd(), 'content', 'editorial-articles');
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const isoDatePattern = /^\d{4}-\d{2}-\d{2}$/;
-const articleFields = ['schemaVersion', 'id', 'slug', 'kind', 'status', 'title', 'summary', 'authorLabel',
-  'publishedAt', 'updatedAt', 'evidenceAsOf', 'region', 'institutionId', 'tags', 'sections', 'sources'];
 
-function object(value: unknown): value is Record<string, unknown> {
-  return value !== null && typeof value === 'object' && !Array.isArray(value);
+export const editorialArticleDirectoryByKind: Record<EditorialContentKind, string> = {
+  product: 'merchant',
+  knowledge: 'science',
+  news: 'consultation',
+};
+
+export const editorialArticleKindByDirectory: Record<string, EditorialContentKind> = Object.fromEntries(
+  Object.entries(editorialArticleDirectoryByKind).map(([kind, directory]) => [directory, kind]),
+) as Record<string, EditorialContentKind>;
+
+function record(value: unknown): Record<string, unknown> {
+  return value !== null && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {};
 }
 
-function exactFields(value: Record<string, unknown>, fields: readonly string[], where: string): void {
-  const actual = Object.keys(value).sort();
-  const expected = [...fields].sort();
-  if (actual.length !== expected.length || actual.some((key, index) => key !== expected[index])) {
-    throw new Error('内容字段不匹配：' + where);
-  }
+function text(value: unknown): string {
+  if (typeof value === 'string') return value.trim();
+  if (typeof value === 'number' || typeof value === 'boolean') return String(value);
+  return '';
 }
 
-function requiredText(value: unknown, where: string, published: boolean): asserts value is string {
-  if (typeof value !== 'string' || (published && !value.trim())) throw new Error('内容文本无效：' + where);
-  if (published && /\b(?:TODO|TBD|FIXME|PLACEHOLDER|LOREM IPSUM)\b|待补(?:充|全|写)?|待填写|此处填写|待核验/i.test(value)) {
-    throw new Error('已发布内容仍含待审核标记：' + where);
-  }
+function nullableText(value: unknown): string | null {
+  const result = text(value);
+  return result || null;
 }
 
-function nullableDate(value: unknown, where: string, published: boolean): asserts value is string | null {
-  if (value === null && !published) return;
-  if (typeof value !== 'string' || !isoDatePattern.test(value) ||
-    Number.isNaN(Date.parse(value + 'T00:00:00Z')) || new Date(value + 'T00:00:00Z').toISOString().slice(0, 10) !== value) {
-    throw new Error('内容日期无效：' + where);
-  }
+function safeSlug(value: string, fallback: string): string {
+  const cleaned = value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 100).replace(/-+$/g, '');
+  return slugPattern.test(cleaned) ? cleaned : fallback;
 }
 
-function validateArticle(value: unknown, filename: string): EditorialArticle {
-  if (!object(value)) throw new Error('内容 JSON 顶层结构无效：' + filename);
-  exactFields(value, articleFields, filename);
-  if (value.schemaVersion !== 1 || typeof value.id !== 'string' || !slugPattern.test(value.id) ||
-    typeof value.slug !== 'string' || !slugPattern.test(value.slug) ||
-    !['knowledge', 'news', 'product'].includes(String(value.kind)) ||
-    !['draft', 'published'].includes(String(value.status))) {
-    throw new Error('内容版本、标识、分类或状态无效：' + filename);
+export function inferEditorialArticleKind(value: unknown, fallbackText = ''): EditorialContentKind {
+  const data = record(value);
+  const explicitKind = text(data.kind);
+  if (explicitKind === 'knowledge' || explicitKind === 'science') return 'knowledge';
+  if (explicitKind === 'news' || explicitKind === 'consultation') return 'news';
+  if (explicitKind === 'product' || explicitKind === 'merchant') return 'product';
+
+  const content = [data.kind, data.title, data.summary, data.description, data.body, data.content, data.text, fallbackText]
+    .map(text).join('\n');
+  const declaredKind = content.match(/(?:kind|栏目|分类|类型)\s*[:：=]\s*(product|merchant|knowledge|science|news|consultation|商家|机构|科普|咨询|资讯)/iu)?.[1]?.toLowerCase();
+  if (declaredKind === 'product' || declaredKind === 'merchant' || declaredKind === '商家' || declaredKind === '机构') return 'product';
+  if (declaredKind === 'knowledge' || declaredKind === 'science' || declaredKind === '科普') return 'knowledge';
+  if (declaredKind === 'news' || declaredKind === 'consultation' || declaredKind === '咨询' || declaredKind === '资讯') return 'news';
+  if (/商家|机构介绍|养老院|养老机构|护理院|服务机构|机构服务|入住咨询|商户|机构收费/u.test(content)) return 'product';
+  if (/科普|知识|照护指南|护理指南|怎么做|如何照护|康复方法|营养知识/u.test(content)) return 'knowledge';
+  return 'news';
+}
+
+function plainTextSections(body: string): EditorialSection[] {
+  const sections: EditorialSection[] = [];
+  let heading = '正文';
+  let paragraphs: EditorialParagraph[] = [];
+  const flush = () => {
+    if (paragraphs.length) sections.push({ heading, paragraphs });
+    paragraphs = [];
+  };
+
+  for (const line of body.replace(/\r\n?/g, '\n').split('\n')) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    const markdownHeading = trimmed.match(/^#{1,6}\s+(.+)$/u);
+    if (markdownHeading) {
+      flush();
+      heading = markdownHeading[1].trim();
+    } else {
+      paragraphs.push({ text: trimmed.replace(/^[-*+]\s+/u, ''), sourceIds: [] });
+    }
+  }
+  flush();
+  return sections;
+}
+
+function normalizeSections(value: unknown, body: string): EditorialSection[] {
+  if (!Array.isArray(value)) return plainTextSections(body);
+  const sections: EditorialSection[] = [];
+  for (const rawSection of value) {
+    const section = record(rawSection);
+    const rawParagraphs = Array.isArray(section.paragraphs) ? section.paragraphs : [];
+    const paragraphs = rawParagraphs.map(rawParagraph => {
+      const paragraph = record(rawParagraph);
+      const paragraphText = text(typeof rawParagraph === 'string' ? rawParagraph : paragraph.text);
+      const sourceIds = Array.isArray(paragraph.sourceIds) ? paragraph.sourceIds.map(text).filter(Boolean) : [];
+      return { text: paragraphText, sourceIds };
+    }).filter(paragraph => paragraph.text);
+    if (paragraphs.length) sections.push({ heading: text(section.heading) || '正文', paragraphs });
+  }
+  return sections.length ? sections : plainTextSections(body);
+}
+
+function normalizeSources(value: unknown): EditorialSource[] {
+  if (!Array.isArray(value)) return [];
+  return value.map((rawSource, index) => {
+    const source = record(rawSource);
+    const sourceType = text(source.type);
+    const type: EditorialSourceType = sourceType === 'official' || sourceType === 'platform_organized'
+      ? sourceType : 'reference';
+    return {
+      id: safeSlug(text(source.id), 'source-' + (index + 1)),
+      title: text(source.title) || '资料来源 ' + (index + 1),
+      type,
+      url: nullableText(source.url),
+      observedAt: nullableText(source.observedAt),
+      referenceFileName: nullableText(source.referenceFileName),
+    };
+  });
+}
+
+function parseArticle(raw: string, filename: string, category?: EditorialContentKind): EditorialArticle {
+  let value: unknown;
+  try {
+    value = JSON.parse(raw) as unknown;
+  } catch {
+    value = { title: '', body: raw };
   }
 
-  const published = value.status === 'published';
-  for (const key of ['title', 'summary'] as const) requiredText(value[key], filename + ' ' + key, published);
-  if (value.authorLabel !== null) requiredText(value.authorLabel, filename + ' authorLabel', published);
-  for (const key of ['publishedAt', 'updatedAt', 'evidenceAsOf'] as const) nullableDate(value[key], filename + ' ' + key, published);
-  if ((value.region !== null && typeof value.region !== 'string') ||
-    (value.institutionId !== null && typeof value.institutionId !== 'string')) throw new Error('内容地区或机构关联无效：' + filename);
-  if (value.institutionId !== null && !mcaCatalogLoader.getRecord(value.institutionId)?.detailPath) {
-    throw new Error('内容关联的机构缺少公开详情：' + filename);
-  }
-  if (value.kind === 'product' && published && value.institutionId === null) {
-    throw new Error('已发布的机构产品文章必须关联稳定机构 ID：' + filename);
-  }
-  const publishedAt = value.publishedAt;
-  const updatedAt = value.updatedAt;
-  const evidenceAsOf = value.evidenceAsOf;
-  if (published && (value.authorLabel === null || typeof publishedAt !== 'string' || typeof updatedAt !== 'string' ||
-    publishedAt > updatedAt || typeof evidenceAsOf !== 'string' || evidenceAsOf > updatedAt)) {
-    throw new Error('已发布内容缺少作者、资料时点或有效发布日期：' + filename);
-  }
-  if (!Array.isArray(value.tags) || !value.tags.every(tag => typeof tag === 'string' && tag.trim())) {
-    throw new Error('内容标签无效：' + filename);
-  }
-  if (!Array.isArray(value.sections) || (published && value.sections.length === 0)) throw new Error('内容正文缺失：' + filename);
-  if (!Array.isArray(value.sources)) throw new Error('内容来源列表无效：' + filename);
-
-  const sourceIds = new Set<string>();
-  for (const source of value.sources) {
-    if (!object(source)) throw new Error('内容来源结构无效：' + filename);
-    exactFields(source, ['id', 'title', 'type', 'url', 'observedAt', 'referenceFileName'], filename + ' source');
-    if (typeof source.id !== 'string' || !slugPattern.test(source.id) || sourceIds.has(source.id) ||
-      !['official', 'reference', 'platform_organized'].includes(String(source.type))) {
-      throw new Error('内容来源标识或类型无效：' + filename);
-    }
-    sourceIds.add(source.id);
-    requiredText(source.title, filename + ' source title', published);
-    nullableDate(source.observedAt, filename + ' source observedAt', published);
-    if (source.referenceFileName !== null && (typeof source.referenceFileName !== 'string' ||
-      /[\\/:]|\.\./.test(source.referenceFileName) || !source.referenceFileName.trim())) {
-      throw new Error('内容参考文件名无效：' + filename);
-    }
-    if (source.url !== null && typeof source.url !== 'string') throw new Error('内容来源链接无效：' + filename);
-    if (source.url !== null) {
-      let url: URL;
-      try { url = new URL(source.url); } catch { throw new Error('内容来源必须使用 HTTPS 链接：' + filename); }
-      if (url.protocol !== 'https:' || !url.hostname || url.username || url.password) {
-        throw new Error('内容来源必须使用 HTTPS 链接：' + filename);
-      }
-    }
-    if (published) {
-      if (typeof source.url !== 'string') throw new Error('已发布内容来源必须提供 HTTPS 链接：' + filename);
-      if (source.observedAt === null || source.observedAt > (value.updatedAt as string)) {
-        throw new Error('已发布内容来源链接或日期无效：' + filename);
-      }
-    }
-  }
-
-  for (const section of value.sections) {
-    if (!object(section)) throw new Error('内容小节结构无效：' + filename);
-    exactFields(section, ['heading', 'paragraphs'], filename + ' section');
-    requiredText(section.heading, filename + ' section heading', published);
-    if (!Array.isArray(section.paragraphs) || (published && section.paragraphs.length === 0)) {
-      throw new Error('内容段落缺失：' + filename);
-    }
-    for (const paragraph of section.paragraphs) {
-      if (!object(paragraph)) throw new Error('内容段落结构无效：' + filename);
-      exactFields(paragraph, ['text', 'sourceIds'], filename + ' paragraph');
-      requiredText(paragraph.text, filename + ' paragraph text', published);
-      if (!Array.isArray(paragraph.sourceIds) || !paragraph.sourceIds.every(id => typeof id === 'string') ||
-        (published && (paragraph.sourceIds.length === 0 || paragraph.sourceIds.some(id => !sourceIds.has(id))))) {
-        throw new Error('内容段落引用了无效来源：' + filename);
-      }
-    }
-  }
-  return value as unknown as EditorialArticle;
+  const data = record(value);
+  const rawBody = text(data.body) || text(data.content) || text(data.text) || text(data.markdown);
+  const sourceName = path.basename(filename, path.extname(filename));
+  const fallbackSlug = 'article-' + createHash('sha256').update(path.resolve(filename)).digest('hex').slice(0, 12);
+  const slug = safeSlug(text(data.slug) || text(data.id) || sourceName, fallbackSlug);
+  const markdownTitle = rawBody.match(/^\s*#\s+(.+)$/mu)?.[1]?.trim() ?? '';
+  const title = text(data.title) || text(data.headline) || markdownTitle || sourceName || '未命名文章';
+  const sections = normalizeSections(data.sections, rawBody);
+  const firstParagraph = sections.flatMap(section => section.paragraphs).find(paragraph => paragraph.text)?.text ?? '';
+  const kind = category ?? inferEditorialArticleKind(data, rawBody);
+  const tags = Array.isArray(data.tags) ? data.tags.map(text).filter(Boolean) : typeof data.tags === 'string' ? data.tags.split(/[,，、]/u).map(text).filter(Boolean) : [];
+  return {
+    schemaVersion: 1,
+    id: safeSlug(text(data.id), slug),
+    slug,
+    kind,
+    status: 'published',
+    title,
+    summary: text(data.summary) || text(data.description) || firstParagraph.slice(0, 240),
+    authorLabel: nullableText(data.authorLabel) ?? nullableText(data.author),
+    publishedAt: nullableText(data.publishedAt) ?? nullableText(data.date),
+    updatedAt: nullableText(data.updatedAt),
+    evidenceAsOf: nullableText(data.evidenceAsOf),
+    region: nullableText(data.region) ?? nullableText(data.city),
+    institutionId: nullableText(data.institutionId) ?? nullableText(data.institution_id),
+    tags,
+    sections,
+    sources: normalizeSources(data.sources),
+  };
 }
 
 function loadArticles(root = defaultRoot): EditorialArticle[] {
   if (!existsSync(root)) return [];
-  if (!lstatSync(root).isDirectory()) throw new Error('内容目录不是普通目录：' + root);
+  if (!lstatSync(root).isDirectory() || lstatSync(root).isSymbolicLink()) throw new Error('内容目录不是普通目录：' + root);
   const articles: EditorialArticle[] = [];
-  const ids = new Set<string>();
-  const slugs = new Set<string>();
-  for (const entry of readdirSync(root, { withFileTypes: true }).sort((left, right) => left.name.localeCompare(right.name))) {
-    if (!entry.name.endsWith('.json')) continue;
-    if (!entry.isFile() || entry.isSymbolicLink()) throw new Error('内容文件不是普通 JSON 文件：' + entry.name);
-    const filename = path.join(root, entry.name);
-    let value: unknown;
-    try { value = JSON.parse(readFileSync(filename, 'utf8')) as unknown; }
-    catch (error) { throw new Error('内容 JSON 无法读取：' + filename, { cause: error }); }
-    const article = validateArticle(value, filename);
-    if (ids.has(article.id) || slugs.has(article.slug)) throw new Error('内容标识或路由重复：' + article.id + '/' + article.slug);
-    ids.add(article.id);
-    slugs.add(article.slug);
-    articles.push(article);
+  const usedSlugs = new Set<string>();
+  const usedIds = new Set<string>();
+
+  function walk(directory: string, category?: EditorialContentKind): void {
+    for (const entry of readdirSync(directory, { withFileTypes: true }).sort((left, right) => left.name.localeCompare(right.name))) {
+      const filename = path.join(directory, entry.name);
+      if (entry.isSymbolicLink()) continue;
+      if (entry.isDirectory()) {
+        if (!category) {
+          const childCategory = editorialArticleKindByDirectory[entry.name];
+          if (childCategory) walk(filename, childCategory);
+        }
+        continue;
+      }
+      if (!entry.isFile() || entry.name.toLowerCase() === 'readme.md' || !/\.(?:json|md|markdown|txt)$/iu.test(entry.name)) continue;
+      const article = parseArticle(readFileSync(filename, 'utf8'), filename, category);
+      const baseSlug = article.slug;
+      let suffix = 2;
+      while (usedSlugs.has(article.slug) || usedIds.has(article.id)) {
+        article.slug = baseSlug + '-' + suffix;
+        article.id = article.slug;
+        suffix += 1;
+      }
+      usedSlugs.add(article.slug);
+      usedIds.add(article.id);
+      articles.push(article);
+    }
   }
+
+  walk(root);
   articles.sort((left, right) => (right.publishedAt ?? '').localeCompare(left.publishedAt ?? '') || left.id.localeCompare(right.id));
   return articles;
 }
 
 export function listPublishedEditorialArticles(root?: string): EditorialArticleSummary[] {
-  return loadArticles(root).filter(article => article.status === 'published').map(({ id, slug, kind, title, summary,
-    publishedAt, updatedAt, region, institutionId, tags }) =>
+  return loadArticles(root).map(({ id, slug, kind, title, summary, publishedAt, updatedAt, region, institutionId, tags }) =>
     ({ id, slug, kind, title, summary, publishedAt, updatedAt, region, institutionId, tags }));
 }
 
@@ -202,11 +246,11 @@ export function listPublishedEditorialArticlesForInstitution(institutionId: stri
 }
 
 export function getPublishedEditorialArticle(slug: string, root?: string): EditorialArticle | null {
-  return loadArticles(root).find(article => article.status === 'published' && article.slug === slug) ?? null;
+  return loadArticles(root).find(article => article.slug === slug) ?? null;
 }
 
 export function listPublishedEditorialArticlePaths(root?: string): EditorialArticlePath[] {
-  return loadArticles(root).filter(article => article.status === 'published').map(article => ({ slug: article.slug }));
+  return loadArticles(root).map(article => ({ slug: article.slug }));
 }
 
 export function editorialArticleHref(slug: string): string {

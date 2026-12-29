@@ -1,28 +1,27 @@
-# 直接提交文章到 GitHub
+# 同事直接上传文章
 
-同事直接编辑 content/editorial-articles/ 下的 JSON 文件。不要通过 Issue 投稿。
+## 提交方式
 
-## 提交流程
+同事需要由仓库所有者授予 `dong537/old` 仓库写入权限。登录 GitHub 后，直接将文章文件提交到 `main` 分支的 `content/editorial-inbox/` 目录，不需要开 Pull Request 或等待人工审核。提交后系统会自动归档并部署。
 
-1. 从机构详情页地址中复制稳定机构 ID。机构地址形如 /quanguo/pingtai/<institutionId/>。
-2. 新建或修改一个文件 content/editorial-articles/<slug>.json。slug 只使用小写英文、数字和短横线，并且文件中的 id 和 slug 必须唯一。
-3. 关联机构时填写机构详情页中的 institutionId。系统只接受真实存在且有公开详情页的机构 ID，不根据重名机构猜测绑定关系。
-4. 初次提交保留 status: draft，完成来源核验、正文和日期填写后改为 status: published。
-5. 直接在 GitHub 编辑器提交分支并创建 Pull Request 到 main。校验工作流会检查 JSON 结构、来源链接、日期、正文引用、重复路由和机构关联。
-6. Pull Request 合并到 main 后，deploy-preview.yml 自动构建静态站点，把构建产物传到腾讯云，并在服务器完成校验后切换版本。
+支持 `.md`、`.markdown`、`.txt` 和 `.json`。AI 可以在 JSON 中填写 `kind`。没有填写时，归档程序根据标题和正文关键词初步判断栏目：
 
-## 文章字段要求
+- `product` 进入 `content/editorial-articles/merchant/`，用于商家或机构文章。
+- `knowledge` 进入 `content/editorial-articles/science/`，用于科普文章。
+- `news` 进入 `content/editorial-articles/consultation/`，用于咨询和行业资讯。
 
-- kind 使用 knowledge、news 或 product。
-- published 文章必须填写 authorLabel、publishedAt、updatedAt 和 evidenceAsOf，日期格式为 YYYY-MM-DD。
-- published 文章的每个段落都要通过 sourceIds 引用来源，来源必须有 HTTPS 地址和不晚于 updatedAt 的 observedAt。
-- product 文章发布时必须填写 institutionId。其他类型的文章可以不绑定机构。
-- 草稿可以暂缺公开日期和链接，但不会生成公开文章地址，也不会出现在机构详情页。
+关键词无法明确判断时，文章归入咨询和行业资讯栏目。
 
-## 发布后的地址
+JSON 可直接使用 `title`、`body`、`content`、`summary`、`kind`、`region`、`institutionId`、`sources` 等字段。字段不完整时，网站会从文件名和正文生成展示内容。Markdown 和纯文本会按标题和段落展示。上传到 `content/editorial-inbox/` 的文件由 Actions 自动移到栏目目录。
 
-- 文章地址是 /zixun/wenzhang/<slug/>。
-- 绑定机构的文章会自动出现在对应机构详情页的“相关文章”区域。
-- 站点只展示 status: published 且通过全部校验的内容。
+也可以直接提交到 `content/editorial-articles/merchant/`、`science/` 或 `consultation/`。这种方式由所在目录确定栏目。
 
-同事只需要 GitHub 仓库的内容写入权限。该流程不授予服务器 SSH、部署密钥、对象存储凭证或 GitHub Actions 管理权限。
+## 文章展示
+
+文章提交到 `main` 后会直接进入公开页面，状态字段不会阻止显示。来源信息不是发布条件，只有 HTTP/HTTPS 来源地址会显示为可点击链接。自动归档工作流在完成目录移动后会启动腾讯云部署。文章地址为 `/zixun/wenzhang/<文件名>/`。JSON 中带有 `institutionId` 时，文章会尝试出现在相同 ID 的机构详情页。
+
+投稿前可以使用站内 `/zixun/tougao/` 按机构名称查找公开候选并复制 ID。系统不核验该 ID 是否正确，填写错误会导致机构关联链接无效。
+
+## 访问凭证
+
+同事使用自己的 GitHub 账号和仓库写入权限。不要把 GitHub token、服务器密钥、Actions 凭证或个人秘密信息写入文章、仓库文件和网页。部署密钥由仓库 Actions secret 管理。

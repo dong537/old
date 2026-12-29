@@ -18,6 +18,16 @@ const kindLabels: Record<EditorialContentKind, string> = {
 
 const emptyEditorialRouteSlug = '_empty';
 
+function safeSourceHref(value: string | null): string | null {
+  if (!value) return null;
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url.toString() : null;
+  } catch {
+    return null;
+  }
+}
+
 export const dynamicParams = false;
 
 export function generateStaticParams(): Array<{ slug: string }> {
@@ -58,9 +68,9 @@ export default async function EditorialArticleDetailPage({ params }: { params: P
           <h1>{article.title}</h1>
           <p className="policy-detail-summary">{article.summary}</p>
           <dl className="policy-detail-meta">
-            <div><dt>整理者</dt><dd>{article.authorLabel}</dd></div>
-            <div><dt>发布日期</dt><dd><time dateTime={article.publishedAt ?? undefined}>{article.publishedAt}</time></dd></div>
-            <div><dt>资料时点</dt><dd><time dateTime={article.evidenceAsOf ?? undefined}>{article.evidenceAsOf}</time></dd></div>
+            {article.authorLabel && <div><dt>整理者</dt><dd>{article.authorLabel}</dd></div>}
+            {article.publishedAt && <div><dt>发布日期</dt><dd><time dateTime={article.publishedAt}>{article.publishedAt}</time></dd></div>}
+            {article.evidenceAsOf && <div><dt>资料时点</dt><dd><time dateTime={article.evidenceAsOf}>{article.evidenceAsOf}</time></dd></div>}
             {article.region && <div><dt>涉及地区</dt><dd>{article.region}</dd></div>}
           </dl>
           {article.institutionId && <nav className="policy-detail-actions" aria-label="关联机构">
@@ -86,21 +96,22 @@ export default async function EditorialArticleDetailPage({ params }: { params: P
               ))}
             </section>
           ))}
-          <section className="policy-detail-source" aria-labelledby="editorial-sources-title">
+          {article.sources.length > 0 && <section className="policy-detail-source" aria-labelledby="editorial-sources-title">
             <h2 id="editorial-sources-title">资料来源</h2>
             <ol>
-              {article.sources.map((source, index) => (
-                <li id={'editorial-source-' + source.id} key={source.id}>
+              {article.sources.map((source, index) => {
+                const sourceHref = safeSourceHref(source.url);
+                return <li id={'editorial-source-' + source.id} key={source.id}>
                   <span>[{index + 1}] </span>
-                  {source.url
-                    ? <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
+                  {sourceHref
+                    ? <a href={sourceHref} target="_blank" rel="noopener noreferrer">{source.title}</a>
                     : <span>{source.title}</span>}
                   <span> · {source.type === 'official' ? '官方来源' : source.type === 'reference' ? '参考资料' : '平台整理'}</span>
                   {source.observedAt && <time dateTime={source.observedAt}> · 资料日期 {source.observedAt}</time>}
-                </li>
-              ))}
+                </li>;
+              })}
             </ol>
-          </section>
+          </section>}
           <nav className="policy-related" aria-label="文章导航">
             <h2>继续阅读</h2>
             <ol><li><Link href="/zixun/wenzhang/">返回养老文章目录</Link></li></ol>
