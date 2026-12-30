@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "older-person-reading-format-selection",
+  "slug": "older-person-reading-format-selection",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "大字书、电子书和有声书，该如何帮助老人了解不同阅读方式？",
+  "summary": "这三种形式各有不同的呈现与操作方式。先根据老人喜欢的内容和使用习惯比较，再保留适合本人的阅读选择，不必因为年龄替他决定只读哪一种。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年阅读",
+    "大字版",
+    "有声阅读"
+  ],
+  "sections": [
+    {
+      "heading": "内容与载体是两个问题",
+      "paragraphs": [
+        {
+          "text": "2024年《关于推进老年阅读工作的指导意见》鼓励出版物提供大字、有声、电子等适合不同阅读需求的格式。这些格式是多样化供给的方向，不是对某个人阅读能力的医学判断。",
+          "sourceIds": [
+            "reading"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "比较同一篇内容的不同呈现方式",
+      "paragraphs": [
+        {
+          "text": "可挑老人熟悉的一个主题，询问喜欢纸上读、在屏幕阅读还是听朗读；纸质读物重在能否顺手翻阅，电子读物可观察字体与返回章节是否好找，有声读物可看看播放暂停与找章节是否容易。",
+          "sourceIds": [
+            "reading",
+            "digital"
+          ]
+        },
+        {
+          "text": "若只有某一版本可获得，就先了解老人是否愿意尝试，不必强行更换。不同平台或图书的可用格式并不统一，实际内容和功能要查看官方或图书馆说明。",
+          "sourceIds": [
+            "reading"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "制作一张阅读偏好卡",
+      "paragraphs": [
+        {
+          "text": "把喜欢的题材、选择的载体、常用获取入口以及有无需要协助的操作分别记录。以后借书或查找阅读活动时，可用这张卡作为本人偏好的提醒。",
+          "sourceIds": [
+            "reading"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reading",
+      "title": "民政部等部门《关于推进老年阅读工作的指导意见》（湖南省政府公开）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202411/t20241106_33493968.html",
+      "observedAt": "2024-10-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

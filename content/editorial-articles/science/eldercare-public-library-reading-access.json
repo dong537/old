@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-public-library-reading-access",
+  "slug": "eldercare-public-library-reading-access",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人去图书馆找适老阅读服务，先问哪些栏目？",
+  "summary": "先查看是否有大字读物、阅读导览、借阅服务以及当期读书活动；不同公共阅读空间开放的项目不同，需要到实际馆方确认。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公共图书馆",
+    "老年阅读",
+    "阅读服务"
+  ],
+  "sections": [
+    {
+      "heading": "图书馆能提供哪些查询方向？",
+      "paragraphs": [
+        {
+          "text": "2024年老年阅读指导意见提出完善公共阅读环境和服务，鼓励多种借阅通道，并探索送书上门等方式。文件给出建设方向，不能据此断言某一座图书馆已经具备所有服务。",
+          "sourceIds": [
+            "reading"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一次查询可以从三个栏目开始",
+      "paragraphs": [
+        {
+          "text": "先查馆藏或开放资源，看是否能找到老人想读的题材；再看读者服务，了解馆内咨询与普通借阅规则；最后查看活动公告，有些馆可能举办读书交流或朗读活动，需要以当期通知为准。",
+          "sourceIds": [
+            "reading",
+            "readingreport"
+          ]
+        },
+        {
+          "text": "如需协助借阅，请馆方说明官方办理办法，如果只想在馆内阅读也可先询问对应区域的开放要求。不要把其他地区出现的银龄书架或送书服务当成当地必然安排。",
+          "sourceIds": [
+            "reading"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "第一次出发前写下四个信息",
+      "paragraphs": [
+        {
+          "text": "馆名与具体分馆地址、拟查询的图书题材、当天开放时间、读者咨询入口。对于老人特别喜欢的阅读方式，可以让本人选择是否参加活动。",
+          "sourceIds": [
+            "reading"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reading",
+      "title": "民政部等部门《关于推进老年阅读工作的指导意见》（湖南省政府公开）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202411/t20241106_33493968.html",
+      "observedAt": "2024-10-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "readingreport",
+      "title": "中国全民阅读网：民政部等14部门发文推进老年阅读工作",
+      "type": "official",
+      "url": "https://www.nationalreading.gov.cn/xwzx/ywxx/202411/t20241106_872497.html",
+      "observedAt": "2024-11-06",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-data-records-and-company-candidates",
+  "slug": "eldercare-data-records-and-company-candidates",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "为什么养老机构资料与登记主体候选不应合并计数？",
+  "summary": "养老服务场所记录和登记主体候选属于不同资料对象。一个来源行不能自动代表一处当前在营场所，多个目录的数字更不能直接相加。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老机构数据",
+    "登记主体",
+    "数据口径"
+  ],
+  "sections": [
+    {
+      "heading": "先了解两个目录各自记录的对象",
+      "paragraphs": [
+        {
+          "text": "养老信源的方法论说明，地方官方来源保存观察记录，登记主体候选则保留特定来源的登记资料快照。前者侧重某份公开资料中出现的场所或名称，后者侧重登记主体信息。它们可能有对应线索，但并非天然一对一。",
+          "sourceIds": [
+            "rules"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "名字相同意味着什么？",
+      "paragraphs": [
+        {
+          "text": "名称一致可以成为进一步对照的线索，需要同时核对区域、实际场所及资料来源。本站方法论明确不把同名关系自动视为已核实运营关系。本文只解释数据组织方式，并非认定任何机构合法、在营或具有特定服务资格。",
+          "sourceIds": [
+            "rules"
+          ]
+        },
+        {
+          "text": "当两个公开目录都列出相似名字时，宜分别保存出处和各自资料日期；如果栏目说明没有明确提供对应关系，就暂时留下两个不同记录。",
+          "sourceIds": [
+            "rules"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何读页面上的数量？",
+      "paragraphs": [
+        {
+          "text": "先查看页面标题和统计口径，再看数字是来源记录、去重平台记录还是登记主体候选。民政部也提供官方机构养老与社区养老服务查询入口，可帮助理解公开检索对象的区别。不要将不同栏目数量合计为当地机构数。",
+          "sourceIds": [
+            "rules",
+            "query"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rules",
+      "title": "养老信源：方法论及资料口径（2026年12月30日核对）",
+      "type": "platform_organized",
+      "url": "https://yanglaoxy.com/eldercare/rules/",
+      "observedAt": "2026-12-30",
+      "referenceFileName": null
+    },
+    {
+      "id": "query",
+      "title": "中国政府网《给爸妈找养老院，来这个官方平台》（福建省民政厅转载）",
+      "type": "official",
+      "url": "https://mzt.fj.gov.cn/gk/wpldq/202501/t20250103_6602153.htm",
+      "observedAt": "2025-01-03",
+      "referenceFileName": null
+    }
+  ]
+}

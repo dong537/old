@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "rural-mutual-eldercare-explained",
+  "slug": "rural-mutual-eldercare-explained",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "农村互助养老点与城市社区服务站有什么不同？",
+  "summary": "乡村互助养老与社区服务站都服务于居住地附近的老人，但具体组织方式、服务供给和开放时段会因地方资源而变化。不能仅凭名称假定有住宿或长期照护。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "农村养老",
+    "互助养老",
+    "社区设施"
+  ],
+  "sections": [
+    {
+      "heading": "农村互助养老可能有哪些载体？",
+      "paragraphs": [
+        {
+          "text": "国家加强新时代老龄工作意见提出利用村级邻里互助点、农村幸福院等发展互助养老；后续养老服务改革文件继续强调互助性社区站点。乡村设施的名称、场所和人员安排不是全国统一的一种样式。",
+          "sourceIds": [
+            "ageing",
+            "reform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "互助不代表每项服务都由邻里承担",
+      "paragraphs": [
+        {
+          "text": "2026年城乡三级养老服务网络指引将基层组织、老年协会、互助睦邻点等多方力量纳入服务协作。查找服务信息时，可以区分社区组织的集体活动、志愿者协助以及专业服务机构实际提供的项目。",
+          "sourceIds": [
+            "network"
+          ]
+        },
+        {
+          "text": "例如村里有一处幸福院，可向村居了解它目前开放的时间、是否有固定活动与餐食服务、哪些服务需要联系乡镇中心。不能从一个牌子推断那里有常住床位或日常专业护理。",
+          "sourceIds": [
+            "network",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给在外地的家属一份联系记录",
+      "paragraphs": [
+        {
+          "text": "记录村或社区的准确名称及联系人角色、乡镇服务中心官方咨询入口，以及老人喜欢的参与方式；下次回家可以根据同一清单询问是否新增活动。",
+          "sourceIds": [
+            "network"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载，2025年1月8日）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}

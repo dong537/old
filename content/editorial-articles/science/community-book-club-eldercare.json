@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "community-book-club-eldercare",
+  "slug": "community-book-club-eldercare",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区读书会适合怎样组织老少共同阅读？",
+  "summary": "共同阅读可以围绕本人兴趣选择同一主题，再用各自喜欢的读、听、说等方式交流。它是一种文化活动，不是记忆力训练或疾病干预。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区读书会",
+    "代际交流",
+    "老年文娱"
+  ],
+  "sections": [
+    {
+      "heading": "为什么不必要求大家读同一本长书？",
+      "paragraphs": [
+        {
+          "text": "2024年老年阅读指导意见支持代际共同阅读以及多样化的读书活动。组织家庭或社区小型交流时，可以围绕家乡、民间故事、日常生活等题材，尊重不同年龄参与者的兴趣。",
+          "sourceIds": [
+            "reading"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给每个人一个可选择的角色",
+      "paragraphs": [
+        {
+          "text": "例如老人喜欢讲故事，可以分享年轻时读过的书或一段普通生活回忆；儿童可以展示自己画的图，其他参与者也可选择听而不发言。这是活动设计示例，不是已举办活动或真实案例。",
+          "sourceIds": [
+            "reading"
+          ]
+        },
+        {
+          "text": "活动开始前先说明主题和大致时段，结束时邀请参与者自愿提出下一次想读的内容，不按记忆、速度或参与时长给老人排名。",
+          "sourceIds": [
+            "reading",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何把交流记录留给下一次？",
+      "paragraphs": [
+        {
+          "text": "记录主题、本人推荐的书名和下一次拟交流的内容。只有经过本人同意，才把其讲述的家庭故事或照片转发给他人；无需将个人经历变成公开宣传素材。",
+          "sourceIds": [
+            "reading",
+            "visit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reading",
+      "title": "民政部等部门《关于推进老年阅读工作的指导意见》（湖南省政府公开）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202411/t20241106_33493968.html",
+      "observedAt": "2024-10-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    }
+  ]
+}

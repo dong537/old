@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-voluntary-visit-program",
+  "slug": "eldercare-voluntary-visit-program",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "“探访关爱服务”是统一上门检查吗？",
+  "summary": "探访关爱服务着重了解实际生活需要、按意愿联系相应资源；不同地方安排与服务对象各有规定，不应把它误解为每位老人都要接受同一种检查。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "探访关爱",
+    "居家养老",
+    "服务解释"
+  ],
+  "sections": [
+    {
+      "heading": "探访关爱强调什么？",
+      "paragraphs": [
+        {
+          "text": "2022年十部门指导意见明确该服务可通过上门、电话视频等方式了解特殊困难老人居家生活情况，结合本人意愿开展关爱活动。服务设计包括需求发现及资源转介，而不是一项统一体检或入院能力评分。",
+          "sourceIds": [
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "咨询的时候不要预设参加资格",
+      "paragraphs": [
+        {
+          "text": "如果家中老人刚搬到新的社区，可以询问当地是否设有探访关爱项目、联系入口、目前有哪些形式；具体服务对象及安排由当地的正式方案确定。不能依据全国文件直接判断个人一定符合条件。",
+          "sourceIds": [
+            "visit",
+            "network"
+          ]
+        },
+        {
+          "text": "老人希望只接受电话沟通时，可将其本人表达的偏好告知正式服务人员，由对方说明当地可选方式。不要将社区公告里的某类服务强加给本人。",
+          "sourceIds": [
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保存什么资料即可？",
+      "paragraphs": [
+        {
+          "text": "记录公开项目名称、服务人员所属组织、联系方法和本人同意的沟通形式；将正式安排与家庭自己的问候计划区分开。",
+          "sourceIds": [
+            "visit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}

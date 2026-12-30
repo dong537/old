@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "elder-museum-library-reservation",
+  "slug": "elder-museum-library-reservation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "带老人去博物馆或文化场馆前，怎样确认预约方式？",
+  "summary": "场馆通常各有预约安排。先查目标场馆当期公告，再分别确认开放日期、适用的预约形式及现场咨询渠道；不要把某一个文化场馆规则套用于全国。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "文化场馆",
+    "预约查询",
+    "老年文娱"
+  ],
+  "sections": [
+    {
+      "heading": "为什么不能只收藏一张活动海报？",
+      "paragraphs": [
+        {
+          "text": "国务院办公厅2020年有关适老化实施方案关注公园、博物馆、文化馆和图书馆等场所的人工服务与预约便利。海报往往只说明某场活动；场馆实际预约办法应以其正式公告为准。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "对照两个层次的时间",
+      "paragraphs": [
+        {
+          "text": "第一层是场馆当日是否开放，第二层是想参加的具体活动是否在该时段开放、是否单独预约。若活动和参观都需要确认，应各自保存相应的公告，不能因一家场馆开放就推断所有展览可进。",
+          "sourceIds": [
+            "digital"
+          ]
+        },
+        {
+          "text": "若老人不会使用线上预约，可先向官方窗口询问是否有人工咨询、电话或现场服务，再根据当天实际名额和场所安排作决定。本文不保证任何场馆有当日入场名额或特定门票优惠。",
+          "sourceIds": [
+            "digital",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出门前复核的三项记录",
+      "paragraphs": [
+        {
+          "text": "将场馆全称与具体入口、活动时间、预约确认情况写在一页清单上。若通过家属协助预约，保留场馆的正式确认信息，不把查询截图当成入场凭证。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

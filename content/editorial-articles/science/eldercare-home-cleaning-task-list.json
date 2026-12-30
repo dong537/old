@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-home-cleaning-task-list",
+  "slug": "eldercare-home-cleaning-task-list",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "居家养老“助洁”上门前，怎样写清需要清洁的地方？",
+  "summary": "先把普通家居清洁范围说具体，例如房间、桌面、物品归位，再确认服务清单与老人本人意愿。不要把生活保洁与涉及个人照料的工作自动混为一项。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老助洁",
+    "家居保洁",
+    "服务清单"
+  ],
+  "sections": [
+    {
+      "heading": "助洁一词可能对应不止一个项目",
+      "paragraphs": [
+        {
+          "text": "保山市2024年居家养老试点方案将居室、物品清洁与个人卫生护理等列入助洁服务示例，属于当地当时的具体安排。实际服务范围需要看所联系机构的当期清单，不宜仅凭“助洁”两个字下一个大订单。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把实际任务分成两张表",
+      "paragraphs": [
+        {
+          "text": "一张表写老人希望清洁的公共区域和具体家居物品，如客厅桌面和书架；另一张列出暂不需要移动的私人物件、禁止进入的房间，并核对本人同意。个人照料需求另与专业服务方确认，不把普通保洁人员当作护理人员。",
+          "sourceIds": [
+            "baoshan",
+            "visit"
+          ]
+        },
+        {
+          "text": "建议咨询时说明优先顺序，例如先完成老人最常使用的桌面，再看剩余时间允许的家居项目。这样有助于理解服务结果，而非对工作人员擅自附加不在协议内的工作。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "结束后怎么记录服务内容？",
+      "paragraphs": [
+        {
+          "text": "保留日期、完成的家居项目、老人反馈和下次需要明确的问题，不记录无关私人信息。该方法借鉴试点按清单逐项确认的思路，不声称是全国统一表格。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "baoshan",
+      "title": "保山市民政局《保山市推进居家养老服务试点方案》",
+      "type": "official",
+      "url": "https://www.baoshan.gov.cn/info/6126/10005274.htm",
+      "observedAt": "2024-03-16",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    }
+  ]
+}

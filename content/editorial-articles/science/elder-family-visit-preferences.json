@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "elder-family-visit-preferences",
+  "slug": "elder-family-visit-preferences",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "去养老机构看望家人前，如何先了解老人的探访偏好？",
+  "summary": "探访不仅要看机构规定，也应顾及老人本人希望见谁、何时见面及是否愿意参加家庭活动。提前沟通能让探访安排更清楚。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老探访",
+    "家属联系",
+    "老人意愿"
+  ],
+  "sections": [
+    {
+      "heading": "先问本人，不先替他安排一切",
+      "paragraphs": [
+        {
+          "text": "民政部《养老机构管理办法》明确养老机构要为老人和家庭成员的看望、问候及联系提供便利。家庭可将这一点落实为主动询问老人何时方便，而不是只和运营人员敲定。",
+          "sourceIds": [
+            "manage"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "在不同地点要问的事情不一样",
+      "paragraphs": [
+        {
+          "text": "入住机构的探访宜先了解当期接待地点、开放安排、访客登记等信息；家人可以根据老人喜好带上照片或普通阅读材料。社区活动中的见面则先确认老人是否计划参加那天的项目。",
+          "sourceIds": [
+            "manage",
+            "visit"
+          ]
+        },
+        {
+          "text": "例如原定周末见面，老人更希望与朋友参加书画活动，可重新商量一个合适的时间，而不是把计划当作必须执行的任务。该示例只是家庭沟通方法。",
+          "sourceIds": [
+            "manage",
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用最简短的联系卡记录",
+      "paragraphs": [
+        {
+          "text": "记相约时间、见面地点、老人偏好的交流内容和负责联络的家人。涉及他人家庭或私人情况，不在公开聊天群传播；机构具体探访规则以最新公告为准。",
+          "sourceIds": [
+            "manage",
+            "visit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "manage",
+      "title": "民政部令第66号《养老机构管理办法》（地方政府转载全文）",
+      "type": "official",
+      "url": "https://www.ahq.gov.cn/jczwgk/jczwgk_qbj/jczwgk_ylfw/jczwgk_ylfw_ssqk/202410/t20241031_2443177.html",
+      "observedAt": "2024-10-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    }
+  ]
+}

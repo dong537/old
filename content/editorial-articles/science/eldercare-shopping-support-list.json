@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-shopping-support-list",
+  "slug": "eldercare-shopping-support-list",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老“助购”是什么？怎样写一份清晰的日用品清单？",
+  "summary": "助购常涉及代买或协助获取生活物品。清单应写明具体物品、数量、本人偏好以及是否接受替代品，并通过实际服务方确认能够提供的范围。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老助购",
+    "生活用品",
+    "服务沟通"
+  ],
+  "sections": [
+    {
+      "heading": "助购不等于让别人替老人决定买什么",
+      "paragraphs": [
+        {
+          "text": "保山市2024年居家养老试点方案把生活用品代购等列为当地助购的服务示例。国务院“十四五”规划也提到引导多类服务方拓展生活用品代购等为老功能。名称不能替代对具体物品的约定。",
+          "sourceIds": [
+            "baoshan",
+            "plan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一张清单应能由两个人看懂",
+      "paragraphs": [
+        {
+          "text": "老人可先选平时使用的物品，再写明名称、规格和数量；若某项只接受固定款式，就将“不要替代”直接写在该项旁边。日用品与其他专业需求分开，本文不涉及药品或金融业务代办。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        },
+        {
+          "text": "假设老人需要一本大字记事本和两卷纸巾，记录可分别写“记事本：大字格，一本，不换规格”“纸巾：两卷，普通款”。这是清单格式示例，不是某家机构真实订单。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "提交清单前再确认一次",
+      "paragraphs": [
+        {
+          "text": "问服务方能否提供这些非专业日用品、什么时候确认清单、缺货如何沟通；家属只分享完成这次服务需要的最少信息。保留双方确认的版本，避免把旧清单当作下一次需求。",
+          "sourceIds": [
+            "baoshan",
+            "visit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "baoshan",
+      "title": "保山市民政局《保山市推进居家养老服务试点方案》",
+      "type": "official",
+      "url": "https://www.baoshan.gov.cn/info/6126/10005274.htm",
+      "observedAt": "2024-03-16",
+      "referenceFileName": null
+    },
+    {
+      "id": "plan",
+      "title": "国务院《“十四五”国家老龄事业发展和养老服务体系规划》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202202/21/482089/article.html",
+      "observedAt": "2022-02-21",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-assisted-online-booking-notes",
+  "slug": "eldercare-assisted-online-booking-notes",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "家属帮老人在线查询服务时，怎样区分查询、预约和代办？",
+  "summary": "浏览服务说明不等于完成预约；提交预约也不必然等于正式服务安排已经确认。家属帮助操作时，应首先了解老人本人意愿与平台提供的正式协助方式。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "亲友协助",
+    "线上服务",
+    "预约记录"
+  ],
+  "sections": [
+    {
+      "heading": "三个步骤需要不同的记录",
+      "paragraphs": [
+        {
+          "text": "国家2020年适老化实施方案提出完善政务应用的授权代理、亲友代办功能，并保留必要的线下服务。这表明在线了解信息和受托进行具体操作并不是同一件事。",
+          "sourceIds": [
+            "digital"
+          ]
+        },
+        {
+          "text": "家庭笔记可分别记录“找到公开事项”“提交预约”“平台确认结果”；仅收藏了一份通知时不要写作“预约成功”。每个事项的实际身份要求和确认方式以服务方公布规则为准。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先确定本人是否愿意接受帮助",
+      "paragraphs": [
+        {
+          "text": "问老人想了解什么、希望家属帮到哪一步。仅查询信息时，可一起阅读官方页面；涉及正式申请或实名操作，使用平台认可的授权方式，不冒充老人本人。",
+          "sourceIds": [
+            "digital",
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "替老人保留其能够理解的反馈",
+      "paragraphs": [
+        {
+          "text": "把正式确认页面的活动名称、时段、联系入口整理成容易读懂的文字；保留必要凭证，但不要将完整身份证件、账号密码或其他敏感资料发送到家庭公开群。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    }
+  ]
+}

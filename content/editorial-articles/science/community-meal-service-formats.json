@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "community-meal-service-formats",
+  "slug": "community-meal-service-formats",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区助餐点、长者食堂和送餐到家如何区分？",
+  "summary": "老年助餐可通过现场用餐、集中取餐、配送等形式提供。判断实际服务时要看每个点位当前提供哪种方式，而不是仅看它的招牌叫什么。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年助餐",
+    "长者食堂",
+    "送餐服务"
+  ],
+  "sections": [
+    {
+      "heading": "先找真正的服务形式",
+      "paragraphs": [
+        {
+          "text": "2023年老年助餐行动方案提出优化餐食配送、支持社区集中配送点，并鼓励结合村级互助点等载体组织助餐。这些安排说明食堂可能负责供餐，邻近取餐点也可能只是配送环节的一部分。",
+          "sourceIds": [
+            "meal"
+          ]
+        },
+        {
+          "text": "如果老人喜欢外出就餐，可先查现场用餐场所；若希望在家用餐，则应询问是否提供配送以及交接方式。这里是信息检索方向，不表示所有助餐点都提供配送。",
+          "sourceIds": [
+            "meal"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "同一品牌的两个点位不一定有相同安排",
+      "paragraphs": [
+        {
+          "text": "询问两个点位是否提供现场用餐、自取或送餐，服务时间和服务区域分别是什么。不要只复制总部的联系电话和服务简介，应该明确是哪个实际点位在接受需求。",
+          "sourceIds": [
+            "meal",
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用三列记录，日后比较方便",
+      "paragraphs": [
+        {
+          "text": "在纸上列出服务场所、提供方式、最近确认日期。如果涉及送餐，再记一个配送联络入口和约定送达地点的记录，由服务方确认。本文不提供菜谱或个人营养意见。",
+          "sourceIds": [
+            "meal"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "meal",
+      "title": "民政部等部门《积极发展老年助餐服务行动方案》（应急管理部公开全文）",
+      "type": "official",
+      "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202311/t20231114_468483.shtml",
+      "observedAt": "2023-10-20",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}

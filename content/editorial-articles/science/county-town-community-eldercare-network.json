@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "county-town-community-eldercare-network",
+  "slug": "county-town-community-eldercare-network",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "县、街道、社区的养老服务站点分别做什么？",
+  "summary": "三级养老服务网络强调县域协调、街道或乡镇连接资源、社区站点就近提供服务。家属查找服务时，可参考不同层级的功能，先问离生活地点最近的服务入口。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老服务网络",
+    "社区养老",
+    "服务查询"
+  ],
+  "sections": [
+    {
+      "heading": "社区最容易接触，县级侧重资源协调",
+      "paragraphs": [
+        {
+          "text": "2024年12月30日印发的养老服务改革意见提出三级网络，以县级平台发挥资源统筹作用，乡镇或街道服务中心衔接服务需求，村或社区站点承担面向居民的服务和转介功能。三级网络描述的是服务组织方式，而不是三种机构质量等级。",
+          "sourceIds": [
+            "reform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "镇街中心与社区小站有什么不同？",
+      "paragraphs": [
+        {
+          "text": "民政部2026年建设管理指引进一步说明，区域中心可以联系不同的专业服务供应方，社区站点可按条件组织日间活动、助餐、探访等事项。一家小站点不能提供所有服务也并不奇怪，重要的是能否告知居民该去哪里查询或联系。",
+          "sourceIds": [
+            "network"
+          ]
+        },
+        {
+          "text": "例如想寻找社区活动场所，可以从村居或社区站点开始；如果站点说没有相应项目，可问它能否提供所属区域中心或其他服务方的正式联系渠道。这里的例子是查询路径，不代表某个具体地区已建成相应服务。",
+          "sourceIds": [
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "留下一张三层联系表",
+      "paragraphs": [
+        {
+          "text": "将居住地社区、所属街道服务中心、本区民政部门的信息分开记录。每一项补齐公开名称、办公或开放时段、咨询渠道、最近核对日；未找到的信息留空，避免把另一个区的服务中心误当成本社区入口。",
+          "sourceIds": [
+            "reform",
+            "network"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载，2025年1月8日）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}
