@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "xinyuan-directory-search-guide",
+  "slug": "xinyuan-directory-search-guide",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "在养老信源如何按城市和名称查找机构资料？",
+  "summary": "使用页面顶部的地区选择或全国机构名录中的名称、地址搜索，打开机构详情，再查看来源原页。本文只介绍网站的信息检索功能，不提供机构推荐或入住判断。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "目录查询",
+    "城市检索",
+    "养老信源使用指南"
+  ],
+  "sections": [
+    {
+      "heading": "记得名字，但不知道机构在哪个地区",
+      "paragraphs": [
+        {
+          "text": "从本站的全国机构名录开始，找到名称或地址搜索框。可以先输入记得最清楚的名称片段，避免直接把未经确认的全称当作唯一关键词。搜索是从历史目录中查资料，而非实时营业状态查询。",
+          "sourceIds": [
+            "directory"
+          ]
+        },
+        {
+          "text": "结果列表提供机构名称、地址及平台记录等内容。遇到名字相似的结果，将它们按完整名称及所在地区分别记下来，再打开各自的详情，而不要仅凭名字选定记录。",
+          "sourceIds": [
+            "directory"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "只知道城市，如何缩小查找范围？",
+      "paragraphs": [
+        {
+          "text": "点击站点顶部的地区选择。2026年12月30日页面核对时，该入口支持输入城市或省份，也列出热门城市，并按拼音首字母组织城市清单。还提供仅显示已有机构资料地区的选项。",
+          "sourceIds": [
+            "directory"
+          ]
+        },
+        {
+          "text": "选定地区后的查找范围与全国目录不同；找不到一条记录时，可以取消已有地区条件再查名称。本站并未声称收录全国全部机构。",
+          "sourceIds": [
+            "directory",
+            "rules"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "打开详情时，怎样回到原始出处？",
+      "paragraphs": [
+        {
+          "text": "名录中的机构结果包含详情入口及标明官网原页的链接。先确认页面记录是不是你在查的名称，再查看其资料来源。民政部也提供全国养老服务信息平台的地区、关键词和条件查询入口，可作为另一条原始资料检索路径。",
+          "sourceIds": [
+            "directory",
+            "gov"
+          ]
+        },
+        {
+          "text": "这是使用指南，不以检索结果的有无评价具体机构。原始页面、本站历史快照及今天的查询日期是三种不同信息。建议在自己的笔记中分别记录它们，方便下次找到同一条资料。",
+          "sourceIds": [
+            "directory",
+            "rules"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "directory",
+      "title": "养老信源 · 全国机构名录（2026年12月30日页面核对）",
+      "type": "platform_organized",
+      "url": "https://yanglaoxy.com/eldercare/quanguo/pingtai/",
+      "observedAt": "2026-12-30",
+      "referenceFileName": null
+    },
+    {
+      "id": "rules",
+      "title": "养老信源 · 方法论：收录范围、资料来源与字段说明（2026年12月30日页面核对）",
+      "type": "platform_organized",
+      "url": "https://yanglaoxy.com/eldercare/rules/",
+      "observedAt": "2026-12-30",
+      "referenceFileName": null
+    },
+    {
+      "id": "gov",
+      "title": "中国政府网《给爸妈找养老院，来这个官方平台》（福建省民政厅转载）",
+      "type": "official",
+      "url": "https://mzt.fj.gov.cn/gk/wpldq/202501/t20250103_6602153.htm",
+      "observedAt": "2025-01-03",
+      "referenceFileName": null
+    }
+  ]
+}
