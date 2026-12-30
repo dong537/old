@@ -1,0 +1,197 @@
+{
+  "summary": {
+    "health_score": 70,
+    "score_status": "provisional",
+    "score_note": "Measured categories are normalized over 90% of the published weights. Performance is unmeasured and accounts for the remaining 10%.",
+    "business_type": "Publisher / local-service directory",
+    "top_findings": [
+      "HTTPS root serves a 463-byte transition page that sends visitors to /eldercare/, contrary to the previously requested root homepage.",
+      "Root robots.txt and sitemap.xml return 404 while the valid sitemap index is under /eldercare/ and lists 44,178 URLs.",
+      "Two Dataset DataDownload contentUrl values resolve to 404.",
+      "The latest SEO commit is on seo/fix-audit and has not reached GitHub main or the live pages."
+    ],
+    "quick_wins": [
+      "Publish root crawl files through the production Nginx configuration.",
+      "Replace placeholder Dataset contentUrl values with concrete public endpoints.",
+      "Verify current branch metadata after merge and deployment."
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "weight": 0.22,
+      "score": 65,
+      "what_works": [
+        "Homepage returns 200 with self-canonical and index, follow in initial HTML.",
+        "The three sitemap children return 200 and list 44,178 URLs.",
+        "Unknown URLs return a real 404.",
+        "HTTP root currently redirects to HTTPS."
+      ],
+      "findings": [
+        {
+          "title": "Root page is a short transition document",
+          "severity": "High",
+          "description": "HTTPS / returns 200 and a 463-byte page with meta refresh and JavaScript navigation to /eldercare/.",
+          "recommendation": "Serve the intended homepage at the root and migrate the old path with one permanent redirect."
+        },
+        {
+          "title": "Root crawl discovery endpoints are missing",
+          "severity": "High",
+          "description": "Root /robots.txt and /sitemap.xml return 404. The sitemap index works at /eldercare/sitemap.xml.",
+          "recommendation": "Install the public Nginx routes and declare the working sitemap in robots.txt."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "weight": 0.23,
+      "score": 76,
+      "what_works": [
+        "Homepage states source scope, snapshot date, and that the data is not complete or real-time.",
+        "Five sampled articles contain visible dates and source links."
+      ],
+      "findings": [
+        {
+          "title": "Editorial authorship is brand-level",
+          "severity": "Medium",
+          "description": "Sampled articles use an editorial-team byline without a verifiable personal author or reviewer profile.",
+          "recommendation": "Add an author or reviewer profile only when the identity and qualifications can be verified."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "weight": 0.20,
+      "score": 72,
+      "what_works": [
+        "Homepage title, description, canonical, and primary H1 are present."
+      ],
+      "findings": [
+        {
+          "title": "Live social metadata lags the source branch",
+          "severity": "Medium",
+          "description": "Live homepage and sampled platform page have no Open Graph or Twitter tags. Current branch source includes those fields.",
+          "recommendation": "Merge and deploy the current branch, then verify the rendered production head."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "weight": 0.10,
+      "score": 61,
+      "what_works": [
+        "Live homepage has parseable Organization and WebSite JSON-LD blocks."
+      ],
+      "findings": [
+        {
+          "title": "Dataset download addresses contain unresolved templates",
+          "severity": "High",
+          "description": "The pages/{page}.v1.json and regions/{region}.v1.json contentUrl values resolve to 404.",
+          "recommendation": "Publish concrete download URLs or link each distribution to an accessible manifest."
+        },
+        {
+          "title": "Article schema is present in source but absent on the live sample",
+          "severity": "Medium",
+          "description": "The local branch contains Article JSON-LD. The sampled production article only exposed Organization and WebSite blocks.",
+          "recommendation": "Verify the Article block after the source commit is merged and deployed."
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "weight": 0.10,
+      "score": null,
+      "what_works": [
+        "The home hero WebP is 126,406 bytes and is preloaded by the current source."
+      ],
+      "findings": [
+        {
+          "title": "PSI measurement timed out",
+          "severity": "Info",
+          "description": "The mobile PageSpeed Insights request timed out after 120 seconds. No CrUX data was available.",
+          "recommendation": "Rerun lab and field measurements from a stable PSI or Lighthouse setup."
+        },
+        {
+          "title": "Versioned search data is large and revalidated",
+          "severity": "Medium",
+          "description": "index.v1.json is 40,134,717 bytes and search.v1.json is 14,126,128 bytes before compression. Both support gzip and return Cache-Control: no-cache.",
+          "recommendation": "Measure the compressed search interaction and apply long-lived cache headers to snapshot-versioned URLs."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "weight": 0.10,
+      "score": 62,
+      "what_works": [
+        "Claude SEO found 743 visible words in the raw homepage HTML.",
+        "The agent accessibility tree had zero unnamed interactive nodes."
+      ],
+      "findings": [
+        {
+          "title": "robots.txt is unreachable",
+          "severity": "High",
+          "description": "Root robots.txt returns 404, so crawler-specific access rules cannot be verified.",
+          "recommendation": "Publish deliberate crawler rules and include the working sitemap URL."
+        },
+        {
+          "title": "Optional discovery files are absent",
+          "severity": "Info",
+          "description": "llms.txt and Markdown delivery were not available. Their absence does not establish a Google Search ranking issue.",
+          "recommendation": "Serve llms.txt if it is part of the chosen agent-discovery policy."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "weight": 0.05,
+      "score": 90,
+      "what_works": [
+        "Home hero image is WebP at 126,406 bytes and is preloaded.",
+        "The single inline logo SVG has an empty alt beside visible brand text and functions as a decorative mark."
+      ],
+      "findings": []
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Root URL and crawl discovery",
+        "timeframe": "First",
+        "items": [
+          "Serve the intended homepage on / and permanently redirect /eldercare/ to the selected canonical location.",
+          "Install root robots.txt and sitemap routing in production Nginx."
+        ]
+      },
+      {
+        "name": "Phase 2: Structured data and deployment parity",
+        "timeframe": "Next",
+        "items": [
+          "Replace unresolved Dataset distribution templates with valid contentUrl values.",
+          "Merge and deploy commit 51e45818, then verify production Open Graph, Twitter, and Article metadata."
+        ]
+      },
+      {
+        "name": "Phase 3: Performance and trust",
+        "timeframe": "After routing",
+        "items": [
+          "Measure compressed search-index transfer and cache behavior.",
+          "Remove the visible login entry in line with the earlier request.",
+          "Add verifiable article authorship where available."
+        ]
+      },
+      {
+        "name": "Phase 4: Measurement",
+        "timeframe": "Ongoing",
+        "items": [
+          "Capture PSI or Lighthouse lab metrics and available CrUX field metrics.",
+          "Use GSC data to validate index coverage and search visibility."
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/"
+  }
+}

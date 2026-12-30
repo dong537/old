@@ -1,0 +1,24 @@
+{
+  "url": "https://yanglaoxy.com/eldercare/",
+  "psi": {
+    "mobile": {
+      "url": "https://yanglaoxy.com/eldercare/",
+      "strategy": "mobile",
+      "lighthouse_version": null,
+      "lighthouse_scores": {},
+      "lab_metrics": {},
+      "field_metrics": {},
+      "opportunities": [],
+      "diagnostics": [],
+      "failed_audits": [],
+      "passed_audits_count": 0,
+      "seo_audits": [],
+      "accessibility_audits": [],
+      "audit_details": {},
+      "analysis_timestamp": null,
+      "error": "PageSpeed Insights request timed out (120s). The target page may be very slow."
+    }
+  },
+  "crux": null,
+  "error": "PageSpeed Insights request timed out (120s). The target page may be very slow."
+}

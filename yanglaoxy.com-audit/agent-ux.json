@@ -1,0 +1,27 @@
+{
+  "url": "https://yanglaoxy.com/eldercare/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 31,
+    "real_anchors": 553,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 51,
+    "inputs_without_aria": 2,
+    "inputs_without_label": 0
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 837,
+    "interactive_nodes": 131,
+    "role_button": 7,
+    "role_link": 124,
+    "role_generic": 38,
+    "unnamed_interactive": 0
+  },
+  "score": 100,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": []
+}
