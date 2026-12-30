@@ -37,6 +37,10 @@ test('collection schema adds only the visible breadcrumb supplied by its page', 
     { name: '全国机构名录', path: '/quanguo/pingtai/' },
   ]);
   assert.ok('@graph' in schema);
-  assert.equal(schema['@graph'][0].breadcrumb?.['@id'], 'https://yanglaoxy.com/quanguo/pingtai/#breadcrumb');
-  assert.deepEqual(schema['@graph'][1].itemListElement.map(item => item.name), ['首页', '全国机构名录']);
+  const graph = schema['@graph'] as Array<{
+    breadcrumb?: { '@id': string };
+    itemListElement?: Array<{ name: string }>;
+  }>;
+  assert.equal(graph[0].breadcrumb?.['@id'], 'https://yanglaoxy.com/quanguo/pingtai/#breadcrumb');
+  assert.deepEqual(graph[1].itemListElement?.map(item => item.name), ['首页', '全国机构名录']);
 });

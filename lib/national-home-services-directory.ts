@@ -93,7 +93,7 @@ const shardCache = new Map<string, HomeServiceRecord[]>();
 export function loadHomeServiceShard(shard: HomeServiceShard, snapshotId: string, signal?: AbortSignal): Promise<HomeServiceRecord[]> {
   const url = sitePath(`/quanguo/shangmen/records/${shard.file}`) + '?snapshot=' + encodeURIComponent(snapshotId);
   const cached = shardCache.get(url);
-  if (cached) return cached;
+  if (cached) return Promise.resolve(cached);
   return fetch(url, { signal }).then(async response => {
     if (!response.ok) throw new Error('上门服务资料读取失败。');
     const data = await response.json();
