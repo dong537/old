@@ -11,6 +11,7 @@ export const metadata = {
   alternates: { canonical: portalCanonical('/quanguo/cankao/') },
   title: '全国养老机构来源线索 · 企查查资料表',
   description: '按省市检索用户提供的企查查养老机构信息表，查看资料中的名称、地址与床位信息；不代表当前在营或全国全量。',
+  robots: { index: false, follow: true },
 };
 
 export default function InstitutionReferencePage() {

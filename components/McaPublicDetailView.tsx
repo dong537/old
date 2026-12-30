@@ -12,6 +12,8 @@ import { sitePath } from '@/lib/site-path';
 import { correctionFormHref } from '@/lib/correction-channel';
 import { McaBreadcrumbDirectoryLink, McaDetailReturnLink } from './McaDetailReturnLink';
 import { editorialArticleHref, listPublishedEditorialArticlesForInstitution } from '@/lib/editorial-content';
+import { portalCanonical } from '@/lib/portal-seo';
+import { serializeJsonLd } from '@/lib/site-structured-data';
 
 function valueText<T>(field: McaPreviewResolved<T>, format: (value: T) => string): string {
   if (field.state === 'conflict') return '多次观察值冲突，待核对';
@@ -115,8 +117,22 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
   const sourceDate = sourceDateValue === '原文未说明' ? sourceDateValue : sourceDateValue + '（资料快照日期）';
 
   const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), navItems[4], ...(relatedArticles.length > 0 ? [{ id: 'mca-public-articles', label: '相关文章' }] : []), navItems[5]];
+  const institutionUrl = detailPath ? portalCanonical(detailPath) : portalCanonical('/quanguo/pingtai/');
+  const institutionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': institutionUrl + '#organization',
+    name: dto.name,
+    url: institutionUrl,
+    description: '全国养老服务信息平台历史公开快照中的机构资料，当前状态和联系方式请以机构及主管部门最新信息为准。',
+    subjectOf: { '@type': 'WebPage', url: source.sourcePage },
+    ...(overview.region.state === 'observed' && overview.region.value ? { areaServed: overview.region.value } : {}),
+    ...(overview.address.state === 'observed' && overview.address.value ? { address: { '@type': 'PostalAddress', streetAddress: overview.address.value } } : {}),
+    ...(overview.contactPhone.state === 'observed' && overview.contactPhone.value && overview.contactHref ? { telephone: overview.contactPhone.value } : {}),
+  };
 
   return <div className="institution-detail-page institution-detail-page--mca">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(institutionJsonLd) }} />
     <div className="detail-breadcrumb-band"><div className="detail-shell">
       <nav aria-label="返回查询" className="detail-breadcrumb">
         <a href={sitePath('/')}>首页</a><span>›</span><React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')}>养老机构</a>}><McaBreadcrumbDirectoryLink /></React.Suspense><span>›</span><strong>机构详情</strong><span className="detail-breadcrumb-separator">｜</span>

@@ -9,6 +9,9 @@ import {
 } from '@/lib/editorial-content';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
 import { sitePath } from '@/lib/site-path';
+import { serializeJsonLd } from '@/lib/site-structured-data';
+import { SITE_NAME } from '@/lib/site-brand';
+import { portalCanonical } from '@/lib/portal-seo';
 
 const kindLabels: Record<EditorialContentKind, string> = {
   knowledge: '科普指南',
@@ -54,9 +57,31 @@ export default async function EditorialArticleDetailPage({ params }: { params: P
   if (!article) notFound();
 
   const sourceNumbers = new Map(article.sources.map((source, index) => [source.id, index + 1]));
+  const canonicalUrl = portalCanonical(editorialArticleHref(article.slug));
+  const articleJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${canonicalUrl}#article`,
+    headline: article.title,
+    description: article.summary,
+    inLanguage: 'zh-CN',
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    author: article.authorLabel
+      ? { '@type': 'Person', name: article.authorLabel }
+      : { '@type': 'Organization', name: SITE_NAME },
+    publisher: { '@type': 'Organization', name: SITE_NAME, url: portalCanonical('/') },
+    articleSection: kindLabels[article.kind],
+    ...(article.publishedAt ? { datePublished: article.publishedAt } : {}),
+    ...(article.updatedAt ? { dateModified: article.updatedAt } : article.publishedAt ? { dateModified: article.publishedAt } : {}),
+    ...(article.tags.length ? { keywords: article.tags.join(', ') } : {}),
+    ...(article.sources.some(source => safeSourceHref(source.url))
+      ? { citation: article.sources.map(source => safeSourceHref(source.url)).filter((url): url is string => Boolean(url)) }
+      : {}),
+  };
 
   return (
     <div className="policy-detail-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(articleJsonLd) }} />
       <nav className="policy-breadcrumb" aria-label="面包屑">
         <Link href="/">首页</Link><span aria-hidden="true">/</span>
         <Link href="/zixun/wenzhang/">养老文章</Link><span aria-hidden="true">/</span>
