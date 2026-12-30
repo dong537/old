@@ -1,5 +1,5 @@
 import { PortalRelated } from '@/components/PortalRelated';
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalMetadata } from '@/lib/portal-seo';
 import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -18,11 +18,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const record = mcaCatalogLoader.getRecord(id);
-  return record ? {
-    title: (record.name ?? '机构观察记录') + ' · 全国养老机构资料',
-    description: (record.name ?? '机构资料')+'，'+(record.regionPath ? record.regionPath.replaceAll('/',' · ')+'。' : '')+'查看来源列示的服务、床位、费用与资料时间。历史采集不代表当前在营或最新报价。',
-    alternates: { canonical: portalCanonical('/quanguo/pingtai/'+encodeURIComponent(id)+'/') },
-  } : { title: '未找到平台采集详情' };
+  if (!record) return { title: '未找到平台采集详情', robots: { index: false, follow: false } };
+  const title = (record.name ?? '机构观察记录') + ' · 全国养老机构资料';
+  const description = (record.name ?? '机构资料') + '，' + (record.regionPath ? record.regionPath.replaceAll('/', ' · ') + '。' : '') + '查看来源列示的服务、床位、费用与资料时间。历史采集不代表当前在营或最新报价。';
+  return portalMetadata({
+    path: '/quanguo/pingtai/' + encodeURIComponent(id) + '/',
+    title,
+    description,
+  });
 }
 
 export default async function McaPublicDetailPage({ params }: Props) {

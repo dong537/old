@@ -2,7 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { editorialArticleHref, listPublishedEditorialArticles, type EditorialContentKind } from '@/lib/editorial-content';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
-import { sitePath } from '@/lib/site-path';
+import { portalMetadata, portalPageSchema } from '@/lib/portal-seo';
+import { serializeJsonLd } from '@/lib/site-structured-data';
+
+const directoryPath = '/zixun/wenzhang/';
+const directoryTitle = '养老文章';
+const directoryDescription = '查阅有来源标注的养老服务科普、行业资讯与机构资料，了解照护、社区服务和资料核对方法。';
 
 const kindLabels: Record<EditorialContentKind, string> = {
   knowledge: '科普指南',
@@ -12,12 +17,12 @@ const kindLabels: Record<EditorialContentKind, string> = {
 
 export function generateMetadata(): Metadata {
   const hasArticles = listPublishedEditorialArticles().length > 0;
-  return {
+  const base = portalMetadata({
+    path: directoryPath,
     title: '养老文章 · 科普指南、行业资讯与机构资料',
-    description: '阅读同事上传的养老服务科普、行业资讯和机构资料文章。',
-    alternates: { canonical: sitePath('/zixun/wenzhang/') },
-    ...(hasArticles ? {} : { robots: { index: false, follow: true } }),
-  };
+    description: directoryDescription,
+  });
+  return hasArticles ? base : { ...base, robots: { index: false, follow: true } };
 }
 
 export default function EditorialArticleDirectoryPage() {
@@ -25,15 +30,18 @@ export default function EditorialArticleDirectoryPage() {
 
   return (
     <div className="policy-page">
+      {articles.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(portalPageSchema({
+        path: directoryPath, title: directoryTitle, description: directoryDescription,
+      })) }} />}
       <nav className="policy-breadcrumb" aria-label="面包屑">
         <Link href="/">首页</Link><span aria-hidden="true">/</span>
-        <strong>养老文章</strong>
+        <strong>{directoryTitle}</strong>
       </nav>
       <header className="policy-page-head">
         <div>
           <p>科普指南、行业资讯与机构资料</p>
-          <h1>养老文章</h1>
-          <span>同事提交的文章会自动按栏目归档并展示。</span>
+          <h1>{directoryTitle}</h1>
+          <span>{directoryDescription}</span>
         </div>
         <div className="flex flex-wrap items-center gap-4"><Link href="/zixun/tougao/">投稿前查找机构</Link><Link href="/zhengce/?type=all">查阅官方政策快照</Link></div>
       </header>
@@ -66,14 +74,14 @@ export default function EditorialArticleDirectoryPage() {
           ) : (
             <div className="policy-empty">
               <h2>暂无已发布文章</h2>
-              <p>同事上传的文章会在此目录展示。政策文件与公开资讯快照可在政策咨询目录查阅。</p>
+              <p>政策文件与公开资讯快照可在政策咨询目录查阅。</p>
               <Link href="/zhengce/?type=all">查看政策咨询目录</Link>
             </div>
           )}
         </section>
         <aside className="policy-source-note" aria-label="文章来源说明">
           <h2>内容范围</h2>
-          <p>这里展示同事上传的科普、行业资讯与机构资料文章。官方政策目录仍使用独立的官方平台快照。</p>
+          <p>文章根据所列资料整理。政策适用范围、机构收费和当前服务，请以发文机关或机构的现行公开资料为准。</p>
         </aside>
       </div>
     </div>

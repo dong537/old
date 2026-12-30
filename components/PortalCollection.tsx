@@ -5,9 +5,9 @@ import { serializeJsonLd } from '@/lib/site-structured-data';
 
 type RelatedProps=Parameters<typeof PortalRelated>[0];
 
-export function PortalCollection({path,name,description,links}:{path:string;name:string;description:string;links:RelatedProps['links']}){
+export function PortalCollection({path,name,description,links,breadcrumbs}:{path:string;name:string;description:string;links:RelatedProps['links'];breadcrumbs?:Array<{name:string;path:string}>}){
   return <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(portalCollectionSchema(path,name,description))}} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(portalCollectionSchema(path,name,description,breadcrumbs))}} />
     <PortalRelated links={links} />
   </>;
 }

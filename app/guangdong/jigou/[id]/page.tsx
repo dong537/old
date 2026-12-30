@@ -13,6 +13,7 @@ import { mapProvinceSourceDetail } from '@/lib/institution-detail-dto';
 import { provinceCatalog, provinceOfficialHistory } from '@/lib/province-public';
 import { sitePath } from '@/lib/site-path';
 import { correctionFormHref } from '@/lib/correction-channel';
+import { portalMetadata } from '@/lib/portal-seo';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return provinceCatalog.records.map(record => ({ id: record.id })); }
@@ -23,10 +24,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const record = provinceCatalog.records.find(item => item.id === id);
   const history = provinceOfficialHistory.records.find(item => item.recordId === id);
-  return record ? {
+  if (!record) return { title: '未找到来源记录', robots: { index: false, follow: false } };
+  return portalMetadata({
+    path: '/guangdong/jigou/' + encodeURIComponent(id) + '/',
     title: record.name + ' · 全国官方来源记录',
     description: record.city + (history ? '官方历史资料，展示原文记载的机构信息、资料时点和官方来源。' : '公开来源中的名称条目，展示来源日期和官方链接。') + '请结合资料时点核对当前情况。',
-  } : { title: '未找到来源记录' };
+  });
 }
 
 export default async function ProvinceRecordPage({ params }: Props) {

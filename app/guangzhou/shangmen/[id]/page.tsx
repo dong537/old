@@ -6,6 +6,7 @@ import { SectionTitle } from '@/components/DirectoryUi';
 import { ReturnToServices } from '@/components/ReturnToServices';
 import { serviceCatalog } from '@/lib/services';
 import { RECORD_TYPE_LABELS } from '@/lib/service-search';
+import { portalMetadata } from '@/lib/portal-seo';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return serviceCatalog.records.map(({ id }) => ({ id })); }
@@ -14,7 +15,10 @@ type Props = { params: Promise<{ id: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const item = serviceCatalog.records.find(record => record.id === id);
-  return { title: item ? `${item.name} · ${RECORD_TYPE_LABELS[item.recordType]}` : '未找到公开记录' };
+  if (!item) return { title: '未找到公开记录', robots: { index: false, follow: false } };
+  const title = `${item.name} · ${RECORD_TYPE_LABELS[item.recordType]}`;
+  const description = `${item.name}的广州公开服务记录，${item.address ? `地址为${item.address}。` : '原表未提供地址。'}资料发布日期为${serviceCatalog.sources.find(source => source.id === item.sourceId)?.publishedAt ?? '来源未说明'}。历史记录不证明当前服务状态。`;
+  return portalMetadata({ path: `/guangzhou/shangmen/${encodeURIComponent(id)}/`, title, description });
 }
 
 export default async function ServiceRecordPage({ params }: Props) {

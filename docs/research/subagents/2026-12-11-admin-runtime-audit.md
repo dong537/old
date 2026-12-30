@@ -17,7 +17,7 @@
 | 事项 | 证据 | 含义 |
 | --- | --- | --- |
 | 静态运行时 | `next.config.mjs:34` 为 `output: 'export'`；`:38` 为 `trailingSlash: true`；`:43` 关闭图片运行时优化 | 已导出正式站不提供写入 API、服务器会话或按需动态文章路由 |
-| 部署宿主 | `deploy/nginx-yanglaoxy.conf:2`、`:35`、`:51`；`deploy/nginx-eldercare-public.conf:9`–`:14` | 正式域名的 `/eldercare/` 读取 `/var/www/eldercare/current` 下静态文件，缺失路径直接 404 |
+| 部署宿主 | `deploy/nginx-yanglaoxy.conf:2`、`:35`、`:51`；`deploy/snippets/eldercare-public.conf:9`–`:14` | 正式域名的 `/eldercare/` 读取 `/var/www/eldercare/current` 下静态文件，缺失路径直接 404 |
 | CI 发布 | `.github/workflows/deploy-preview.yml:5`、`:31`、`:52`、`:88`、`:146` | main 分支手动触发，完整构建/校验，腾讯云取回 artifact 并切换版本；没有内容 webhook、CMS 或单篇文章发布任务 |
 | 差集的边界 | `docs/superpowers/specs/2026-11-25-manifest-delta-deploy-design.md`；当前工作流仍有完整构建和归档 | 传输优化不解决全站生成耦合；该设计文档还不能替代对当前脚本路径的实际验证 |
 | 依赖 | `package.json:34` 起的生产依赖只有 Next、React、server-only、csv-parse 等 | 无已配置的 auth、ORM、CMS、DB driver 或对象存储 SDK |

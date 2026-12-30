@@ -16,10 +16,10 @@ function withRoot(check: (root: string) => void): void {
   try { check(root); } finally { rmSync(root, { recursive: true, force: true }); }
 }
 
-test('direct uploads appear without status, citation, or institution validation', () => {
+test('direct uploads without a status remain publishable while explicit drafts stay private', () => {
   withRoot(root => {
     writeFileSync(path.join(root, 'quick-note.json'), JSON.stringify({
-      status: 'draft', title: '直接上传的文章', body: '没有来源字段也可以展示。', institutionId: 'unverified-institution',
+      title: '直接上传的文章', body: '没有来源字段也可以展示。', institutionId: 'unverified-institution',
     }), 'utf8');
     const articles = listPublishedEditorialArticles(root);
     assert.equal(articles.length, 1);
@@ -28,6 +28,17 @@ test('direct uploads appear without status, citation, or institution validation'
     assert.equal(getPublishedEditorialArticle('quick-note', root)?.status, 'published');
     assert.deepEqual(listPublishedEditorialArticlePaths(root), [{ slug: 'quick-note' }]);
     assert.deepEqual(listPublishedEditorialArticlesForInstitution('unverified-institution', root).map(article => article.slug), ['quick-note']);
+  });
+});
+
+test('an explicit draft is omitted from public listings and static routes', () => {
+  withRoot(root => {
+    writeFileSync(path.join(root, 'draft.json'), JSON.stringify({
+      status: 'draft', title: '待复核文章', body: '这篇内容尚未发布。',
+    }), 'utf8');
+    assert.deepEqual(listPublishedEditorialArticles(root), []);
+    assert.equal(getPublishedEditorialArticle('draft', root), null);
+    assert.deepEqual(listPublishedEditorialArticlePaths(root), []);
   });
 });
 

@@ -11,7 +11,7 @@ test('static guide and policy details declare meaningful metadata and related pa
   const policy=readFileSync('app/zhengce/[id]/page.tsx','utf8');
   assert.match(guide,/PortalRelated/);
   assert.match(policy,/portalPageSchema/);
-  assert.match(policy,/alternates:/);
+  assert.match(policy,/portalMetadata|alternates:/);
 });
 
 

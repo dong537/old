@@ -6,11 +6,13 @@ import { InstitutionList } from '@/components/InstitutionList';
 import { PageTitle } from '@/components/DirectoryUi';
 import { RegionalGuideCard } from '@/components/RegionalGuideCard';
 import { SourceNote } from '@/components/SourceNote';
+import { portalMetadata } from '@/lib/portal-seo';
 
-export const metadata = {
+export const metadata = portalMetadata({
+  path: '/guangzhou/jigou/',
   title: '找养老机构 · 按名称、行政区与地址检索',
   description: '按名称、行政区或地址查询广州官方养老机构名单，查看床位、联系方式与来源日期，并核对原始名单。',
-};
+});
 
 export default function DirectoryPage() {
   return <div className="flex flex-col gap-6">

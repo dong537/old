@@ -1,5 +1,5 @@
 import { PortalCollection } from '@/components/PortalCollection';
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalMetadata } from '@/lib/portal-seo';
 import React, { Suspense } from 'react';
 import Link from 'next/link';
 import { McaPublicDirectoryView } from '@/components/McaPublicDirectoryView';
@@ -9,11 +9,11 @@ import { mcaCatalogLoader } from '@/lib/mca-catalog-static';
 import { filterMcaPreviewRecords } from '@/lib/mca-preview-ui';
 import { mcaCatalogDatasetSchema, serializeJsonLd } from '@/lib/site-structured-data';
 
-export const metadata = {
-  alternates: { canonical: portalCanonical('/quanguo/pingtai/') },
+export const metadata = portalMetadata({
+  path: '/quanguo/pingtai/',
   title: '全国机构名录 · 按地区、月费与服务查找',
   description: '查询全国养老服务信息平台的部分机构记录与已导入详情。来源为历史采集，不代表全国全量或当前在营。',
-};
+});
 
 export default function McaPublicDirectoryPage() {
   const manifest = mcaCatalogLoader.getManifest();
@@ -34,6 +34,7 @@ export default function McaPublicDirectoryPage() {
       <McaPublicDirectoryView manifest={manifest} initialDirectory={initialDirectory} />
     </Suspense>
     <p className="national-catalogue-archive"><Link href="/guangzhou/jigou/">查看广州地方官方名单 ↗</Link> · 广州原有名单独立保留，不混入全国平台统计。</p>
-    <PortalCollection path="/quanguo/pingtai/" name={metadata.title} description={metadata.description} links={['price','home','official']} />
+    <PortalCollection path="/quanguo/pingtai/" name={metadata.title} description={metadata.description} links={['price','home','official']}
+      breadcrumbs={[{ name: '首页', path: '/' }, { name: '全国机构名录', path: '/quanguo/pingtai/' }]} />
   </div>;
 }

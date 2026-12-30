@@ -1,10 +1,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { gzipSync } from 'node:zlib';
 import * as React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { filterHomeServices, homeServiceDetailPath, homeServiceListHref, isSuspiciousSourceAddress,
   mapHomeServiceDetail, projectHomeService, type HomeServiceRecord } from '../lib/national-home-services';
 import { getNationalHomeServices } from '../lib/national-home-services-static';
+import { homeServiceShard, homeServiceShardMatches, loadHomeServiceShard, summarizeHomeServiceDirectory } from '../lib/national-home-services-directory';
+import { GET as getHomeServiceShardFile, generateStaticParams } from '../app/quanguo/shangmen/records/[file]/route';
 import { NationalHomeServiceContent } from '../components/NationalHomeServiceDirectory';
 import NationalLtciGuide from '../app/quanguo/changhuxian/page';
 import { ltciGuide } from '../lib/ltci-guide';
@@ -129,12 +132,104 @@ test('home service page exposes the current service routes', async () => {
   assert.match(html, /当前位置：/);
   assert.match(html, /上门养老服务/);
   assert.match(html, /directory-page-heading/);
+  assert.match(html, /9,956/);
+  assert.equal((html.match(/<article class="home-service-record">/g) ?? []).length, 10);
   assert.doesNotMatch(html, /directory-hero/);
   for (const route of ['/quanguo/pingtai/', '/quanguo/shangmen/', '/quanguo/changhuxian/', '/guangzhou/shangmen/', '/quanguo/shequ/']) {
     assert.ok(html.includes(`href="${route}"`) || html.includes(`href="${route.slice(0, -1)}"`) ||
       html.includes(`href="${sitePath(route)}"`) || html.includes(`href="${sitePath(route).replace(/\/$/, '')}"`), route);
   }
   assert.doesNotMatch(html, /href="[^"]*(?:zhucan|meal)/);
+});
+
+test('exported home service shards preserve full search, regional search and pagination', async t => {
+  const catalog = getNationalHomeServices();
+  const summary = summarizeHomeServiceDirectory(catalog);
+  const files = new Set(generateStaticParams().map(({ file }) => file));
+  const request = (file: string) => new Request(`https://example.test/quanguo/shangmen/records/${file}`);
+  const get = (file: string) => getHomeServiceShardFile(request(file), { params: Promise.resolve({ file }) });
+  assert.equal((await get('page-9999.v1.json')).status, 404);
+  assert.equal(homeServiceShard(summary, filterHomeServices(catalog.records, new URLSearchParams()).selected, null), null);
+
+  let fetchCalls = 0;
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    fetchCalls++;
+    const file = new URL(url, 'https://example.test').pathname.split('/').pop()!;
+    assert.ok(files.has(file));
+    if (fetchCalls === 1) return new Response(null, { status: 503 });
+    return get(file);
+  });
+
+  for (const [index, raw] of ['page=99999', 'province=北京市&q=养老', 'q=养老&item=生活照料服务'].entries()) {
+    const params = new URLSearchParams(raw);
+    const { selected, total, page, pageCount, items } = filterHomeServices(catalog.records, params);
+    const shard = homeServiceShard(summary, selected, params.get('page'));
+    assert.ok(shard);
+    if (index === 0) await assert.rejects(loadHomeServiceShard(shard, summary.snapshotId), /读取失败/);
+    const rows = await loadHomeServiceShard(shard, summary.snapshotId);
+    assert.deepEqual(homeServiceShardMatches(rows, shard, summary.total, selected, params.get('page')), { total, page, pageCount, items });
+  }
+  assert.equal(fetchCalls, 4);
+  const nationwide = Buffer.from(await (await get('national.v1.json')).arrayBuffer());
+  assert.ok(gzipSync(nationwide).byteLength < 800_000);
+});
+
+test('obsolete home service shard requests can be aborted', async t => {
+  const catalog = getNationalHomeServices();
+  const summary = summarizeHomeServiceDirectory(catalog);
+  const shard = homeServiceShard(summary, { q: '', province: '', city: '', item: '' }, '30');
+  assert.ok(shard);
+  let fetchCalls = 0;
+  t.mock.method(globalThis, 'fetch', (_url: string | URL | Request, init?: RequestInit) => {
+    fetchCalls++;
+    return new Promise<Response>((_resolve, reject) => {
+      const signal = init?.signal;
+      if (!signal) {
+        reject(new Error('预期分片请求附带取消信号。'));
+        return;
+      }
+      signal.addEventListener('abort', () => reject(new DOMException('请求已取消。', 'AbortError')), { once: true });
+    });
+  });
+
+  const controller = new AbortController();
+  const request = loadHomeServiceShard(shard, summary.snapshotId, controller.signal);
+  controller.abort();
+  await assert.rejects(request, { name: 'AbortError' });
+  assert.equal(fetchCalls, 1);
+});
+
+test('an aborted shard request never poisons the next request for the same shard', async t => {
+  const catalog = getNationalHomeServices();
+  const summary = summarizeHomeServiceDirectory(catalog);
+  const shard = homeServiceShard(summary, { q: '', province: '', city: '', item: '' }, '30');
+  assert.ok(shard);
+  let fetchCalls = 0;
+  t.mock.method(globalThis, 'fetch', (url: string | URL | Request, init?: RequestInit) => {
+    fetchCalls++;
+    if (fetchCalls === 1) {
+      return new Promise<Response>((_resolve, reject) => {
+        init?.signal?.addEventListener('abort', () => reject(new DOMException('请求已取消。', 'AbortError')), { once: true });
+      });
+    }
+    return Promise.resolve(new Response(JSON.stringify({
+      schemaVersion: 1,
+      snapshotId: summary.snapshotId,
+      file: shard.file,
+      records: catalog.records.slice(shard.start ?? 0, (shard.start ?? 0) + shard.count).map(record => [
+        record.id, record.name, record.province, record.city, record.area, record.address,
+        record.categories, record.projects, record.updatedAtLocal, record.collectorStatus,
+      ]),
+    }), { headers: { 'content-type': 'application/json' } }));
+  });
+
+  const controller = new AbortController();
+  const aborted = loadHomeServiceShard(shard, summary.snapshotId, controller.signal);
+  controller.abort();
+  await assert.rejects(aborted, { name: 'AbortError' });
+  const rows = await loadHomeServiceShard(shard, summary.snapshotId);
+  assert.equal(rows.length, shard.count);
+  assert.equal(fetchCalls, 2);
 });
 
 test('a category-only home service link lands on a section that exists in its real detail', async () => {

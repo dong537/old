@@ -1,4 +1,5 @@
 import { sitePath } from '@/lib/site-path';
+import { portalMetadata } from '@/lib/portal-seo';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { catalog } from '@/lib/catalog';
@@ -10,7 +11,11 @@ import nationalManifest from '@/public/data/qcc-national/manifest.v1.json';
 import officialManifest from '@/public/data/national-official/manifest.v1.json';
 import institutionReferenceManifest from '@/public/data/qcc-institutions/manifest.v1.json';
 
-export const metadata = { title: '方法论：收录范围、资料来源与字段说明' };
+export const metadata = portalMetadata({
+  path: '/rules/',
+  title: '方法论：收录范围、资料来源与字段说明',
+  description: '说明养老信源的收录范围、原始来源、字段含义、资料日期、核验方式与未知信息边界，帮助读者逐条判断数据适用范围。',
+});
 
 const TOC = [
   ['commitments', '我们不卖什么'], ['scope', '收录范围'], ['sources', '数据来源'], ['registered-subjects', '登记主体'], ['care-records', '长护险记录'],

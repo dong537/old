@@ -1,6 +1,6 @@
-import { sitePath } from '@/lib/site-path';
+import { SITE_ORIGIN, sitePath } from '@/lib/site-path';
 import { PortalNavigator } from '@/components/PortalNavigator';
-import { portalWebsiteSchema } from '@/lib/portal-seo';
+import { portalCanonical, portalWebsiteSchema } from '@/lib/portal-seo';
 import { organizationSchema, serializeJsonLd } from '@/lib/site-structured-data';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -20,10 +20,24 @@ import './content-pages.css';
 import './institution-detail.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_ORIGIN + (process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH === '/eldercare' ? '/eldercare/' : '/')),
   title: { default: `${SITE_NAME} · 全国机构线索与官方来源`, template: `%s · ${SITE_NAME}` },
   description: '按省市查询养老机构来源线索、官方逐名记录与登记主体候选，逐条核对来源范围和资料日期。',
-  // 对外域名 yanglaoxy.com 已备案并允许收录；IP 验收站仍由 Nginx 的 X-Robots-Tag 挡住。
-  robots: { index: true, follow: true },
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    locale: 'zh_CN',
+    images: [{
+      url: portalCanonical('/images/eldercare-share.jpg'),
+      width: 1200,
+      height: 630,
+      alt: '养老信源平台分享图',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [portalCanonical('/images/eldercare-share.jpg')],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

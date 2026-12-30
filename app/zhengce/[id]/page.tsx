@@ -1,5 +1,5 @@
 import { PortalRelated } from '@/components/PortalRelated';
-import { portalCanonical, portalPageSchema } from '@/lib/portal-seo';
+import { portalCanonical, portalMetadata, portalPageSchema } from '@/lib/portal-seo';
 import { serializeJsonLd } from '@/lib/site-structured-data';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const item = findPolicyItem(id);
   if (!item) return { title: '未找到该内容' };
-  return { title: item.title, description:summary(item), alternates: { canonical:portalCanonical('/zhengce/'+id+'/') } };
+  return portalMetadata({ path: '/zhengce/' + id + '/', title: item.title, description: summary(item) });
 }
 
 export default async function PolicyDetailPage({ params }: Props) {

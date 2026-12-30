@@ -1,8 +1,13 @@
 import { sitePath } from '@/lib/site-path';
 import { GuidePortal } from '@/components/GuidePortal';
 import { ltciGuide } from '@/lib/ltci-guide';
+import { portalMetadata } from '@/lib/portal-seo';
 
-export const metadata = { title: '广州长护险指南 · 申请评估与官方资料' };
+export const metadata = portalMetadata({
+  path: '/guangzhou/changhuxian/',
+  title: '广州长护险指南 · 申请评估与官方资料',
+  description: '查看广州长期护理保险申请、失能评估、待遇资格核对与有日期的官方来源。具体办理条件和服务资格以广州市医保部门现行政策及经办机构审核为准。',
+});
 
 function SourceCitations({ sourceIds }: { sourceIds: string[] }) {
   return <span className="ml-1 inline-flex flex-wrap gap-x-3 gap-y-1 text-[13px] text-sub">

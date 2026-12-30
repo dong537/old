@@ -1,6 +1,5 @@
 import { PortalCollection } from '@/components/PortalCollection';
-import { portalCanonical } from '@/lib/portal-seo';
-import type { Metadata } from 'next';
+import { portalMetadata } from '@/lib/portal-seo';
 import { Suspense } from 'react';
 import { PolicyListTabs, PolicyDirectoryHeading } from '@/components/PolicyListTabs';
 import { PolicyDirectoryFallback } from '@/components/PolicyDirectoryFallback';
@@ -11,11 +10,11 @@ import {
 import { buildPolicyDirectoryItems, type PolicyDirectoryType } from '@/lib/policy-directory';
 import { policySections } from '@/lib/policy-content-types';
 
-export const metadata: Metadata = {
-  alternates:{canonical:portalCanonical('/zhengce/')},
+export const metadata = portalMetadata({
+  path: '/zhengce/',
   title: '政策与规范 · 养老服务政策文件、法规与标准',
   description: '整理全国养老服务信息平台刊载的政策文件、法律法规、标准规范与资讯动态，标注来源与发布时间，全文来自官方平台接口快照。',
-};
+});
 
 export default function PolicyPage() {
   const items = buildPolicyDirectoryItems(policySections.flatMap((key) => listSection(key)));

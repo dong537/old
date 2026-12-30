@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { InstitutionReferenceProvincePage } from '@/components/InstitutionReferenceProvincePage';
 import { getReferenceProvinceManifest, getReferenceProvincePage, getReferenceProvinceRouteParams, referenceProvincePageHref } from '@/lib/institution-reference-static';
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalMetadata } from '@/lib/portal-seo';
 
 export const dynamicParams = false;
 
@@ -20,12 +20,12 @@ export async function generateMetadata({ params }: { params: Promise<{ province:
     return { title: '未找到省级来源线索', robots: { index: false, follow: false } };
   }
   const pageLabel = page > 1 ? ` · 第 ${page} 页` : '';
-  return {
+  return portalMetadata({
+    path: referenceProvincePageHref(province.slug, page),
     title: `${province.name}养老机构来源线索${pageLabel}`,
     description: `查看资料中的${province.name}养老机构名称、地区、地址与床位信息。共 ${province.count.toLocaleString('zh-CN')} 条来源线索，不代表当前在营或官方备案。`,
-    alternates: { canonical: portalCanonical(referenceProvincePageHref(province.slug, page)) },
     robots: { index: true, follow: true },
-  };
+  });
 }
 
 export default async function ReferenceProvinceStaticPage({ params }: { params: Promise<{ province: string; pagination?: string[] }> }) {

@@ -178,12 +178,15 @@ function parseArticle(raw: string, filename: string, category?: EditorialContent
   const firstParagraph = sections.flatMap(section => section.paragraphs).find(paragraph => paragraph.text)?.text ?? '';
   const kind = category ?? inferEditorialArticleKind(data, rawBody);
   const tags = Array.isArray(data.tags) ? data.tags.map(text).filter(Boolean) : typeof data.tags === 'string' ? data.tags.split(/[,，、]/u).map(text).filter(Boolean) : [];
+  // A missing status keeps the direct-upload path permissive. An explicit draft
+  // remains a draft so it cannot become an indexable page by accident.
+  const status: EditorialContentStatus = text(data.status) === 'draft' ? 'draft' : 'published';
   return {
     schemaVersion: 1,
     id: safeSlug(text(data.id), slug),
     slug,
     kind,
-    status: 'published',
+    status,
     title,
     summary: text(data.summary) || text(data.description) || firstParagraph.slice(0, 240),
     authorLabel: nullableText(data.authorLabel) ?? nullableText(data.author),
@@ -237,7 +240,7 @@ function loadArticles(root = defaultRoot): EditorialArticle[] {
 }
 
 export function listPublishedEditorialArticles(root?: string): EditorialArticleSummary[] {
-  return loadArticles(root).map(({ id, slug, kind, title, summary, publishedAt, updatedAt, region, institutionId, tags }) =>
+  return loadArticles(root).filter(article => article.status === 'published').map(({ id, slug, kind, title, summary, publishedAt, updatedAt, region, institutionId, tags }) =>
     ({ id, slug, kind, title, summary, publishedAt, updatedAt, region, institutionId, tags }));
 }
 
@@ -246,11 +249,11 @@ export function listPublishedEditorialArticlesForInstitution(institutionId: stri
 }
 
 export function getPublishedEditorialArticle(slug: string, root?: string): EditorialArticle | null {
-  return loadArticles(root).find(article => article.slug === slug) ?? null;
+  return loadArticles(root).find(article => article.status === 'published' && article.slug === slug) ?? null;
 }
 
 export function listPublishedEditorialArticlePaths(root?: string): EditorialArticlePath[] {
-  return loadArticles(root).map(article => ({ slug: article.slug }));
+  return loadArticles(root).filter(article => article.status === 'published').map(article => ({ slug: article.slug }));
 }
 
 export function editorialArticleHref(slug: string): string {

@@ -2,11 +2,13 @@ import React from 'react';
 import { GuidePortal } from '@/components/GuidePortal';
 import { ltciGuide } from '@/lib/ltci-guide';
 import { sitePath } from '@/lib/site-path';
+import { portalMetadata } from '@/lib/portal-seo';
 
-export const metadata = {
+export const metadata = portalMetadata({
+  path: '/quanguo/changhuxian/',
   title: '长护险指南 · 申请评估与护理服务查找',
   description: '区分机构护理与居家护理，按当地医保规定核对资格、评估申请和服务机构。当前提供广州详细办理资料及有日期的官方来源。',
-};
+});
 
 const faq = [
   { title: '先从哪里开始？', body: '先确认老人参保地及需要的护理安排，再向当地医保部门核对是否适用长期护理保险、失能评估如何办理，以及当前执行的待遇条件。不同地区的办理规则、服务范围和待遇不能互相套用。' },

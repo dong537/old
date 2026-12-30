@@ -17,6 +17,28 @@ require_file zhengce/index.html
 require_file zixun/wenzhang/index.html
 require_file data/mca-catalog/manifest.v1.json
 require_file data/mca-catalog/index.v1.json
+require_file robots.txt
+require_file llms.txt
+require_file sitemap.xml
+require_file sitemap-1.xml
+
+if ! grep -Eiq '^User-agent:[[:space:]]*\*' "$export_dir/robots.txt"; then
+  echo 'Preview export robots.txt is missing the public crawler policy.' >&2
+  exit 1
+fi
+if ! grep -Fq 'Sitemap: https://yanglaoxy.com/eldercare/sitemap.xml' "$export_dir/robots.txt"; then
+  echo 'Preview export robots.txt does not point to the production sitemap.' >&2
+  exit 1
+fi
+if ! grep -Eiq '<sitemapindex[[:space:]>]' "$export_dir/sitemap.xml" || \
+  ! grep -Fq 'https://yanglaoxy.com/eldercare/sitemap-1.xml' "$export_dir/sitemap.xml"; then
+  echo 'Preview export sitemap index is missing its first production sitemap shard.' >&2
+  exit 1
+fi
+if ! grep -Fq 'https://yanglaoxy.com/eldercare/' "$export_dir/llms.txt"; then
+  echo 'Preview export llms.txt is missing the canonical production homepage.' >&2
+  exit 1
+fi
 
 institution_detail="$(find "$export_dir/quanguo/pingtai" -mindepth 2 -maxdepth 2 -type f -name index.html -print -quit)"
 policy_detail="$(find "$export_dir/zhengce" -mindepth 2 -maxdepth 2 -type f -name index.html -print -quit)"

@@ -2,8 +2,13 @@
 import { catalog, districts } from '@/lib/catalog';
 import { SectionTitle } from '@/components/DirectoryUi';
 import { sitePath } from '@/lib/site-path';
+import { portalMetadata } from '@/lib/portal-seo';
 
-export const metadata = { title: '广州养老机构查询 · 按区查找并核对官方名单' };
+export const metadata = portalMetadata({
+  path: '/guangzhou/',
+  title: '广州养老机构查询 · 按区查找并核对官方名单',
+  description: '按区浏览和检索广州养老机构官方名单，查看机构地址、备案床位、电话及预收费标记。名单记录不代表当前在营、空床或实际收费。',
+});
 
 const districtOrder = ['越秀区', '海珠区', '荔湾区', '天河区', '白云区', '黄埔区', '番禺区', '花都区', '南沙区', '从化区', '增城区'];
 const signing = [

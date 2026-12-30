@@ -3,11 +3,13 @@ import { PageTitle } from '@/components/DirectoryUi';
 import { ProvinceDirectoryView } from '@/components/ProvinceDirectoryView';
 import { provinceCatalog } from '@/lib/province-public';
 import { sitePath } from '@/lib/site-path';
+import { portalMetadata } from '@/lib/portal-seo';
 
-export const metadata = {
+export const metadata = portalMetadata({
+  path: '/guangdong/jigou/',
   title: '广东养老相关官方来源记录 · 21市检索',
   description: '按广东21个地级市检索官方来源中的养老相关原文条目，查看证据类型、来源日期和资料期。来源记录不等于独立或当前在营养老机构。',
-};
+});
 
 const cities = [...new Set(provinceCatalog.records.map(record => record.city))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
 

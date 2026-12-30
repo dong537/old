@@ -11,6 +11,7 @@ import { SectionTitle } from '@/components/DirectoryUi';
 import { PublicInstitutionBottomNav, PublicInstitutionDetailSections, PublicInstitutionHero, PublicInstitutionSummary } from '@/components/PublicInstitutionDetailSections';
 import { ReturnToList } from '@/components/ReturnToList';
 import { correctionFormHref } from '@/lib/correction-channel';
+import { portalMetadata } from '@/lib/portal-seo';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return catalog.institutions.map(({ id }) => ({ id })); }
@@ -19,10 +20,12 @@ type Props = { params: Promise<{ id: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const item = catalog.institutions.find(institution => institution.id === id);
-  return {
-    title: item ? item.name + ' · ' + item.district + '机构档案' : '未找到机构档案',
-    description: item ? item.name + '的广州官方公开名单记录：地址、备案床位和预收费标记；有可公开电话时一并展示。名单发布于' + catalog.source.publishedAt + '。' : undefined,
-  };
+  if (!item) return { title: '未找到机构档案', robots: { index: false, follow: false } };
+  return portalMetadata({
+    path: '/guangzhou/jigou/' + encodeURIComponent(id) + '/',
+    title: item.name + ' · ' + item.district + '机构档案',
+    description: item.name + '的广州官方公开名单记录：地址、备案床位和预收费标记；有可公开电话时一并展示。名单发布于' + catalog.source.publishedAt + '。',
+  });
 }
 
 export default async function InstitutionPage({ params }: Props) {

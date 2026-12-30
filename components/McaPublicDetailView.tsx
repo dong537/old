@@ -12,7 +12,7 @@ import { sitePath } from '@/lib/site-path';
 import { correctionFormHref } from '@/lib/correction-channel';
 import { McaBreadcrumbDirectoryLink, McaDetailReturnLink } from './McaDetailReturnLink';
 import { editorialArticleHref, listPublishedEditorialArticlesForInstitution } from '@/lib/editorial-content';
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalBreadcrumbSchema, portalCanonical } from '@/lib/portal-seo';
 import { serializeJsonLd } from '@/lib/site-structured-data';
 
 function valueText<T>(field: McaPreviewResolved<T>, format: (value: T) => string): string {
@@ -86,19 +86,27 @@ const navItems = [
   { id: 'mca-public-contact', label: '联系方式' },
 ] as const;
 
+const institutionDirectory = { name: '养老机构', path: '/quanguo/pingtai/' };
+const detailBreadcrumbLabel = '机构详情';
+const historicalSnapshotNote = '历史快照不代表当前在营、空床或最新报价。';
+
 export function McaPublicDetailView({ record, detail, manifest }: {
   record: McaPublicIndexRecord; detail: McaPublicDetailRecord; manifest: McaPublicManifest;
 }) {
-  return <McaDetailContent dto={mapMcaPublicDetailDisplay(record, detail, manifest)} detailPath={record.detailPath} />;
+  const hasNamedOrganization = Boolean(record.name?.trim()) && !record.conflictFields.includes('name');
+  return <McaDetailContent dto={mapMcaPublicDetailDisplay(record, detail, manifest)} hasNamedOrganization={hasNamedOrganization} />;
 }
 
 export function McaCatalogDetailView({ record, detail, manifest }: {
   record: McaCatalogIndexRecord; detail: McaCatalogCsvDetail; manifest: McaCatalogManifest;
 }) {
-  return <McaDetailContent dto={mapMcaCatalogDisplay(record, detail, manifest)} detailPath={record.detailPath} />;
+  return <McaDetailContent dto={mapMcaCatalogDisplay(record, detail, manifest)} hasNamedOrganization={Boolean(detail.fields.name.trim())} />;
 }
 
-function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto | McaCatalogDisplayDto; detailPath: string | null }) {
+function McaDetailContent({ dto, hasNamedOrganization }: {
+  dto: McaPublicDetailDisplayDto | McaCatalogDisplayDto;
+  hasNamedOrganization: boolean;
+}) {
   const { overview, capacity, source } = dto;
   const relatedArticles = listPublishedEditorialArticlesForInstitution(source.mcaId);
   const csvSource = 'sourceKind' in source ? source : null;
@@ -117,25 +125,46 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
   const sourceDate = sourceDateValue === '原文未说明' ? sourceDateValue : sourceDateValue + '（资料快照日期）';
 
   const nav = [navItems[0], navItems[1], navItems[2], navItems[3], ...(dto.hasSubServices ? [{ id: 'mca-public-subservices', label: '其他服务' }] : []), navItems[4], ...(relatedArticles.length > 0 ? [{ id: 'mca-public-articles', label: '相关文章' }] : []), navItems[5]];
-  const institutionUrl = detailPath ? portalCanonical(detailPath) : portalCanonical('/quanguo/pingtai/');
-  const institutionJsonLd = {
-    '@context': 'https://schema.org',
+  const institutionPath = mcaPublicDetailHref(source.mcaId);
+  const institutionUrl = portalCanonical(institutionPath);
+  const pageId = institutionUrl + '#webpage';
+  const breadcrumbId = institutionUrl + '#breadcrumb';
+  const organizationId = institutionUrl + '#organization';
+  const institutionSchema = {
     '@type': 'Organization',
-    '@id': institutionUrl + '#organization',
+    '@id': organizationId,
     name: dto.name,
-    url: institutionUrl,
-    description: '全国养老服务信息平台历史公开快照中的机构资料，当前状态和联系方式请以机构及主管部门最新信息为准。',
-    subjectOf: { '@type': 'WebPage', url: source.sourcePage },
-    ...(overview.region.state === 'observed' && overview.region.value ? { areaServed: overview.region.value } : {}),
+    mainEntityOfPage: { '@id': pageId },
     ...(overview.address.state === 'observed' && overview.address.value ? { address: { '@type': 'PostalAddress', streetAddress: overview.address.value } } : {}),
-    ...(overview.contactPhone.state === 'observed' && overview.contactPhone.value && overview.contactHref ? { telephone: overview.contactPhone.value } : {}),
+  };
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': pageId,
+        url: institutionUrl,
+        name: dto.name,
+        description: historicalSnapshotNote,
+        inLanguage: 'zh-CN',
+        isPartOf: { '@id': portalCanonical('/') + '#website' },
+        isBasedOn: source.sourcePage,
+        breadcrumb: { '@id': breadcrumbId },
+        ...(hasNamedOrganization ? { mainEntity: { '@id': organizationId } } : {}),
+      },
+      {
+        '@id': breadcrumbId,
+        ...portalBreadcrumbSchema([{ name: '首页', path: '/' }, institutionDirectory, { name: detailBreadcrumbLabel, path: institutionPath }]),
+      },
+      ...(hasNamedOrganization ? [institutionSchema] : []),
+    ],
   };
 
   return <div className="institution-detail-page institution-detail-page--mca">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(institutionJsonLd) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }} />
     <div className="detail-breadcrumb-band"><div className="detail-shell">
       <nav aria-label="返回查询" className="detail-breadcrumb">
-        <a href={sitePath('/')}>首页</a><span>›</span><React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')}>养老机构</a>}><McaBreadcrumbDirectoryLink /></React.Suspense><span>›</span><strong>机构详情</strong><span className="detail-breadcrumb-separator">｜</span>
+        <a href={sitePath('/')}>首页</a><span>›</span><React.Suspense fallback={<a href={sitePath(institutionDirectory.path)}>{institutionDirectory.name}</a>}><McaBreadcrumbDirectoryLink /></React.Suspense><span>›</span><strong>{detailBreadcrumbLabel}</strong><span className="detail-breadcrumb-separator">｜</span>
         <React.Suspense fallback={<a href={sitePath('/quanguo/pingtai/')}>返回机构目录</a>}><McaDetailReturnLink /></React.Suspense>
       </nav>
     </div></div>
@@ -161,7 +190,7 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
               <a href="#mca-public-service" className="underlink inline-flex min-h-11 items-center text-sm">查看服务内容</a>
             </div>
             <div role="group" aria-label="对比与咨询" className="detail-hero-actions">
-              <React.Suspense fallback={null}><DetailCompareActions pick={{ id: source.mcaId, name: dto.name, source: csvSource ? 'csv' : 'observed', detailPath, observedAt: csvSource?.csvUpdatedAtLocal ?? observedSource?.detailObservedAtUtc.latest ?? null }} /></React.Suspense>
+              <React.Suspense fallback={null}><DetailCompareActions pick={{ id: source.mcaId, name: dto.name, source: csvSource ? 'csv' : 'observed', detailPath: institutionPath, observedAt: csvSource?.csvUpdatedAtLocal ?? observedSource?.detailObservedAtUtc.latest ?? null }} /></React.Suspense>
               <a href="#mca-public-contact" className="detail-contact-link">查看机构咨询方式</a>
             </div>
             <div data-overview-item="source" className="detail-summary-source">
@@ -173,7 +202,7 @@ function McaDetailContent({ dto, detailPath }: { dto: McaPublicDetailDisplayDto 
               </div>
             </div>
           </section>
-          <p className="mb-0 mt-3 text-xs leading-5 text-sub">历史快照不代表当前在营、空床或最新报价。</p>
+          <p className="mb-0 mt-3 text-xs leading-5 text-sub">{historicalSnapshotNote}</p>
           <dl aria-label="机构关键事实" className="detail-key-facts">
             <div className="min-w-0"><dt className="text-sub">设施类型</dt><dd className="m-0 mt-1 break-words font-medium">{valueText(overview.facilityType, String)}</dd></div>
             <div className="min-w-0"><dt className="text-sub">平台列示床位</dt><dd className="m-0 mt-1 font-semibold tabular-nums">{valueText(capacity.total, numberText)}</dd></div>

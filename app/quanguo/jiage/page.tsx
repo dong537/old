@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { PortalCollection } from '@/components/PortalCollection';
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalMetadata } from '@/lib/portal-seo';
 import React, { Suspense } from 'react';
 import { PageTitle, SectionTitle } from '@/components/DirectoryUi';
 import { PriceReferenceContent, PriceReferenceView } from '@/components/PriceReferenceView';
@@ -8,11 +8,11 @@ import { mcaCatalogLoader } from '@/lib/mca-catalog-static';
 import { buildPriceReference, priceReferenceHref } from '@/lib/price-reference';
 import { sitePath } from '@/lib/site-path';
 
-export const metadata = {
-  alternates: { canonical: portalCanonical('/quanguo/jiage/') },
+export const metadata = portalMetadata({
+  path: '/quanguo/jiage/',
   title: '全国养老机构价格参考',
   description: '按地区查看全国养老服务信息平台已收录机构的月总费用区间，逐条核对资料时间和官网来源；仅为已采集样本，不是当地行情或成交价。',
-};
+});
 
 export default function PriceReferencePage() {
   const manifest = mcaCatalogLoader.getManifest();

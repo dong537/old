@@ -8,10 +8,9 @@ import {
   type EditorialContentKind,
 } from '@/lib/editorial-content';
 import { mcaPublicDetailHref } from '@/lib/mca-public-ui';
-import { sitePath } from '@/lib/site-path';
-import { serializeJsonLd } from '@/lib/site-structured-data';
+import { organizationSchema, serializeJsonLd } from '@/lib/site-structured-data';
 import { SITE_NAME } from '@/lib/site-brand';
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalCanonical, portalPageSchema } from '@/lib/portal-seo';
 
 const kindLabels: Record<EditorialContentKind, string> = {
   knowledge: '科普指南',
@@ -20,6 +19,7 @@ const kindLabels: Record<EditorialContentKind, string> = {
 };
 
 const emptyEditorialRouteSlug = '_empty';
+const articleDirectory = { title: '养老文章', path: '/zixun/wenzhang/' };
 
 function safeSourceHref(value: string | null): string | null {
   if (!value) return null;
@@ -29,6 +29,14 @@ function safeSourceHref(value: string | null): string | null {
   } catch {
     return null;
   }
+}
+
+function articleDateTime(value: string | null): string | undefined {
+  if (!value || !/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})?)?$/i.test(value)) return;
+  const date = value.slice(0, 10);
+  const midnight = new Date(`${date}T00:00:00Z`);
+  if (!Number.isFinite(Date.parse(value)) || !Number.isFinite(midnight.getTime()) || midnight.toISOString().slice(0, 10) !== date) return;
+  return value;
 }
 
 export const dynamicParams = false;
@@ -43,11 +51,25 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = getPublishedEditorialArticle(slug);
   if (!article) return { title: '文章不存在', robots: { index: false, follow: false } };
 
+  const canonical = portalCanonical(editorialArticleHref(article.slug));
+  const shareImage = portalCanonical('/images/eldercare-share.jpg');
   return {
     title: article.title,
     description: article.summary,
-    alternates: { canonical: sitePath(editorialArticleHref(article.slug)) },
-    openGraph: { type: 'article', title: article.title, description: article.summary },
+    alternates: { canonical },
+    openGraph: {
+      type: 'article',
+      url: canonical,
+      title: article.title,
+      description: article.summary,
+      images: [{ url: shareImage, width: 1200, height: 630, alt: '养老信源平台分享图' }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: article.title,
+      description: article.summary,
+      images: [shareImage],
+    },
   };
 }
 
@@ -57,34 +79,37 @@ export default async function EditorialArticleDetailPage({ params }: { params: P
   if (!article) notFound();
 
   const sourceNumbers = new Map(article.sources.map((source, index) => [source.id, index + 1]));
-  const canonicalUrl = portalCanonical(editorialArticleHref(article.slug));
-  const articleJsonLd = {
-    '@context': 'https://schema.org',
+  const path = editorialArticleHref(article.slug);
+  const canonicalUrl = portalCanonical(path);
+  const publishedAt = articleDateTime(article.publishedAt);
+  const updatedAt = articleDateTime(article.updatedAt);
+  const dateModified = updatedAt && (!publishedAt || Date.parse(updatedAt) >= Date.parse(publishedAt)) ? updatedAt : undefined;
+  const citation = article.sources.map(source => safeSourceHref(source.url)).filter((url): url is string => url !== null);
+  const publisher = { '@id': organizationSchema()['@id'] };
+  const pageSchema = portalPageSchema({ path, title: article.title, description: article.summary, section: articleDirectory });
+  const articleSchema = {
     '@type': 'Article',
     '@id': `${canonicalUrl}#article`,
     headline: article.title,
     description: article.summary,
     inLanguage: 'zh-CN',
-    mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
-    author: article.authorLabel
-      ? { '@type': 'Person', name: article.authorLabel }
-      : { '@type': 'Organization', name: SITE_NAME },
-    publisher: { '@type': 'Organization', name: SITE_NAME, url: portalCanonical('/') },
+    mainEntityOfPage: { '@id': `${canonicalUrl}#webpage` },
+    ...(article.authorLabel === `${SITE_NAME}编辑整理` ? { author: publisher } : {}),
+    publisher,
     articleSection: kindLabels[article.kind],
-    ...(article.publishedAt ? { datePublished: article.publishedAt } : {}),
-    ...(article.updatedAt ? { dateModified: article.updatedAt } : article.publishedAt ? { dateModified: article.publishedAt } : {}),
+    ...(publishedAt ? { datePublished: publishedAt } : {}),
+    ...(dateModified ? { dateModified } : {}),
     ...(article.tags.length ? { keywords: article.tags.join(', ') } : {}),
-    ...(article.sources.some(source => safeSourceHref(source.url))
-      ? { citation: article.sources.map(source => safeSourceHref(source.url)).filter((url): url is string => Boolean(url)) }
-      : {}),
+    ...(citation.length ? { citation } : {}),
   };
+  const structuredData = { ...pageSchema, '@graph': [...pageSchema['@graph'], articleSchema] };
 
   return (
     <div className="policy-detail-page">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(articleJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }} />
       <nav className="policy-breadcrumb" aria-label="面包屑">
         <Link href="/">首页</Link><span aria-hidden="true">/</span>
-        <Link href="/zixun/wenzhang/">养老文章</Link><span aria-hidden="true">/</span>
+        <Link href={articleDirectory.path}>{articleDirectory.title}</Link><span aria-hidden="true">/</span>
         <strong>{article.title}</strong>
       </nav>
       <header className="policy-detail-head">
@@ -94,7 +119,8 @@ export default async function EditorialArticleDetailPage({ params }: { params: P
           <p className="policy-detail-summary">{article.summary}</p>
           <dl className="policy-detail-meta">
             {article.authorLabel && <div><dt>整理者</dt><dd>{article.authorLabel}</dd></div>}
-            {article.publishedAt && <div><dt>发布日期</dt><dd><time dateTime={article.publishedAt}>{article.publishedAt}</time></dd></div>}
+            {article.publishedAt && <div><dt>发布日期</dt><dd>{publishedAt ? <time dateTime={publishedAt}>{publishedAt}</time> : article.publishedAt}</dd></div>}
+            {dateModified && dateModified !== publishedAt && <div><dt>更新日期</dt><dd><time dateTime={dateModified}>{dateModified}</time></dd></div>}
             {article.evidenceAsOf && <div><dt>资料时点</dt><dd><time dateTime={article.evidenceAsOf}>{article.evidenceAsOf}</time></dd></div>}
             {article.region && <div><dt>涉及地区</dt><dd>{article.region}</dd></div>}
           </dl>

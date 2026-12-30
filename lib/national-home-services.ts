@@ -44,27 +44,44 @@ export interface HomeServiceSelection { q: string; province: string; city: strin
 
 const sortedUnique = (values: string[]) => [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
 
-export function filterHomeServices(records: readonly HomeServiceRecord[], params: URLSearchParams) {
-  const selected: HomeServiceSelection = {
+export const HOME_SERVICE_PAGE_SIZE = 10;
+
+export function parseHomeServiceSelection(params: URLSearchParams): HomeServiceSelection {
+  return {
     q: (params.get('q') ?? '').trim().slice(0, 80),
     province: (params.get('province') ?? '').trim().slice(0, 64),
     city: (params.get('city') ?? '').trim().slice(0, 64),
     item: (params.get('item') ?? '').trim().slice(0, 64),
   };
-  const provinces = sortedUnique(records.map(record => record.province));
-  const regional = records.filter(record => !selected.province || record.province === selected.province);
-  const cities = sortedUnique(regional.map(record => record.city));
-  const projects = sortedUnique(records.flatMap(record => record.projects));
+}
+
+export function homeServicePage(total: number, rawPage: string | null) {
+  const pageCount = Math.max(1, Math.ceil(total / HOME_SERVICE_PAGE_SIZE));
+  const page = Math.min(pageCount, rawPage && /^[1-9]\d{0,4}$/.test(rawPage) ? Number(rawPage) : 1);
+  return { page, pageCount };
+}
+
+export function selectHomeServiceMatches(records: readonly HomeServiceRecord[], selected: HomeServiceSelection, rawPage: string | null) {
   const words = selected.q.toLocaleLowerCase('zh-CN').split(/\s+/).filter(Boolean);
-  const matches = regional.filter(record =>
+  const matches = records.filter(record =>
+    (!selected.province || record.province === selected.province) &&
     (!selected.city || record.city === selected.city) &&
     (!selected.item || record.projects.includes(selected.item)) &&
     words.every(word => [record.name, record.area, record.address ?? '', ...record.categories, ...record.projects].join(' ').toLocaleLowerCase('zh-CN').includes(word)),
   );
-  const pageCount = Math.max(1, Math.ceil(matches.length / 10));
-  const rawPage = params.get('page') ?? '1';
-  const page = Math.min(pageCount, /^[1-9]\d{0,4}$/.test(rawPage) ? Number(rawPage) : 1);
-  return { selected, provinces, cities, projects, total: matches.length, page, pageCount, items: matches.slice((page - 1) * 10, page * 10) };
+  const { page, pageCount } = homeServicePage(matches.length, rawPage);
+  return { total: matches.length, page, pageCount, items: matches.slice((page - 1) * HOME_SERVICE_PAGE_SIZE, page * HOME_SERVICE_PAGE_SIZE) };
+}
+
+export type HomeServiceMatches = ReturnType<typeof selectHomeServiceMatches>;
+
+export function filterHomeServices(records: readonly HomeServiceRecord[], params: URLSearchParams) {
+  const selected = parseHomeServiceSelection(params);
+  const provinces = sortedUnique(records.map(record => record.province));
+  const regional = records.filter(record => !selected.province || record.province === selected.province);
+  const cities = sortedUnique(regional.map(record => record.city));
+  const projects = sortedUnique(records.flatMap(record => record.projects));
+  return { selected, provinces, cities, projects, ...selectHomeServiceMatches(regional, selected, params.get('page')) };
 }
 
 export function homeServiceListHref(selected: HomeServiceSelection, page = 1, recordsView = false): string {

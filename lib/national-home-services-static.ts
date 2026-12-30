@@ -2,8 +2,10 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { mcaCatalogLoader } from './mca-catalog-static';
 import { projectHomeService, type NationalHomeServiceCatalog } from './national-home-services';
+import { summarizeHomeServiceDirectory, type HomeServiceDirectorySummary } from './national-home-services-directory';
 
 let cache: NationalHomeServiceCatalog | undefined;
+let summary: HomeServiceDirectorySummary | undefined;
 
 /** 构建期读取锁定 CSV 的已校验投影；文件缺失或来源不一致时直接阻止构建。 */
 export function getNationalHomeServices(): NationalHomeServiceCatalog {
@@ -34,4 +36,8 @@ export function getNationalHomeServices(): NationalHomeServiceCatalog {
     records,
   };
   return cache;
+}
+
+export function getHomeServiceDirectorySummary(): HomeServiceDirectorySummary {
+  return summary ??= summarizeHomeServiceDirectory(getNationalHomeServices());
 }

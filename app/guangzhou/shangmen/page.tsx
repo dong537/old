@@ -3,11 +3,13 @@ import { Suspense } from 'react';
 import { ServiceDirectoryView } from '@/components/ServiceDirectoryView';
 import { PageTitle } from '@/components/DirectoryUi';
 import { serviceCatalog } from '@/lib/services';
+import { portalMetadata } from '@/lib/portal-seo';
 
-export const metadata = {
+export const metadata = portalMetadata({
+  path: '/guangzhou/shangmen/',
   title: '广州养老服务公开记录 · 长护险年度考核与公示',
   description: '查找广州市医保发布的长护险年度考核记录与新增定点公示，逐条核对资料日期和官方来源。历史记录不等于当前全量有效名单。',
-};
+});
 
 const fallbackRecords = serviceCatalog.records.slice(0, 10);
 

@@ -1,14 +1,14 @@
 import { PortalCollection } from '@/components/PortalCollection';
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalMetadata } from '@/lib/portal-seo';
 import type { Metadata } from 'next';
 import { GuidePortal } from '@/components/GuidePortal';
 import { personGuides, personGuideSnapshot, type PersonGuideItem } from '@/lib/person-guide';
 
-export const metadata: Metadata = {
-  alternates: { canonical: portalCanonical('/quanguo/banshi/') },
+export const metadata: Metadata = portalMetadata({
+  path: '/quanguo/banshi/',
   title: '办事指南 · 在线办理事项说明',
   description: '全国养老服务信息平台「在线办理」栏目刊载的机构事项与个人事项办事指南：机构备案、等级评定、机构补贴、困难老年人集中照护补贴、入住预约、高龄津贴等。事项名称与实施主体来自官方接口，办理口径由本站按可核验政策补充。',
-};
+});
 
 function GuideCard({ item }: { item: PersonGuideItem }) {
   const type = [item.handleType, item.itemType, item.level].filter(Boolean).join(' · ');
