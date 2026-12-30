@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "elder-smartphone-readable-display",
+  "slug": "elder-smartphone-readable-display",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "怎样帮助老人找到自己喜欢的手机显示方式？",
+  "summary": "先让老人试读常看的新闻或消息，再共同了解手机的字体、屏幕显示和应用内长辈模式。每个人的习惯不同，不必把所有功能一次性换掉。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "手机适老化",
+    "字体显示",
+    "长辈模式"
+  ],
+  "sections": [
+    {
+      "heading": "先问哪里看不方便，而不是直接买新手机",
+      "paragraphs": [
+        {
+          "text": "国务院办公厅2020年实施方案提出终端的大字体、操作简便等方向，也鼓励应用完善朗读、提示和长辈模式。现有手机能否设置这些功能取决于系统版本和应用，不能从品牌名推断。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一次只试一种变化",
+      "paragraphs": [
+        {
+          "text": "选择老人经常阅读的一个页面，由本人比较原显示与调整后的显示；如果应用提供自己的长辈模式，再看是否容易找到常用按钮。保留原设置的记录，便于本人要求恢复。",
+          "sourceIds": [
+            "digital"
+          ]
+        },
+        {
+          "text": "有些人只希望文字更大，不希望首页换布局；另一些人更喜欢使用朗读功能。家庭可把实际偏好写到便签上，不将某个设置当作适用于所有老人的固定标准。",
+          "sourceIds": [
+            "digital",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录新旧设置位置",
+      "paragraphs": [
+        {
+          "text": "记录设备名称、应用名称、设置入口与本人选择的显示方式。涉及账号、支付、隐私信息时不在普通学习记录中保存凭证；本篇只讨论显示与阅读体验，不提供医学视力判断。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

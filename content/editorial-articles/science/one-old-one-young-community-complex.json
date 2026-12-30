@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "one-old-one-young-community-complex",
+  "slug": "one-old-one-young-community-complex",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区“一老一小”服务综合体为何会同时面向两类人群？",
+  "summary": "服务综合体可将面向老人和儿童的公共服务资源进行综合利用。是否共用活动场地、怎样安排各年龄群体服务，需要看实际运营信息。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "一老一小",
+    "社区服务",
+    "公共设施"
+  ],
+  "sections": [
+    {
+      "heading": "一处场所不等于所有年龄一起活动",
+      "paragraphs": [
+        {
+          "text": "养老服务改革意见提出加强养老设施与教育、文化等公共服务设施的综合利用，并建设“一老一小”服务综合体。2021年老龄工作意见也提出探索老年人与儿童服务设施的集中布局和资源共享。它体现的是服务设施组织方向，不等于每个房间或每场课程都必须共用。",
+          "sourceIds": [
+            "reform",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "有老人和儿童同住的家庭查什么？",
+      "paragraphs": [
+        {
+          "text": "如果要同时了解祖辈兴趣活动和孩子活动，请分别查看各服务清单。重点是项目名称、开放年龄范围、活动日期、房间地点和报名入口。即使公告地址相同，也不要把两个项目的具体报名要求混在一起。",
+          "sourceIds": [
+            "reform"
+          ]
+        },
+        {
+          "text": "例如一家综合体周末有老年书画与儿童阅读，可分两行记录活动，而不是笼统记为“周末可以去”。这个例子是便于理解的假设，不表示任何真实场所提供这些活动。",
+          "sourceIds": [
+            "reform",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "为何要尊重两代人的选择？",
+      "paragraphs": [
+        {
+          "text": "老人可能喜欢安静阅读，儿童可能选择亲子活动。家庭整理活动信息时可先询问各人意愿，再决定是否同行，而不是把老人参加服务等同于陪孩子。",
+          "sourceIds": [
+            "ageing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载，2025年1月8日）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

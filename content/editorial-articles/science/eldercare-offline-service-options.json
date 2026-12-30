@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-offline-service-options",
+  "slug": "eldercare-offline-service-options",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人不使用智能手机，怎样找到线下养老服务咨询方式？",
+  "summary": "先确认服务是否有电话、现场或线上三类入口；对老人而言，保留本人熟悉的方式往往比让家属代为操作所有环节更便于持续联系。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "线下服务",
+    "养老咨询",
+    "数字适老"
+  ],
+  "sections": [
+    {
+      "heading": "线上不是唯一的信息入口",
+      "paragraphs": [
+        {
+          "text": "国务院办公厅2020年关于老年人智能技术困难的实施方案提出传统方式与智能化服务并行，并要求高频办事事项保留线下办理渠道、加强人工接待。具体事项仍应查当地部门当前公布的渠道。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "打电话之前把问题分清",
+      "paragraphs": [
+        {
+          "text": "如果需要查询社区活动，先写下活动名称、举办地点及是否需要提前联系；如果只是问居家服务项目，则记录服务名称和所在地。不必在第一次普通咨询中提供与问题无关的身份证件资料。",
+          "sourceIds": [
+            "digital",
+            "visit"
+          ]
+        },
+        {
+          "text": "从社区或主管部门公布的正式名称查找联系电话；如果对方不负责该事项，可以请其说明负责部门或另一个公开入口。不要把网络广告中的号码直接当成政府办理窗口。",
+          "sourceIds": [
+            "network",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "电话和现场如何衔接？",
+      "paragraphs": [
+        {
+          "text": "在纸上留下本次咨询日期、答复单位、下一步要准备的事项。若老人更喜欢现场询问，先核实开放时间，再由本人选择是否需要家人同行。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}

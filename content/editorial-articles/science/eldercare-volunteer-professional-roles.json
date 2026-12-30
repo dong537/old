@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-volunteer-professional-roles",
+  "slug": "eldercare-volunteer-professional-roles",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区养老里的志愿者与专业服务人员有什么区别？",
+  "summary": "志愿活动和专业服务都可以参与社区养老，但分工、培训和可承担的事项不同。面对服务需求，应明确实际由谁提供、是否需要专业人员和谁负责后续衔接。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老志愿者",
+    "专业服务",
+    "社区协作"
+  ],
+  "sections": [
+    {
+      "heading": "志愿者和专业人员为何可能同时出现？",
+      "paragraphs": [
+        {
+          "text": "2022年特殊困难老年人探访关爱意见鼓励社区组织、社会工作者、志愿者、邻里等多方参与，同时强调需要专业支持时引入相应专业力量。志愿服务与专业服务可以互相补充，而非彼此替代。",
+          "sourceIds": [
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "什么信息能够帮助分清角色？",
+      "paragraphs": [
+        {
+          "text": "可以询问对方属于哪家正式服务方、此次参与的具体任务及是否有服务记录；如邻里志愿活动是陪伴阅读，就不应把志愿者介绍成经过资质核验的护理人员。",
+          "sourceIds": [
+            "visit",
+            "network"
+          ]
+        },
+        {
+          "text": "家庭有其他需要时，先问社区或服务中心应该联系哪一类人员。2026年建设管理指引将社区站点转介与专业服务资源链接安排在同一网络中。",
+          "sourceIds": [
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一张角色表怎么记？",
+      "paragraphs": [
+        {
+          "text": "分别写姓名或角色、所属组织、已约定的非临床事项、下次联系渠道、未确认的职责。没有核实资质就留作未知，不为任何人员作虚构背书。",
+          "sourceIds": [
+            "visit",
+            "network"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}

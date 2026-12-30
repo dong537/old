@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "teach-elder-smartphone-one-task",
+  "slug": "teach-elder-smartphone-one-task",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "教父母使用智能手机，为什么一次练习一个具体任务更方便？",
+  "summary": "先从老人确实想学的事情入手，例如找固定联系人或阅读一条消息。把这次操作写成少量步骤，下次让本人按顺序再尝试。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "智慧助老",
+    "手机学习",
+    "家庭教学"
+  ],
+  "sections": [
+    {
+      "heading": "先让老人选想完成的事",
+      "paragraphs": [
+        {
+          "text": "国务院办公厅的智能技术困难实施方案提出面向生活场景的应用培训，并鼓励社区、亲友和志愿者提供帮助。家庭教学不必先讲所有软件，也不必把别人常用的应用强行安装到其手机。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何设计一张操作小卡？",
+      "paragraphs": [
+        {
+          "text": "可让老人先说目标，再共同寻找对应入口，将每一步的可见按钮名称记下来。假设目标是打开某位家人的聊天消息，小卡仅记录打开常用通讯应用、找到本人确认的联系人、阅读消息这类任务步骤。实际软件按钮以其当前界面为准。",
+          "sourceIds": [
+            "digital"
+          ]
+        },
+        {
+          "text": "练习时由本人操作，帮助者在旁解释；若不愿继续学习，可以先停下并保留原来的电话联系渠道。家属的目标是帮助本人熟悉所需操作，而不是考核速度。",
+          "sourceIds": [
+            "digital",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "下次怎样知道是否学会？",
+      "paragraphs": [
+        {
+          "text": "请老人自行选择是否再试一次，并询问哪一步仍不好找，再修改操作小卡。不要把密码、短信验证码或支付信息记在普通教学卡上。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

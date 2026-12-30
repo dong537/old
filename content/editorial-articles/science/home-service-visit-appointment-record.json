@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "home-service-visit-appointment-record",
+  "slug": "home-service-visit-appointment-record",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "居家养老上门服务的定期安排与临时预约如何记？",
+  "summary": "定期服务和临时预约的区别在于本次时间是否已经约定。家庭可将项目、日期、确认人和实际完成情况分开记录，避免一条沟通消息被误当作服务确认。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "上门养老",
+    "预约记录",
+    "服务频次"
+  ],
+  "sections": [
+    {
+      "heading": "把周期安排和单次确认分开",
+      "paragraphs": [
+        {
+          "text": "保山市2024年试点方案明确了定期服务、预约调整服务时间等安排。这是当地试点中的服务方式示例，可用于理解定期计划不必然等于某一天已确定到访。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何制作一张容易交接的日历？",
+      "paragraphs": [
+        {
+          "text": "用日期为横向索引，每项只记录具体非临床任务、计划时间、是否已经确认、联系渠道。比如周三计划有人上门整理家居，但尚无具体到访时段，就不要把它写成“9点已预约”。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        },
+        {
+          "text": "如果老人临时想参加社区活动，可让其决定是否调整原计划；与服务方核对后保留新旧版本，避免家庭成员各自依据不同的消息版本等待。",
+          "sourceIds": [
+            "visit",
+            "baoshan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "每次服务之后增加一列",
+      "paragraphs": [
+        {
+          "text": "写本次实际完成的项目、老人是否希望继续相同安排及有待再问的细节。这里属于家务与生活服务沟通记录，不用于医疗护理记录或专业评估。",
+          "sourceIds": [
+            "baoshan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "baoshan",
+      "title": "保山市民政局《保山市推进居家养老服务试点方案》",
+      "type": "official",
+      "url": "https://www.baoshan.gov.cn/info/6126/10005274.htm",
+      "observedAt": "2024-03-16",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    }
+  ]
+}

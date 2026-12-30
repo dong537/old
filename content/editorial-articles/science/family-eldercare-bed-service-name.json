@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "family-eldercare-bed-service-name",
+  "slug": "family-eldercare-bed-service-name",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "家庭养老床位为何叫“床位”，老人还住在家吗？",
+  "summary": "家庭养老床位是针对居家服务的一种组织形式，核心在于将适合的服务资源延伸到老人日常居住环境，并不是把所有老人转到养老机构。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "家庭养老床位",
+    "居家服务",
+    "服务名词"
+  ],
+  "sections": [
+    {
+      "heading": "这里强调的是居家服务安排",
+      "paragraphs": [
+        {
+          "text": "2024年12月30日的养老服务改革意见提出探索建立具备连续、稳定、专业服务功能的家庭养老床位。这一表述的重点在服务与居住场所的衔接，名称里的“床位”不应简单理解为购买或搬进家里的一张实体床。",
+          "sourceIds": [
+            "reform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "设施与后续服务信息应当分开问",
+      "paragraphs": [
+        {
+          "text": "九部门居家适老化改造指导意见提出探索家庭养老床位，并支持养老机构参与改造及上门服务。家庭可以分别询问环境改造和实际服务安排两类信息：有哪些设施项目，之后有没有人员上门或其他支持、谁负责解释服务范围。",
+          "sourceIds": [
+            "home",
+            "reform"
+          ]
+        },
+        {
+          "text": "不同地方可以根据实际资源推出不同安排。请在本地民政部门查当期项目说明，而非将别地的服务项目、名额和申请条件直接复制到自己的城市。",
+          "sourceIds": [
+            "home"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何保存查询所得的材料？",
+      "paragraphs": [
+        {
+          "text": "把居住场所要求、运营服务方、日常联络渠道、服务项目四项分别记录，明确哪些内容来自政府文件、哪些是服务方目前的实际介绍。本文说明术语，家庭具体服务方案由专业机构与本人确认。",
+          "sourceIds": [
+            "reform",
+            "home"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载，2025年1月8日）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "home",
+      "title": "九部门《关于加快实施老年人居家适老化改造工程的指导意见》（湖南省民政厅转载）",
+      "type": "official",
+      "url": "https://mzt.hunan.gov.cn/mzt/xxgk/zcfg/gjjfg/202008/t20200806_13331885.html",
+      "observedAt": "2020-08-06",
+      "referenceFileName": null
+    }
+  ]
+}

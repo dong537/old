@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "embedded-community-eldercare-space",
+  "slug": "embedded-community-eldercare-space",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "嵌入式社区养老是什么意思？",
+  "summary": "“嵌入式”是把相应为老服务设施和资源配置在居民日常生活场景中，并不必然表示提供住宿。应分别了解场所实际服务项目、开放对象和开放时间。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "嵌入式养老",
+    "社区设施",
+    "服务场所"
+  ],
+  "sections": [
+    {
+      "heading": "它描述的是服务与社区的关系",
+      "paragraphs": [
+        {
+          "text": "国家养老服务改革意见提出发展嵌入式社区养老设施，将社区养老纳入生活服务网络。理解这个词时，可以将重点放在居民是否容易接触服务，而不是建筑外观：一个独立门面、社区综合场所里的一个房间，都可能是某种服务载体。",
+          "sourceIds": [
+            "reform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "是不是一看到养老设施，就能在那里长期居住？",
+      "paragraphs": [
+        {
+          "text": "不能这样推断。2026年城乡三级养老服务网络指引分别明确区域中心与社区站点的功能。站点可按自身条件组织服务，具体是否提供日间照料或其他安排，需要看其当前公布的项目。",
+          "sourceIds": [
+            "network"
+          ]
+        },
+        {
+          "text": "询问时可把问题拆成三个：我可以到这里参加什么活动？需要提前报名吗？哪些事项会由其他服务机构接续？这样的问法比只问“你们是不是养老院”更容易取得具体资料。",
+          "sourceIds": [
+            "reform",
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何记录附近的嵌入式设施？",
+      "paragraphs": [
+        {
+          "text": "以实际公开场所的名称、门牌地址、服务类型和联系入口四项作为记录。若多个项目共用一个场所，给每个项目单独记开放时段，不把场所总营业时间套用给所有服务。",
+          "sourceIds": [
+            "network"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载，2025年1月8日）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}

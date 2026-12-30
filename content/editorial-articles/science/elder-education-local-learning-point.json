@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "elder-education-local-learning-point",
+  "slug": "elder-education-local-learning-point",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "想参加老年教育，可以从哪些地方找学习活动？",
+  "summary": "除老年大学外，也可留意社区学习设施及有关公共服务平台。应以官方办学和当期课程公告为准，不把教育资源目录当作报名结果。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年教育",
+    "社区学习",
+    "老年大学"
+  ],
+  "sections": [
+    {
+      "heading": "为什么可以从社区查找？",
+      "paragraphs": [
+        {
+          "text": "2021年加强新时代老龄工作意见将老年教育纳入终身教育方向，并倡导扩大教育资源供给；2026年城乡三级养老服务网络指引也提到有条件的平台可设立老年大学或教学点。老人不必只能查找一个学校名称。",
+          "sourceIds": [
+            "ageing",
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "怎样把课程线索整理好？",
+      "paragraphs": [
+        {
+          "text": "先由本人确定想学习的主题，比如书画、合唱或数字设备基础操作，再查看当地老年教育机构、社区或文化场馆公开的活动安排。此处只是选课方向，具体课程供给以当期信息为准。",
+          "sourceIds": [
+            "ageing",
+            "digital"
+          ]
+        },
+        {
+          "text": "将课程名称、举办单位、公开咨询渠道、课程时段与是否开始报名分开记录；一个地方存在学习点，不能证明该点现在招收所有年龄或背景的学员。",
+          "sourceIds": [
+            "network",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "第一次咨询适合问什么？",
+      "paragraphs": [
+        {
+          "text": "询问有没有试听或课程说明、是否有基础课程、活动地点和本期安排，让老人根据兴趣而非家人预设的学习任务作决定。",
+          "sourceIds": [
+            "ageing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

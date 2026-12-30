@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "age-friendly-community-label-context",
+  "slug": "age-friendly-community-label-context",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "“老年友好型社区”是一家具体养老院的服务等级吗？",
+  "summary": "它描述社区环境和支持老年人社会参与等方面的发展方向，与某一个养老机构的评级是不同概念。阅读社区名单或宣传资料时应辨明对象。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年友好型社区",
+    "社区环境",
+    "概念区别"
+  ],
+  "sections": [
+    {
+      "heading": "先看被描述的是社区还是机构",
+      "paragraphs": [
+        {
+          "text": "2021年加强新时代老龄工作意见提出推进老年宜居环境和老年友好型社会建设，并开展示范性老年友好型社区创建活动。这里的社区是生活环境和公共服务载体，不宜将称谓理解为某一家养老院的等级。",
+          "sourceIds": [
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "社区友好可以涉及哪些日常生活场景？",
+      "paragraphs": [
+        {
+          "text": "例如居民外出参加文化活动、近处有没有适合的公共服务入口、老人是否能使用熟悉的线上或线下联系方式等。国家意见将生活环境、公共服务和社会参与等放在共同的建设方向中。",
+          "sourceIds": [
+            "ageing",
+            "digital"
+          ]
+        },
+        {
+          "text": "因此，即使看到某社区的创建成果，也应另行了解其中实际运营的养老服务点及服务范围。不能把整个社区的信息直接归给一处养老设施。",
+          "sourceIds": [
+            "ageing",
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查资料时先核对名称与对象",
+      "paragraphs": [
+        {
+          "text": "将社区全称与所属街道、资料发布单位、所介绍的公共服务事项分别记录。只讨论名称和公共资料的含义，不对具体社区作认证、评价或入住推荐。",
+          "sourceIds": [
+            "ageing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    }
+  ]
+}

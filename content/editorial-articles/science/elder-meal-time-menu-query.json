@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "elder-meal-time-menu-query",
+  "slug": "elder-meal-time-menu-query",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "问长者食堂营业时间时，为什么还要看每周菜单？",
+  "summary": "营业时间描述场所开放，供餐时段描述何时能够用餐，菜单描述具体供应内容。三项信息分开确认，能够避免到场时才发现当天没有需要的餐食。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "长者食堂",
+    "供餐时间",
+    "菜单查询"
+  ],
+  "sections": [
+    {
+      "heading": "食堂开放不等于全天供餐",
+      "paragraphs": [
+        {
+          "text": "2023年助餐行动方案提出优先提供午餐，有条件时开展早、晚餐，并注重服务的稳定性。因此，不宜从场所门口的开放时间直接推知它从早到晚都在提供餐食。",
+          "sourceIds": [
+            "meal"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "菜单要问日期和供应范围",
+      "paragraphs": [
+        {
+          "text": "该行动方案还强调根据当地老人饮食习惯定期更新食谱。家属查看的菜单如果没有日期，可以问是不是当前那一周的版本、哪天提供哪类餐食、是否需要提前联系。不要将宣传图片里的菜品视为每天必有。",
+          "sourceIds": [
+            "meal"
+          ]
+        },
+        {
+          "text": "记录时把早、中、晚餐分成三行，另设周末一栏；没有明确答复的写“未确认”。菜单仅用于看服务供给，不应据此替老人制定医疗或营养方案。",
+          "sourceIds": [
+            "meal"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "下次怎么快速核对变化？",
+      "paragraphs": [
+        {
+          "text": "收藏助餐点当前公告入口，标明本次咨询日期。跨周、节假日，或准备带老人首次到店时，重新查看当期安排；如果地点有变化，也要记录最新门牌。",
+          "sourceIds": [
+            "meal"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "meal",
+      "title": "民政部等部门《积极发展老年助餐服务行动方案》（应急管理部公开全文）",
+      "type": "official",
+      "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202311/t20231114_468483.shtml",
+      "observedAt": "2023-10-20",
+      "referenceFileName": null
+    }
+  ]
+}

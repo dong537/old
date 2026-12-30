@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-service-referral-meaning",
+  "slug": "eldercare-service-referral-meaning",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区养老服务说的“转介”到底是什么？",
+  "summary": "服务转介是把已有需求进一步连接到能提供相应服务的机构或资源；收到其他机构的联系方式，并不意味着已经预约、受理或取得服务资格。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老服务转介",
+    "社区服务",
+    "信息连接"
+  ],
+  "sections": [
+    {
+      "heading": "为什么社区站点会把问题介绍给另一家？",
+      "paragraphs": [
+        {
+          "text": "国家改革意见将服务转介作为区域养老服务中心及社区站点的衔接功能。2026年建设管理指引列举了专业服务机构、老年食堂、老年大学等可对接的供应方。因此，站点可能自己提供一项服务，也可能提供资源线索。",
+          "sourceIds": [
+            "reform",
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "三个状态不要混在一起",
+      "paragraphs": [
+        {
+          "text": "把“给出联系信息”“对方收到咨询”“双方确认安排”记为不同节点。前者是得到联系入口，第二种仍可能需要沟通，最后一种才说明具体时间或事项已经确认。此为家庭沟通记录方法，不是对官方业务受理状态的定义。",
+          "sourceIds": [
+            "network"
+          ]
+        },
+        {
+          "text": "例：社区工作人员向一家老年大学提供的官方报名入口推荐课程，家属仍需看课程通知、开放对象和报名日期；没有收到报名确认时，不应提前把课程写成已经报名。",
+          "sourceIds": [
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "哪些问题可以带着去咨询？",
+      "paragraphs": [
+        {
+          "text": "写下所需服务、适用地点、想联系的时段及谁负责随后核对。服务转介资料留给家庭内部或正式服务人员使用，不必在公开群里发布老人的身份信息。",
+          "sourceIds": [
+            "network",
+            "visit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载，2025年1月8日）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    },
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "family-remote-conversation-routine",
+  "slug": "family-remote-conversation-routine",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "异地家属怎样把电话问候变成可持续的家庭交流？",
+  "summary": "先与老人商量想用电话还是视频、适合的时段与联系频次。将普通问候与待协助事项分开，建立便于家里人接续使用的小记录。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "远程陪伴",
+    "家庭交流",
+    "电话问候"
+  ],
+  "sections": [
+    {
+      "heading": "远程问候可以是多种方式",
+      "paragraphs": [
+        {
+          "text": "2022年特殊困难老年人探访关爱指导意见把电话、视频、上门等方式纳入关爱服务，并强调结合老人本人意愿。家属可借鉴多渠道联系的思路，同时尊重每个人对交流方式的偏好。",
+          "sourceIds": [
+            "visit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不用把每次通话变成详细调查",
+      "paragraphs": [
+        {
+          "text": "先从老人感兴趣的日常话题开始，如阅读、家乡变化或家庭照片。若想帮忙安排社区活动，可以问本人是否愿意，再另做一条待办记录；不必要求老人每次通话都汇报生活。",
+          "sourceIds": [
+            "visit",
+            "baoshan"
+          ]
+        },
+        {
+          "text": "如果老人不常使用视频，可以保留电话方式，而不是强迫其学习新的软件。国家关于解决老年人智能技术困难的方案也强调传统服务方式与智能化方式并行。",
+          "sourceIds": [
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "做家庭内的轻量记录",
+      "paragraphs": [
+        {
+          "text": "只记双方商定的下次联系时段、老人主动提出的非临床事项以及负责协助的家人。不需要收集健康资料或保存完整通话录音。这里介绍普通沟通，不是健康监护或应急方案。",
+          "sourceIds": [
+            "visit",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "visit",
+      "title": "民政部等十部门《关于开展特殊困难老年人探访关爱服务的指导意见》（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2022/10/27/art_14_60349.html",
+      "observedAt": "2022-10-27",
+      "referenceFileName": null
+    },
+    {
+      "id": "baoshan",
+      "title": "保山市民政局《保山市推进居家养老服务试点方案》",
+      "type": "official",
+      "url": "https://www.baoshan.gov.cn/info/6126/10005274.htm",
+      "observedAt": "2024-03-16",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

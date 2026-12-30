@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-volunteering-personal-interests",
+  "slug": "senior-volunteering-personal-interests",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "退休后想参与志愿活动，怎样找到与自己兴趣匹配的项目？",
+  "summary": "先从本人愿意贡献的时间和熟悉的领域考虑，再查询社区或正式志愿组织的活动说明。参与应基于本人意愿，不能把退休后的空余时间当作必须继续承担工作的理由。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银龄志愿",
+    "老有所为",
+    "社会参与"
+  ],
+  "sections": [
+    {
+      "heading": "志愿活动不只是向老人提供帮助",
+      "paragraphs": [
+        {
+          "text": "2025年民政部等19部门支持老年人社会参与的指导意见提出丰富老年志愿服务、优化组织保障，也将老年教育和文化参与列为方向。老年人可以是公共活动的参与者和贡献者。",
+          "sourceIds": [
+            "social"
+          ]
+        },
+        {
+          "text": "2021年老龄工作意见提及“银龄行动”等志愿服务方向。老人可从自己原来喜欢的文教、社区活动等领域找线索，不是每个人都需要选择重体力或高频活动。",
+          "sourceIds": [
+            "ageing",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先确认活动职责和自身偏好",
+      "paragraphs": [
+        {
+          "text": "列出自己想参与的事情、方便的时段和不愿承担的任务，再查看正式组织是否有对应项目。询问联系人员、集合地点、是否需要相关培训，以及临时无法参加时怎样告知活动负责人。",
+          "sourceIds": [
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "合理保留不参与的自由",
+      "paragraphs": [
+        {
+          "text": "可先参加一次公开介绍活动，之后由本人决定是否继续。不要把参与志愿活动当作必须完成的日程或健康效果承诺，也不因老人暂时不想参加而评价其生活质量。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "social",
+      "title": "民政部等19部门联合印发《关于支持老年人社会参与 推动实现老有所为的指导意见》（北京市政府公开资讯）",
+      "type": "official",
+      "url": "https://www.beijing.gov.cn/ywdt/zybwdt/202505/t20250524_4097188.html",
+      "observedAt": "2025-05-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

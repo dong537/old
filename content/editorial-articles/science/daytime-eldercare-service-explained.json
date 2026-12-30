@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "daytime-eldercare-service-explained",
+  "slug": "daytime-eldercare-service-explained",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老日间照料与全日集中照料有什么区别？",
+  "summary": "主要区别在服务覆盖的时间和生活安排。日间服务侧重在白天到点接受安排，全日集中照料包含集中住宿等服务；名称相近的设施也应核实各自服务范围。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "日间照料",
+    "全日照料",
+    "服务时间"
+  ],
+  "sections": [
+    {
+      "heading": "先核对日间与全日的时间范围",
+      "paragraphs": [
+        {
+          "text": "民政部2026年城乡三级养老服务网络指引将区域养老服务中心的全日集中照料床位和日间照料床位分列，说明两种安排不是同一个统计项目。日间服务与全日集中照料的主要比较点是老人何时到点、何时离开以及是否需要住宿。",
+          "sourceIds": [
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一天的时间表比宣传名称更有用",
+      "paragraphs": [
+        {
+          "text": "向服务点询问开始、结束时间，是否安排午间休息，是否有固定活动和节假日安排，再请对方说明家属通常需要做什么。只需了解服务事实，不必据此自行判断老人医疗、照护级别。",
+          "sourceIds": [
+            "network"
+          ]
+        },
+        {
+          "text": "可用虚拟日程示例来记录：早上由家属送到站点；中午参加餐食服务；下午参加兴趣活动；截止时间由服务方确认。这个示例仅演示如何写时间表，不是任何机构的真实服务或通用服务标准。",
+          "sourceIds": [
+            "network"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "什么时候应再向机构问一遍？",
+      "paragraphs": [
+        {
+          "text": "确定具体场所前，确认是不是同一地址提供全部约定活动；如果有接送或不同服务点的安排，分别记下联系人和集合地点。不要把一个站点的日间服务时间当作另一家设施的固定时间。",
+          "sourceIds": [
+            "network",
+            "reform"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "network",
+      "title": "民政部《城乡三级养老服务网络建设管理指引》（湖南省政府转载）",
+      "type": "official",
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202607/t20260709_34022773.html",
+      "observedAt": "2026-05-29",
+      "referenceFileName": null
+    },
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载，2025年1月8日）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    }
+  ]
+}
