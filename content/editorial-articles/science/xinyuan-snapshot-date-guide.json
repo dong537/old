@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "xinyuan-snapshot-date-guide",
+  "slug": "xinyuan-snapshot-date-guide",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "为什么养老信源的资料日期不等于今天的更新时间？",
+  "summary": "养老信源展示公开来源的历史采集快照。原文发布日期、数据导出时间和查询当天是不同的日期；缺少资料日期时不能自行补成当前日期。本文解释本站字段与检索口径。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "evidenceAsOf": "2026-12-30",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "资料日期",
+    "历史快照",
+    "数据口径"
+  ],
+  "sections": [
+    {
+      "heading": "同一条养老资料会出现哪些日期？",
+      "paragraphs": [
+        {
+          "text": "第一类日期是文件或官方页面的发布日期，描述来源何时发表；第二类是导出或采集时点，描述本站取得资料的时间；第三类是读者再次打开页面的日期。三者不能任意替代。",
+          "sourceIds": [
+            "rules",
+            "manifest"
+          ]
+        },
+        {
+          "text": "在2026年12月30日核对的方法论页面中，民政部平台主目录的CSV导出仍标注2026年11月30日。这个实际例子说明，今天可以重读一份旧资料，但不能据此声称它今天刚被官方核实。",
+          "sourceIds": [
+            "rules",
+            "manifest"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "为什么有些资料日期没有填写？",
+      "paragraphs": [
+        {
+          "text": "本站的方法论区分公开来源的发布日期与原文说明的资料期；如果原文没有说明，页面保留未知状态，不用本站整理日期替代。另一些采集记录会有采集器时间，该字段也不是官方资料截止日。",
+          "sourceIds": [
+            "rules",
+            "manifest"
+          ]
+        },
+        {
+          "text": "公开清单还明确区分采集器记录状态和业务状态。资料被标为待刷新，只说明来源记录需要重新获取，并不自动代表该机构已经停业。",
+          "sourceIds": [
+            "manifest",
+            "rules"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "收藏一条资料时可以记录什么？",
+      "paragraphs": [
+        {
+          "text": "用自己的三栏笔记记录：资料标题与原始链接、页面已提供的原文日期或快照时点、自己实际打开该页面的日期。若其中一栏无法核实，就写未说明。这种记录法方便日后判断两份快照是否来自同一期材料。",
+          "sourceIds": [
+            "rules",
+            "manifest"
+          ]
+        },
+        {
+          "text": "如需重读资料，可从本站方法论或全国机构名录回到对应来源入口。这篇文章只说明信息的时间语义，不以日期判断机构质量、在营情况或资格。",
+          "sourceIds": [
+            "rules",
+            "directory"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rules",
+      "title": "养老信源 · 方法论：收录范围、资料来源与字段说明（2026年12月30日页面核对）",
+      "type": "platform_organized",
+      "url": "https://yanglaoxy.com/eldercare/rules/",
+      "observedAt": "2026-12-30",
+      "referenceFileName": null
+    },
+    {
+      "id": "manifest",
+      "title": "养老信源 · 全国平台公开数据集清单及字段语义（2026年12月30日核对）",
+      "type": "platform_organized",
+      "url": "https://github.com/dong537/old/blob/main/public/data/mca-catalog/manifest.v1.json",
+      "observedAt": "2026-12-30",
+      "referenceFileName": null
+    },
+    {
+      "id": "directory",
+      "title": "养老信源 · 全国机构名录（2026年12月30日页面核对）",
+      "type": "platform_organized",
+      "url": "https://yanglaoxy.com/eldercare/quanguo/pingtai/",
+      "observedAt": "2026-12-30",
+      "referenceFileName": null
+    }
+  ]
+}
