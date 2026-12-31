@@ -85,6 +85,12 @@ case "$mode" in
       echo 'Previous release has no stored manifest; hashing its public tree once.' >&2
       (cd "$current_target/eldercare" && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum) > "$release/.previous-manifest.sha256"
     fi
+    if [[ -s "$current_target/eldercare.source-manifest.sha256" ]]; then
+      cp -- "$current_target/eldercare.source-manifest.sha256" "$release/.previous-source-manifest.sha256"
+    else
+      # Older releases stored the source bytes directly, so their physical and source manifests match.
+      cp -- "$release/.previous-manifest.sha256" "$release/.previous-source-manifest.sha256"
+    fi
     # 活动版本目录里可能混有清单之外的手动放置文件（如百度核验备份）；
     # 候选只应包含清单内的文件，否则激活前的计数校验必然失败。
     (cd "$release_tree" && find . -type f -printf '%P\n' | LC_ALL=C sort) > "$release/.actual-files"
@@ -137,7 +143,7 @@ case "$mode" in
     ;;
   activate)
     if [[ -z "$upload_dir" || ! -f "$upload_dir/eldercare.manifest.sha256" ]]; then
-      echo 'The full static-file checksum manifest is required.' >&2
+      echo 'The full physical static-file checksum manifest is required.' >&2
       exit 2
     fi
     upload_dir="$(readlink -f -- "$upload_dir")"
@@ -150,7 +156,7 @@ case "$mode" in
       echo 'The active release changed during transfer; refusing to switch.' >&2
       exit 1
     fi
-    if [[ ! -s "$release_tree/index.html" || ! -s "$release_tree/404.html" ]]; then
+    if [[ ( ! -s "$release_tree/index.html" && ! -s "$release_tree/index.html.gz" ) || ! -s "$release_tree/404.html" ]]; then
       echo 'The static export is missing its homepage or 404 page.' >&2
       exit 1
     fi
@@ -170,6 +176,12 @@ case "$mode" in
     fi
     (cd "$release_tree" && sha256sum -c --quiet "$upload_dir/eldercare.manifest.sha256")
     install -m 644 -- "$upload_dir/eldercare.manifest.sha256" "$release/eldercare.manifest.sha256"
+    if [[ -s "$upload_dir/eldercare.source-manifest.sha256" ]]; then
+      install -m 644 -- "$upload_dir/eldercare.source-manifest.sha256" "$release/eldercare.source-manifest.sha256"
+    else
+      # Keep older callers usable. New preview artifacts always include the source manifest.
+      install -m 644 -- "$upload_dir/eldercare.manifest.sha256" "$release/eldercare.source-manifest.sha256"
+    fi
     # Once a switch is attempted, keep this version for audit and future rollback chains.
     printf '%s\n' "$commit_sha" > "$release/.activation-attempted"
     switch_to "$release"

@@ -62,7 +62,7 @@ printf 'source detail index\n' > "$new_tree/industry-chain/g07-3-institution/ind
 printf '{"v":2}\n' > "$new_tree/data/list.v1.json"
 printf 'shared asset\n' > "$new_tree/static.css"
 # 让产物超过一个分片，覆盖多路 Range 拼接的路径。
-python3 -c 'import os, sys; open(sys.argv[1], "wb").write(os.urandom(2621440))' "$(printf '%s' "$new_tree/data/large.bin")"
+python3 -c 'import os, sys; open(sys.argv[1], "wb").write(os.urandom(2621440))' "$(win_path "$new_tree/data/large.bin")"
 
 
 # 把“已上线”的旧版本装进 release 根目录，并写入清单供 prepare 复用。
@@ -154,7 +154,7 @@ curl -fsS -o "$probe" "http://127.0.0.1:8731/artifact.zip" || fail 'the local ar
 upload_dir="$work/upload"
 mkdir -p "$upload_dir"
 cp "$here/deploy/release-eldercare.sh" "$here/deploy/fetch-and-apply-eldercare.sh" \
-   "$here/scripts/plan-eldercare-sync.py" "$upload_dir/"
+   "$here/deploy/materialize-preview-release.py" "$upload_dir/"
 
 # Git Bash 会把这类变量当路径改写成 Windows 形式，CI 的 Linux runner 不需要。
 export MSYS2_ENV_CONV_EXCL='ELDERCARE_DEPLOY_ROOT'
@@ -170,17 +170,47 @@ current="$(readlink -f "$root/current")"
 tree="$current/eldercare"
 
 [[ "$(cat "$tree/release.txt")" == "$sha_new" ]] || fail 'the release marker was not updated'
-grep -q 'home v2 updated' "$tree/index.html" || fail 'the changed homepage was not applied'
-grep -q 'alpha v2 updated' "$tree/quanguo/alpha/index.html" || fail 'the changed detail page was not applied'
-[[ -f "$tree/quanguo/fresh/index.html" ]] || fail 'the added page is missing'
-[[ "$(cat "$tree/industry-chain/g07-3-institution/index.txt")" == 'source detail index' ]] || fail 'the new directory tree was not applied'
+[[ ! -e "$tree/index.html" ]] || fail 'the old uncompressed homepage is still present'
+[[ "$(gzip -cd -- "$tree/index.html.gz")" == '<html>home v2 updated</html>' ]] || fail 'the compressed homepage was not applied'
+[[ "$(gzip -cd -- "$tree/quanguo/alpha/index.html.gz")" == '<html>alpha v2 updated</html>' ]] || fail 'the compressed detail page was not applied'
+[[ "$(gzip -cd -- "$tree/quanguo/fresh/index.html.gz")" == '<html>fresh</html>' ]] || fail 'the added page is missing'
+[[ "$(gzip -cd -- "$tree/industry-chain/g07-3-institution/index.txt.gz")" == 'source detail index' ]] || fail 'the new directory tree was not applied'
 [[ ! -e "$tree/quanguo/legacy" ]] || fail 'the removed page is still present'
 [[ "$(cat "$tree/data/list.v1.json")" == '{"v":2}' ]] || fail 'the changed data file was not applied'
 [[ "$(wc -c < "$tree/data/large.bin")" == '2621440' ]] || fail 'the multi-range payload is incomplete'
 cmp -s "$tree/static.css" "$new_tree/static.css" || fail 'the unchanged asset drifted'
 [[ -f "$current/eldercare.manifest.sha256" ]] || fail 'the manifest was not stored with the release'
+[[ -f "$current/eldercare.source-manifest.sha256" ]] || fail 'the source manifest was not stored with the release'
 [[ -f "$root/releases/gha-1-1-$sha_old/eldercare/index.html" ]] || fail 'the previous release was modified'
 grep -q 'home v1' "$root/releases/gha-1-1-$sha_old/eldercare/index.html" || fail 'the previous release content changed'
+
+# Publish a second source snapshot to verify that a gzip-backed release is a valid delta baseline.
+sha_third='3333333333333333333333333333333333333333'
+third_tree="$work/third"
+mkdir -p "$third_tree"
+cp -a "$new_tree/." "$third_tree/"
+printf '%s\n' "$sha_third" > "$third_tree/release.txt"
+printf '<html>alpha v3</html>\n' > "$third_tree/quanguo/alpha/index.html"
+rm -f -- "$package/eldercare.tar.zst" "$package/eldercare.tar.zst.sha256" "$package/eldercare.manifest.sha256" "$package/artifact.zip"
+make_manifest "$third_tree" "$package/eldercare.manifest.sha256"
+tar -cf - -C "$third_tree" . | zstd -3 -q -f -o "$package/eldercare.tar.zst"
+( cd "$package" && sha256sum eldercare.tar.zst > eldercare.tar.zst.sha256 )
+python3 - "$(win_path "$package")" "$(win_path "$package/artifact.zip")" <<'PY'
+import os, sys, zipfile
+src, dst = sys.argv[1], sys.argv[2]
+with zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as z:
+    for name in ("eldercare.tar.zst", "eldercare.tar.zst.sha256", "eldercare.manifest.sha256"):
+        z.write(os.path.join(src, name), name)
+PY
+printf '%s\n' 'test-token' | env ELDERCARE_DEPLOY_ROOT="$root" ELDERCARE_FETCH_JOBS=4 \
+  bash "$upload_dir/fetch-and-apply-eldercare.sh" 3-1 "$sha_third" \
+  "http://127.0.0.1:8731/api/artifacts/1/zip" "$upload_dir" > "$work/deploy-third.log" 2>&1 ||
+  { cat "$work/deploy-third.log" >&2; fail 'the follow-up deployment failed'; }
+third_current="$(readlink -f "$root/current")"
+[[ "$third_current" == "$root/releases/gha-3-1-$sha_third" ]] || fail "follow-up release is $third_current"
+[[ "$(gzip -cd -- "$third_current/eldercare/quanguo/alpha/index.html.gz")" == '<html>alpha v3</html>' ]] || fail 'follow-up changed page was not applied'
+[[ "$(gzip -cd -- "$third_current/eldercare/index.html.gz")" == '<html>home v2 updated</html>' ]] || fail 'follow-up deployment changed an unchanged page'
+[[ -f "$third_current/eldercare.source-manifest.sha256" ]] || fail 'follow-up source manifest was not stored'
 
 grep -E 'range|Delta' "$work/deploy.log" || true
 echo 'fetch-and-apply tests passed'

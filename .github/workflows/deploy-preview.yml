@@ -68,7 +68,7 @@ jobs:
             exit 1
           fi
           (cd out && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum) > eldercare.manifest.sha256
-          # 长窗口 zstd 对四万多份同模板页面比 gzip 再省一大截；服务器端按成员流式提取。
+          # Keep public route data compressed with the existing zstd window for transfer efficiency.
           tar -cf - -C out . | zstd -12 --long=27 -T4 -q -f -o eldercare.tar.zst
           sha256sum eldercare.tar.zst > eldercare.tar.zst.sha256
           ls -l eldercare.tar.zst
@@ -166,7 +166,7 @@ jobs:
           remote_dir="eldercare-actions/$RELEASE_KEY"
           api_url="https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID/zip"
           ssh eldercare-target "mkdir -p $remote_dir"
-          scp deploy/release-eldercare.sh deploy/fetch-and-apply-eldercare.sh deploy/prune-eldercare-releases.sh scripts/plan-eldercare-sync.py "eldercare-target:$remote_dir/"
+          scp deploy/release-eldercare.sh deploy/fetch-and-apply-eldercare.sh deploy/prune-eldercare-releases.sh deploy/materialize-preview-release.py "eldercare-target:$remote_dir/"
           printf '%s\n' "$GH_TOKEN" | ssh eldercare-target \
             "ELDERCARE_FETCH_JOBS=$FETCH_JOBS bash $remote_dir/fetch-and-apply-eldercare.sh '$RELEASE_KEY' '$GITHUB_SHA' '$api_url' '$remote_dir'"
       - name: Check public root robots and sitemap

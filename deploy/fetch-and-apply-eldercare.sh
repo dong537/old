@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# 服务器端部署：从 GitHub Artifact 并行拉取本次构建产物，只把与当前版本不同的
-# 文件写进候选版本。
+# 服务器端部署：并行拉取 GitHub Artifact，流式校验归档后只暂存变更文件。
 #
 # 背景：跨境链路上 GitHub runner 的上行只有 12 KB/s，1 GB 增量要跑十几小时；而
 # 这台服务器多路 Range 取回可达数百 KB/s。所以传输方向从“runner 推”改成
@@ -62,9 +61,9 @@ work_dir="$(readlink -f -- "$work_dir")"
 zip_path="$work_dir/eldercare-artifact.zip"
 parts_dir="$work_dir/parts"
 bundle="$work_dir/bundle"
-delta="$work_dir/delta"
-rm -rf -- "$parts_dir" "$bundle" "$delta" "$zip_path"
-mkdir -p -- "$parts_dir" "$bundle" "$delta"
+staged="$work_dir/staged"
+rm -rf -- "$parts_dir" "$bundle" "$staged" "$zip_path"
+mkdir -p -- "$parts_dir" "$bundle"
 
 url=''
 refresh_url() {
@@ -198,51 +197,17 @@ case "$release_tree" in
   *) echo 'The prepared candidate path did not match this run.' >&2; exit 1 ;;
 esac
 
-python3 "$script_dir/plan-eldercare-sync.py" \
-  --previous "$release/.previous-manifest.sha256" \
-  --next "$manifest" \
-  --changed "$delta/changed.paths.nul" \
-  --removed "$delta/removed.paths.nul" \
-  --summary "$delta/summary.json"
-echo "Delta: $(cat "$delta/summary.json")"
-
-unsafe_path() {
-  local rel="$1"
-  [[ "$rel" == ./* && "$rel" != './' && "$rel" != *'//'* && "$rel" != *'/./'* &&
-     "$rel" != *'/../'* && "$rel" != *'/.' && "$rel" != *'/..' && "$rel" != */ &&
-     "$rel" != *$'\n'* ]]
-}
-
-while IFS= read -r -d '' rel; do
-  if ! unsafe_path "$rel"; then
-    echo "Refusing an unsafe removed path: $rel" >&2
-    exit 1
-  fi
-  rm -f -- "$release_tree/$rel"
-done < "$delta/removed.paths.nul"
-find "$release_tree" -mindepth 1 -depth -type d -empty -delete
-
-if [[ -s "$delta/changed.paths.nul" ]]; then
-  tr '\0' '\n' < "$delta/changed.paths.nul" > "$delta/changed.list"
-  while IFS= read -r rel || [[ -n "$rel" ]]; do
-    if ! unsafe_path "$rel"; then
-      echo "Refusing an unsafe changed path: $rel" >&2
-      exit 1
-    fi
-  done < "$delta/changed.list"
-  # --no-recursion excludes directory entries, so prepare every changed file's parent.
-  while IFS= read -r rel || [[ -n "$rel" ]]; do
-    parent="${rel%/*}"
-    mkdir -p -- "$release_tree/${parent#./}"
-  done < "$delta/changed.list"
-  echo "Extracting $(wc -l < "$delta/changed.list") changed file(s) from the archive."
-  tar --zstd --extract --file="$archive" --directory="$release_tree" \
-      --no-recursion --unlink-first --no-same-owner --no-same-permissions \
-      --verbatim-files-from --files-from="$delta/changed.list"
-else
-  echo 'No changed files in this release.'
-fi
+python3 "$script_dir/materialize-preview-release.py" \
+  --archive "$archive" \
+  --source-manifest "$manifest" \
+  --previous-source-manifest "$release/.previous-source-manifest.sha256" \
+  --previous-physical-manifest "$release/.previous-manifest.sha256" \
+  --release-tree "$release_tree" \
+  --stage-root "$staged" \
+  --physical-manifest "$bundle/eldercare.physical-manifest.sha256" \
+  --committed-source-manifest "$bundle/eldercare.source-manifest.sha256"
+mv -- "$bundle/eldercare.physical-manifest.sha256" "$manifest"
 
 bash "$script_dir/release-eldercare.sh" activate "$run_key" "$commit_sha" "$bundle"
-rm -rf -- "$bundle" "$delta" "$zip_path"
+rm -rf -- "$bundle" "$staged" "$zip_path"
 echo 'Deployment complete.'
