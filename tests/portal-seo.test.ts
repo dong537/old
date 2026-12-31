@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { portalCollectionSchema, portalMetadata } from '../lib/portal-seo';
+import { portalCollectionSchema, portalFaqSchema, portalMetadata } from '../lib/portal-seo';
 
 test('portal metadata uses the deployment base path for canonical and social URLs', () => {
   const previousBasePath = process.env.NEXT_PUBLIC_ELDERCARE_BASE_PATH;
@@ -43,4 +43,16 @@ test('collection schema adds only the visible breadcrumb supplied by its page', 
   }>;
   assert.equal(graph[0].breadcrumb?.['@id'], 'https://yanglaoxy.com/quanguo/pingtai/#breadcrumb');
   assert.deepEqual(graph[1].itemListElement?.map(item => item.name), ['首页', '全国机构名录']);
+});
+
+test('FAQ schema preserves visible question and answer text', () => {
+  const schema = portalFaqSchema([
+    { question: '资料是否代表全国全量？', answer: '这是公开来源快照，不能代表全国全量。' },
+  ]);
+  assert.equal(schema['@type'], 'FAQPage');
+  assert.deepEqual(schema.mainEntity, [{
+    '@type': 'Question',
+    name: '资料是否代表全国全量？',
+    acceptedAnswer: { '@type': 'Answer', text: '这是公开来源快照，不能代表全国全量。' },
+  }]);
 });

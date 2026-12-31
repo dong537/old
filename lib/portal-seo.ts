@@ -134,3 +134,18 @@ export function portalBreadcrumbSchema(items: Array<{ name: string; path: string
     })),
   };
 }
+
+export function portalFaqSchema(items: readonly { question: string; answer: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map(({ question, answer }) => ({
+      '@type': 'Question',
+      name: question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: answer,
+      },
+    })),
+  };
+}

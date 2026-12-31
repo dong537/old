@@ -1,4 +1,5 @@
-import { portalCanonical } from '@/lib/portal-seo';
+import { portalCanonical, portalFaqSchema } from '@/lib/portal-seo';
+import { serializeJsonLd } from '@/lib/site-structured-data';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { preload } from 'react-dom';
@@ -29,6 +30,25 @@ const homeShareImage = {
   alt: '养老信源首页的庭院插画',
 };
 
+const homeFaqItems = [
+  {
+    question: '全国机构名录里的记录代表什么？',
+    answer: '全国机构目录依据全国养老服务信息平台公开快照整理。部分记录只有目录索引，部分记录还提供机构详情；本站会分别呈现这些记录，不把只有索引的条目说成已经核实的机构档案。地方民政部门发布的名单、登记主体候选和平台快照来自不同来源，覆盖地区、发布日期和字段都可能不同，因此分开查阅更容易保留原始口径，也不能把各目录数量相加后当作全国机构总数。',
+  },
+  {
+    question: '页面上的床位、费用和服务是实时的吗？',
+    answer: '不是。页面展示的是来源文件或平台快照中的记录，并非实时库存或报价。名单里的备案床位不代表目前有空床；预收费标记不提供具体金额、适用条件或退费约定；服务项目记录也不能单独证明机构当前仍在提供该项服务。详情页会说明资料来源和可确认的日期。联系机构前，请再确认当前是否接收、服务场所和照护范围、完整收费及签约主体，并向主管部门核实需要确认的登记或定点信息。',
+  },
+  {
+    question: '怎样判断某家机构是否适合长者？',
+    answer: '先按省市、名称或地址找到候选，再打开详情阅读来源字段和记录日期。目录用于查找线索，不提供服务质量评分、排名、空床查询或在线预约，也不能代替对长者身体状况和照护需求的评估。建议家属直接向机构询问接收条件、护理安排、费用构成和合同内容，并实地核对服务场所与实际运营主体。来源未提供的信息应视为未知，不能仅凭页面没有某项资料就认定该服务不存在。',
+  },
+  {
+    question: '怎样核对记录的来源和适用范围？',
+    answer: '打开记录详情，查看来源名称、原始链接、发布日期或资料期，以及本站说明的地区和字段边界。来源没有注明资料期时，页面会保留“原文未说明”，不会用本站接收日期替代。不同地区的名单可能只覆盖某个区、某类机构或特定公示批次；未收录不等于当地没有机构，名称相同也不自动证明是同一家。需要了解具体整理规则时，可查看收录范围与方法，并以机构和主管部门的最新答复为准。',
+  },
+] as const;
+
 export const metadata: Metadata = {
   title: homeTitle,
   description: homeDescription,
@@ -56,7 +76,9 @@ export default function HomePage() {
     return [];
   });
   const panels = Object.fromEntries(homeChannels.map(({slug}) => [slug, <HomeChannelPanel key={slug} channel={slug} homePreview />])) as Record<HomeChannel, ReactElement>;
+  const homeFaqJsonLd = serializeJsonLd(portalFaqSchema(homeFaqItems));
   return <div className="home-page"><style>{homeStyles + homeRegionInteractionStyles}</style>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: homeFaqJsonLd }} />
     <section id="home-hero" className="home-hero" aria-labelledby="home-title" style={{ backgroundImage: `url("${courtyardImage}")` }}><div className="home-shell home-hero-inner"><div className="home-hero-copy"><h1 id="home-title" className="home-title-groups"><span>找机构</span>{" "}<span>查费用</span>{" "}<span>看服务</span></h1><p className="home-hero-subtitle">按地区浏览养老信息，核对机构资料与官方来源。</p><HomeSearchTabs />{popularCities.length > 0 && <nav className="home-popular-cities" aria-labelledby="home-popular-cities-label"><span className="home-popular-cities-label" id="home-popular-cities-label"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>常用城市</span><div className="home-city-shortcuts">{popularCities.map(({ province, city }) => <Link key={city.slug} href={'/quanguo/cankao/?' + new URLSearchParams({ province: province.slug, city: city.slug })}>{city.name}</Link>)}</div></nav>}</div></div></section>
     <nav className="home-shortcut-shell home-shell" aria-label="常用服务"><ul className="home-shortcuts">
       <li><Link href={'/quanguo/pingtai/'}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h1m4 0h1m-6 4h1m4 0h1m-5 7v-4h4v4" /></svg><span><strong>找养老院</strong><small>民政部平台资料快照</small></span></Link></li>
@@ -69,6 +91,16 @@ export default function HomePage() {
       <div className="home-service-layout home-service-layout-wide">
         <section id="home-find" className="home-regions" aria-labelledby="home-find-title"><div className="home-section-heading"><h2 id="home-find-title">养老机构</h2><Link href="/quanguo/cankao/">全部目录</Link></div><HomeRegionDirectory manifest={referenceManifest} initialProvinceSlug={defaultProvince.slug} /></section>
       </div>
+      <section id="home-answers" className="section-panel mt-7" aria-labelledby="home-answers-title">
+        <h2 id="home-answers-title" className="m-0 text-xl font-semibold text-ink">查找养老机构时，怎样理解这些资料？</h2>
+        <div className="mt-4 grid gap-5 text-[14px] leading-7 text-body md:grid-cols-2">
+          {homeFaqItems.map(({ question, answer }) => <article key={question}>
+            <h3 className="m-0 text-base font-semibold text-ink">{question}</h3>
+            <p className="mb-0 mt-2">{answer}</p>
+          </article>)}
+        </div>
+        <p className="mb-0 mt-4 text-sm"><Link className="underlink" href="/rules/">查看收录范围与方法</Link></p>
+      </section>
       <section id="home-content-hub" className="home-content-hub" aria-labelledby="home-content-title">
         <header className="home-content-intro"><div><h2 id="home-content-title">养老资讯与实用指南</h2><p>从官方消息到日常照护，把需要查的资料放在一起。</p></div></header>
         <HomeContentNav panels={panels} sidebar={<HomeEditorialSidebar />} />
