@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-elder-voice-in-family-service-choice",
+  "slug": "eldercare-elder-voice-in-family-service-choice",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "家庭讨论养老服务时，怎样让老人自己的选择先被听见？",
+  "summary": "先让本人说希望解决的日常困难、喜欢的生活方式和不愿接受的安排，再由家属整理可查询的问题。家庭的帮助不应代替老人表达意见。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "本人意愿",
+    "养老选择",
+    "家庭讨论"
+  ],
+  "sections": [
+    {
+      "heading": "服务需求并不只是家属判断",
+      "paragraphs": [
+        {
+          "text": "养老服务改革意见强调多层次养老服务需求，生活照料标准解读重视个体需求与服务计划。两者都提供了理解本人需要的背景。",
+          "sourceIds": [
+            "reform",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "家庭会议可以先做两张纸",
+      "paragraphs": [
+        {
+          "text": "一张记老人自己说的想法，另一张记家属担心或需要核对的事实。若双方意见不同，先保留区别，不急着合并成一个看似一致的清单。",
+          "sourceIds": [
+            "living",
+            "social"
+          ]
+        },
+        {
+          "text": "假设本人喜欢保持熟悉的邻里生活，而家属关注日常协助渠道，记录两方意见后可安排进一步询问社区服务，不必把“希望住在家”自动解释成拒绝所有专业支持。选择仍由现实信息共同澄清。",
+          "sourceIds": [
+            "living",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "对尚未决定的事项留白",
+      "paragraphs": [
+        {
+          "text": "可以请机构说明可行安排，再邀请老人自己参与比较。涉及需专业评估或法律判断的事项应找相应专业人员；这份记录只是促进日常沟通，不作决定能力判断。",
+          "sourceIds": [
+            "receive",
+            "living"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

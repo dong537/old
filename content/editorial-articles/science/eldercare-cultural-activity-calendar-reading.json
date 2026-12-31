@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-cultural-activity-calendar-reading",
+  "slug": "eldercare-cultural-activity-calendar-reading",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "机构宣传“每天活动丰富”，怎么看一周的实际活动安排？",
+  "summary": "让老人先说想参加什么，再看当期活动表、活动地点、组织方式及能否自主选择。宣传中的特色活动不必然等于每天同样开放。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老机构活动",
+    "周活动表",
+    "文娱"
+  ],
+  "sections": [
+    {
+      "heading": "文化娱乐有不同形式",
+      "paragraphs": [
+        {
+          "text": "民政行业标准的服务参考表列举了室内外文化、休闲及节日活动等类型。2025年支持老年人社会参与的指导意见也关注多样化参与机会。",
+          "sourceIds": [
+            "infopdf",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把活动类型与日期对齐",
+      "paragraphs": [
+        {
+          "text": "如果老人喜欢音乐，可问这周有无合唱、欣赏或自选听音活动，参与是否需要报名，地点在哪里；若更喜欢安静阅读，另问是否可独立使用阅读空间。不要因活动名称响亮推断频次。",
+          "sourceIds": [
+            "infopdf",
+            "social"
+          ]
+        },
+        {
+          "text": "示例：周二上午的音乐交流是已公开的一场活动，周四下午的空白不自行补成书画课。把日期、地点以及尚需联系的活动分别记录，日后有新通知再替换相应信息。",
+          "sourceIds": [
+            "infopdf",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "活动表是沟通材料",
+      "paragraphs": [
+        {
+          "text": "记下活动表所属的日期区间和公布方，关注自己感兴趣的部分。实际安排可能变化，老人可选择观看、不参加或提前离开；不能用打卡次数判断生活质量。",
+          "sourceIds": [
+            "social",
+            "info"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    }
+  ]
+}

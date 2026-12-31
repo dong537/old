@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-silver-economy-vs-direct-care",
+  "slug": "eldercare-silver-economy-vs-direct-care",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "“银发经济”是不是就是养老院和护理服务？",
+  "summary": "不是。银发经济涉及面向老年人的多种产品、服务及老龄阶段准备等经济活动；养老机构只是其中可能相关的一类服务。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银发经济",
+    "养老服务",
+    "概念区分"
+  ],
+  "sections": [
+    {
+      "heading": "国家公开意见的定义更广",
+      "paragraphs": [
+        {
+          "text": "国务院办公厅2024年意见将银发经济描述为与老年产品、服务和老龄准备有关的经济活动，内容涉及生活消费、文化出行与适老产品等多个领域。",
+          "sourceIds": [
+            "silver",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用场景区分而非按品牌归类",
+      "paragraphs": [
+        {
+          "text": "例如普通适老日用品与社区养老生活支持、养老机构长期生活服务虽然都可能与老龄需求有关，却承担不同任务。了解前两者不能推断产品具有专业护理功能。",
+          "sourceIds": [
+            "silver",
+            "reform"
+          ]
+        },
+        {
+          "text": "当资料页面以银发经济为栏目时，可先看其具体内容属于消费品、文化活动、社区生活支持还是专业养老服务。不必把整个栏目加上“护理机构”标签，或为查一个服务联系人去阅读无关产业资讯。",
+          "sourceIds": [
+            "silver",
+            "reform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查资料时先写自己的需求",
+      "paragraphs": [
+        {
+          "text": "若家庭只想了解日常文化活动，就查询相应活动信息；若需要专业照护，应另外从正式养老服务渠道咨询。这个概念说明不是投资建议、政策补贴说明或机构服务推荐。",
+          "sourceIds": [
+            "reform",
+            "ageing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "silver",
+      "title": "国务院办公厅《关于发展银发经济增进老年人福祉的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/15/511180/article.html",
+      "observedAt": "2024-01-15",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    }
+  ]
+}

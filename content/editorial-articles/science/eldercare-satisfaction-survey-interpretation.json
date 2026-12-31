@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-satisfaction-survey-interpretation",
+  "slug": "eldercare-satisfaction-survey-interpretation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "一家养老机构公开了服务满意度调查，家属应该先看什么信息？",
+  "summary": "先找调查对象、所询问的服务事项、调查时间和公开口径。满意度资料提供历史反馈线索，不等同于每位老人当前的个人感受，也不能保证未来结果。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "满意度调查",
+    "养老机构信息",
+    "调查口径"
+  ],
+  "sections": [
+    {
+      "heading": "满意度是服务信息的一部分",
+      "paragraphs": [
+        {
+          "text": "养老机构服务信息公开指南解读将服务满意度与服务内容等列为公开项目，生活照料服务标准解读也将服务评价与改进纳入流程。",
+          "sourceIds": [
+            "info",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要只收藏一个百分比",
+      "paragraphs": [
+        {
+          "text": "看到某机构公开调查结果时，可问反馈来自哪些参与者、覆盖哪段时间、问题涉及哪类项目。如果这些信息没有提供，就保留未知，不自行补上样本量或把不同问卷结果直接横比。",
+          "sourceIds": [
+            "info",
+            "guide"
+          ]
+        },
+        {
+          "text": "一张阅读卡可写“报告原名｜调查时段｜参与对象｜问题和口径｜公开出处”，未获信息的栏保持空白。如果只有海报上的百分比，不能据此猜测问卷人数或其他机构可比结果。",
+          "sourceIds": [
+            "info",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把调查线索与本人意见分开",
+      "paragraphs": [
+        {
+          "text": "将公开资料用于提出想核实的服务问题，再询问老人希望的生活安排。历史调查不能替代对实际项目和本人感受的了解；本文不评价具体机构，也不提供星级排名。",
+          "sourceIds": [
+            "living",
+            "receive"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

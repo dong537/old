@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-smart-product-demo-vs-daily-task",
+  "slug": "eldercare-smart-product-demo-vs-daily-task",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "给老人选适老日用品前，为什么先试一次日常任务比只看产品介绍有用？",
+  "summary": "对普通非医疗日用品，可以先明确本人希望完成的具体任务，再体验说明、操作步骤和是否符合实际使用习惯。宣传功能不等于每个人都觉得方便。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "适老日用品",
+    "使用体验",
+    "选用思路"
+  ],
+  "sections": [
+    {
+      "heading": "适老产品供给强调实际生活需求",
+      "paragraphs": [
+        {
+          "text": "国务院银发经济意见关注适老日用产品及体验场景；智能技术困难实施方案也强调面向不同背景和习惯提供差异化适老支持。",
+          "sourceIds": [
+            "silver",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "从一件低风险任务试起",
+      "paragraphs": [
+        {
+          "text": "例如本人想找容易识读的日历，可以先比较日期位置、文字和翻页方式；若要选普通收纳盒，则了解标签是否好读、取放是否符合日常习惯。不凭广告中的功能数量打分。",
+          "sourceIds": [
+            "silver",
+            "digital"
+          ]
+        },
+        {
+          "text": "例如同一普通日历有纸质与电子两种形式，先问本人最常查看的是日期还是活动时间，再用同一天的示例让其自行比较。记录哪个呈现更方便，而不是给不同年龄的人规定统一产品。",
+          "sourceIds": [
+            "silver",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "本人意见才是核心记录",
+      "paragraphs": [
+        {
+          "text": "将尝试过的任务、觉得方便或不方便的一点记录下来。涉及医疗器械、助行器具或特殊照护设备的选择需由相关专业人员评估，不适用这些普通日用品建议。",
+          "sourceIds": [
+            "silver",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "silver",
+      "title": "国务院办公厅《关于发展银发经济增进老年人福祉的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/15/511180/article.html",
+      "observedAt": "2024-01-15",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

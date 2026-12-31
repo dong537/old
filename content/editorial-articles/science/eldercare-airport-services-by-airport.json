@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-airport-services-by-airport",
+  "slug": "eldercare-airport-services-by-airport",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "给第一次乘飞机的老人查适老服务，为什么需要区分出发机场和到达机场？",
+  "summary": "服务支持可能由不同机场、航空公司提供，出发和到达环节安排也可能不同。先查本次行程有关机场的官方帮助方式，不把外地机场的示例套用。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "航空出行",
+    "适老服务",
+    "首次乘机"
+  ],
+  "sections": [
+    {
+      "heading": "真实案例说明各机场有不同做法",
+      "paragraphs": [
+        {
+          "text": "民航西北局2024年公开资料介绍了各机场设置人工咨询、轮椅问询及首次乘机引导等不同措施。这些是具体场所的案例，不是每家机场完全相同的承诺。",
+          "sourceIds": [
+            "airport",
+            "airport2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用两列整理需要核实的信息",
+      "paragraphs": [
+        {
+          "text": "出发机场列记航站楼、问询入口和航空公司服务联系方式；到达机场列记计划接机地点及当地是否有正式引导服务。若是联程，再向有关运营方确认中转服务。",
+          "sourceIds": [
+            "airport2",
+            "access"
+          ]
+        },
+        {
+          "text": "行程从甲机场离开、乙机场到达（假设示例）时，甲的人工引导介绍不自动成为乙的接机安排。两端各自留下一条已确认信息和待核实问题，特别是航空公司与机场回复不混写。",
+          "sourceIds": [
+            "airport2",
+            "access"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要在攻略上替本人承诺资格",
+      "paragraphs": [
+        {
+          "text": "老人是否想获得协助及具体需求应由本人表达；申请方式、时间、服务范围和可提供内容以本次机场和航空公司的官方答复为准。",
+          "sourceIds": [
+            "airport",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "airport",
+      "title": "中国民航西北地区管理局：升级适老化服务举措，西北民航着力满足老年人航空出行需求",
+      "type": "official",
+      "url": "https://xb.caac.gov.cn/XB_XWZX/XB_DQYW/202412/t20241219_226161.html",
+      "observedAt": "2024-12-19",
+      "referenceFileName": null
+    },
+    {
+      "id": "airport2",
+      "title": "中国民航局：西北民航为老年旅客办实事解难题",
+      "type": "official",
+      "url": "https://www.caac.gov.cn/PHONE/GLJ_PHONE/XBGLJ/XB_XWZX/XB_DQYW/202406/t20240620_224504.html",
+      "observedAt": "2024-06-20",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

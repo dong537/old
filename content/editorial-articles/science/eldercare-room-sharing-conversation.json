@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-room-sharing-conversation",
+  "slug": "eldercare-room-sharing-conversation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "选择养老机构合住房间前，家人可以先了解哪些日常共处问题？",
+  "summary": "讨论房型时不要只看床位数量。按本人对安静、私人物品和共同空间的偏好，询问机构通常如何介绍房间安排。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "合住房间",
+    "房型偏好",
+    "共同空间"
+  ],
+  "sections": [
+    {
+      "heading": "房型也意味着日常生活方式",
+      "paragraphs": [
+        {
+          "text": "服务信息公开标准把居室床位情况列为了解机构的内容，等级标准关注居住环境。它们可以引导家庭问清房型，但不能代替老人实际的生活感受。",
+          "sourceIds": [
+            "info",
+            "gradepdf"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把相处问题问具体",
+      "paragraphs": [
+        {
+          "text": "可以问是否有可展示的合住房间，个人物品通常如何存放，共同空间怎样使用、如作息偏好相差较大可向谁沟通。不必索取未来室友的姓名、病史或私人资料。",
+          "sourceIds": [
+            "receive",
+            "living"
+          ]
+        },
+        {
+          "text": "当老人说自己喜欢早起但不愿打扰他人时，可以把它记成需要商量的事项，请机构介绍常见共处安排。不要把个人习惯变成对假想室友的评价，也不要先承诺某一位住户必须配合。",
+          "sourceIds": [
+            "receive",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "比较安排，不评价入住者",
+      "paragraphs": [
+        {
+          "text": "记录老人自己愿不愿意共居、机构能否介绍沟通途径，以及哪些情况仍未确认。是否安排到特定房间取决于机构真实供给和后续协商。",
+          "sourceIds": [
+            "info",
+            "living"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "gradepdf",
+      "title": "GB/T 37276—2018《养老机构等级划分与评定》（泰安市政府公开全文）",
+      "type": "official",
+      "url": "https://tsgw.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=d339a03007e247afacb562efde665176.pdf#page=5",
+      "observedAt": "2018-12-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    }
+  ]
+}

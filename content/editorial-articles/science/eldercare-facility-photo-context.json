@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-facility-photo-context",
+  "slug": "eldercare-facility-photo-context",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院网站上的照片，怎样区分示范空间和实际可参观空间？",
+  "summary": "照片有助于了解环境风格，但单张宣传照不证明每间居室都一样或在拍摄后始终保持原状。询问拍摄对象与可参观范围，才便于家庭比较。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "机构照片",
+    "公共空间",
+    "考察信息"
+  ],
+  "sections": [
+    {
+      "heading": "先看照片是在介绍什么",
+      "paragraphs": [
+        {
+          "text": "养老机构等级标准涉及环境和设施，服务公开指南关注实际居室和资源情况。图片如果没有标注分址、房间类型或时间，只能先当作环境线索。",
+          "sourceIds": [
+            "gradepdf",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "怎样描述自己的疑问",
+      "paragraphs": [
+        {
+          "text": "将照片分为样板房、公共活动区域、实际拟了解房型等，未知就写待确认。与接待人员沟通是否能在尊重其他老人私人空间的前提下参观相应的公共区域或可展示的房间。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        },
+        {
+          "text": "记录例子可以是“图A：介绍页上的双人房照片，分址未知；图B：自己获准参观的公共阅览区，仅代表当次所见”。将两种资料分开，比较时避免把不同房型的图放在同一栏。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不必拍到其他住户",
+      "paragraphs": [
+        {
+          "text": "看房时可记录自己的观察问题和机构公开说明，不拍摄住养老人、姓名牌或他人房内物品。不能参观的区域保留未知；没有照片也不直接等同于服务不存在。",
+          "sourceIds": [
+            "receive",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gradepdf",
+      "title": "GB/T 37276—2018《养老机构等级划分与评定》（泰安市政府公开全文）",
+      "type": "official",
+      "url": "https://tsgw.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=d339a03007e247afacb562efde665176.pdf#page=5",
+      "observedAt": "2018-12-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

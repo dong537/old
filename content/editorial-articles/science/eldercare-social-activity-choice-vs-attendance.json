@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-social-activity-choice-vs-attendance",
+  "slug": "eldercare-social-activity-choice-vs-attendance",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "机构有很多集体活动，老人不想参加时家属该怎样了解？",
+  "summary": "活动供给不等于本人必须参加。先了解活动内容和选择方式，再尊重老人说出的兴趣和不同参与偏好。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老文娱",
+    "自愿参与",
+    "生活选择"
+  ],
+  "sections": [
+    {
+      "heading": "社会参与不等于统一打卡",
+      "paragraphs": [
+        {
+          "text": "2025年支持老年人社会参与指导意见侧重拓展参与机会，机构公开服务表则提供多种文化娱乐活动类型。活动项目存在不意味着所有老人需要同样参加。",
+          "sourceIds": [
+            "social",
+            "infopdf"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "询问本人喜欢的方式",
+      "paragraphs": [
+        {
+          "text": "有的老人想安静看报，有的喜欢听音乐而不愿上台。有时人们只是对当天的活动没有兴趣。家庭可询问是否希望了解下一次其他主题，避免把不参加直接解释成消极状态。",
+          "sourceIds": [
+            "social",
+            "living"
+          ]
+        },
+        {
+          "text": "一场音乐活动可以提供听、唱或聊天的多种自由参与方式（此处为一般活动设计示例）。若本人只想听，家属可帮忙确认听众席是否开放，而不是承诺他会完成整个活动。",
+          "sourceIds": [
+            "social",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "沟通可选安排",
+      "paragraphs": [
+        {
+          "text": "向活动组织者了解自愿报名、旁听或其他可选项目；若本人有不适或特殊健康需求，由专业人员结合实际情况沟通，不能仅通过活动次数判断身体或心理状况。",
+          "sourceIds": [
+            "infopdf",
+            "living"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    }
+  ]
+}

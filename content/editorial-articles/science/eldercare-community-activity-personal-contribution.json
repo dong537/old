@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-community-activity-personal-contribution",
+  "slug": "eldercare-community-activity-personal-contribution",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "退休后参加社区文化活动，怎样把自己的兴趣转化为一次可选择的小分享？",
+  "summary": "先由老人本人选择愿意分享的内容和形式，例如普通手工、地方文化或读书心得，再向社区正式组织方询问是否有相关活动。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老有所为",
+    "社区文化",
+    "兴趣分享"
+  ],
+  "sections": [
+    {
+      "heading": "老年人不仅是服务接受者",
+      "paragraphs": [
+        {
+          "text": "2025年支持老年人社会参与指导意见鼓励社会组织提供多样活动，并提到文化传承、科普等领域；新时代老龄工作意见同样关注社会参与。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把分享任务做得具体",
+      "paragraphs": [
+        {
+          "text": "如果本人喜欢剪纸，可先问他愿不愿展示完成作品、讲一个制作经验或只是参与观看。不需要为证明贡献而准备完整课程，也不要将家庭故事变成未经同意的宣传。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        },
+        {
+          "text": "例如社区公告有手工交流活动，老人可以先选择带一件自愿展示的普通作品，而不是被安排必须现场教学。工作人员邀请进一步分享时，仍应由本人决定时间和公开程度。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "让组织方确认形式",
+      "paragraphs": [
+        {
+          "text": "咨询活动主题、场地、是否欢迎个人分享、能否自行停止。参与方式和时段由本人确定，与组织方按当前活动设置沟通，不以分享次数评价老人。",
+          "sourceIds": [
+            "social",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

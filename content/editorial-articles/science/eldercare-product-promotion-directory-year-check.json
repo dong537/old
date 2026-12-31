@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-product-promotion-directory-year-check",
+  "slug": "eldercare-product-promotion-directory-year-check",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "看到产品标注“入选老年用品推广目录”，为什么还要查目录年份和产品名称？",
+  "summary": "工信部老年用品推广目录是特定时期的参考资料，后续可能复核调整。核对原公告年份和准确型号，而不要把一个目录标签理解为永久保证。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年用品",
+    "推广目录",
+    "资料核对"
+  ],
+  "sections": [
+    {
+      "heading": "推广目录不是永久不变的名单",
+      "paragraphs": [
+        {
+          "text": "工信部2025年目录通告明确目录为基于现有信息的优质产品参考，并提及复核管理；2026年11月公布了2022—2024年目录复核通过名单。",
+          "sourceIds": [
+            "products",
+            "reviewproducts"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "两个信息要一一对应",
+      "paragraphs": [
+        {
+          "text": "打开官方公告核对发布年份、产品和企业名称，若公告存在附件，再看具体条目。如果广告只提品牌而没有对应产品名称，不自行推断品牌的其他产品也入选。",
+          "sourceIds": [
+            "products",
+            "reviewproducts"
+          ]
+        },
+        {
+          "text": "核对卡可记“广告写的产品全称／型号、目录年度、公告附件对应条目、查询日期”。若只找到其他型号，写作未对应成功；不能把同品牌另一产品的入选记录转移到当前产品。",
+          "sourceIds": [
+            "products",
+            "reviewproducts"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要把目录当成个体适合性结论",
+      "paragraphs": [
+        {
+          "text": "推广资料适合了解公开线索，不证明任何商品能满足某位老人需要，也不评价某个企业售后情况。购买或使用前可核实实际说明和本人意愿，专业设备另请专业人员。",
+          "sourceIds": [
+            "silver",
+            "products"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "products",
+      "title": "工业和信息化部：《2025年老年用品产品推广目录》通告",
+      "type": "official",
+      "url": "https://wap.miit.gov.cn/jgsj/xfpgys/wjfb/art/2025/art_7e8be9437580498a8ca57f108dd4bcb9.html",
+      "observedAt": "2025-10-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "reviewproducts",
+      "title": "工业和信息化部：《2022—2024年老年用品产品推广目录复核通过名单》通告",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/jgsj/xfpgys/wjfb/art/2026/art_98ffdcc9b58b43dab50c7e9bda137aed.html",
+      "observedAt": "2026-11-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "silver",
+      "title": "国务院办公厅《关于发展银发经济增进老年人福祉的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/15/511180/article.html",
+      "observedAt": "2024-01-15",
+      "referenceFileName": null
+    }
+  ]
+}

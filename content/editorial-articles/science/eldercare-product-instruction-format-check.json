@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-product-instruction-format-check",
+  "slug": "eldercare-product-instruction-format-check",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "适老日用品说明写得太小，怎样向提供方确认有没有更好阅读的版本？",
+  "summary": "可先查制造商或正式销售方是否提供大字、图示或电子说明；比较本人能否读懂普通操作说明，不自行改写可能涉及安全的专业指引。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "产品说明",
+    "大字版",
+    "普通日用品"
+  ],
+  "sections": [
+    {
+      "heading": "说明的表达方式会影响体验",
+      "paragraphs": [
+        {
+          "text": "国家智能技术困难实施方案鼓励适老化终端和信息提示；银发经济意见提出适老日用产品与标准化方向。它们提供了核对产品说明呈现方式的背景。",
+          "sourceIds": [
+            "digital",
+            "silver"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先明确希望解决的问题",
+      "paragraphs": [
+        {
+          "text": "例如普通电子日历的时间显示设置说明太难阅读，可以请正式提供方说明是否有较大的字体、清晰图示或线上帮助。不要用广告页面替代实际型号的说明。",
+          "sourceIds": [
+            "digital",
+            "products"
+          ]
+        },
+        {
+          "text": "普通收音机的图示说明与某个在线销售页描述可能存在差别。若老人只想知道如何寻找节目列表，先查实际型号的正式操作说明及厂家是否提供更清楚的解释，不复制未经确认的型号操作。",
+          "sourceIds": [
+            "digital",
+            "products"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留准确产品版本",
+      "paragraphs": [
+        {
+          "text": "记录产品名称、说明书版本及核实渠道，若普通说明仍无法理解可请提供方讲解。不改写电气、医疗或其他安全使用条件，亦不承诺任一产品均有替代说明。",
+          "sourceIds": [
+            "silver",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "silver",
+      "title": "国务院办公厅《关于发展银发经济增进老年人福祉的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/15/511180/article.html",
+      "observedAt": "2024-01-15",
+      "referenceFileName": null
+    },
+    {
+      "id": "products",
+      "title": "工业和信息化部：《2025年老年用品产品推广目录》通告",
+      "type": "official",
+      "url": "https://wap.miit.gov.cn/jgsj/xfpgys/wjfb/art/2025/art_7e8be9437580498a8ca57f108dd4bcb9.html",
+      "observedAt": "2025-10-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

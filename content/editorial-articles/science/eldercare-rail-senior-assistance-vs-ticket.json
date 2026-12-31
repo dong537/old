@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-rail-senior-assistance-vs-ticket",
+  "slug": "eldercare-rail-senior-assistance-vs-ticket",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "给老人买好了火车票，为什么还要单独了解重点旅客服务？",
+  "summary": "车票用于安排乘车，重点旅客服务是铁路提供的另外一种协助安排。需要此类服务时，查12306当前条件与确认信息，而非把购票成功等同于服务已获受理。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "火车出行",
+    "重点旅客",
+    "预约区别"
+  ],
+  "sections": [
+    {
+      "heading": "铁路有独立服务说明",
+      "paragraphs": [
+        {
+          "text": "12306官方页面介绍了特殊重点旅客预约服务及有关对象、渠道和受理情况；预约说明还要求提供有效车票等相关信息。车票与服务请求是不同记录。",
+          "sourceIds": [
+            "rail",
+            "railapply"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "分别保存两类信息",
+      "paragraphs": [
+        {
+          "text": "将实际车站、车次和乘车日期写在行程卡；将希望获得的协助、预约状态和官方联系信息另列。不要在家庭公开群发送完整证件信息或车票二维码。",
+          "sourceIds": [
+            "rail",
+            "railapply"
+          ]
+        },
+        {
+          "text": "家庭可把记录分成“车票：已确认实际行程；协助申请：未提出／待确认／已有官方答复”。如果没有额外协助需求，可不填写后栏，而不是为了年龄数字替本人申请或判断资格。",
+          "sourceIds": [
+            "rail",
+            "railapply"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "以铁路当期答复为准",
+      "paragraphs": [
+        {
+          "text": "不同列车和车站需按官方规则安排服务。本文不判断任何个人是否符合服务资格或保证受理；如果有不确定情况，可通过12306正式渠道咨询。",
+          "sourceIds": [
+            "rail",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rail",
+      "title": "中国铁路12306：《特殊重点旅客服务》",
+      "type": "official",
+      "url": "https://kyfw.12306.cn/otn/gonggao/specialKeyPassengers.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "railapply",
+      "title": "中国铁路12306：特殊重点旅客预约服务说明",
+      "type": "official",
+      "url": "https://kyfw.12306.cn/otn/view/icentre_qxyyInfo.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

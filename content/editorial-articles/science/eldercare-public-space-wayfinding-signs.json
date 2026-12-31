@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-public-space-wayfinding-signs",
+  "slug": "eldercare-public-space-wayfinding-signs",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "公共场所的指路标识看不清，怎样和老人一起找到更易理解的提示？",
+  "summary": "可以先请老人指出自己难以辨认的内容，再寻找清晰文字、语音报站或人工问询等当期提供的提示方式。不同场所的具体引导设施并不统一。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "信息无障碍",
+    "指路标识",
+    "人工引导"
+  ],
+  "sections": [
+    {
+      "heading": "无障碍也包含信息表达",
+      "paragraphs": [
+        {
+          "text": "公开的无障碍环境建设法文本将信息获取、交流列入便利范围，并提到公共交通的字幕和语音提示、咨询引导等方式。2020年适老方案亦关注操作提示与人工帮扶。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把困难描述具体",
+      "paragraphs": [
+        {
+          "text": "例如老人能看清站名却找不到楼层箭头，可以记录是哪一段提示不清楚；如果听见广播但不确定所说地点，也可询问服务台是否有书面位置说明。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        },
+        {
+          "text": "写反馈时可用“地点：某楼公共问询区；当事人：本人；问题：看不清指向服务台的楼层文字；希望：提供更易识读的说明”。这是描述体验的格式，不是虚构的一次现场考察。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "反馈应来自实际体验",
+      "paragraphs": [
+        {
+          "text": "如愿意向场馆反馈，可写明日期、地点和难以理解的那个标识，不拍到其他人的身份信息。本文并非标识工程设计规范，只关注怎样获得清楚的信息。",
+          "sourceIds": [
+            "access",
+            "social"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    }
+  ]
+}

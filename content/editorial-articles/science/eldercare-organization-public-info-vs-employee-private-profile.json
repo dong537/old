@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-organization-public-info-vs-employee-private-profile",
+  "slug": "eldercare-organization-public-info-vs-employee-private-profile",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "机构公开了服务人员信息，家属怎样核对服务角色而不是查找个人隐私？",
+  "summary": "了解服务提供表中的人员角色与机构说明是选择服务的一部分，但无需搜寻工作人员私人社交账号、个人住址或无关履历。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "人员角色",
+    "养老服务",
+    "公开信息"
+  ],
+  "sections": [
+    {
+      "heading": "公开表强调服务所需信息",
+      "paragraphs": [
+        {
+          "text": "养老机构服务信息公开指南关注服务内容、从业人员资质和服务人员角色。这些资料用于理解提供方和项目，并非要求家属收集私人档案。",
+          "sourceIds": [
+            "info",
+            "infopdf"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "将关注点放在具体服务",
+      "paragraphs": [
+        {
+          "text": "可以请机构解释关注的项目由哪个岗位负责、如何联系该部门、是否能提供适当公开说明。记录岗位名称和机构正式答复，不索要与服务无关的个人资料。",
+          "sourceIds": [
+            "infopdf",
+            "receive"
+          ]
+        },
+        {
+          "text": "例如只需了解活动组织由哪个岗位负责，可从服务提供表中找到岗位线索，再向正式接待渠道询问联系部门。无需搜索某名工作人员与养老服务无关的家庭、社交或个人生活资料。",
+          "sourceIds": [
+            "infopdf",
+            "receive"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "遇到专业问题走正式途径",
+      "paragraphs": [
+        {
+          "text": "如某项服务确需专业人员，请机构说明相应安排并向专业机构咨询；本文不自行判定个人资格、执业范围或服务质量，不使用私人信息给工作人员打分。",
+          "sourceIds": [
+            "info",
+            "living"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    }
+  ]
+}

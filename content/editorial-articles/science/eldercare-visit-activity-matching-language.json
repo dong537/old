@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-visit-activity-matching-language",
+  "slug": "eldercare-visit-activity-matching-language",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "家里老人更习惯方言，怎样把交流偏好告诉养老服务人员？",
+  "summary": "方言、普通话和书写、图片等交流方式因人而异。服务开始前先请老人本人说明自己觉得易理解的方式，再与机构了解可提供的沟通支持。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "方言沟通",
+    "养老服务",
+    "信息表达"
+  ],
+  "sections": [
+    {
+      "heading": "接待要让问题被理解",
+      "paragraphs": [
+        {
+          "text": "接待服务规范关注来访者意愿与重点问题答复；无障碍环境建设把获取和交流信息也视作公共服务便利的组成部分。",
+          "sourceIds": [
+            "receive",
+            "access"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先记录可执行的偏好",
+      "paragraphs": [
+        {
+          "text": "比如本人习惯用家乡话表达日常需求，或者愿意先看大字提示再交流。可以把偏好写成一句本人认可的话，并注明哪些问题需要家属协助复述。",
+          "sourceIds": [
+            "digital",
+            "living"
+          ]
+        },
+        {
+          "text": "例如老人喜欢用方言说家中常用物品名称，家属可以在本人同意时制作几项简短对照词，并让本人确认。若内容涉及健康和专业服务，不能靠家庭自制术语表代替专业沟通。",
+          "sourceIds": [
+            "digital",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "核实能提供什么支持",
+      "paragraphs": [
+        {
+          "text": "询问机构是否有可沟通的人员、书写提示或其他正式帮助方式；不把家属每次代答设为默认，也不承诺某个服务点必然支持所有方言。",
+          "sourceIds": [
+            "receive",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    }
+  ]
+}

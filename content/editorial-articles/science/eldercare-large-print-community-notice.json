@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-large-print-community-notice",
+  "slug": "eldercare-large-print-community-notice",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "为老人整理社区活动通知，大字版要保留哪些具体信息？",
+  "summary": "可以保留活动名称、日期时段、地点、举办方和官方咨询方式，使用本人容易阅读的文字。大字版是辅助阅读，不代替原通知，也不保证报名结果。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "大字通知",
+    "社区活动",
+    "适老信息"
+  ],
+  "sections": [
+    {
+      "heading": "信息可读性也是适老化的一部分",
+      "paragraphs": [
+        {
+          "text": "国家老年人运用智能技术困难实施方案推动大字、语音和易理解提示；无障碍环境建设公开文本亦关注适合老年人的信息方式。",
+          "sourceIds": [
+            "digital",
+            "access"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先抓关键字段，再调整版式",
+      "paragraphs": [
+        {
+          "text": "把活动介绍与正式安排分开。大字便签可以保留主题、举办单位、日期地点、是否需要提前咨询及原公告出处，避免图片放大后只剩活动名称而丢掉时间。",
+          "sourceIds": [
+            "digital",
+            "social"
+          ]
+        },
+        {
+          "text": "一种便签示例：活动名称一行、日期和时段一行、地点一行、原公告出处一行。若尚不清楚是否报名，明确写“报名方式待核实”，避免为版面整齐把缺少的信息猜成固定时间。",
+          "sourceIds": [
+            "digital",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "变更时保留原通知线索",
+      "paragraphs": [
+        {
+          "text": "若收到新的官方通知，标出是哪一天核对的；不为便签增加未经证实的参加资格、优惠或名额。老人可选择参考纸质说明或向活动方现场询问。",
+          "sourceIds": [
+            "social",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    }
+  ]
+}

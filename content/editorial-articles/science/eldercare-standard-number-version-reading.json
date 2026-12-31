@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-standard-number-version-reading",
+  "slug": "eldercare-standard-number-version-reading",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构介绍写着符合某项标准，如何查标准的名称和版本？",
+  "summary": "把标准号、标准名称、发布日期及官方平台状态放在一起核对。引用过某个标准与完成第三方评定、具备指定服务不属于同一件事。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "国家标准",
+    "养老标准",
+    "版本查询"
+  ],
+  "sections": [
+    {
+      "heading": "为什么只看标准简称不够",
+      "paragraphs": [
+        {
+          "text": "国家标准公开系统会展示标准名称、编号及公布、实施等信息。例如GB/T 35796—2017与GB/T 37276—2018分别涉及机构服务质量和等级评定，二者的主题不完全一样。",
+          "sourceIds": [
+            "quality",
+            "grade"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "实际核对时记四格",
+      "paragraphs": [
+        {
+          "text": "从机构资料抄录完整编号，不只保留“符合国标”；检索官方页面，记录标准名称、资料显示状态和核查日期。若只找到旧版介绍，不自行判断它仍适用，也不把尚在制定的项目当成已发布版本。",
+          "sourceIds": [
+            "quality",
+            "grade"
+          ]
+        },
+        {
+          "text": "假设介绍页只写“养老服务国标”，不妨先记录原话，再请对方给出完整编号。若仅在国家标准平台查到名称，不误写为“这家机构已经通过评定”；评定结果需要另一项独立证据。",
+          "sourceIds": [
+            "quality",
+            "grade"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何向机构追问",
+      "paragraphs": [
+        {
+          "text": "请对方说明其引用标准与所介绍服务的关系，是否有公开的服务项目表或其他可核实材料。官方标准信息可以帮助理解名称，但不能替任何具体机构做认证结论。",
+          "sourceIds": [
+            "announce",
+            "info"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "quality",
+      "title": "国家标准公开系统：GB/T 35796-2017《养老机构服务质量基本规范》",
+      "type": "official",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2C11068489F37FE1717286F39DED7A44",
+      "observedAt": "2017-12-29",
+      "referenceFileName": null
+    },
+    {
+      "id": "grade",
+      "title": "国家标准公开系统：GB/T 37276-2018《养老机构等级划分与评定》",
+      "type": "official",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DDB955F6E857C91A6534921ACF8725CA",
+      "observedAt": "2018-12-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "announce",
+      "title": "民政部第584号公告：《养老机构服务信息公开指南》等11项行业标准（国家政务服务平台）",
+      "type": "official",
+      "url": "https://zc.gjzwfw.gov.cn/art/2026/1/12/art_14_83023.html",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    }
+  ]
+}

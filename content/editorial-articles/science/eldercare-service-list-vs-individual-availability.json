@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-service-list-vs-individual-availability",
+  "slug": "eldercare-service-list-vs-individual-availability",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院列出了十几种服务，为什么入住前还要问哪些项目实际提供？",
+  "summary": "服务目录表示机构介绍的项目范围。具体执行通常还涉及适用对象、场地、人员、安排时段等，要了解老人希望获得的服务能否按当期实际条件提供。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "服务清单",
+    "适用对象",
+    "服务安排"
+  ],
+  "sections": [
+    {
+      "heading": "看服务项目与地点是否对应",
+      "paragraphs": [
+        {
+          "text": "《养老机构服务信息公开指南》的参考服务提供表区分项目、内容、地点、人员和对象。项目名称不是完整的服务说明，更不能证明所有项目每天同时开展。",
+          "sourceIds": [
+            "infopdf",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "实例：同一个活动名称可能有不同安排",
+      "paragraphs": [
+        {
+          "text": "例如“书画活动”可以指固定活动室的交流，也可能是特定日期由活动组织者带领的活动。只记录名称难以判断是否恰好符合老人希望的参与方式。",
+          "sourceIds": [
+            "infopdf",
+            "social"
+          ]
+        },
+        {
+          "text": "如果本人特别爱听戏，可以分别询问活动是定期组织还是自由使用公共空间、能否独自选择内容，以及下一次何时举行。这比用“文化娱乐项目有多少项”决定选择更接近实际需要。",
+          "sourceIds": [
+            "infopdf",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给每个关注项目留一格",
+      "paragraphs": [
+        {
+          "text": "按“想了解的项目｜面向对象｜开展地点｜当期安排｜尚待核实”整理咨询答复。与本人确认最关心的两三项，不为追求项目数量代替老人决定。",
+          "sourceIds": [
+            "info",
+            "receive"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

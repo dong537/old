@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-home-service-completion-summary",
+  "slug": "eldercare-home-service-completion-summary",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "一次居家养老上门服务结束后，家庭如何记录完成情况？",
+  "summary": "记录约定服务、本人实际感受、服务方确认的完成事项和下一次需沟通的问题。不要以家属未亲历的内容填补记录，更不要自行作专业评估。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "服务完成",
+    "生活协助",
+    "上门记录"
+  ],
+  "sections": [
+    {
+      "heading": "服务实施之后还有评价",
+      "paragraphs": [
+        {
+          "text": "居家养老上门服务基本规范的公开解读包含服务实施、评价与改进。它提示家庭可以把完成情况和意见反馈分开理解。",
+          "sourceIds": [
+            "home",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一页简明记录的写法",
+      "paragraphs": [
+        {
+          "text": "先写实际日期、服务名称，再由本人说明感受或希望调整之处；若服务人员正式确认某项完成，就注明这一来源。家属不在现场时写未观察，不把之前的计划自动记作已经完成。",
+          "sourceIds": [
+            "home",
+            "guide"
+          ]
+        },
+        {
+          "text": "示例里的四格可以是“日期：实际核实；事项：普通物品整理；本人反馈：希望下次保留书桌原摆放；待确认：下次时间”。这不是一份虚构完成记录，只说明哪些字段可分别填写。",
+          "sourceIds": [
+            "home",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "下次联系只追问仍未知的事项",
+      "paragraphs": [
+        {
+          "text": "把需核对的问题列在下次沟通一栏，例如是否已确认普通服务安排或是否有变更。健康照护操作和专业量表应交给相应专业人员，本文不涉及此类记录。",
+          "sourceIds": [
+            "home",
+            "living"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "title": "民政部：《居家养老上门服务基本规范》国家标准发布",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202310/22/508577/article.html",
+      "observedAt": "2023-10-22",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-activity-space-seating-choice",
+  "slug": "eldercare-activity-space-seating-choice",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "参加老年人社区活动前，如何了解是否有适合自己参与的座位和活动形式？",
+  "summary": "除了活动主题，也可以了解现场是否有不同参与方式、坐席安排和咨询入口。老人本人可根据兴趣决定参加、旁听或暂不参与。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区活动",
+    "座位",
+    "信息咨询"
+  ],
+  "sections": [
+    {
+      "heading": "公共参与包括实际服务条件",
+      "paragraphs": [
+        {
+          "text": "无障碍环境建设公开文本关注公共服务场所和文化场馆的设施与服务；社会参与指导意见强调提升活动参与便利性。",
+          "sourceIds": [
+            "access",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "从自己实际想做的事出发",
+      "paragraphs": [
+        {
+          "text": "例如想听社区合唱活动而不想站立演出，可咨询活动场地是否安排听众席、是否允许旁听、如何进入现场。不要凭其他场地照片推断此次活动情况。",
+          "sourceIds": [
+            "social",
+            "access"
+          ]
+        },
+        {
+          "text": "假设老人想观赏书画展示而非动手创作，可以先询问有无观展区域和适合的参与形式。只记实际公告或组织方确认的内容，不根据活动主题推断每个参与者都需完成同一种动作。",
+          "sourceIds": [
+            "social",
+            "access"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把尚待核实的条件保留下来",
+      "paragraphs": [
+        {
+          "text": "记录活动地点、当期介绍和组织者答复。必要时由本人或同行家人向现场工作人员询问适当协助；不据座位数量推断活动安全或适合任何具体健康状态。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

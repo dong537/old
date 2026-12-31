@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-community-event-no-smartphone-alternative",
+  "slug": "eldercare-community-event-no-smartphone-alternative",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区活动用二维码展示资料，如何为不习惯扫码的老人了解内容？",
+  "summary": "先查举办单位是否还提供纸质、电话或现场说明，再由本人选择阅读方式。扫码只是获取信息的一种入口，不应变成家庭参与的唯一前提。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "二维码",
+    "社区活动",
+    "人工说明"
+  ],
+  "sections": [
+    {
+      "heading": "传统服务与数字方式可以并存",
+      "paragraphs": [
+        {
+          "text": "2020年适老化实施方案强调保留传统方式，2025年养老社会参与指导意见也关注扩大参与便捷性。活动资料如果主要放在二维码内，不代表所有人都习惯这种方式。",
+          "sourceIds": [
+            "digital",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "可以问活动方的具体内容",
+      "paragraphs": [
+        {
+          "text": "请举办者说明二维码是活动介绍、报名还是签到入口；询问能否当面解释地点和日期、是否有打印的通知。不要随意扫描来历不明的码替他人提交身份信息。",
+          "sourceIds": [
+            "digital",
+            "access"
+          ]
+        },
+        {
+          "text": "例如二维码页面包含活动说明和报名表两个不同入口时，家属可以先复述说明，请本人决定是否需要进一步报名；不能因已经打开链接就宣称报名成功。拒绝扫码也可询问正式线下方式。",
+          "sourceIds": [
+            "digital",
+            "access"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "帮助阅读也保留本人选择",
+      "paragraphs": [
+        {
+          "text": "在本人同意下整理必要的活动信息，并保留原举办方的联系入口。是否报名由本人决定，是否需要扫码或其他步骤以活动方实际说明为准。",
+          "sourceIds": [
+            "social",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

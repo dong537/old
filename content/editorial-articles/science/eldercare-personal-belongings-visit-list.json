@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-personal-belongings-visit-list",
+  "slug": "eldercare-personal-belongings-visit-list",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "家人带生活用品到养老机构，怎样先确认物品交接规则？",
+  "summary": "在带物品去机构前，先问老人本人想要什么，再联系接待人员确认接收范围、交接方式及不适合直接带入的物品。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "物品交接",
+    "养老院探访",
+    "家庭沟通"
+  ],
+  "sections": [
+    {
+      "heading": "接待中有物品交接环节",
+      "paragraphs": [
+        {
+          "text": "养老机构接待服务规范涉及探视人员携带物品的管理。服务信息公开指南也将服务项目、资源及相关说明列为可了解内容。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要用自己的清单替代老人意见",
+      "paragraphs": [
+        {
+          "text": "例如日常更换的眼镜盒、普通书籍、相片或衣物，可先问本人是否需要，何处存放、是否已有。对于机构不熟悉的物品，先问其管理方式，不直接放在共同空间。",
+          "sourceIds": [
+            "receive",
+            "living"
+          ]
+        },
+        {
+          "text": "可让本人先圈出确实需要的三件物品，例如一本书、普通换洗衣物和喜欢的相框，再用机构允许的交接渠道联系。没有确认的礼物不一定要带；礼物数量也不代表陪伴质量。",
+          "sourceIds": [
+            "receive",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "交接记录只写必要内容",
+      "paragraphs": [
+        {
+          "text": "记日期、物品名称及数量、接收部门或实际交给谁。涉及药品、食品特殊需求或贵重物件，应另按机构正式程序和专业人员意见处理，不由这份普通物品表决定。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    }
+  ]
+}

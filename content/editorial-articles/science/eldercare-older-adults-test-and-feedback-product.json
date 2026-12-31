@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-older-adults-test-and-feedback-product",
+  "slug": "eldercare-older-adults-test-and-feedback-product",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区组织老年用品体验活动，怎样收集老人对普通产品的真实感受？",
+  "summary": "体验普通非医疗产品时，可让参与者自行选择一个低风险操作并说明感受，再按其原话记录需要改进的环节。不用年龄或完成速度排名。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年用品体验",
+    "用户反馈",
+    "适老设计"
+  ],
+  "sections": [
+    {
+      "heading": "体验应贴近使用者",
+      "paragraphs": [
+        {
+          "text": "银发经济意见关注产品供给及体验，信息适老化实施方案提出不同背景和生活习惯人群的差异化需求。单一的统一任务未必反映所有人日常场景。",
+          "sourceIds": [
+            "silver",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一种可行的记录格式",
+      "paragraphs": [
+        {
+          "text": "例如体验普通大字日历，可匿名记录“日期好找／翻页不习惯／想试另一种版式”，并注明所体验的产品版本。只记录真实参与者主动同意表达的反馈。",
+          "sourceIds": [
+            "digital",
+            "social"
+          ]
+        },
+        {
+          "text": "示例反馈表只需三栏：产品版本、本人愿意尝试的普通任务、实际感受。也给“未尝试／不愿参与”留一个选项，不替未参加者打分，不以一张活动合照证明所有人认可。",
+          "sourceIds": [
+            "digital",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要把体验夸大成测试报告",
+      "paragraphs": [
+        {
+          "text": "几个参与者说好用不能证明产品安全、治疗有效或适合全国老人。医疗、安全和专业辅具评价需独立方法与资质，本篇仅讨论日常产品交流体验。",
+          "sourceIds": [
+            "silver",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "silver",
+      "title": "国务院办公厅《关于发展银发经济增进老年人福祉的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/15/511180/article.html",
+      "observedAt": "2024-01-15",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

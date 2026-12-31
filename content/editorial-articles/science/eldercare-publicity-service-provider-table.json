@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-publicity-service-provider-table",
+  "slug": "eldercare-publicity-service-provider-table",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "看养老机构的服务提供表，如何把人员、地点和服务项目对应起来？",
+  "summary": "同一份公开表里，服务项目、服务地点和相关人员各自有不同含义。阅读时要逐行对应，而不是把某个项目的人员或场地套到整个机构上。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公开服务表",
+    "服务人员",
+    "服务地点"
+  ],
+  "sections": [
+    {
+      "heading": "表格的行是阅读单位",
+      "paragraphs": [
+        {
+          "text": "MZ/T 241—2025的参考表把服务内容、场所、人员和对象列为独立列。举例说，文化娱乐活动与日常照料的组织者可能不同。",
+          "sourceIds": [
+            "infopdf",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "避免跨行拼接",
+      "paragraphs": [
+        {
+          "text": "假如表中活动室和照料单元各有对应项目，不能只因两个词出现在同一页就认为同一个工作人员提供全部服务。可在笔记中只抄关注项目所在行，再注明自己不明白的栏。",
+          "sourceIds": [
+            "infopdf",
+            "living"
+          ]
+        },
+        {
+          "text": "例如从公开表抄出“文化娱乐—活动室—活动组织者”，再在备注栏写“想了解周末安排”，而不是把另一行照料人员的信息补进来。此例仅说明阅读列的关系，并非实际排班。",
+          "sourceIds": [
+            "infopdf",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "缺少字段时怎样继续",
+      "paragraphs": [
+        {
+          "text": "若有项目名但没有具体地点或日程，请从接待渠道询问实际安排，也可询问能否提供较完整的项目明细。不能把公开信息缺项直接认定为不存在。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}
