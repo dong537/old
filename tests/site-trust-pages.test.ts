@@ -1,6 +1,15 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
+import { SITE_ICP_NUMBER, SITE_ICP_URL } from '../lib/site-brand';
+
+test('the shared footer ends with the verified ICP filing link', async () => {
+  const layout = await readFile('app/layout.tsx', 'utf8');
+
+  assert.equal(SITE_ICP_NUMBER, '鲁ICP备2026077836号-1');
+  assert.equal(SITE_ICP_URL, 'https://beian.miit.gov.cn/');
+  assert.match(layout, /<div className="site-footer-record site-shell">\s*<a href=\{SITE_ICP_URL\}[^>]*>\{SITE_ICP_NUMBER\}<\/a>\s*<\/div>\s*<\/footer>/);
+});
 
 test('footer links to a factual About page and the existing correction status page', async () => {
   const layout = await readFile('app/layout.tsx', 'utf8');

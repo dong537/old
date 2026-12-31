@@ -192,6 +192,8 @@
 .site-footer-brand { font-size: 22px; }
 .site-footer-main p { margin: 12px 0 0; font-size: 14px; line-height: 1.8; color: #d3cfcf; }
 .site-footer-main p.site-footer-note { font-size: 13px; color: #c6c1c1; }
+.site-footer-record { border-top: 1px solid #615e5e; padding-bottom: 8px; text-align: center; font-size: 13px; }
+.site-footer-record a { display: inline-flex; align-items: center; min-height: 44px; color: #d3cfcf; }
 .site-footer-main nav { display: grid; grid-template-columns: repeat(2,auto); align-content: start; gap: 0 32px; }
 .site-footer-main nav a { display: flex; align-items: center; min-height: 44px; font-size: 14px; }
 @media (min-width: 1024px) {

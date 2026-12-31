@@ -10,7 +10,7 @@ import { getReferenceProvinceManifest } from '@/lib/institution-reference-static
 import { BackToTop } from '@/components/BackToTop';
 import { privatePreview } from '@company-data';
 import { catalog } from '@/lib/catalog';
-import { SITE_NAME } from '@/lib/site-brand';
+import { SITE_ICP_NUMBER, SITE_ICP_URL, SITE_NAME } from '@/lib/site-brand';
 import { listPublishedEditorialArticles } from '@/lib/editorial-content';
 import { industryChainPath } from '@/lib/industry-chain';
 import { publishedIndustryChainRecords } from '@/lib/industry-chain-static';
@@ -57,6 +57,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <div className="site-footer-main site-shell">
         <div><Link href={'/'} className="site-footer-brand">{SITE_NAME}</Link><p>整理养老机构线索、地方官方来源与登记主体候选。<br />入住前，请核对实际服务、费用与签约主体。</p><p className="site-footer-note">本站为独立资料整理项目；机构状态、床位和收费请以机构及主管部门最新信息为准。</p></div>
         <nav aria-label="页脚导航"><Link href={'/'}>返回首页</Link><Link href={'/quanguo/cankao/'}>全国机构线索</Link><Link href={'/quanguo/laiyuan/'}>官方来源</Link><Link href={'/quanguo/zhuti/'}>登记主体</Link><Link href={'/quanguo/gongshang/'}>可信工商</Link>{hasPublishedIndustryChainRecords && <Link href={industryChainPath}>养老产业链资料</Link>}<Link href={'/about/'}>关于本站</Link><Link href={'/rules/'}>来源与方法</Link><Link href={'/corrections/'}>资料纠错</Link></nav>
+      </div>
+      <div className="site-footer-record site-shell">
+        <a href={SITE_ICP_URL} target="_blank" rel="noopener noreferrer">{SITE_ICP_NUMBER}</a>
       </div>
     </footer>
     <BackToTop />
