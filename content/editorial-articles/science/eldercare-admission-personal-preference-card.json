@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-admission-personal-preference-card",
+  "slug": "eldercare-admission-personal-preference-card",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院生活照料沟通时，怎样描述老人原有的起居习惯？",
+  "summary": "先询问老人想保留的日常习惯，例如称呼、阅读、作息偏好；它们可以作为与机构商量服务安排的个人资料，而非医学评估或服务指令。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "生活习惯",
+    "个人偏好",
+    "养老沟通"
+  ],
+  "sections": [
+    {
+      "heading": "起居照料并不是一张统一时间表",
+      "paragraphs": [
+        {
+          "text": "2026年市场监管总局对生活照料标准的解读提到需求评估、个人化服务和起居照料等内容。尊重日常习惯有助于工作人员理解真实需求。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "怎样写成简短偏好卡",
+      "paragraphs": [
+        {
+          "text": "可记录本人习惯的称呼、通常愿意阅读的时段、是否喜欢安静环境、喜欢的日常活动，以及不希望他人随意触碰的个人物品。先问本人同意，并留一栏给其后续修正。",
+          "sourceIds": [
+            "living",
+            "social"
+          ]
+        },
+        {
+          "text": "偏好可以写成第一人称，例如“我平常饭后喜欢读一会儿书”“我更喜欢别人先叫我的名字”。这种说法比家属给老人贴“安静型”之类标签具体，也给本人保留修改机会。",
+          "sourceIds": [
+            "living",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用途有边界",
+      "paragraphs": [
+        {
+          "text": "把偏好卡交给已确认的服务人员讨论可行安排，不能用它绕过服务机构评估、专业照护要求或替代实际记录。与健康相关的特殊需求应由专业人员按真实情况沟通。",
+          "sourceIds": [
+            "living",
+            "receive"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

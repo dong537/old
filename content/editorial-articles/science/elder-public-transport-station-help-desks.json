@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "elder-public-transport-station-help-desks",
+  "slug": "elder-public-transport-station-help-desks",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老年人第一次去陌生地铁站，怎样查找人工问询和无障碍服务信息？",
+  "summary": "出发前先核对实际车站、入口及运营方公布的问询渠道；到站后按现场指引了解服务。不要只凭另一座车站的攻略判断本站条件。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公共交通",
+    "地铁问询",
+    "适老出行"
+  ],
+  "sections": [
+    {
+      "heading": "车站信息不只是线路图",
+      "paragraphs": [
+        {
+          "text": "无障碍环境建设有关公开规定将公共交通的咨询引导、等候和信息提示等服务纳入便利措施，2020年适老化方案也强调保留适合老年人的传统渠道。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "行程卡可以写什么",
+      "paragraphs": [
+        {
+          "text": "记下本人实际乘坐线路、车站全称、拟到达的出入口以及官方运营方联系信息。若想知道电梯或问询点在哪里，应查该站当前服务说明而不是只转发通用线路图。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        },
+        {
+          "text": "行程提示卡上可分三项：实际站名和线路；运营方公布的问询入口；尚未确认的通行信息。不要把手机地图推荐的出口当成已确认的人工服务位置，若有变更以现场指引为准。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "现场仍要确认实际情况",
+      "paragraphs": [
+        {
+          "text": "设施开放及服务人员安排可能变化。需要何种协助由本人表达，工作人员按本站情况介绍。行程卡用于找到信息，不是对某条路线无障碍可达的保证。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

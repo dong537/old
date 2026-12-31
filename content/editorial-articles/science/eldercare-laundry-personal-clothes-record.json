@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-laundry-personal-clothes-record",
+  "slug": "eldercare-laundry-personal-clothes-record",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院洗衣服务怎样询问处理流程，避免衣物记混？",
+  "summary": "不同机构可能有集中或其他洗涤安排。入住前询问衣物交接、标识和归还的办法，按本人同意记录需要特殊说明的日常衣物。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老院洗衣",
+    "洗涤服务",
+    "物品交接"
+  ],
+  "sections": [
+    {
+      "heading": "洗涤属于服务事项",
+      "paragraphs": [
+        {
+          "text": "全国标准信息公共服务平台列有专门的《养老机构洗涤服务规范》，养老服务资源公开指引也涉及清洁卫生等服务。具体衣物交接方式需看机构当期说明。",
+          "sourceIds": [
+            "wash",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "适合提前了解的三个环节",
+      "paragraphs": [
+        {
+          "text": "问普通换洗衣物放在哪里、如何识别个人衣物、何时或如何取回；若本人有珍惜的衣物，可先询问是否适用于机构的常规洗涤流程。不要将重要证件误放进待洗物品。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        },
+        {
+          "text": "举例：一件日常外套的记录可以是“灰色外套｜本人确认需送洗｜交接日期待记”。若机构使用统一方式标记衣物，就询问如何配合，不把未经允许的标签贴在他人的衣物上。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "简明记录就够用",
+      "paragraphs": [
+        {
+          "text": "与老人共同列出需要核对的几件普通衣物，机构若有自己的标签与交接办法，以正式说明为准。发现衣物不符时记具体物品和日期，而不是先认定有人拿走。",
+          "sourceIds": [
+            "living",
+            "guide"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wash",
+      "title": "全国标准信息公共服务平台：《养老机构洗涤服务规范》",
+      "type": "official",
+      "url": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=D7B674CDFE91A05AE05397BE0A0A8835",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    }
+  ]
+}

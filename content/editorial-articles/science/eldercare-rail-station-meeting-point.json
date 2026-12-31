@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-rail-station-meeting-point",
+  "slug": "eldercare-rail-station-meeting-point",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "重点旅客服务收到确认后，为什么还要记清实际车站的会合地点？",
+  "summary": "铁路服务有特定办理范围和交接安排。已确认服务的家庭仍应核实实际乘车站、会合地点及官方联系渠道，并在变更行程时及时确认信息。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "铁路会合点",
+    "重点旅客",
+    "交接信息"
+  ],
+  "sections": [
+    {
+      "heading": "服务地点是重要组成",
+      "paragraphs": [
+        {
+          "text": "12306的公开说明涉及车站进出站及在途服务区域，预约服务页也要求准确填写实际车站和车次。单有车次号码并不足以描述会合地点。",
+          "sourceIds": [
+            "rail",
+            "railapply"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "写成可读的会合卡",
+      "paragraphs": [
+        {
+          "text": "可按“实际出发站｜官方指定会合地点｜工作人员确认的联系方式｜对应服务状态”记录，把车站相似名称与站内区域区分。如果尚未得到确认，不自行填写猜测位置。",
+          "sourceIds": [
+            "rail",
+            "railapply"
+          ]
+        },
+        {
+          "text": "例如同一城市有多处车站时，先仔细核对实际站名，不能只写“市中心火车站”。保存工作人员明确说明的地点后，请本人自己读一遍，是否需要再次询问由官方服务渠道确认。",
+          "sourceIds": [
+            "rail",
+            "railapply"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "行程变化需再核对",
+      "paragraphs": [
+        {
+          "text": "如车票改签、改变车站或不再需要原服务，应查铁路官方渠道如何变更对应服务。会合流程和适用条件由铁路当期规则决定，不能把旧纸条视为新行程的确认。",
+          "sourceIds": [
+            "rail",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rail",
+      "title": "中国铁路12306：《特殊重点旅客服务》",
+      "type": "official",
+      "url": "https://kyfw.12306.cn/otn/gonggao/specialKeyPassengers.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "railapply",
+      "title": "中国铁路12306：特殊重点旅客预约服务说明",
+      "type": "official",
+      "url": "https://kyfw.12306.cn/otn/view/icentre_qxyyInfo.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

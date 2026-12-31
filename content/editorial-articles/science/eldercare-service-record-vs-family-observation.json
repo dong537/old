@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-service-record-vs-family-observation",
+  "slug": "eldercare-service-record-vs-family-observation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老服务记录与家属探望时的观察，为什么要分开记？",
+  "summary": "机构服务记录、老人本人的叙述和家属偶尔见到的情况是不同来源。区分它们，能避免把某个时点的观察误写成每天发生的事情。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "服务记录",
+    "家属观察",
+    "信息来源"
+  ],
+  "sections": [
+    {
+      "heading": "来源不同，能证明的事项也不同",
+      "paragraphs": [
+        {
+          "text": "生活照料标准的解读涉及实施、总结和评价等流程，信息公开标准关注可核实说明。家属一次到访只能提供当时观察，并非完整的服务过程资料。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "可用一张三栏笔记",
+      "paragraphs": [
+        {
+          "text": "第一栏写本人愿意表达的生活感受；第二栏写家属亲眼看到的具体事项及日期；第三栏写机构正式答复或可公开的资料。无法确认其余时段的情况就留下空白。",
+          "sourceIds": [
+            "living",
+            "receive"
+          ]
+        },
+        {
+          "text": "例如家属星期六看到老人读书，笔记可写“周六下午看见本人在阅览区读书”，本人另说工作日也来过就单列为本人叙述。这样的记录比写“每天读书”更准确。",
+          "sourceIds": [
+            "living",
+            "receive"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查阅边界要尊重私人信息",
+      "paragraphs": [
+        {
+          "text": "与工作人员沟通本人同意的事宜，询问怎样通过适当方式核对记录，不拍摄他人资料或转发未经同意的记录。分开来源不是为了打分，而是便于聚焦实际问题。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-home-service-provider-identity-confirmation",
+  "slug": "eldercare-home-service-provider-identity-confirmation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "约到一项居家养老服务之后，怎样确认负责上门的是哪家服务单位？",
+  "summary": "社区站点介绍服务、平台接受咨询与实际上门服务单位不一定相同。服务开始前确认正式提供方、联系方式和当次安排，有助于家庭保持清晰沟通。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居家服务",
+    "服务提供方",
+    "上门确认"
+  ],
+  "sections": [
+    {
+      "heading": "服务供给有多个环节",
+      "paragraphs": [
+        {
+          "text": "国家居家养老上门规范对服务组织、人员和准备流程作出说明，深化养老服务改革意见也提出多种供给主体和社区资源连接。",
+          "sourceIds": [
+            "home",
+            "reform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按身份而非电话来辨认",
+      "paragraphs": [
+        {
+          "text": "可问此次由哪家组织负责服务、从哪个公开渠道确认安排、来访人员如何按照机构程序介绍身份。把社区咨询处与实际提供单位分列，不将介绍人当作服务人员。",
+          "sourceIds": [
+            "home",
+            "guide"
+          ]
+        },
+        {
+          "text": "家庭便签可列“介绍服务的社区站点、负责提供的机构、目前确认的事项、下一步联系入口”。当同一项目由不同单位提供时，以这次正式确认的提供方为记录对象，而非默认全部相同。",
+          "sourceIds": [
+            "home",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "有疑问先确认再约时间",
+      "paragraphs": [
+        {
+          "text": "如果家属收到与原定安排不一致的消息，先向已知正式服务渠道核对项目、日期和人员安排。不要把房屋钥匙、验证码或私人信息当作普通咨询内容。",
+          "sourceIds": [
+            "home",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "title": "民政部：《居家养老上门服务基本规范》国家标准发布",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202310/22/508577/article.html",
+      "observedAt": "2023-10-22",
+      "referenceFileName": null
+    },
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

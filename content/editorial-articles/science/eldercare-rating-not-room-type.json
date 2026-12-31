@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-rating-not-room-type",
+  "slug": "eldercare-rating-not-room-type",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构等级高，就一定有老人喜欢的房间类型吗？",
+  "summary": "机构评定反映一组综合能力指标，不是某一类房间的库存表，也不能直接回答个人是否适合。看等级资料后，还要单独确认生活环境和具体安排。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老机构等级",
+    "房型",
+    "公开信息"
+  ],
+  "sections": [
+    {
+      "heading": "等级与房间属于不同信息",
+      "paragraphs": [
+        {
+          "text": "国家标准GB/T 37276—2018涉及养老机构综合分级；其评定内容涵盖环境、设施、管理和服务。服务信息公开指南将居室床位情况作为单独的信息项。",
+          "sourceIds": [
+            "gradepdf",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要把综合指标换成个人结论",
+      "paragraphs": [
+        {
+          "text": "假设家人在两处机构间考虑安静的居住空间，等级记录可以作为了解背景的资料，却不能说明某一间房是否朝向合意、是否愿意与他人同住或有没有可选择的房间。",
+          "sourceIds": [
+            "grade",
+            "info"
+          ]
+        },
+        {
+          "text": "可以把两张记录分开：评定资料记录机构名称、等级发布方及时间；生活偏好记录老人本人希望独住或共住、可选择的楼层以及现场参观所见。两者不合并成排名分数。",
+          "sourceIds": [
+            "grade",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "怎样把两个问题分别问清",
+      "paragraphs": [
+        {
+          "text": "先确认评定结果对应的具体机构和资料，再询问当期能了解哪些房型、公共空间位置和房间安排。让老人本人参与选择，不将等级作为对任何机构服务质量的个人保证。",
+          "sourceIds": [
+            "gradepdf",
+            "receive"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gradepdf",
+      "title": "GB/T 37276—2018《养老机构等级划分与评定》（泰安市政府公开全文）",
+      "type": "official",
+      "url": "https://tsgw.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=d339a03007e247afacb562efde665176.pdf#page=5",
+      "observedAt": "2018-12-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "grade",
+      "title": "国家标准公开系统：GB/T 37276-2018《养老机构等级划分与评定》",
+      "type": "official",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DDB955F6E857C91A6534921ACF8725CA",
+      "observedAt": "2018-12-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

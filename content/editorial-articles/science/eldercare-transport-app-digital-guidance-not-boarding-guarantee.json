@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-transport-app-digital-guidance-not-boarding-guarantee",
+  "slug": "eldercare-transport-app-digital-guidance-not-boarding-guarantee",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人不熟悉手机乘车信息，家属怎样整理纸质行程提示而不替本人确认服务？",
+  "summary": "将实际乘车信息和正式咨询方式整理成容易读懂的提示卡；车票、行程提示和另行申请的服务各自有不同用途，不能互相替代。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "纸质行程卡",
+    "出行提示",
+    "适老沟通"
+  ],
+  "sections": [
+    {
+      "heading": "线上与传统方式并行是建设方向",
+      "paragraphs": [
+        {
+          "text": "国务院办公厅适老化实施方案关注出行场景的人工与传统服务方式；12306公开说明也单独介绍了有关旅客服务预约。",
+          "sourceIds": [
+            "digital",
+            "rail"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "提示卡可以写非常具体的信息",
+      "paragraphs": [
+        {
+          "text": "让本人核对日期、实际出发地、目的地和官方问询渠道；如果存在额外确认的服务，再注明其正式状态。卡片不填写账户密码或不需要展示的完整身份信息。",
+          "sourceIds": [
+            "railapply",
+            "digital"
+          ]
+        },
+        {
+          "text": "制作提示卡时可先请老人读出实际出发站和计划时间，如果他希望使用手机或纸质方式，则照本人偏好选择。对于额外协助安排，记官方答复状态，不把家人写的纸条当作工作人员确认。",
+          "sourceIds": [
+            "railapply",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "它不是入场或服务凭证",
+      "paragraphs": [
+        {
+          "text": "纸质提示仅帮助理解行程，仍需按当期运输规定携带实际乘车所需材料。若行程发生变化，重新核对日期、地点及正式服务状态。",
+          "sourceIds": [
+            "rail",
+            "railapply"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "rail",
+      "title": "中国铁路12306：《特殊重点旅客服务》",
+      "type": "official",
+      "url": "https://kyfw.12306.cn/otn/gonggao/specialKeyPassengers.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "railapply",
+      "title": "中国铁路12306：特殊重点旅客预约服务说明",
+      "type": "official",
+      "url": "https://kyfw.12306.cn/otn/view/icentre_qxyyInfo.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    }
+  ]
+}

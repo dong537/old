@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-senior-community-service-public-notice-date-scope",
+  "slug": "eldercare-senior-community-service-public-notice-date-scope",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区养老服务公告写着“本街道”，为什么不能直接套用到同城其他街道？",
+  "summary": "公共服务公告往往同时含地理范围、发布单位和适用事项。即使同一城市，各服务点的资源和当期安排也可能不同，不能把一处说明当成全城统一规则。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区养老",
+    "公告范围",
+    "街道查询"
+  ],
+  "sections": [
+    {
+      "heading": "服务网络有不同地域节点",
+      "paragraphs": [
+        {
+          "text": "深化养老服务改革意见将街道、社区等层级作为区域服务网络的一部分，全国养老服务信息平台也支持区域、服务点位与事项信息查询。",
+          "sourceIds": [
+            "reform",
+            "platform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何建立范围记录",
+      "paragraphs": [
+        {
+          "text": "抄录公告时保留完整标题、发布单位、日期及所述街道或社区名称。若只看到转发截图，先寻找原发布方，不直接复制其中的服务时间、地址或其他条件给别的社区。",
+          "sourceIds": [
+            "platform",
+            "search"
+          ]
+        },
+        {
+          "text": "可在转给家人的通知前加一行“来源：某街道正式公告；核对：本日；是否适用自己的社区：待确认”。即便邻近街道有相似项目，也不复制其服务范围或受理条件。",
+          "sourceIds": [
+            "platform",
+            "search"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "找自己所在的官方服务入口",
+      "paragraphs": [
+        {
+          "text": "通过正式社区渠道询问本地实际安排，其他地区公告仅提供参考问题。本篇不判断补贴资格、服务费用或办理结果；相关事项应以本地主管部门当前规定为准。",
+          "sourceIds": [
+            "platform",
+            "reform"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》（生态环境部转载）",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2025-01-08",
+      "referenceFileName": null
+    },
+    {
+      "id": "platform",
+      "title": "北京市政府门户转载北京日报：全国养老服务信息平台上线 与“银龄行动”平台一键关联",
+      "type": "reference",
+      "url": "https://www.beijing.gov.cn/ywdt/zybwdt/202411/t20241121_3946807.html",
+      "observedAt": "2024-11-21",
+      "referenceFileName": null
+    },
+    {
+      "id": "search",
+      "title": "中国政府网《给爸妈找养老院，来这个官方平台》（福建民政厅转载）",
+      "type": "official",
+      "url": "https://mzt.fj.gov.cn/gk/wpldq/202501/t20250103_6602153.htm",
+      "observedAt": "2025-01-03",
+      "referenceFileName": null
+    }
+  ]
+}

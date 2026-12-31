@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-transit-accessible-toilet-information",
+  "slug": "eldercare-transit-accessible-toilet-information",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "带老人参加外出活动，如何提前了解公共卫生间的信息？",
+  "summary": "可从场馆官方服务说明询问卫生间所在楼层、可使用的无障碍设施及人工指引。不同场所配置不同，不能从地图上的统一图标判断实际使用情况。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公共卫生间",
+    "无障碍场所",
+    "出行核实"
+  ],
+  "sections": [
+    {
+      "heading": "设施图标不是完整信息",
+      "paragraphs": [
+        {
+          "text": "无障碍环境建设公开文本将建筑附属设施和公共服务纳入便利方向。民航西北地区公开的适老改进案例也提到了具体机场对第三卫生间等设施的改造。",
+          "sourceIds": [
+            "access",
+            "airport"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先询问位置和开放安排",
+      "paragraphs": [
+        {
+          "text": "如果老人希望事先知道卫生间位置，可在场馆公布平面图查活动区附近的位置，向服务台了解实际开放情况和可获得的指引。不要假定每个场馆都有同一种设施。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        },
+        {
+          "text": "比如活动介绍只写地点为某文化馆，而没有设施位置，可先询问公共卫生间是否位于本活动楼层，工作人员从何处介绍当前设施。不要在家庭清单写入猜测的“每层都有”。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "根据本人需要沟通",
+      "paragraphs": [
+        {
+          "text": "把地点和当前说明记录给本人，必要时向工作人员询问可提供的协助，而不是由家属凭图标决定怎样使用设备。本文仅讨论公共信息获取，不提供设施使用或安全操作指导。",
+          "sourceIds": [
+            "access",
+            "airport"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "airport",
+      "title": "中国民航西北地区管理局：升级适老化服务举措，西北民航着力满足老年人航空出行需求",
+      "type": "official",
+      "url": "https://xb.caac.gov.cn/XB_XWZX/XB_DQYW/202412/t20241219_226161.html",
+      "observedAt": "2024-12-19",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

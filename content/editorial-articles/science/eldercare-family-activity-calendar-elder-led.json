@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-family-activity-calendar-elder-led",
+  "slug": "eldercare-family-activity-calendar-elder-led",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "家庭怎样制作一张由老人自己决定内容的每周文娱安排表？",
+  "summary": "用本人愿意参加的活动作为日历内容，保留空白和临时改变的机会。它用于帮助家人理解兴趣与安排，不是对活动完成率的考核。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "家庭文娱",
+    "每周安排",
+    "老人选择"
+  ],
+  "sections": [
+    {
+      "heading": "参与是为了本人有选择",
+      "paragraphs": [
+        {
+          "text": "新时代老龄工作意见关注老年人精神文化生活，2025年社会参与指导意见鼓励多种参与途径。家庭支持可以从本人喜欢的内容出发。",
+          "sourceIds": [
+            "ageing",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不必排满七天",
+      "paragraphs": [
+        {
+          "text": "例如本人选择某天下午看看旧电影、另一天和邻居聊天，家属可把实际想法写入日历，标明已经确认的外部活动安排。未决定的日子留白，不为追求规律性强行加项目。",
+          "sourceIds": [
+            "social",
+            "digital"
+          ]
+        },
+        {
+          "text": "日历示例可以仅有两个自选格，例如星期一“读报，时间自己定”、星期五“了解社区活动，待确认”。一周结束后本人想删掉哪项就删掉，不补写没有发生的活动。",
+          "sourceIds": [
+            "social",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "每周可以修改",
+      "paragraphs": [
+        {
+          "text": "请本人评价这张表是否易读、是否愿意保留某个活动，并优先删掉自己不喜欢的安排。若涉及健康活动强度或疾病相关问题，应请专业人员判断，日历不承担此类用途。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

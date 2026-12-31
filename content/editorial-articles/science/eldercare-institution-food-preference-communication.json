@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-institution-food-preference-communication",
+  "slug": "eldercare-institution-food-preference-communication",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人住养老机构后，如何把平日的饮食口味偏好说清楚？",
+  "summary": "表述熟悉的口味、用餐方式和个人文化饮食偏好，可以让机构了解日常习惯；具体饮食安排还要由实际服务人员结合专业要求决定。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "膳食沟通",
+    "口味偏好",
+    "机构生活"
+  ],
+  "sections": [
+    {
+      "heading": "膳食服务不是只有菜单名称",
+      "paragraphs": [
+        {
+          "text": "养老机构服务公开参考表将膳食服务的内容、地点及人员分别说明，市场监管总局对生活照料标准的解读也强调个性化服务。",
+          "sourceIds": [
+            "infopdf",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录本人平日愿意吃什么",
+      "paragraphs": [
+        {
+          "text": "例如偏好熟悉的地方口味、是否更喜欢集体用餐、哪些普通食物不喜欢，可由本人描述并确认。不要由家人自行制定治疗性饮食方案或把不喜欢误当医学禁忌。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        },
+        {
+          "text": "把“喜欢家乡常见菜式”和“习惯在饭桌与人聊天”分开记录，前者是口味，后者是环境偏好。请本人确认表述，再询问机构当前能提供的普通选择，不要求工作人员保证具体菜单。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "让服务人员确认能否安排",
+      "paragraphs": [
+        {
+          "text": "把偏好单用于沟通，与专业人员核对实际可提供的膳食形式。涉及吞咽、过敏、疾病饮食及营养治疗，应由相应专业人员处理；本文仅提供日常沟通方式。",
+          "sourceIds": [
+            "infopdf",
+            "living"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    }
+  ]
+}

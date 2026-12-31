@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-map-pin-not-service-site-access",
+  "slug": "eldercare-map-pin-not-service-site-access",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老地图显示机构就在附近，为什么仍要核对实际入口？",
+  "summary": "地图点位适合初筛位置，却不能完整反映院门、访客入口和建筑之间的行走安排。第一次实地参观前，应从机构接待渠道确认到达地点。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老地图",
+    "实际入口",
+    "参观准备"
+  ],
+  "sections": [
+    {
+      "heading": "地图解决的是位置线索",
+      "paragraphs": [
+        {
+          "text": "全国养老服务信息平台上线资料介绍了养老服务点位展示，民政部查询也包含地址字段。点位与文字地址能相互核对，但不必然包含访客进入建筑的完整路线。",
+          "sourceIds": [
+            "platform",
+            "query"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "举个找错门的示例",
+      "paragraphs": [
+        {
+          "text": "假设同一街区有多栋建筑和多个出入口，把地图上的点当作集合位置可能导致走错门。家庭可将“机构公开地址”和“接待人员确认的访客入口”分开，不擅自保存其他住养老人的房间信息。",
+          "sourceIds": [
+            "receive",
+            "access"
+          ]
+        },
+        {
+          "text": "当机构介绍同时列有车行入口与步行入口时，可把这两处当作不同的位置线索，不直接将公开收件地址作为访客会合点。在出门前将正式指引转成老人本人容易阅读的一句话。",
+          "sourceIds": [
+            "receive",
+            "access"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "提前问的不是距离一个数",
+      "paragraphs": [
+        {
+          "text": "可问接待处位于哪栋建筑、从哪个门进入、何处会合、是否有人工指引。是否具备无障碍条件还须向实际场所确认，地图距离不能代替实地信息。",
+          "sourceIds": [
+            "receive",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "platform",
+      "title": "北京市政府门户转载北京日报：全国养老服务信息平台上线 与“银龄行动”平台一键关联",
+      "type": "reference",
+      "url": "https://www.beijing.gov.cn/ywdt/zybwdt/202411/t20241121_3946807.html",
+      "observedAt": "2024-11-21",
+      "referenceFileName": null
+    },
+    {
+      "id": "query",
+      "title": "民政部：全国养老机构信息查询（国家政务服务平台）",
+      "type": "official",
+      "url": "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-shared-brand-branch-name-check",
+  "slug": "eldercare-shared-brand-branch-name-check",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "同一个养老品牌下有几处养老院，如何避免认错分院？",
+  "summary": "先把机构全称、具体地址和所属地区对应起来，再看页面属于总部还是实际服务地点。品牌简称、集团宣传页和分院资料不应直接合并。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老品牌",
+    "分院核实",
+    "机构地址"
+  ],
+  "sections": [
+    {
+      "heading": "名称是一条线索，不是一组地址",
+      "paragraphs": [
+        {
+          "text": "全国养老机构信息查询提供名称、地区、地址等字段；民政行业标准的公开解读也把具体机构信息列为公开内容。一个共同品牌不能替代对每处服务地点的核实。",
+          "sourceIds": [
+            "query",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "制作分址核对卡",
+      "paragraphs": [
+        {
+          "text": "假设两处机构都使用某品牌简称，可将卡片做成“公开全称｜所在区｜具体街道地址｜接待入口”。从宣传页复制全称时保留分院名称，不只记品牌；如资料中地址不完整，先把它标成待核实。",
+          "sourceIds": [
+            "receive",
+            "query"
+          ]
+        },
+        {
+          "text": "例如第一次电话问到的地址是东区某街，地图却导航到西区另一处同名分址，就暂时不要合并两条记录。先请接待人员说出实际服务地点，并重新选择正确的访问路线。",
+          "sourceIds": [
+            "receive",
+            "query"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "到访前确认哪一处",
+      "paragraphs": [
+        {
+          "text": "把想访问的分院全称读给接待人员，复述地址和集合地点，询问是否在该处看房间与服务项目。不要因总部介绍了某项活动，就推断所有分院同样提供。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "query",
+      "title": "民政部：全国养老机构信息查询（国家政务服务平台）",
+      "type": "official",
+      "url": "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

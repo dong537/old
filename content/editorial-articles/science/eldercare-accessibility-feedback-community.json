@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-accessibility-feedback-community",
+  "slug": "eldercare-accessibility-feedback-community",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人想反馈社区公共空间不便，怎样提出清楚而非笼统的意见？",
+  "summary": "将具体地点、实际遇到的困难和本人希望改善的事项写下来，通过社区正式意见渠道反映。不要根据一张照片自行判断建筑或设备合规。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区意见",
+    "无障碍体验",
+    "养老参与"
+  ],
+  "sections": [
+    {
+      "heading": "居民体验是了解需求的材料",
+      "paragraphs": [
+        {
+          "text": "无障碍环境建设公开政策鼓励老年人代表参与意见征询及体验；支持老年人社会参与指导意见也强调参与公共事务。",
+          "sourceIds": [
+            "access",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "从一个真实场景出发",
+      "paragraphs": [
+        {
+          "text": "例如本人在某处寻找服务站时读不懂指引，可记录地点、日期及看不清的那条提示；若只是转述别人的情况，就写明是转述。无需公开其他居民相片或联系方式。",
+          "sourceIds": [
+            "access",
+            "social"
+          ]
+        },
+        {
+          "text": "如果自己尚未到访，不能写“这里没有服务指引”；可以记录“公开地图未说明指引位置，希望管理方告知”。若本人到过，则写实际观察日期与困惑，不延伸为对所有人的使用体验。",
+          "sourceIds": [
+            "access",
+            "social"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "提议可以小而具体",
+      "paragraphs": [
+        {
+          "text": "与社区商量能否增加容易找到的问询信息、清晰的服务说明或统一指引；最终方案由管理方结合实际条件研究。本文旨在整理体验意见，不是工程合规判定。",
+          "sourceIds": [
+            "access",
+            "ageing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

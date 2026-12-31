@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-staff-count-vs-current-roster",
+  "slug": "eldercare-staff-count-vs-current-roster",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构公布的工作人员总数，为什么不能直接当作每天的排班人数？",
+  "summary": "公开人员数量用于理解机构资源情况，具体时段的岗位安排和联系渠道需要另外确认。家属不宜从一个总数推导某位老人会得到多少时间的服务。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "人员数量",
+    "排班信息",
+    "机构资料"
+  ],
+  "sections": [
+    {
+      "heading": "总量与时间安排是不同口径",
+      "paragraphs": [
+        {
+          "text": "2019年养老服务质量信息公开指引把相关从业人员数量列入服务资源内容，2025年服务信息公开指南的解读则关注人员资质和项目明细。公开资源数未必对应每个时段的实际在岗情况。",
+          "sourceIds": [
+            "guide",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "询问岗位与联系方式即可",
+      "paragraphs": [
+        {
+          "text": "家庭如需了解晚上或周末某项普通生活服务的沟通安排，可问由什么岗位接收咨询、联络方式是什么。不要把人员总数除以床位数就推断个体服务时长，也不索取私人排班表。",
+          "sourceIds": [
+            "infopdf",
+            "receive"
+          ]
+        },
+        {
+          "text": "假设资料列有工作人员50人（为说明字段而假设），当中可能包含不同岗位和时段安排；不把该数字填写进“夜间值班人数”一栏。后者只有在有正式相应说明时才能记录。",
+          "sourceIds": [
+            "infopdf",
+            "receive"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "只记录核实过的答复",
+      "paragraphs": [
+        {
+          "text": "写明机构、所咨询项目、相应时间段及正式答复。工作人员可能轮换，是否适合某个专业照护需求应向机构和专业人员进一步咨询，本文仅解释数据阅读方式。",
+          "sourceIds": [
+            "info",
+            "living"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    }
+  ]
+}

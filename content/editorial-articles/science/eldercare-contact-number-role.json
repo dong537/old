@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-contact-number-role",
+  "slug": "eldercare-contact-number-role",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院公开的联系电话，是招生咨询还是住养老人家属联络处？",
+  "summary": "公开电话可能对应咨询接待或机构其他部门。找机构时和入住后联络的任务不同，应先问清号码负责的事项，并记下适合自己的正式联系渠道。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "机构电话",
+    "接待咨询",
+    "联系渠道"
+  ],
+  "sections": [
+    {
+      "heading": "同一个号码不一定处理所有事项",
+      "paragraphs": [
+        {
+          "text": "民政行业标准《养老机构接待服务基本规范》涉及多种接待渠道，包括电话、互联网和现场。服务信息公开指引也把意见反馈途径作为资料内容，因此不同入口可以承担不同任务。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "首次询问可用三个问题",
+      "paragraphs": [
+        {
+          "text": "这个号码是否负责了解入住候选资料？已经入住后如需确认生活安排，应联系哪个部门？意见建议有无专门渠道？对方若暂不知道，不要求接待人员判断专业服务，而请其告知对应负责部门。",
+          "sourceIds": [
+            "receive",
+            "guide"
+          ]
+        },
+        {
+          "text": "一种便签格式是：“服务项目咨询：公开接待电话；住后日常联系：向机构询问；意见反馈：机构公示栏”。没有核实的栏目留空，不从网上个人联系方式替代正式渠道。",
+          "sourceIds": [
+            "receive",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "分开保存而非转发全部号码",
+      "paragraphs": [
+        {
+          "text": "在家庭记录中给号码加用途标签，例如“公开咨询”“已入住后联络”“意见反馈入口”，不抄工作人员个人号码到公共群。电话号码变更时重新从机构公布的渠道核实。",
+          "sourceIds": [
+            "info",
+            "guide"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    }
+  ]
+}

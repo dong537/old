@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-agreement-service-name-clarification",
+  "slug": "eldercare-agreement-service-name-clarification",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老服务介绍里的简称看不懂，怎样向服务人员确认它具体指什么？",
+  "summary": "遇到服务简称，可请提供方用普通话解释项目包含什么、在哪开展和由谁负责。记录实际答复，而不是照名称推断服务细节。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "养老服务简称",
+    "项目解释",
+    "信息沟通"
+  ],
+  "sections": [
+    {
+      "heading": "名称只是入口",
+      "paragraphs": [
+        {
+          "text": "居家养老上门规范把不同服务内容与提供流程区分开；养老机构服务公开参考表亦按项目、地点、人员等栏描述。简称可能省略了这些细节。",
+          "sourceIds": [
+            "home",
+            "infopdf"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用一个场景检验理解",
+      "paragraphs": [
+        {
+          "text": "例如看到“委托服务”一词，先问机构实际可以接受哪些日常事项，谁负责接收和反馈，老人本人如何确认所需帮助。不要据此认为所有事务都可以委托，也不自动授权家人代办。",
+          "sourceIds": [
+            "home",
+            "info"
+          ]
+        },
+        {
+          "text": "写下原词“活动服务”后，可追问是介绍哪些活动、是否由机构组织、老人能从哪里看到安排。若解释只是口头介绍，备注日期，等下一次读到正式项目表再作对照，不擅自扩大项目范围。",
+          "sourceIds": [
+            "home",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把解释留给下一次沟通",
+      "paragraphs": [
+        {
+          "text": "记录机构原称谓、对方的口头解释及日期，再在公开项目表中核对。涉及医疗、财务或法律事项，仍应通过对应正式专业渠道，不能依据简称自行判断。",
+          "sourceIds": [
+            "infopdf",
+            "guide"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "title": "民政部：《居家养老上门服务基本规范》国家标准发布",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202310/22/508577/article.html",
+      "observedAt": "2023-10-22",
+      "referenceFileName": null
+    },
+    {
+      "id": "infopdf",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳民政公开原件）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf#page=7",
+      "observedAt": "2025-12-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    }
+  ]
+}

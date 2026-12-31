@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-community-noticeboard-activity-date",
+  "slug": "eldercare-community-noticeboard-activity-date",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区公告栏里有以前举办活动的照片，怎样区分过去的回顾与本期报名通知？",
+  "summary": "活动回顾说明曾经发生过某次活动；本期参与信息则需要看明确日期、未来场次和举办方确认。不能仅凭墙上的照片认为活动现在仍在开展。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区活动",
+    "公告识读",
+    "时间信息"
+  ],
+  "sections": [
+    {
+      "heading": "社会参与机会具有实际安排",
+      "paragraphs": [
+        {
+          "text": "支持老年人社会参与指导意见鼓励基层组织开展多种活动，但具体社区何时举办仍需以当期公告为准。信息方式应便于老人理解，不能把一篇回顾当作报名通知。",
+          "sourceIds": [
+            "social",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "看内容的目的和时间",
+      "paragraphs": [
+        {
+          "text": "回顾性内容往往描述已举行的事项；报名通知应帮助读者找到此次活动的名称、日期地点和联系入口。若墙上两类信息交错，可分别记录出处，不只摘标题。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        },
+        {
+          "text": "某照片写着“上一季度活动回顾”，旁边另一张纸才是本周安排。家庭可把回顾保存为兴趣线索，把本期公告抄入日程；如果下次日期未公布，就先问而不沿用过去日期。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查最新通知再决定",
+      "paragraphs": [
+        {
+          "text": "老人若对某次活动感兴趣，可以从主办方询问下一场是否计划开展及如何了解安排。未公布时就写待定，不把过去参加人数或合影当作未来名额。",
+          "sourceIds": [
+            "social",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

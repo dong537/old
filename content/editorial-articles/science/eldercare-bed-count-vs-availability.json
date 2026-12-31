@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-bed-count-vs-availability",
+  "slug": "eldercare-bed-count-vs-availability",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构资料中的床位总数，为什么不等于现在的空床？",
+  "summary": "床位数描述机构的容量口径，空余床位描述当下可供安排的资源。找养老院时，两者都应结合具体房间、所需服务和机构最新答复理解。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "床位数",
+    "空余床位",
+    "机构资料"
+  ],
+  "sections": [
+    {
+      "heading": "先区分两个字段",
+      "paragraphs": [
+        {
+          "text": "民政部提供的全国养老机构查询页列有床位数；2024年全国养老服务信息平台上线介绍则把空余床位作为服务站点展示信息之一。名称相近的两个数据项，回答的是不同问题。",
+          "sourceIds": [
+            "query",
+            "platform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "举个容易看错的情况",
+      "paragraphs": [
+        {
+          "text": "假设两家机构资料都显示100张床位（仅为说明格式），一家当前接待情况未公开，另一家告知某类房间还有余位。不能根据总数相同认定两家都能马上接收入住，更不能把未公开写作零。",
+          "sourceIds": [
+            "info",
+            "platform"
+          ]
+        },
+        {
+          "text": "笔记示例（仅为字段格式）：公开床数100；当日空余未公开；目标房型另询；答复时间12月31日。四项各自保留，拿到机构新答复只更新对应项，不回填一个猜测的空床数。",
+          "sourceIds": [
+            "info",
+            "platform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "家庭可以如何问",
+      "paragraphs": [
+        {
+          "text": "先写明希望核实的分址、房间类型和预计时间，再请正式接待人员确认是否有适合的安排。把查询日期和答复分别记录，等家人意见一致后再追问最新情况。公开资料只是初步线索，不是预留凭证。",
+          "sourceIds": [
+            "receive",
+            "info"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "query",
+      "title": "民政部：全国养老机构信息查询（国家政务服务平台）",
+      "type": "official",
+      "url": "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/qgyljgxxcx/index.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "platform",
+      "title": "北京市政府门户转载北京日报：全国养老服务信息平台上线 与“银龄行动”平台一键关联",
+      "type": "reference",
+      "url": "https://www.beijing.gov.cn/ywdt/zybwdt/202411/t20241121_3946807.html",
+      "observedAt": "2024-11-21",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

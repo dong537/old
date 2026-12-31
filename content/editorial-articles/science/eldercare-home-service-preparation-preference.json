@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-home-service-preparation-preference",
+  "slug": "eldercare-home-service-preparation-preference",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "居家养老上门服务来之前，老人希望怎样沟通进门和称呼？",
+  "summary": "把门铃、称呼与本人希望的沟通方式作为普通服务准备事项。由本人确认这些偏好，并提前让已核实的服务团队了解。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "上门服务",
+    "服务准备",
+    "老人偏好"
+  ],
+  "sections": [
+    {
+      "heading": "准备工作不只是确定日期",
+      "paragraphs": [
+        {
+          "text": "居家养老上门基本规范的公开解读区分服务准备与实际实施；生活照料标准也重视个性化需求和接受方式。",
+          "sourceIds": [
+            "home",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "写简明且不涉及秘密的提示",
+      "paragraphs": [
+        {
+          "text": "可以标注本人喜欢怎样被称呼、是否希望先电话告知到达、是否有常用语言或交流方式、对哪些生活物品希望先询问再移动。不要把门锁密码或证件信息写进共享提示。",
+          "sourceIds": [
+            "home",
+            "digital"
+          ]
+        },
+        {
+          "text": "例如本人不习惯由陌生人直接进入房间，可写“到达后先按门铃，等本人同意，再沟通本次事项”。若安排有变化，先向正式服务方核对；这并不是向任何陌生来电提供进入权限。",
+          "sourceIds": [
+            "home",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "变化可以随时重新商量",
+      "paragraphs": [
+        {
+          "text": "如果老人当天有不同想法，请其本人表达，再与服务人员按实际安排沟通。偏好记录供交流，不是专业照料技术说明或要求服务人员执行任意操作的授权。",
+          "sourceIds": [
+            "living",
+            "home"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "title": "民政部：《居家养老上门服务基本规范》国家标准发布",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202310/22/508577/article.html",
+      "observedAt": "2023-10-22",
+      "referenceFileName": null
+    },
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

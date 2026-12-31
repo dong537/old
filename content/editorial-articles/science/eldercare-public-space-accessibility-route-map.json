@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-public-space-accessibility-route-map",
+  "slug": "eldercare-public-space-accessibility-route-map",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "为什么去公共文化场馆时，不能只查有没有无障碍入口？",
+  "summary": "入口只是路线上一段。若老人希望了解场馆是否方便到达，还需核对入口到服务台、楼层以及实际活动区域之间的连续信息。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "无障碍路线",
+    "公共文化场馆",
+    "信息核实"
+  ],
+  "sections": [
+    {
+      "heading": "完整通行要看多个地点",
+      "paragraphs": [
+        {
+          "text": "无障碍环境建设公开要求涉及道路、建筑、公共服务及信息交流，文化场馆也有适老服务建设方向。单个入口标识不能说明所有活动区域的具体安排。",
+          "sourceIds": [
+            "access",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "以读展览为例制作路线清单",
+      "paragraphs": [
+        {
+          "text": "在目标场馆官方信息中查拟参观的展厅位于哪一层、服务台在哪、是否有能够询问的人，再记录出入口和接驳位置。未写清的部分标为需现场确认。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        },
+        {
+          "text": "例如博物馆官网介绍一层大厅，活动公告却写在另一栋建筑内的讲堂，需分别核实活动所在楼栋和如何从接待处到达。只确认入口不等于已经了解实际活动区域的可达情况。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要自行作工程判断",
+      "paragraphs": [
+        {
+          "text": "家庭记录目的是帮助本人获得信息，设施是否满足具体通行需求还需实际场馆人员说明；需要专业协助时应请相应人员评估。不能从宣传照片断言全场可达。",
+          "sourceIds": [
+            "access",
+            "digital"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    }
+  ]
+}

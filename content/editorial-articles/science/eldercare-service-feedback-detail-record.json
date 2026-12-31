@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-service-feedback-detail-record",
+  "slug": "eldercare-service-feedback-detail-record",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人反映养老服务某件事情不方便，家属怎样整理具体意见？",
+  "summary": "先记录本人所描述的具体事项、发生时间和希望改进的内容，再通过机构公开的意见渠道沟通。将所见事实与个人推测分开，便于后续核对。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "服务反馈",
+    "意见记录",
+    "养老沟通"
+  ],
+  "sections": [
+    {
+      "heading": "反馈是服务过程的一部分",
+      "paragraphs": [
+        {
+          "text": "生活照料服务标准解读将评价、意见收集与改进作为流程内容，养老服务信息公开制度也关注意见反馈途径。",
+          "sourceIds": [
+            "living",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把模糊抱怨写成可核实的问题",
+      "paragraphs": [
+        {
+          "text": "与其只说“活动不好”，不如记录本人所说的具体场次、地点，以及希望下次改进的事项。若家属没有现场见到，注明信息来自老人描述，不将猜测写作已确认事实。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        },
+        {
+          "text": "例如老人说“这两周我没找到阅读活动安排”，记录原话、日期和想获得下周活动表的愿望即可。家人不在现场就不写“机构没举办阅读活动”，两种表述的证据要求不同。",
+          "sourceIds": [
+            "living",
+            "info"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "回看答复是否解决原问题",
+      "paragraphs": [
+        {
+          "text": "从机构公布渠道提交本人同意的内容，保留答复日期和下一步联系人。若问题需要专业处理，请机构安排对应部门；不将一次反馈推断为总体质量结论。",
+          "sourceIds": [
+            "guide",
+            "receive"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "living",
+      "title": "市场监管总局：《养老机构生活照料服务基本规范》国家标准解读材料（GB/T 46914—2025）",
+      "type": "official",
+      "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_45bcd8d08142408ab5ff9e9306f3c37a.html",
+      "observedAt": "2026-02-03",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政部办公厅《关于印发养老服务质量信息公开标准指引的通知》（泰安市民政局转载）",
+      "type": "official",
+      "url": "https://mzj.taian.gov.cn/art/2019/11/28/art_308765_10295847.html",
+      "observedAt": "2019-11-26",
+      "referenceFileName": null
+    },
+    {
+      "id": "info",
+      "title": "民政部：《养老机构服务信息公开指南》行业标准正式发布（阿图什市政府转载）",
+      "type": "official",
+      "url": "https://www.xjats.gov.cn/xjats/c112144/202603/c77355653c0d4255ba46b1f2cc135a48.shtml",
+      "observedAt": "2026-03-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "receive",
+      "title": "民政行业标准 MZ/T 188—2021《养老机构接待服务基本规范》（地方政府公开原件）",
+      "type": "official",
+      "url": "https://www.xp.gov.cn/xp/c136552/202212/09abb63a8fca476f8d72b72984c37bb8/files/728e1300d63443b988952fce7f5ee3ae.pdf#page=6",
+      "observedAt": "2021-12-10",
+      "referenceFileName": null
+    }
+  ]
+}

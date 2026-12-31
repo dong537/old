@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-cultural-sharing-family-consent",
+  "slug": "eldercare-cultural-sharing-family-consent",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区邀请老人讲述往事或展示照片前，家属怎样尊重本人对公开范围的选择？",
+  "summary": "活动参与与公开个人故事、相片是不同的选择。先让本人决定愿意分享的内容及范围，再与组织方确认活动记录方式。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "evidenceAsOf": "2026-12-31",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区文化",
+    "家庭故事",
+    "本人同意"
+  ],
+  "sections": [
+    {
+      "heading": "参与方式应多样而自愿",
+      "paragraphs": [
+        {
+          "text": "支持老年人社会参与意见鼓励文化传承与参与机会，新时代老龄工作意见关注精神文化生活。是否公开个人材料仍应尊重本人意愿。",
+          "sourceIds": [
+            "social",
+            "ageing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把公开范围分层询问",
+      "paragraphs": [
+        {
+          "text": "例如本人愿意在小型现场活动分享地方生活记忆，却不愿照片被发布到网络，家属可帮忙明确这种区别。涉及其他家人的私人内容也不擅自一并提供。",
+          "sourceIds": [
+            "social",
+            "digital"
+          ]
+        },
+        {
+          "text": "可问本人是否愿意在现场讲话、是否愿意公开名字、是否愿意被拍照；这是三个分开的选择。即使本人同意现场参与，也不擅自把其家庭照片上传公开网络或转作招募宣传。",
+          "sourceIds": [
+            "social",
+            "digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录与宣传不要混为一谈",
+      "paragraphs": [
+        {
+          "text": "请主办方说明是否拍照、照片在哪里展示，以及是否有不被记录的参与方式。本文是普通活动沟通建议，不替组织方作法律授权或隐私合规判断。",
+          "sourceIds": [
+            "social",
+            "access"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "social",
+      "title": "民政部等19部门《关于支持老年人社会参与推动实现老有所为的指导意见》（康乐县政府转载）",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/YLFW/art/2025/art_cd2e3ea792564826863d927ffcdffff1.html",
+      "observedAt": "2026-12-31",
+      "referenceFileName": null
+    },
+    {
+      "id": "ageing",
+      "title": "中共中央、国务院《关于加强新时代老龄工作的意见》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202111/24/478551/article.html",
+      "observedAt": "2021-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "digital",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202011/24/465255/article.html",
+      "observedAt": "2020-11-24",
+      "referenceFileName": null
+    },
+    {
+      "id": "access",
+      "title": "最高人民检察院公开：《中华人民共和国无障碍环境建设法》",
+      "type": "official",
+      "url": "https://www.spp.gov.cn/spp/fl/202306/t20230628_618991.shtml",
+      "observedAt": "2023-06-28",
+      "referenceFileName": null
+    }
+  ]
+}
