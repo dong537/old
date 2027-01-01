@@ -71,6 +71,7 @@ transition:color var(--portal-motion-quick),background-color var(--portal-motion
 .home-section-heading h2{margin:0;color:var(--home-text);font-size:22px;font-weight:650;line-height:1.4}
 .home-section-heading>a{display:flex;min-height:44px;align-items:center;color:var(--home-muted);font-size:14px;text-decoration:none}
 .home-section-heading>a:hover{color:var(--home-brand)}
+.home-section-lead{margin:12px 0 4px;color:var(--home-muted);font-size:14px;line-height:1.65}
 .home-region-content{margin-top:0;border:0;background:var(--home-region-surface)}
 .home-region-row{display:grid;grid-template-columns:var(--home-region-label-width) minmax(0,1fr);gap:var(--home-space-3);padding:var(--home-space-3) var(--home-space-2)}
 .home-region-row h3{margin:0;padding:var(--home-space-1) 0;color:var(--home-region-accent);font-size:var(--home-region-font-size-label);font-weight:600}
@@ -234,6 +235,8 @@ transition:color var(--portal-motion-quick),background-color var(--portal-motion
 .home-content-rail a:focus-visible,.home-hub-section a:focus-visible{outline:2px solid #a80f1c;outline-offset:-2px}
 .home-content-column{grid-template-columns:minmax(0,1fr);gap:16px}
 .home-hub-section{min-width:0;scroll-margin-top:8px;border:1px solid #eee5de;border-radius:12px;background:#fff}
+.home-hub-lead{margin:10px 22px 12px;color:#67574d;font-size:13px;line-height:1.65}
+.home-hub-section.home-news>.home-hub-lead,.home-hub-institutions>.home-hub-lead{margin-inline:0}
 .home-hub-more{margin:4px 0 10px}
 .home-hub-more a{display:inline-flex;min-height:44px;gap:6px;align-items:center;color:#a80f1c;font-size:14px;text-decoration:none}
 .home-hub-more a:hover{text-decoration:underline;text-underline-offset:3px}
@@ -257,6 +260,7 @@ transition:color var(--portal-motion-quick),background-color var(--portal-motion
  .home-content-rail li{flex:1 1 auto;min-width:0}
  .home-content-rail a{justify-content:center;text-align:center;gap:0;padding:3px;font-size:12px;line-height:1.3;white-space:normal}
  .home-hub-section{scroll-margin-top:47px}
+ .home-hub-lead{margin-inline:14px}
  .home-hub-institutions{padding-inline:14px}
 }
 @media (max-width:480px){

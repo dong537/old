@@ -89,20 +89,33 @@ export default function HomePage() {
     </ul></nav>
     <div className="home-shell home-main-content">
       <div className="home-service-layout home-service-layout-wide">
-        <section id="home-find" className="home-regions" aria-labelledby="home-find-title"><div className="home-section-heading"><h2 id="home-find-title">养老机构</h2><Link href="/quanguo/cankao/">全部目录</Link></div><HomeRegionDirectory manifest={referenceManifest} initialProvinceSlug={defaultProvince.slug} /></section>
+        <section id="home-find" className="home-regions" aria-labelledby="home-find-title"><div className="home-section-heading"><h2 id="home-find-title">养老机构</h2><Link href="/quanguo/cankao/">全部目录</Link></div><p className="home-section-lead">按省市查看公开来源中的养老机构线索；详情和可核实字段因记录而异，目录未收录不代表当地没有相关机构。</p><HomeRegionDirectory manifest={referenceManifest} initialProvinceSlug={defaultProvince.slug} /></section>
       </div>
       <section id="home-answers" className="section-panel mt-7" aria-labelledby="home-answers-title">
         <h2 id="home-answers-title" className="m-0 text-xl font-semibold text-ink">查找养老机构时，怎样理解这些资料？</h2>
+        <p className="mb-0 mt-2 text-[14px] leading-7 text-body">这些资料是按来源和日期整理的查找线索，不代表机构当前在营、空床或实时收费。先核对来源与资料时间，再向机构及主管部门确认当前信息。</p>
         <div className="mt-4 grid gap-5 text-[14px] leading-7 text-body md:grid-cols-2">
           {homeFaqItems.map(({ question, answer }) => <article key={question}>
             <h3 className="m-0 text-base font-semibold text-ink">{question}</h3>
             <p className="mb-0 mt-2">{answer}</p>
           </article>)}
         </div>
+        <h3 className="mb-0 mt-5 text-base font-semibold text-ink">不同资料各自说明什么？</h3>
+        <div className="table-wrap mt-2" role="region" aria-label="资料类型与使用边界，可横向滚动" tabIndex={0}>
+          <table className="min-w-[680px] text-left text-sm">
+            <caption className="sr-only">养老资料类型、可核对内容与使用边界</caption>
+            <thead><tr><th scope="col">资料类型</th><th scope="col">适合核对</th><th scope="col">使用边界</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">全国平台快照</th><td>平台公开记录、目录索引及来源字段</td><td>部分记录只有索引；快照不是全国全量或实时状态</td></tr>
+              <tr><th scope="row">地方官方来源</th><td>地方部门公开名单及其发布范围</td><td>地区、机构类型和公示批次以原始来源为准</td></tr>
+              <tr><th scope="row">登记主体候选</th><td>登记资料中的主体名称和可确认字段</td><td>不能单独证明主体与养老服务场所有经营关系</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p className="mb-0 mt-4 text-sm"><Link className="underlink" href="/rules/">查看收录范围与方法</Link></p>
       </section>
       <section id="home-content-hub" className="home-content-hub" aria-labelledby="home-content-title">
-        <header className="home-content-intro"><div><h2 id="home-content-title">养老资讯与实用指南</h2><p>从官方消息到日常照护，把需要查的资料放在一起。</p></div></header>
+        <header className="home-content-intro"><div><h2 id="home-content-title">养老资讯与实用指南</h2><p>首页内容分为资讯、政策、生活科普、机构服务、办事保障和费用对比六类；选择栏目可查看对应资料和入口。</p></div></header>
         <HomeContentNav panels={panels} sidebar={<HomeEditorialSidebar />} />
       </section>
     </div>

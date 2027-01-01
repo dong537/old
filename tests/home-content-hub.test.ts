@@ -5,6 +5,9 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { renderHome } from './render-home';
 import { cityMenuItems, filterCityMenu } from '../lib/city-menu';
 import { getReferenceProvinceManifest } from '../lib/institution-reference-static';
+import { HomeChannelPanel } from '../components/HomeChannelPanel';
+import { homeChannels } from '../lib/home-channels';
+import { AppRouterContext } from 'next/dist/shared/lib/app-router-context.shared-runtime';
 
 Object.assign(globalThis, { React });
 
@@ -19,6 +22,21 @@ test('栏目目录按顺序提供六个内页链接，首页仅展示默认栏',
  }
  assert.ok(html.indexOf('id="home-advice"')>html.indexOf('id="home-find"'));
  assert.match(html,/href="\/quanguo\/pingtai\/?"/);
+ assert.match(html,/按省市查看公开来源中的养老机构线索/);
+ assert.match(html,/aria-label="资料类型与使用边界，可横向滚动"/);
+ assert.match(html,/<table class="min-w-\[680px\] text-left text-sm">/);
+});
+
+test('六个栏目区块均先给出简短的内容说明', () => {
+ const router = { refresh: () => undefined } as never;
+ for (const channel of homeChannels) {
+  const html = renderToStaticMarkup(React.createElement(AppRouterContext.Provider, { value: router },
+   React.createElement(HomeChannelPanel, { channel: channel.slug })));
+  const heading = html.indexOf('<h2');
+  const lead = html.indexOf('<p class="home-hub-lead">');
+  assert.ok(heading >= 0 && lead > heading, channel.slug);
+  assert.ok(html.indexOf('</p>', lead) > lead, channel.slug);
+ }
 });
 
 test('地区选择器的城市来源可匹配原有真实目录记录', () => {
