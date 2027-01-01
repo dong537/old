@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "public-bus-stop-seat-not-onboard-seat",
+  "slug": "public-bus-stop-seat-not-onboard-seat",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "公交站有候车座椅，是否意味着车上也有可坐位置？",
+  "summary": "站台休息设施与车辆内部座椅属于两处不同的信息，车辆拥挤程度和实际座位都不能由候车站页面推知。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "适老出行",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "把地点写明确",
+      "paragraphs": [
+        {
+          "text": "交通适老化相关文件分别关注出行服务体验与公共交通配置，WHO适老城市框架也涵盖交通、户外空间等不同领域。查询时应区分站台座椅、车厢座位与终点等候区域。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "避免转述成座位保证",
+      "paragraphs": [
+        {
+          "text": "例如某地公交站照片有两张长椅，最多能作为照片所示区域的线索，并不说明当时没有其他人在用，也不能说明接下来的车辆有无空位。可另外查看线路公开信息及站点当前情况。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录哪一段还不清楚",
+      "paragraphs": [
+        {
+          "text": "家庭行程表分别写上车前在哪里等候、乘坐期间尚有哪些未知、下车后目的地入口在哪里；公开数据没有实际空座保证时就写未知，不把不同位置合并成一句“有座位”。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "transport",
+      "title": "交通运输部等部门关于进一步加强适老化无障碍出行服务的公开文件",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "who-framework",
+      "title": "WHO《Age-friendly Cities Framework》",
+      "type": "reference",
+      "url": "https://extranet.who.int/agefriendlyworld/age-friendly-cities-framework/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "hangzhou-open-data-map-and-service-directory",
+  "slug": "hangzhou-open-data-map-and-service-directory",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "杭州开放数据地图和民政养老服务目录，如何配合查地点？",
+  "summary": "地图应用可以展示公开数据中的养老机构与助餐点位置；民政服务目录则提供更多服务主体相关信息。用地图定位以后仍需核对正式的服务条目。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方服务导航",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "两类入口承担不同任务",
+      "paragraphs": [
+        {
+          "text": "杭州市数据开放平台应用成果栏目介绍了使用养老开放数据展示服务资源位置的地图应用。杭州2019年互联网+养老服务工作实施方案也描述了养老地图查询和相关设施信息服务。前者可提供地理线索，后者说明养老服务信息建设方向。",
+          "sourceIds": [
+            "hzdata",
+            "hzplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "找地址后还要核对名称",
+      "paragraphs": [
+        {
+          "text": "例如地图搜索养老食堂返回多个地点，可先记录目标的完整名称、所属位置，然后在当前公开服务目录里找相应条目。若名称或行政区域不同，不急于把它们当作同一服务点。",
+          "sourceIds": [
+            "hzdata",
+            "hzplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留两个来源与核对日期",
+      "paragraphs": [
+        {
+          "text": "家庭记录可分别保存地图查询和民政信息来源，注明哪个是地点线索、哪个是服务信息。历史方案不是当前网点保证；没有查到实际项目或时段就留待核实。",
+          "sourceIds": [
+            "hzdata",
+            "hzplan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hzdata",
+      "title": "杭州市数据开放平台应用成果",
+      "type": "official",
+      "url": "https://data.hangzhou.gov.cn/dop/tpl/appStore/appStoreList.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "hzplan",
+      "title": "杭州市民政局《杭州市“互联网+养老”服务工作实施方案》",
+      "type": "official",
+      "url": "https://zfgb.hangzhou.gov.cn/11/105220253/t121220253054/519463.shtml",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "home-wardrobe-storage-preference",
+  "slug": "home-wardrobe-storage-preference",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "适老化整理衣柜之前，怎样了解老人实际取放习惯？",
+  "summary": "先问本人常用物品、取放顺序和希望保留的位置。用品整理不等于把所有东西一律换位。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居家适老沟通",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "不要只画一个整齐衣柜",
+      "paragraphs": [
+        {
+          "text": "住建部适老化改造手册涉及收纳家具及日常使用空间，相关改造指导强调适配个人实际需求。与其替本人决定每个格子，不如先知道常穿衣服和换季用品分别放在哪里。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给工作人员三类信息",
+      "paragraphs": [
+        {
+          "text": "家庭可按“经常拿取”“偶尔拿取”“本人希望保留原位”分类记录。例如常用衣物与重要纪念品都在同一柜子里，也不意味着应该一起搬走。由本人决定是否希望调整。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "调整后怎样回访",
+      "paragraphs": [
+        {
+          "text": "可请本人描述是否还能找到原来物件，需要时让服务方说明能否只调整某一个区域。涉及家具固定、搬运或空间改造时交由服务人员判断，不根据文字清单自行施工。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "homeguide",
+      "title": "住房和城乡建设部《城市居家适老化改造指导手册》",
+      "type": "official",
+      "url": "https://www.mohurd.gov.cn/file/2023/20230529/ed929eff-9a7a-427d-b6ec-34aae7566352.pdf?n=%E5%9F%8E%E5%B8%82%E5%B1%85%E5%AE%B6%E9%80%82%E8%80%81%E5%8C%96%E6%94%B9%E9%80%A0%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "home-needs",
+      "title": "民政部等部门《关于加快实施老年人居家适老化改造工程的指导意见》",
+      "type": "official",
+      "url": "https://mzt.hunan.gov.cn/mzt/xxgk/zcfg/gjjfg/202008/t20200806_13331885.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

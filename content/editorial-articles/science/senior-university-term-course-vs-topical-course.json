@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-university-term-course-vs-topical-course",
+  "slug": "senior-university-term-course-vs-topical-course",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "国家老年大学的学期课程和专题课，查找时怎么区分？",
+  "summary": "可优先看课程组织形式。学期式课程有连续的学习结构，而专题资源围绕一个主题提供若干内容；具体直播、回看或报名安排以课程页面为准。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "文化学习",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "同一个平台可有不同栏目",
+      "paragraphs": [
+        {
+          "text": "福州市人民政府2023年转载的国家老年大学公开课程介绍，列出云课堂的学期课程与精品专题课两种组织方式。国务院关于智能技术便利老年人的实施方案也提出老年教育等学习支持。历史课程内容仅用于解释栏目区别，不能代表此刻开课。",
+          "sourceIds": [
+            "learning",
+            "smart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "从学习计划选择",
+      "paragraphs": [
+        {
+          "text": "例如一位老人希望长期学手机基础知识，可先查课程是否按章节或学期组织；若只想了解一个兴趣主题，可先查专题内容。这里不是说专题必短或学期课必收费，实际规则需要在当前课程页面核实。",
+          "sourceIds": [
+            "learning",
+            "smart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把入口留给学习者",
+      "paragraphs": [
+        {
+          "text": "记录课程名称、栏目、官方页面、已学内容与下一节待看。电脑、APP或小程序的界面可能不同；2023年的介绍不是2027年开课表，不将往期资料当成本期名额。",
+          "sourceIds": [
+            "learning",
+            "smart"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "learning",
+      "title": "福州市人民政府转载《国家老年大学》线上课程介绍",
+      "type": "official",
+      "url": "https://www.fuzhou.gov.cn/zcjd/hygq/202303/t20230309_4549732.htm",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "smart",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/xwdt/szyw/art/2020/art_4bacc01b812e49c7b89d88373638bbf6.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

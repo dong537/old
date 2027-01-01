@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "elderly-web-form-confirmation-text",
+  "slug": "elderly-web-form-confirmation-text",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老服务表单提交后，别只看绿色图标",
+  "summary": "确认申请、预约是否真正完成，应阅读明确的文字状态及下一步提示，而不是单凭按钮或颜色。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "数字适老",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "观察状态说明",
+      "paragraphs": [
+        {
+          "text": "上传资料后绿色勾号可能仅指文件已选中，预约页面的绿色标识也可能只是按钮当前可点击。W3C老年用户网页指南强调颜色不能充当传达信息的唯一手段，国内适老设计规范也要求操作状态有易辨认的提示。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "找明确的结果信息",
+      "paragraphs": [
+        {
+          "text": "例如填写普通社区兴趣活动预约，可检查页面有没有“已提交”“待确认”“预约成功”一类含义明确的文字，以及活动名称、场次或记录编号。若只显示一个图标，先回到活动记录页核对，而非自行将其记作完成。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把未确认与已确认分开",
+      "paragraphs": [
+        {
+          "text": "家庭记录可写“页面显示已提交；活动名额尚待确认”，另留查询入口。不要把网速慢或页面没有更新解释成主办方拒绝；最终状态以主办方页面或公开渠道为准。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "miit",
+      "title": "工业和信息化部办公厅《进一步抓好互联网应用适老化及无障碍改造专项行动实施工作的通知》（附件含设计规范）",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "wai",
+      "title": "W3C WAI《Developing Websites for Older People: How WCAG 2.0 Applies》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/older-users/developing/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

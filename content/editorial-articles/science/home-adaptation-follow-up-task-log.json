@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "home-adaptation-follow-up-task-log",
+  "slug": "home-adaptation-follow-up-task-log",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "居家适老化服务做完后，怎样整理本人使用反馈？",
+  "summary": "可把最初需求与实际使用反馈并排记下来，将本人不习惯、服务方未完成和需要复核的问题分开。不把家庭体验记录当成工程质量认证。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居家适老沟通",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "区分完成和习惯",
+      "paragraphs": [
+        {
+          "text": "家庭改造指导中涉及需求适配与项目实施，住建设计手册也以多个日常空间展开。服务方说某项设施已设置完成，不必然意味着本人已习惯新的操作方式；这两类信息应分别核对。",
+          "sourceIds": [
+            "home-needs",
+            "homeguide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给每个需求一个结果",
+      "paragraphs": [
+        {
+          "text": "例如原来希望常用物品有固定位置，改变后本人表示能找到，但其他家庭成员总把物品放回旧处。可记录“需求已解决，家庭使用规则待沟通”，不是把问题全部归为设备故障。",
+          "sourceIds": [
+            "home-needs",
+            "homeguide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不替代专业确认",
+      "paragraphs": [
+        {
+          "text": "若反馈涉及设施异常、施工质量或使用安全，应交由服务方及相应专业人员核查。家庭表只写描述、日期、谁提出问题和后续联系结果，不自行给装修改造出具合格结论。",
+          "sourceIds": [
+            "home-needs",
+            "homeguide"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "home-needs",
+      "title": "民政部等部门《关于加快实施老年人居家适老化改造工程的指导意见》",
+      "type": "official",
+      "url": "https://mzt.hunan.gov.cn/mzt/xxgk/zcfg/gjjfg/202008/t20200806_13331885.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "homeguide",
+      "title": "住房和城乡建设部《城市居家适老化改造指导手册》",
+      "type": "official",
+      "url": "https://www.mohurd.gov.cn/file/2023/20230529/ed929eff-9a7a-427d-b6ec-34aae7566352.pdf?n=%E5%9F%8E%E5%B8%82%E5%B1%85%E5%AE%B6%E9%80%82%E8%80%81%E5%8C%96%E6%94%B9%E9%80%A0%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

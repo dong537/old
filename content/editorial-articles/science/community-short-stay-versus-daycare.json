@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "community-short-stay-versus-daycare",
+  "slug": "community-short-stay-versus-daycare",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "短期托养和日间照料是一回事吗？",
+  "summary": "并不必然相同。日间照料关注白天服务，短期托养强调有限时间的照料安排；是否住宿、接送、对应服务内容要以具体机构公开说明为准。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区服务",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "看名称后还要看时段",
+      "paragraphs": [
+        {
+          "text": "上海市民政局公开的2026年短托服务介绍与当地社区嵌入式养老服务指引，分别说明了短期入住与日间托养的不同安排。此处用上海公开资料说明概念，不代表其他地区名称和服务条件完全相同，也不意味着2027年已有同一批名额。",
+          "sourceIds": [
+            "short-sh",
+            "day-sh"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用明确时间提问",
+      "paragraphs": [
+        {
+          "text": "例如家人希望了解几天内可提供哪些照料，可以先问能否按日期申请、有无住宿、周末安排及结束时间；如果只是白天活动，就问最晚何时结束。这是信息查询，不判断老人是否适合某种照料。",
+          "sourceIds": [
+            "short-sh",
+            "day-sh"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不把服务描述当作承诺",
+      "paragraphs": [
+        {
+          "text": "预约前记录实际提供地点、公开联系方式和本次答复。未公开的具体项目留作待问，不推断机构已接收或可提供医疗照护，个体健康相关问题请由有资质人员处理。",
+          "sourceIds": [
+            "short-sh",
+            "day-sh"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "short-sh",
+      "title": "上海市长宁区人民政府《春节临近，家中老人短期看护成难题？》",
+      "type": "official",
+      "url": "https://www.shcn.gov.cn/col5962/20260204/1305144.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "day-sh",
+      "title": "上海市民政局《上海市社区嵌入式养老服务工作指引》",
+      "type": "official",
+      "url": "https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63121.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "museum-audio-guide-live-explanation",
+  "slug": "museum-audio-guide-live-explanation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "陪老人参观展馆时，语音导览和人工讲解有什么不同？",
+  "summary": "语音导览可能是按展品或展区播放的介绍，人工讲解是工作人员在场或按安排带领。两类服务的时间、入口和内容应分别询问。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "文化学习",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "区分获取讲解的方式",
+      "paragraphs": [
+        {
+          "text": "文化和旅游部关于公众文化资源无障碍服务的公开说明涉及场馆导览和文化信息可获得性。国务院智能技术工作方案也提出改善老年人进入公共文化服务的方式。两者说明可有多种服务渠道，不保证任意展馆提供全部选项。",
+          "sourceIds": [
+            "culture-access",
+            "smart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按本人参观习惯提问",
+      "paragraphs": [
+        {
+          "text": "有人愿意自行停留看一件展物，可能更想找可自主控制的语音资料；有人更喜欢跟随讲解员一起看，可能更需要了解人工讲解时段和集合地点。可向展馆公开服务台确认是否要另外预约。",
+          "sourceIds": [
+            "culture-access",
+            "smart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录形式与服务状态",
+      "paragraphs": [
+        {
+          "text": "在行程中写“已查到展览预约；讲解尚未确认”，或者记录语音入口及能否使用家人熟悉的设备。门票与讲解服务可能是不同安排，不把其中一个的确认当成另一个的确认。",
+          "sourceIds": [
+            "culture-access",
+            "smart"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "culture-access",
+      "title": "文化和旅游部对十四届全国人大三次会议第6347号建议的答复",
+      "type": "official",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zhgl/jytadf/202512/t20251218_963775.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "smart",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/xwdt/szyw/art/2020/art_4bacc01b812e49c7b89d88373638bbf6.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

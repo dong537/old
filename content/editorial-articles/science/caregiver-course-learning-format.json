@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "caregiver-course-learning-format",
+  "slug": "caregiver-course-learning-format",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "家属想了解养老照料相关知识，如何选公开学习课程？",
+  "summary": "先分清课程是知识介绍、公开讲座还是实际技能培训。家庭可核实主办方、课程对象和授课方式，具体照护操作则须由合适的专业人员指导。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区服务",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "不要只看课程名字",
+      "paragraphs": [
+        {
+          "text": "养老服务改革意见提出开展家庭成员照护技能培训。天津政务网2026年公开报道的项目则提供集中授课、同步直播和入户指导等方式。政策方向和既往实例不能替代当前课程公告，也不能据此认定报名就能取得职业资格。",
+          "sourceIds": [
+            "reform",
+            "tianjin"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按目的筛课程",
+      "paragraphs": [
+        {
+          "text": "若只是想听机构介绍可查公开讲座；若想了解如何与照护服务人员沟通，可问课程是否面向家属、有没有讲义和公开联系方式。涉及具体医疗、康复、用药或急救的内容应确认专业授课与指导，不从普通科普自行练习。",
+          "sourceIds": [
+            "reform",
+            "tianjin"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录可验证的学习信息",
+      "paragraphs": [
+        {
+          "text": "保存主办者、课程题目、日期、学习形式与官方通知页；不必在报名备注中填写无关私人病情。本文只帮助识别课程信息，不是照护实训教程或资格认可意见。",
+          "sourceIds": [
+            "reform",
+            "tianjin"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reform",
+      "title": "中共中央、国务院《关于深化养老服务改革发展的意见》",
+      "type": "official",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202501/t20250108_1100234.shtml",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "tianjin",
+      "title": "天津政务网《传授照护技巧 让老人少受罪家属更省力》",
+      "type": "official",
+      "url": "https://www.tj.gov.cn/sy/ztzl/ztlbthree/mxgcxnhb/2026nmxgc/twbd/202612/t20261221_7691568.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

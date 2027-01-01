@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "elderly-app-senior-mode-second-page",
+  "slug": "elderly-app-senior-mode-second-page",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "打开适老模式之后，为什么进入下一页还要重新放大？",
+  "summary": "首页布局变大不代表整个操作流程一致。适老体验应沿实际任务逐页核对，特别是链接进入的不同服务模块。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "数字适老",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "入口页只是一部分",
+      "paragraphs": [
+        {
+          "text": "国内适老网站和APP设计规范强调布局简洁、操作流程一致。W3C老年用户网页指南同样讨论导航标签与位置的一致性。一个入口使用大字号，但详情页属于另一模板时，首页体验不能替代详情页体验。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按路径记录，而不是按软件名称",
+      "paragraphs": [
+        {
+          "text": "以查询公共活动为例，记录进入首页、打开活动目录、查看详细说明、返回目录四个环节是否可读，返回后是否仍处于适老模式。问题可能集中于某一步，不必整套软件反复重新设置。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "反馈记录要准确",
+      "paragraphs": [
+        {
+          "text": "如“入口大字可用，活动详情第三段仍为普通小字，返回时设置保留”，比“这个APP完全不适老”更便于定位。页面跨平台跳转时也注明实际名称；不涉及登录验证、数据提交或权限调整。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "miit",
+      "title": "工业和信息化部办公厅《进一步抓好互联网应用适老化及无障碍改造专项行动实施工作的通知》（附件含设计规范）",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "wai",
+      "title": "W3C WAI《Developing Websites for Older People: How WCAG 2.0 Applies》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/older-users/developing/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

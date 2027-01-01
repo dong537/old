@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "home-doorbell-notification-options",
+  "slug": "home-doorbell-notification-options",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人听不清门铃时，选购前可问哪几种提示方式？",
+  "summary": "门铃的声音、灯光、振动等提示形式满足不同偏好。先记录本人希望在哪里收到提示，再询问产品或改造服务是否支持，而不是先决定设备。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居家适老沟通",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "要确认的是提示发生在哪里",
+      "paragraphs": [
+        {
+          "text": "住建部居家适老化改造手册介绍了多感官方式的门铃提示选择，家庭适老化改造相关指导也强调从本人需要出发。有人想在客厅看到灯光，有人更愿意在常用位置听声音，不能用同一套设备替代所有需求。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把要求写成场景",
+      "paragraphs": [
+        {
+          "text": "可询问“人在卧室时如何收到访客提示”“不想长时间响铃，可否选择别的提醒方式”“是否须随身携带配套部件”。这是产品功能沟通，不是电路安装指引。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "留一项本人确认",
+      "paragraphs": [
+        {
+          "text": "服务方说明可选方案后，请本人体验演示并记录哪个提示容易识别、哪个不合习惯。对安装位置和电气改造交由合适专业人员评估；此文不评价住宅施工或产品安全性。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "homeguide",
+      "title": "住房和城乡建设部《城市居家适老化改造指导手册》",
+      "type": "official",
+      "url": "https://www.mohurd.gov.cn/file/2023/20230529/ed929eff-9a7a-427d-b6ec-34aae7566352.pdf?n=%E5%9F%8E%E5%B8%82%E5%B1%85%E5%AE%B6%E9%80%82%E8%80%81%E5%8C%96%E6%94%B9%E9%80%A0%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "home-needs",
+      "title": "民政部等部门《关于加快实施老年人居家适老化改造工程的指导意见》",
+      "type": "official",
+      "url": "https://mzt.hunan.gov.cn/mzt/xxgk/zcfg/gjjfg/202008/t20200806_13331885.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

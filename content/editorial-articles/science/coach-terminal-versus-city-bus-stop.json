@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "coach-terminal-versus-city-bus-stop",
+  "slug": "coach-terminal-versus-city-bus-stop",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "客运站和公交站的出行信息，可以放在同一张表里吗？",
+  "summary": "可以放同一张行程表，但应以不同字段记录。长途客运班次和城市公交线路属于不同的运营信息，不宜混用站点名。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "适老出行",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "两段信息分别核实",
+      "paragraphs": [
+        {
+          "text": "交通适老化公共服务方案覆盖城市交通及道路客运等环节，WHO框架也把交通与实际可达性联系起来。家庭从一个城市到另一个地方探亲时，长途车与市内接驳要分别查各自运营方。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "制作简短区分记录",
+      "paragraphs": [
+        {
+          "text": "长途客运段写客运站名称、计划班次、到达站；市内公交段写线路名称、方向、乘降站。若某地两站名称相似，还可追加完整地址与运营方标识，避免只用“汽车站”。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "未公开变化不要补想象",
+      "paragraphs": [
+        {
+          "text": "当地站点是否有专门咨询窗口、班次是否变更，应继续查运营方公开信息。这个表格是资料核对工具，不替代购票凭证、运营方确认或个体旅行安排。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "transport",
+      "title": "交通运输部等部门关于进一步加强适老化无障碍出行服务的公开文件",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "who-framework",
+      "title": "WHO《Age-friendly Cities Framework》",
+      "type": "reference",
+      "url": "https://extranet.who.int/agefriendlyworld/age-friendly-cities-framework/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

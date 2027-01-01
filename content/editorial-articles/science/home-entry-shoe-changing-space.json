@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "home-entry-shoe-changing-space",
+  "slug": "home-entry-shoe-changing-space",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "玄关适老改造沟通中，换鞋空间要描述哪些需求？",
+  "summary": "说清本人怎样在进出门时换鞋、放鞋、拿钥匙等实际习惯，可以帮助服务方理解玄关布局；具体配置不应由单一示例决定。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居家适老沟通",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "从进出门的顺序描述",
+      "paragraphs": [
+        {
+          "text": "住建部改造手册涉及门厅换鞋、座位与收纳相关空间安排，需求导向的家庭改造指导则要求结合居住环境和使用者。可先描述回家后的动作次序，而不把某个网图作为必须照搬的设计。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把个人物件单列",
+      "paragraphs": [
+        {
+          "text": "例如本人进门希望先放钥匙，再换鞋，最后把常穿鞋放回固定位置；把这些偏好逐条告诉服务方。另问同住人是否需要共用这一空间，避免只以一人习惯覆盖其他人的需要。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留不同方案的取舍",
+      "paragraphs": [
+        {
+          "text": "可请服务人员展示不同尺寸和布置的方案图，说明哪些属于日用便利，哪些需要专业工程评估。是否改变固定设施由合适人员结合实地条件决定，本文不提供尺寸或安装建议。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "homeguide",
+      "title": "住房和城乡建设部《城市居家适老化改造指导手册》",
+      "type": "official",
+      "url": "https://www.mohurd.gov.cn/file/2023/20230529/ed929eff-9a7a-427d-b6ec-34aae7566352.pdf?n=%E5%9F%8E%E5%B8%82%E5%B1%85%E5%AE%B6%E9%80%82%E8%80%81%E5%8C%96%E6%94%B9%E9%80%A0%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "home-needs",
+      "title": "民政部等部门《关于加快实施老年人居家适老化改造工程的指导意见》",
+      "type": "official",
+      "url": "https://mzt.hunan.gov.cn/mzt/xxgk/zcfg/gjjfg/202008/t20200806_13331885.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

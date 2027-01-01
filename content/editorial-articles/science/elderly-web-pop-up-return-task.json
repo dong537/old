@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "elderly-web-pop-up-return-task",
+  "slug": "elderly-web-pop-up-return-task",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老信息网页弹出新窗口时，怎样找回刚才看的内容？",
+  "summary": "先辨认是否进入另一页面，再尝试从明确的返回入口回到原栏目。弹出提示与打开新页面并不是同一个操作。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "数字适老",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "记录原来所在的位置",
+      "paragraphs": [
+        {
+          "text": "W3C老年用户网页指南专门讨论新窗口与弹出内容造成的导航困扰，工信部规范也强调界面状态和一致性。可在打开服务详情前，先记住原栏目名与当前页面标题。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "两种现象分别处理",
+      "paragraphs": [
+        {
+          "text": "若只是页面中间新增提示框，先寻找框内说明和明确的关闭文字；若页面出现全新的标题，可能是跳到了另一项服务或浏览器新标签。不要在不知道结果时反复点同一入口。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "重新找到信息",
+      "paragraphs": [
+        {
+          "text": "例如查看某文化场馆开放时间时，链接跳到场馆官网，返回原目录后不一定还停在同一条记录。可留存原目录链接和场馆公开详情链接，家人以后也能从两个明确入口查阅。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "miit",
+      "title": "工业和信息化部办公厅《进一步抓好互联网应用适老化及无障碍改造专项行动实施工作的通知》（附件含设计规范）",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "wai",
+      "title": "W3C WAI《Developing Websites for Older People: How WCAG 2.0 Applies》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/older-users/developing/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "museum-enlarged-label-and-material",
+  "slug": "museum-enlarged-label-and-material",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "展馆展签太小，参观前能查到哪些替代阅读材料？",
+  "summary": "可查询展馆是否提供大字资料、可阅读电子文本或语音介绍。不同展览的材料不一定相同，不必默认只有现场小字展签一种途径。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "文化学习",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "先问具体展览",
+      "paragraphs": [
+        {
+          "text": "文化和旅游部公开说明中介绍图书馆、博物馆等文化机构的阅读支持、无障碍设备和导览方式；W3C也讨论文字和非文字信息可以通过多种形式获取。后者属于数字信息设计原则，并不是对实体展馆服务的认定。",
+          "sourceIds": [
+            "culture-access",
+            "w3c"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给出具体阅读需求",
+      "paragraphs": [
+        {
+          "text": "例如询问“这次摄影展有没有可提前阅读的作品简介”“现场是否提供文字版导览”。只说需要大字，不一定能说明是展签、展览前言还是导览手册；具体列一项，工作人员更容易答复。",
+          "sourceIds": [
+            "culture-access",
+            "w3c"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用展览现有资料",
+      "paragraphs": [
+        {
+          "text": "提前保存展馆提供的官方文字介绍，可在参观时回查；如果暂未提供所需形式，记录需要现场问的展品名称。本文不将某个电子页面的可读性直接推断为全部展厅设施已达标。",
+          "sourceIds": [
+            "culture-access",
+            "w3c"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "culture-access",
+      "title": "文化和旅游部对十四届全国人大三次会议第6347号建议的答复",
+      "type": "official",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zhgl/jytadf/202512/t20251218_963775.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "w3c",
+      "title": "W3C WAI《Accessibility Principles》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/fundamentals/accessibility-principles/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

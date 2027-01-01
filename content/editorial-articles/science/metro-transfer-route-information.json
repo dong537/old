@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "metro-transfer-route-information",
+  "slug": "metro-transfer-route-information",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老年人查询换乘路线时，换乘站名称相同就够了吗？",
+  "summary": "换乘信息应包含具体站点、上下车线路及方向、必要的站内引导，而非只记一个站名。不同系统或运营方的换乘方式可有差异。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "适老出行",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "路线图上的一个点不是全过程",
+      "paragraphs": [
+        {
+          "text": "交通适老公开方案关注综合出行与换乘服务，WHO适老城市框架以交通可达作为重要领域。路线图显示线路交会，并不能把站内路径细节都表达出来。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录能直接查询的字段",
+      "paragraphs": [
+        {
+          "text": "例如从A线去B线，可写原乘车方向、换乘站名称、第二段的线路及方向，以及终点站名称。使用字母只是示例，实际站点以运营单位最新路线图为准。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把运营信息和示意图一起留好",
+      "paragraphs": [
+        {
+          "text": "如果运营方有站内导引示意或换乘说明，可把链接补在这一步；若只查到站名，说明尚缺路径信息。不要依赖过往截图推断临时调整，出行当天的说明应单独核实。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "transport",
+      "title": "交通运输部等部门关于进一步加强适老化无障碍出行服务的公开文件",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "who-framework",
+      "title": "WHO《Age-friendly Cities Framework》",
+      "type": "reference",
+      "url": "https://extranet.who.int/agefriendlyworld/age-friendly-cities-framework/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

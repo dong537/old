@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "elderly-video-caption-and-transcript",
+  "slug": "elderly-video-caption-and-transcript",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "给老人找线上活动视频时，字幕和文字稿怎么选择？",
+  "summary": "字幕适合边看画面边跟随讲解，文字稿便于慢慢阅读与回查。若画面本身含关键步骤，还要确认有相应文字说明。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "数字适老",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "不是同一种辅助内容",
+      "paragraphs": [
+        {
+          "text": "W3C的无障碍资料把字幕、音频信息的文字替代以及重要视觉信息的描述分别说明。示例中，一段书法课程如只把老师讲话做成字幕，可能仍没有描述画面里的笔画顺序；文字步骤则可脱离进度条反复阅读。",
+          "sourceIds": [
+            "wai",
+            "w3c"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按学习目的选",
+      "paragraphs": [
+        {
+          "text": "只想听一段公开讲座的要点，可先找标题分段文字稿；想跟着展示步骤学习，则可选择带清楚字幕并提供画面说明的课程。字幕并不自动代表文字稿已提供，也不要因为有字幕而推定全部内容都可理解。",
+          "sourceIds": [
+            "wai",
+            "w3c"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保存真正有用的那一版",
+      "paragraphs": [
+        {
+          "text": "把课程原链接、字幕开启方式或文字稿所在栏目一起记录，避免只转发一个截图。是否有平台提供的这些格式，以课程实际页面为准，不是所有视频都必须具备同样形式。",
+          "sourceIds": [
+            "wai",
+            "w3c"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wai",
+      "title": "W3C WAI《Developing Websites for Older People: How WCAG 2.0 Applies》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/older-users/developing/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "w3c",
+      "title": "W3C WAI《Accessibility Principles》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/fundamentals/accessibility-principles/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

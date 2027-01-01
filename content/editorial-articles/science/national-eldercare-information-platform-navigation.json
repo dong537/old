@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "national-eldercare-information-platform-navigation",
+  "slug": "national-eldercare-information-platform-navigation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "全国养老服务信息平台的四种栏目，分别适合查什么？",
+  "summary": "全国养老服务信息平台公开介绍包括政策资讯、服务查询、在线办理与养老地图。先以查询为目的选择栏目的任务，不能把查到条目当成在线办理成功。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方服务导航",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "先确定官方入口",
+      "paragraphs": [
+        {
+          "text": "中国老龄协会曾介绍民政部上线试运行全国养老服务信息平台，列出四类栏目。司法部智慧普法平台2025年的公开报道也给出了官方入口。可用这两处公开信息核对域名为 yanglao.mca.gov.cn，不依赖陌生转发链接。",
+          "sourceIds": [
+            "national",
+            "national2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "从问题决定栏目",
+      "paragraphs": [
+        {
+          "text": "要了解某项公开文件可先找政策资讯，想查一个机构可从服务查询或地图着手，拟了解某个事项办理入口则看在线办理说明。示例只是导航方法，不代表每个地区、事项的在线办理范围完全一致。",
+          "sourceIds": [
+            "national",
+            "national2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查阅和办理结果分开记",
+      "paragraphs": [
+        {
+          "text": "记录机构条目和查看日期；若后续要办理某件事，另外记办理渠道与实际的反馈状态。不因找到一个政策标题或服务点就认定某人获得了相关服务，也不在此说明个人资格条件。",
+          "sourceIds": [
+            "national",
+            "national2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "national",
+      "title": "中国老龄协会《全国养老服务信息平台上线试运行》",
+      "type": "official",
+      "url": "https://www.cncaprc.gov.cn/xwllxw/10031558.jhtml",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "national2",
+      "title": "司法部智慧普法平台《警惕养老服务消费陷阱！全国老龄办等发布风险提示》",
+      "type": "official",
+      "url": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202509/t20250910_524904.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

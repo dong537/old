@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "transport-lift-operation-status-query",
+  "slug": "transport-lift-operation-status-query",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "车站地图标有无障碍电梯，出发前还要核对什么？",
+  "summary": "地图显示设施的位置，不直接代表某部电梯当天开放或运行。可查运营方设施公告、最近核对时间和公开服务联系方式。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "适老出行",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "位置和运行属于两项资料",
+      "paragraphs": [
+        {
+          "text": "交通适老有关公开文件强调改善运输服务和无障碍体验，WHO框架也关注交通设施。地图上有电梯仅说明公开资料标示了位置；当天状态可能另有告示，需要查询。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按出行日做记录",
+      "paragraphs": [
+        {
+          "text": "例如计划从车站东侧入口进站，可以保存站内设施图和运营方当期公告，核对自己关注的是哪个入口附近的设施。若通知没有说明当日运行状况，不要在家庭行程表中写“已确认可用”。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "找得到主管渠道才算完整",
+      "paragraphs": [
+        {
+          "text": "记下可联系的公开服务台或运营方入口，遇到变化可重新获取信息。本篇不提供使用设备或出行安全判断，实际行程需结合本人情况和场站实时安排。",
+          "sourceIds": [
+            "transport",
+            "who-framework"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "transport",
+      "title": "交通运输部等部门关于进一步加强适老化无障碍出行服务的公开文件",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "who-framework",
+      "title": "WHO《Age-friendly Cities Framework》",
+      "type": "reference",
+      "url": "https://extranet.who.int/agefriendlyworld/age-friendly-cities-framework/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

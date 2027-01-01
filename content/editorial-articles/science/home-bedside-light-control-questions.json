@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "home-bedside-light-control-questions",
+  "slug": "home-bedside-light-control-questions",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "卧室适老化沟通时，床边灯光控制可以问哪些问题？",
+  "summary": "灯具亮度并非唯一选择标准，能否找到和理解控制入口也值得记录。先按本人的睡前活动与操作偏好问清功能，再由专业人员决定设备方案。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居家适老沟通",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "描述要操作什么",
+      "paragraphs": [
+        {
+          "text": "相关住建设计手册与地方家居适老产品清单都涉及照明配置或易于理解的控制方式。对阅读、短时休息或习惯睡前关灯的人，应先记录希望完成什么操作，不是先选某个营销名称。",
+          "sourceIds": [
+            "homeguide",
+            "home-list"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把问题留给产品演示",
+      "paragraphs": [
+        {
+          "text": "询问是否可以区分不同灯具的开关、操作提示是否清楚、本人能否用习惯的方式控制。一个示例是家人同时用两盏灯，希望分别控制；此时应问是否为独立功能，而不是仅比较商品页面亮度介绍。",
+          "sourceIds": [
+            "homeguide",
+            "home-list"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "明确哪些需要专业评估",
+      "paragraphs": [
+        {
+          "text": "照明布局、电气连接和施工不是这份问题清单的内容。可记录服务方演示或提出的方案和本人接受程度，实际安装由相关专业人员评估。",
+          "sourceIds": [
+            "homeguide",
+            "home-list"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "homeguide",
+      "title": "住房和城乡建设部《城市居家适老化改造指导手册》",
+      "type": "official",
+      "url": "https://www.mohurd.gov.cn/file/2023/20230529/ed929eff-9a7a-427d-b6ec-34aae7566352.pdf?n=%E5%9F%8E%E5%B8%82%E5%B1%85%E5%AE%B6%E9%80%82%E8%80%81%E5%8C%96%E6%94%B9%E9%80%A0%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "home-list",
+      "title": "北京市石景山区政府公开家居适老化改造项目和用品清单",
+      "type": "official",
+      "url": "https://www.bjsjs.gov.cn/gongkai/zwgkpd/ztzl/2024/jjylljl/jjslh/qdtj/202411/t20241106_87039.shtml",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}
