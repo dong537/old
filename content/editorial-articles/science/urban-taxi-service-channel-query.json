@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "urban-taxi-service-channel-query",
+  "slug": "urban-taxi-service-channel-query",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "适老出租车一键叫车与传统出租车服务入口，有什么不同？",
+  "summary": "一键叫车多表示简化发起需求的方式，传统出租车还可能有站点、电话等渠道。具体当地入口和供车情况必须另行查询。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "适老出行",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "入口不等于车辆已经到达",
+      "paragraphs": [
+        {
+          "text": "国家适老化出行文件提出保留传统巡游出租车渠道并优化一键叫车，2024年交通运输部民生实事工作方案也部署扩大电话约车或一键叫车服务范围。入口简化并不意味着当时有车，叫车是否成功还取决于实际服务状态。",
+          "sourceIds": [
+            "transport",
+            "consumption"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "选择自己能操作的渠道",
+      "paragraphs": [
+        {
+          "text": "家人可先从当地交通主管部门或运营方网站查公开的出租车服务入口，比较是固定站点、公开电话还是应用中的简化选项；记录本人熟悉的一种。不要将陌生转发链接当作官方入口。",
+          "sourceIds": [
+            "transport",
+            "consumption"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "区分查到、已呼叫、已确认",
+      "paragraphs": [
+        {
+          "text": "例如家庭备忘可写“已经查到运营方的叫车入口，尚未呼叫”，只在实际获得确认后才更新状态。本文不提供具体平台推荐、交易或任何车辆保障承诺。",
+          "sourceIds": [
+            "transport",
+            "consumption"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "transport",
+      "title": "交通运输部等部门关于进一步加强适老化无障碍出行服务的公开文件",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "consumption",
+      "title": "交通运输部办公厅《关于印发2024年适老化无障碍交通出行服务扩面提质增效等5件民生实事工作方案的通知》",
+      "type": "official",
+      "url": "https://xxgk.mot.gov.cn/jigou/ysfws/202404/t20240403_4105136.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

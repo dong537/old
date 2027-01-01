@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "community-property-and-service-counter",
+  "slug": "community-property-and-service-counter",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "小区物业公告里的生活服务，等于物业自己提供的吗？",
+  "summary": "不一定。物业可能只提供场地、信息或联系入口，实际服务可能由独立经营者提供。先从公告找到服务承接方。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区服务",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "公告主体不等于履行主体",
+      "paragraphs": [
+        {
+          "text": "便民生活圈有关文件鼓励物业等不同主体参与生活服务，较早的建设指南也覆盖多种日常服务网点。这只能说明存在协作方式，不能由“物业通知”四个字推定服务由物业人员亲自执行。",
+          "sourceIds": [
+            "community2025",
+            "community2021"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "问承接方和联系方式",
+      "paragraphs": [
+        {
+          "text": "例如小区大厅出现缝补或配钥匙的活动公告，可寻找公告上具体服务方、活动地点、时段、项目联系方式。若需要另行预约，确认预约记录交给哪一方，不把物业群名当作经营者名称。",
+          "sourceIds": [
+            "community2025",
+            "community2021"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "以后如何查记录",
+      "paragraphs": [
+        {
+          "text": "家庭便民服务表可分别记通知入口、实际承接方及最近核对日期。这是为了联系和回查，不判断任何主体的资质、责任或合同关系；疑问以实际公开说明为准。",
+          "sourceIds": [
+            "community2025",
+            "community2021"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "community2025",
+      "title": "商务部等部门《关于加力推动城市一刻钟便民生活圈建设扩围升级的通知》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202509/19/536978/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "community2021",
+      "title": "商务部《城市一刻钟便民生活圈建设指南》",
+      "type": "official",
+      "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2021/art_04807f8fe711403485c7d962a83a1172.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

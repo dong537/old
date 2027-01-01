@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "public-culture-cloud-live-replay",
+  "slug": "public-culture-cloud-live-replay",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "国家公共文化云看直播和看回放，有什么区别？",
+  "summary": "直播按活动时间进行，回放是平台之后提供的点播资源。若错过一场活动，可查节目页面是否确实提供回看，而不是重新报名线下活动。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "文化学习",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "先进入相应类型",
+      "paragraphs": [
+        {
+          "text": "国家数据局公开介绍国家公共文化云的功能，包括群众文化直播、艺术资源点播和活动服务。文化和旅游部对云端美育的介绍也列有在线直播、公益课程和相关活动等形式。不同资源的更新时间和入口可能不相同。",
+          "sourceIds": [
+            "culturedata",
+            "cultureart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录要看的节目本身",
+      "paragraphs": [
+        {
+          "text": "例如老人想看一场合唱演出，若活动当天无法观看，可保留节目名称和日期，之后在原条目或回看栏目查询是否有完整录像或片段。已结束不等于已有回放，部分内容可能只提供简短节目。",
+          "sourceIds": [
+            "culturedata",
+            "cultureart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要把回看误写成报名",
+      "paragraphs": [
+        {
+          "text": "给家人分享时注明它是“直播时间”还是“已找到的回放入口”，并保留原始链接。2024年平台介绍和2022年试运行说明是功能背景，当前节目可用性以页面为准。",
+          "sourceIds": [
+            "culturedata",
+            "cultureart"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "culturedata",
+      "title": "国家数据局《国家公共文化云》建设案例",
+      "type": "official",
+      "url": "https://www.nda.gov.cn/sjj/ywpd/sjzg/1018/20241018142111935290834_pc.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "cultureart",
+      "title": "文化和旅游部《国家公共文化云“学才艺”子平台“云端美育”上线试运行》",
+      "type": "official",
+      "url": "https://www.mct.gov.cn/whzx/zsdw/qgggwhfzzx/202206/t20220607_933377.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

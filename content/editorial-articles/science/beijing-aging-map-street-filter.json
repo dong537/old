@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "beijing-aging-map-street-filter",
+  "slug": "beijing-aging-map-street-filter",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "北京养老服务地图怎样按街道找服务点？",
+  "summary": "北京2026年发布的养老服务地图介绍支持按市、区和街道层级查看。先确认自己要找的服务类型和街道，再核对点位详细信息。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方服务导航",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "地图为什么要放大查看",
+      "paragraphs": [
+        {
+          "text": "北京市政府门户网站2026年介绍地图整合养老机构、区域中心、社区养老服务驿站，地图可按市、区和街道层级展示。2021年首都之窗曾公布由民政官网进入养老机构地图的查找思路，旧版具体菜单可能已调整。",
+          "sourceIds": [
+            "bjmap",
+            "bjhow"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "选择一种服务的查找路径",
+      "paragraphs": [
+        {
+          "text": "比如想了解社区附近的养老服务驿站，可先确认所在街道，再找地图上的相关类别，打开点位查服务内容、地址、电话与公开时间。不要将地图上的另一个区域中心误当作目标驿站。",
+          "sourceIds": [
+            "bjmap",
+            "bjhow"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保存点位信息并标日期",
+      "paragraphs": [
+        {
+          "text": "把政府通知入口、实际点位名、地址以及查看日期一起记下。2026年地图上线介绍不是2027实时名录，地点和时间可能更新，电话及本次服务安排以机构当次说明为准。",
+          "sourceIds": [
+            "bjmap",
+            "bjhow"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bjmap",
+      "title": "首都之窗《收录1500余家养老服务设施 北京养老服务地图上线》",
+      "type": "official",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260522_4662735.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "bjhow",
+      "title": "首都之窗《如何查询养老服务机构？》",
+      "type": "official",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202108/t20210802_2454351.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

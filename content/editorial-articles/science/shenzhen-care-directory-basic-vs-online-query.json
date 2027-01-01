@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "shenzhen-care-directory-basic-vs-online-query",
+  "slug": "shenzhen-care-directory-basic-vs-online-query",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "深圳养老机构基本信息表与民政在线查询页有什么区别？",
+  "summary": "基础信息表提供某个时间点公示的机构记录；在线查询入口还汇总不同类别的养老服务。查普通机构名单与查具体分类时可以分别使用。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方服务导航",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "从两个公开入口读到不同信息",
+      "paragraphs": [
+        {
+          "text": "深圳政府在线的养老机构基本信息页标示2025年8月27日来源日期，并列出辖区、名称、机构性质、地址和床位等字段。深圳民政在线的在线查询还设有区域性养老服务中心、社区日间照料中心等类别。",
+          "sourceIds": [
+            "szbasic",
+            "szquery"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用一条记录而不是整个站点作判断",
+      "paragraphs": [
+        {
+          "text": "家庭若只是寻找某家机构，可先核对名称和辖区后保存该行地址；若目标是街道区域中心或社区日间服务，则应切到相应分类，不能假定机构基本信息表覆盖全部服务形态。",
+          "sourceIds": [
+            "szbasic",
+            "szquery"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何理解旧日期",
+      "paragraphs": [
+        {
+          "text": "2025年公示表只能证明该日期公开了什么，不能证明2027年床位仍空余、项目仍开放。记录来源与具体数据日期，对仍需即时确认的字段明确标记，不把公示资料当作已预约结果。",
+          "sourceIds": [
+            "szbasic",
+            "szquery"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "szbasic",
+      "title": "深圳政府在线《深圳市养老机构基本信息》",
+      "type": "official",
+      "url": "https://www.sz.gov.cn/szzt2010/szyl/ylfw/jgylfw/yljgcx/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "szquery",
+      "title": "深圳民政在线《在线查询》",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/szmz/pc/zwfw/cxfw/index.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

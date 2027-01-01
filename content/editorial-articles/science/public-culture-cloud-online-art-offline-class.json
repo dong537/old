@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "public-culture-cloud-online-art-offline-class",
+  "slug": "public-culture-cloud-online-art-offline-class",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "国家公共文化云学才艺：线上课程与线下面授怎么查？",
+  "summary": "线上艺术资源和线下活动可能同在一个平台，但观看、点评与实际报名是不同事情。按自己想学的内容查清课程形式。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "文化学习",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "先选择学习方式",
+      "paragraphs": [
+        {
+          "text": "文化和旅游部2022年公开发布的云端美育功能介绍列有线上课程、线上点评与线下面授，国家数据局2024年又介绍了公共文化云的多类公共服务。不能以找到一个课程标题推断本地一定有线下班。",
+          "sourceIds": [
+            "culturedata",
+            "cultureart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "学一个主题还是去一个场地",
+      "paragraphs": [
+        {
+          "text": "例如想学习剪纸，有人愿意先看课程片段，有人更想参加有教师指导的活动。前者可查是否提供系列课程及观看入口；后者要看地区、活动日期和报名规则。",
+          "sourceIds": [
+            "culturedata",
+            "cultureart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留课程身份",
+      "paragraphs": [
+        {
+          "text": "记录课程名、发布方、线上入口或者线下地点，标注是否已经报名。平台功能和历史上线信息不保证任意资源长期有效，也不表示所有线下活动都不收费。",
+          "sourceIds": [
+            "culturedata",
+            "cultureart"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "culturedata",
+      "title": "国家数据局《国家公共文化云》建设案例",
+      "type": "official",
+      "url": "https://www.nda.gov.cn/sjj/ywpd/sjzg/1018/20241018142111935290834_pc.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "cultureart",
+      "title": "文化和旅游部《国家公共文化云“学才艺”子平台“云端美育”上线试运行》",
+      "type": "official",
+      "url": "https://www.mct.gov.cn/whzx/zsdw/qgggwhfzzx/202206/t20220607_933377.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "elderly-web-content-resize-check",
+  "slug": "elderly-web-content-resize-check",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "为什么养老服务网页放大后还看不到完整一行？",
+  "summary": "字号与内容布局是两个问题。若放大后末尾被遮住，检查是否有适老版本或可读的文本替代，不必一直左右拖动。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "数字适老",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "大字不等于整页可读",
+      "paragraphs": [
+        {
+          "text": "工信部网站适老规范包含字号与版面安排；W3C有关文字缩放的说明专门关注放大后不能失去内容或功能。比如社区地址中的门牌号如果放大后消失，视觉上字虽更大，实际信息却不完整。",
+          "sourceIds": [
+            "miit",
+            "resize"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用一段普通公告检查",
+      "paragraphs": [
+        {
+          "text": "打开一条服务时间公告，放大后检查正文尾句、日期以及页面下方操作按钮。记下是图片里的小字无法变大、还是网页文字被边界裁掉。前一种可寻找文字版，后一种可以试网站自己的适老布局。",
+          "sourceIds": [
+            "miit",
+            "resize"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给网站反馈什么",
+      "paragraphs": [
+        {
+          "text": "说明使用的设备和浏览器、页面名称、哪个位置被挡住，附上不含个人资料的局部截图。不要凭这一项测试判断整站符合或不符合适老规范。",
+          "sourceIds": [
+            "miit",
+            "resize"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "miit",
+      "title": "工业和信息化部办公厅《进一步抓好互联网应用适老化及无障碍改造专项行动实施工作的通知》（附件含设计规范）",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "resize",
+      "title": "W3C WAI《Understanding Success Criterion 1.4.4: Resize Text》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

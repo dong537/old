@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "guangzhou-elder-meal-district-street-search",
+  "slug": "guangzhou-elder-meal-district-street-search",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "广州找长者饭堂，按行政区和街道怎么查询？",
+  "summary": "广州市政府门户网站公开长者饭堂查询，列有区、街道、名称、地址、联系电话等字段。先选生活范围，再通过当前名单核对具体饭堂。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方服务导航",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "从公开列表入手",
+      "paragraphs": [
+        {
+          "text": "广州政府的长者饭堂查询按所在行政区和街道列出点位，并包含地址、电话和地图详情字段；广州市民政局2026年介绍穗颐养平台升级后，有养老设施地图和多维筛选。",
+          "sourceIds": [
+            "gzmeal",
+            "gzsmart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "同街道有多个点位时怎么办",
+      "paragraphs": [
+        {
+          "text": "一个人可先把熟悉的街道名称与饭堂完整名称一起核对，再看门牌。不要只凭饭堂简称搜索或选择相似名字。若手边只有电脑，可先查看政府公开查询；地图入口则适合了解点位分布。",
+          "sourceIds": [
+            "gzmeal",
+            "gzsmart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查到地址后还需要什么",
+      "paragraphs": [
+        {
+          "text": "将实际点位的当日供餐信息或公开联系电话另行核实，具体是否需要预约、可服务对象、是不是有当前名额不由名单直接决定。本文不提供餐补、资格或餐食方面的判断。",
+          "sourceIds": [
+            "gzmeal",
+            "gzsmart"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gzmeal",
+      "title": "广州市人民政府《长者饭堂查询》",
+      "type": "official",
+      "url": "https://www.gz.gov.cn/zwfw/bmcx/zzftcx/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "gzsmart",
+      "title": "广州市民政局《广州市智慧养老品牌“穗颐养”焕新升级上线》",
+      "type": "official",
+      "url": "https://mzj.gz.gov.cn/dt/mzdt/content/post_10693145.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "public-bus-low-floor-vehicle-query",
+  "slug": "public-bus-low-floor-vehicle-query",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "低地板公交是否等于整条线路都有低地板车辆？",
+  "summary": "线路投入低地板车辆与每一班车的车型是不同的信息。准备出门时可查看运营方关于具体线路、班次及车型的公开说明。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "适老出行",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "名称不能替代班次",
+      "paragraphs": [
+        {
+          "text": "2024年交通运输等部门有关适老化出行服务的公开通知提出推广低地板、低入口公交车辆，交通运输部同年民生实事工作方案进一步提出推广应用的具体工作方向。这些文件不能告诉你某条线路每天每班的车型配置。",
+          "sourceIds": [
+            "transport",
+            "consumption"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按一次实际出行查",
+      "paragraphs": [
+        {
+          "text": "比如周末要去社区文化中心，先查本次计划乘坐的线路、上车站、出发时段，再看当地运营方是否公开对应车型，或是否提供查询渠道。若只找到“线路配置低地板车”，把具体班次标为未知。",
+          "sourceIds": [
+            "transport",
+            "consumption"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "留给家人的记录",
+      "paragraphs": [
+        {
+          "text": "记录可核对的线路信息、运营方答复日期和备用普通出行选项。不要因看到车辆类型标签而自行判断某位老人是否适合乘坐，实际出行安排按本人需求及运营方当次说明决定。",
+          "sourceIds": [
+            "transport",
+            "consumption"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "transport",
+      "title": "交通运输部等部门关于进一步加强适老化无障碍出行服务的公开文件",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "consumption",
+      "title": "交通运输部办公厅《关于印发2024年适老化无障碍交通出行服务扩面提质增效等5件民生实事工作方案的通知》",
+      "type": "official",
+      "url": "https://xxgk.mot.gov.cn/jigou/ysfws/202404/t20240403_4105136.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

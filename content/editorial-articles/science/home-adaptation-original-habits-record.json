@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "home-adaptation-original-habits-record",
+  "slug": "home-adaptation-original-habits-record",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "预约居家适老化评估前，需要准备怎样的生活习惯记录？",
+  "summary": "比直接发商品截图更有用的是现状与本人想完成的动作。先准备简短的日常场景记录，实际改造方案仍由专业人员评估。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居家适老沟通",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "先写问题，不写改造结论",
+      "paragraphs": [
+        {
+          "text": "家居适老化指导手册给出多个空间和使用场景的建议；家庭改造工作相关指导把需求核定与适配放在实际实施之前。记录“想在餐桌附近找到平常用的物品”，比直接写“必须换某款柜子”更能保留选择。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用三个字段描述",
+      "paragraphs": [
+        {
+          "text": "记录常用空间、本人希望完成的日常任务，以及目前最不方便的部分。例如“卧室；睡前看书；找不到习惯使用的灯控位置”。数量少但具体的场景优先，照片只在本人愿意时使用。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "评估后对照原记录",
+      "paragraphs": [
+        {
+          "text": "服务人员提出建议后，可逐项核对它解决的是哪一条需求，哪些属于额外建议、哪些暂不考虑。本文只帮助准备沟通材料，不提供工程设计或安全等级判定。",
+          "sourceIds": [
+            "homeguide",
+            "home-needs"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "homeguide",
+      "title": "住房和城乡建设部《城市居家适老化改造指导手册》",
+      "type": "official",
+      "url": "https://www.mohurd.gov.cn/file/2023/20230529/ed929eff-9a7a-427d-b6ec-34aae7566352.pdf?n=%E5%9F%8E%E5%B8%82%E5%B1%85%E5%AE%B6%E9%80%82%E8%80%81%E5%8C%96%E6%94%B9%E9%80%A0%E6%8C%87%E5%AF%BC%E6%89%8B%E5%86%8C",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "home-needs",
+      "title": "民政部等部门《关于加快实施老年人居家适老化改造工程的指导意见》",
+      "type": "official",
+      "url": "https://mzt.hunan.gov.cn/mzt/xxgk/zcfg/gjjfg/202008/t20200806_13331885.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

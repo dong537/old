@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "web-read-aloud-and-voice-search",
+  "slug": "web-read-aloud-and-voice-search",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老服务网页的语音朗读和语音搜索有什么区别？",
+  "summary": "朗读是把正在看的内容说出来，搜索是把说出的话转成查询。两者不一定同时具备，不能用语音搜索成功来推断详细页面支持朗读。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "数字适老",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "先分清输入和输出",
+      "paragraphs": [
+        {
+          "text": "比如家人说出“附近养老服务”，搜索框识别出这几个字，这是输入功能；随后把某家机构详情中的开放时间读出来，才是输出功能。查养老信息时要问自己真正需要的是输入文字的帮助，还是阅读文字的帮助。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "怎样检查朗读范围",
+      "paragraphs": [
+        {
+          "text": "可以先打开一条普通服务介绍，分别查看标题、正文、联系方式能否读到，并观察能否暂停、继续或关闭。工信部适老网站规范把正文朗读、操作引导和控制分别列出，不能把有麦克风图标当作都有这些功能。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录给家人的入口",
+      "paragraphs": [
+        {
+          "text": "若某页只提供语音搜索，可记下搜索入口并另外保存网页文字版；如果网页提供正文朗读，备注它只在某个页面或某浏览器生效。这里是体验记录，不是对网站无障碍达标的认证。",
+          "sourceIds": [
+            "miit",
+            "wai"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "miit",
+      "title": "工业和信息化部办公厅《进一步抓好互联网应用适老化及无障碍改造专项行动实施工作的通知》（附件含设计规范）",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "wai",
+      "title": "W3C WAI《Developing Websites for Older People: How WCAG 2.0 Applies》",
+      "type": "reference",
+      "url": "https://www.w3.org/WAI/older-users/developing/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

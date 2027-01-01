@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "community-digital-learning-counter",
+  "slug": "community-digital-learning-counter",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "怎样区分电信营业厅的适老服务台和数字课堂？",
+  "summary": "服务台通常处理当次问题；数字课堂属于集中学习安排。先查有没有公开活动及报名方式，不要假定每个网点都有同样服务。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "数字适老",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "问清楚此次目的",
+      "paragraphs": [
+        {
+          "text": "工信部2026年数字适老活动安排中包含营业厅适老服务、体验以及数字学习等形式。早期国务院智能技术工作方案也提出传统服务与智能服务并行以及学习帮助。办普通业务与参加课堂不是同一个入口。",
+          "sourceIds": [
+            "digital",
+            "smart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把问题带到合适场景",
+      "paragraphs": [
+        {
+          "text": "若只是想知道手机上哪里能调整文字显示，可问公开服务台是否有功能演示；若希望反复学习几项常用操作，更值得查公开课堂的课程名称、授课日期、是否预约。可先问网点接受哪种问题，不必默认提供上门指导。",
+          "sourceIds": [
+            "digital",
+            "smart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "区分历史活动与当前安排",
+      "paragraphs": [
+        {
+          "text": "2026年通知证明曾部署相关服务，不代表2027每个营业厅都有课堂。家庭记录写清该网点本次答复、查询日期和预约入口；没有公开信息时留空，不把往年宣传当成本期名额。",
+          "sourceIds": [
+            "digital",
+            "smart"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital",
+      "title": "工业和信息化部办公厅《关于开展2026年“数字适老中国行”活动的通知》",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_6ad928293ec6474a9523d80bda0d06b0.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "smart",
+      "title": "国务院办公厅《关于切实解决老年人运用智能技术困难的实施方案》",
+      "type": "official",
+      "url": "https://www.miit.gov.cn/xwdt/szyw/art/2020/art_4bacc01b812e49c7b89d88373638bbf6.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

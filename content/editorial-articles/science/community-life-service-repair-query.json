@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "community-life-service-repair-query",
+  "slug": "community-life-service-repair-query",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区便民维修活动与固定维修点，查找时有什么不同？",
+  "summary": "临时便民活动可能只在一次指定时段处理项目；固定网点则需要核实店铺自己的服务范围和营业时间。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区服务",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "先确定是网点还是活动",
+      "paragraphs": [
+        {
+          "text": "便民生活圈建设指南涉及维修等居民日常需求，商务部相关年度活动安排则关注便民服务宣传和活动。两类来源都可以帮助发现地点，但不等于每个公示点都能长期接单。",
+          "sourceIds": [
+            "community2021",
+            "community2026"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "问清修的是哪一种物品",
+      "paragraphs": [
+        {
+          "text": "假如老人需要修一只拉链，从活动公告查当天有没有缝补项目、是否需登记；固定店则问是否接受这种修补和取回安排。不要把公告中的家电维修理解为任何物品都能维修。",
+          "sourceIds": [
+            "community2021",
+            "community2026"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "留一个后续入口",
+      "paragraphs": [
+        {
+          "text": "若临时活动结束，可向社区公开渠道询问后续安排；若固定网点有联系电话，可单独记录。先询问服务内容而不是通过来历不明的广告联系个人，本文不推荐任何具体经营者。",
+          "sourceIds": [
+            "community2021",
+            "community2026"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "community2021",
+      "title": "商务部《城市一刻钟便民生活圈建设指南》",
+      "type": "official",
+      "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2021/art_04807f8fe711403485c7d962a83a1172.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "community2026",
+      "title": "商务部办公厅《关于进一步加力推动城市一刻钟便民生活圈建设的工作通知》",
+      "type": "official",
+      "url": "https://www.mofcom.gov.cn/gztz/art/2026/art_8467e193526b40ee9dc4317354039fbb.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

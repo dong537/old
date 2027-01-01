@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "shanghai-aging-platform-classroom-map-difference",
+  "slug": "shanghai-aging-platform-classroom-map-difference",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "上海养老服务平台里的养老地图和空中课堂，分别用来找什么？",
+  "summary": "养老地图用于发现公开养老服务设施；空中课堂则是不同的学习信息入口。先进入与今天任务对应的栏目，不必把课堂信息与养老机构查询混在一起。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方服务导航",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "当前平台有什么栏目",
+      "paragraphs": [
+        {
+          "text": "上海养老服务平台公开首页列有机构查询、养老地图、空中课堂等入口。上海民政局2026年介绍的养老服务平台升级还涉及电脑端及移动端服务入口。栏目存在不等于具体服务都能直接预约。",
+          "sourceIds": [
+            "shportal",
+            "shplatform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按要处理的任务分开",
+      "paragraphs": [
+        {
+          "text": "例如想寻找街道附近的社区养老资源，可先看地图与设施条目；想了解一门公开学习课程，则应进入课堂栏目读课程题目和发布信息。机构条目的联系电话并不是课程报名电话。",
+          "sourceIds": [
+            "shportal",
+            "shplatform"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留各自的原始入口",
+      "paragraphs": [
+        {
+          "text": "家庭资料表可保存养老地图和空中课堂作为两个项目，注明最近查看日期及待核实问题。网页栏目可能改版，当前课程是否开放、机构是否有名额以各页面实际信息为准。",
+          "sourceIds": [
+            "shportal",
+            "shplatform"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "shportal",
+      "title": "上海市养老服务平台公开首页",
+      "type": "official",
+      "url": "https://shyl.mzj.sh.gov.cn/",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "shplatform",
+      "title": "上海市民政局《市政协十四届四次会议第0103号提案的答复情况》",
+      "type": "official",
+      "url": "https://mzj.sh.gov.cn/MZ_zhuzhan2595_0-2-8-2593/20260608/d2867b11269c4eebb597d7ed17c7de28.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}

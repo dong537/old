@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "community-fifteen-minute-circle-map",
+  "slug": "community-fifteen-minute-circle-map",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区一刻钟便民生活圈，怎样查实际可到达的服务？",
+  "summary": "一刻钟是生活服务规划概念，不是对所有居民的精确步行承诺。查具体地点、入口、服务时间以及本人熟悉的路线。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "evidenceAsOf": "2027-01-01",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区服务",
+    "公开资料查询"
+  ],
+  "sections": [
+    {
+      "heading": "规划圈和实际路线分开",
+      "paragraphs": [
+        {
+          "text": "商务部等部门的建设指南提出以居民生活需求为基础布局便民服务，2025年有关文件继续推动完善生活圈功能。地图画出的范围与每位老人从实际住址出发的体验不是同一件事。",
+          "sourceIds": [
+            "community2021",
+            "community2025"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查你今天需要的店",
+      "paragraphs": [
+        {
+          "text": "例如要找离家近的修衣点，可先从社区生活圈公开清单确定店名，确认实际门牌和能否接受此类修补，然后把沿路熟悉的公共地点作为导航参考。名单上的商户也可能有更新。",
+          "sourceIds": [
+            "community2021",
+            "community2025"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "做一张可更新的小清单",
+      "paragraphs": [
+        {
+          "text": "按购物、修理、文化活动等任务分别写地点和营业时间，注明哪一项已经核对、哪一项仅来自规划。不要把生活圈标题当成服务免费、全天营业或覆盖每个住户的证明。",
+          "sourceIds": [
+            "community2021",
+            "community2025"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "community2021",
+      "title": "商务部《城市一刻钟便民生活圈建设指南》",
+      "type": "official",
+      "url": "https://www.mofcom.gov.cn/zwgk/gztz/art/2021/art_04807f8fe711403485c7d962a83a1172.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    },
+    {
+      "id": "community2025",
+      "title": "商务部等部门《关于加力推动城市一刻钟便民生活圈建设扩围升级的通知》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202509/19/536978/article.html",
+      "observedAt": "2027-01-01",
+      "referenceFileName": null
+    }
+  ]
+}
