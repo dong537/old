@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "archive-old-photo-catalog-metadata",
+  "slug": "archive-old-photo-catalog-metadata",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人想把家中旧照片整理成地方史资料，哪些说明最值得先写好？",
+  "summary": "先留存能够确认的拍摄地点、年代、照片中的事件和照片来源；不确定的内容单独标注，不用猜测填满说明。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "家庭记忆",
+    "档案整理"
+  ],
+  "sections": [
+    {
+      "heading": "旧照片的上下文也是资料",
+      "paragraphs": [
+        {
+          "text": "沈阳市档案馆公开征集公告提出照片、影像资料应附拍摄时间、地点、人物及拍摄者等说明。龙口市档案馆2026年征集公告也提到为资料附形成时间、地点、涉及人物、事件背景和来源。",
+          "sourceIds": [
+            "archive-shenyang",
+            "archive-huairou"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一家人可以先做一张说明卡",
+      "paragraphs": [
+        {
+          "text": "例如一张旧工厂门口的照片：本人确认的拍摄地点写在地点栏，约略年代写“可能为某年代”，只有照片本人同意的内容才考虑公开。如果不清楚拍摄者，不要为资料看起来完整而补写姓名，也不要把口述回忆和已核事实混在一栏。",
+          "sourceIds": [
+            "archive-shenyang",
+            "archive-huairou"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先留自己的副本",
+      "paragraphs": [
+        {
+          "text": "家庭自行整理不等于已向档案馆提交资料。若想进一步咨询，先查目标馆当前公开征集主题及材料说明。此处不判断版权、捐赠权属，也不代替本人决定分享范围。",
+          "sourceIds": [
+            "archive-shenyang",
+            "archive-huairou"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "archive-shenyang",
+      "title": "沈阳市档案馆（沈阳市文史研究馆）关于征集反映沈阳城市变迁等档案资料的公告",
+      "type": "official",
+      "url": "https://dag.shenyang.gov.cn/zwgk/tzgg/202608/t20260818_5074506.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "archive-huairou",
+      "title": "龙口市档案馆征集公告",
+      "type": "official",
+      "url": "https://www.longkou.gov.cn/col/col120159/art/2026/art_b9f82f45a76b4e86a4686c54ffd7428b.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

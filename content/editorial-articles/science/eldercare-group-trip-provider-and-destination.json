@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-group-trip-provider-and-destination",
+  "slug": "eldercare-group-trip-provider-and-destination",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构组织院外参观时，怎样分清主办方、实际场所和集合安排？",
+  "summary": "院内工作人员组织活动与外部场馆或服务方提供具体项目可能并非同一件事。了解活动前，可同时核实主办方、目的地、公布的时间和集合信息。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "院外活动",
+    "活动组织",
+    "集合信息"
+  ],
+  "sections": [
+    {
+      "heading": "从活动通知确认真正的组织者",
+      "paragraphs": [
+        {
+          "text": "养老机构等级评定实施指南的文娱项目包括院外参观活动，并提到日常与特色活动计划告知。上海养老机构品质提升行动方案也鼓励组织旅游出行、社区融合等活动，说明机构可能连接院外文化和社会资源。不能因为看到宣传图就判断本次活动一定举行。",
+          "sourceIds": [
+            "rating",
+            "shplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "区分三个地点信息",
+      "paragraphs": [
+        {
+          "text": "例如拟参观一个城市展馆，应分别确认机构公布的集合地点、活动目的地完整名称、明确公布的返回安排。若实际文化场馆与养老机构之间有合作项目，也可问负责当次通知的是哪个机构。家庭不根据活动照片猜集合地点或持续时间。",
+          "sourceIds": [
+            "rating",
+            "shplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "让本人先决定是否愿意参与",
+      "paragraphs": [
+        {
+          "text": "当活动组织方给出时间、地点及联系方式后，由本人按意愿选择是否参加；其他具体安排交由组织方核实。这里仅介绍普通活动信息记录，不提供出行安全、医疗、保险或适宜性判断。历史行动方案也不保证某一活动现在已开放。",
+          "sourceIds": [
+            "rating",
+            "shplan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rating",
+      "title": "汉中市民政局《养老机构等级划分与评定》国家标准实施指南（2023版）",
+      "type": "official",
+      "url": "https://mzj.hanzhong.gov.cn/hzmzjwz/yljg/202403/6813c2f9b30c47b5a4a4ed292ca6948c.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "shplan",
+      "title": "上海市民政局《上海市养老机构品质提升三年行动方案（2025—2027年）》",
+      "type": "official",
+      "url": "https://www.shanghai.gov.cn/nw12344/20250206/ef2610ef01d141b48a63b6266d198fd0.html?siteId=1",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

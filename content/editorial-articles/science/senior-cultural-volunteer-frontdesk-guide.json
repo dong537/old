@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-cultural-volunteer-frontdesk-guide",
+  "slug": "senior-cultural-volunteer-frontdesk-guide",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人想做文化场馆志愿者，讲解员、活动协助和资料整理有什么区别？",
+  "summary": "文化场馆志愿服务可能包含面向参观者的讲解引导，也可能包含活动准备、展览资料整理等幕后事务。应先核对实际岗位，再了解岗前要求。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公共文化",
+    "志愿岗位"
+  ],
+  "sections": [
+    {
+      "heading": "不要把志愿者一律理解为讲解员",
+      "paragraphs": [
+        {
+          "text": "南京孙中山纪念馆2026年招新公告列举讲解咨询、社会教育和物料准备等岗位。从化区博物馆公开介绍的志愿服务也包括现场引导、展览资料整理等任务。不同于到馆游览，担任志愿者要依据馆方的具体安排承担工作。",
+          "sourceIds": [
+            "museum1",
+            "museum2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按任务选择准备材料",
+      "paragraphs": [
+        {
+          "text": "喜欢与公众交流的老人可以询问咨询台或讲解岗位；更愿意安静整理资料者则可了解展览辅助或物料任务。向组织者询问工作时间、需要学习的内容、是否有岗前培训，以及任务变化时找谁协调，避免只凭志愿队名称选择。",
+          "sourceIds": [
+            "museum1",
+            "museum2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "确认本次招募和训练安排",
+      "paragraphs": [
+        {
+          "text": "银龄行动相关公开信息提出支持老年志愿者参与多类文化场所，但不表示每个馆都在招募。查看目标馆本期公告；若已收到培训通知，另记训练地点、负责人员、之后是否有试用安排。旧公告只用于理解岗位，不作为现在仍可报名的证明。",
+          "sourceIds": [
+            "silver",
+            "museum1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "museum1",
+      "title": "南京市中山陵园管理局：孙中山纪念馆“博爱使者”志愿服务队招新",
+      "type": "official",
+      "url": "https://zschina.nanjing.gov.cn/zszx/dtxx/202611/t20261102_6030429.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "museum2",
+      "title": "广州市从化区博物馆：志愿者之家",
+      "type": "official",
+      "url": "https://www.conghua.gov.cn/zfjg/chqbwg/sjhd/zyzzj/",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "silver",
+      "title": "中共中央社会工作部：四部门联合发文在基层治理和社会服务中深入开展“银龄行动”",
+      "type": "official",
+      "url": "https://www.zyshgzb.gov.cn/n1/2026/1105/c462824-40828246.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

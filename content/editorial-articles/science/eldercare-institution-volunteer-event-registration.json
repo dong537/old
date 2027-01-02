@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-institution-volunteer-event-registration",
+  "slug": "eldercare-institution-volunteer-event-registration",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "志愿者想到养老院做一次普通文娱活动，怎样确认招募和对接安排？",
+  "summary": "主动表示愿意帮助不等于已经获得院内活动安排。先找公开招募与负责对接的正式入口，再确认活动对象、时段和本人实际承担的事项。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "机构志愿服务",
+    "活动报名",
+    "正式对接"
+  ],
+  "sections": [
+    {
+      "heading": "先看是否有正在招募的具体项目",
+      "paragraphs": [
+        {
+          "text": "福建省民政厅、共青团福建省委公开的养老机构志愿服务工作通知介绍机构发布岗位招募、遴选和专人对接等环节。上海养老机构品质提升方案也提出接入陪伴慰问、文艺节目等社会资源。实际报名要依据机构当期项目，而不是仅依赖一个机构地址。",
+          "sourceIds": [
+            "vol",
+            "shplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "向对接人说明普通文娱内容",
+      "paragraphs": [
+        {
+          "text": "例如想提供一次自愿参与的诗歌朗读，应说明是朗读、交流还是分发阅读材料，拟用时多久，是否需要活动空间，以及是否接受机构提供的安排调整。避免擅自承诺个别老人必须参与，也不自行提供超出个人能力的照护项目。",
+          "sourceIds": [
+            "vol",
+            "shplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留确认信息才安排到场",
+      "paragraphs": [
+        {
+          "text": "将报名项目、主办方、活动日期、具体对接方式及是否已获确认分别记录。未经正式确认不将活动日期写成完成或确定到院。不携带或收集无关个人资料；机构有自己的流程时，按当次正式说明沟通。",
+          "sourceIds": [
+            "vol",
+            "shplan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "vol",
+      "title": "福建省民政厅、共青团福建省委《关于开展养老机构志愿服务的通知》",
+      "type": "official",
+      "url": "https://mzt.fujian.gov.cn/zfxxgkzl/zfxxgkml/gfxwj/ylfw/202603/t20260306_7107024.htm",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "shplan",
+      "title": "上海市民政局《上海市养老机构品质提升三年行动方案（2025—2027年）》",
+      "type": "official",
+      "url": "https://www.shanghai.gov.cn/nw12344/20250206/ef2610ef01d141b48a63b6266d198fd0.html?siteId=1",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

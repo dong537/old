@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-permanent-departure-belongings-check",
+  "slug": "eldercare-permanent-departure-belongings-check",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人结束机构住宿时，如何整理离院的个人物品清单？",
+  "summary": "离院交接应将本人所有物品和机构提供的物品区分，并按实际收拾情况核对。重点在搬离时避免把个人物件留在原房间，不涉及退费或合同判断。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "离院",
+    "个人物品",
+    "清点"
+  ],
+  "sections": [
+    {
+      "heading": "先看现有记录和个人意愿",
+      "paragraphs": [
+        {
+          "text": "民政行业标准MZ/T 244—2025的出院办理内容包含个人物品的整理、清点和确认。重庆长寿区公开的一份养老机构评定表也将出院物品交接列为独立事项。如果老人准备结束住宿，可先问本人哪些物品要带走、哪些属于机构日常配备。",
+          "sourceIds": [
+            "entry",
+            "cqexit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "将待带走物品逐类记录",
+      "paragraphs": [
+        {
+          "text": "可以列衣服、阅读用品、眼镜盒、相册及其他本人指定的物件，并在每项后标注已收拾、待核对或本人另有安排。相似物品应分别标记特征，例如两本不同封面的笔记本，不用在公开群聊里晒出个人物品及照片。",
+          "sourceIds": [
+            "entry",
+            "cqexit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "与实际交接人员确认遗漏",
+      "paragraphs": [
+        {
+          "text": "在离开当天按清单核对本人同意带走的物品。若某件物品未找到，写明名称和最后已知位置，请机构通过实际接待渠道继续确认。这里讨论的是非财务物品交接，不判断机构责任、费用或手续是否符合法律规定。",
+          "sourceIds": [
+            "entry",
+            "cqexit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "entry",
+      "title": "民政行业标准 MZ/T 244—2025《养老机构出入院服务基本规范》",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668207/12581747.pdf",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "cqexit",
+      "title": "重庆市长寿区民政局养老机构等级评定相关公开文件",
+      "type": "official",
+      "url": "https://www.cqcs.gov.cn/bm/qmzj_75252/zwgk_73772/fdzdgknr_73775/zcwj_bm/gfxwj_bm/202310/t20231024_12462016.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

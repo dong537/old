@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ferry-terminal-vessel-service-information",
+  "slug": "ferry-terminal-vessel-service-information",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "计划带老人乘客轮时，候船厅和客船上的服务信息该分别去哪里查？",
+  "summary": "码头设施及候船服务与客船内部服务分别属于场站、承运方的信息。查询时把实际码头和本次船班写清，不拿一处资料代替全部。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "水路出行",
+    "服务查询"
+  ],
+  "sections": [
+    {
+      "heading": "分别看地面和航程",
+      "paragraphs": [
+        {
+          "text": "2024年交通运输等部门适老化无障碍出行通知分别涉及客运船舶设备、码头设施及服务窗口。交通运输部公开的港口服务指南则介绍客运码头港口经营人按船舶班期计划提供候船等服务。它们体现不同地点涉及的服务项目。",
+          "sourceIds": [
+            "transport",
+            "ferry-cq"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查两处具体对象",
+      "paragraphs": [
+        {
+          "text": "例如家庭成员计划在某码头碰面，可以在行程里留码头全名、等候区域、公开咨询入口，再另记船班名称及实际运营方。仅从码头图片看到某项设施，不能推知所买船班内部是否具备同一配置。",
+          "sourceIds": [
+            "transport",
+            "ferry-cq"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把实时信息留给运营方",
+      "paragraphs": [
+        {
+          "text": "保存实际运营公告与当次询问结果。未知内容不写成已确认；本文不提供登船操作、天气风险判断或水上安全指示。出行计划应以本人情况及运营方当日安排为基础。",
+          "sourceIds": [
+            "transport",
+            "ferry-cq"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "transport",
+      "title": "交通运输部等六部门《关于进一步加强适老化无障碍出行服务工作的通知》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "ferry-cq",
+      "title": "交通运输部办公厅《关于印发〈港口服务指南〉的通知》",
+      "type": "official",
+      "url": "https://xxgk.mot.gov.cn/2020/jigou/syj/202311/t20231116_3946587.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

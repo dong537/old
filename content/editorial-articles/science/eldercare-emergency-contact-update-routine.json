@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-emergency-contact-update-routine",
+  "slug": "eldercare-emergency-contact-update-routine",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构保存的家属联系方式发生变化，怎样做一次普通信息更新？",
+  "summary": "家庭更换联系电话后，应通过机构正式联络渠道询问如何更新既有登记，并确认需要留存哪个号码。不要将老人及其他家属的所有信息公开到聊天群。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "联系方式",
+    "资料更新",
+    "家庭联络"
+  ],
+  "sections": [
+    {
+      "heading": "把信息更新作为单独的一件事",
+      "paragraphs": [
+        {
+          "text": "民政行业标准MZ/T 244—2025的出入院服务涉及基本情况登记和资料管理，其附录有登记资料参考格式。养老机构管理办法也明确涉及机构为老人联系家庭成员提供帮助。换手机号或家庭联系人发生普通变化时，家属可通过实际机构确认更新入口，不只把新号码发到平时聊天窗口就认为已修改记录。",
+          "sourceIds": [
+            "entry",
+            "mz"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "只说明本次需要改变的内容",
+      "paragraphs": [
+        {
+          "text": "例如某位老人希望将原家庭咨询联系人电话换为家属的新号码，可在本人知情的情况下说明需要更新哪一个联络字段、旧号码是否继续使用。勿同时发送其他家庭成员联系方式、证件或额外资料。具体办理由机构说明，不在网上模板中填写真实私人信息。",
+          "sourceIds": [
+            "entry",
+            "mz"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "请实际负责渠道确认更新状态",
+      "paragraphs": [
+        {
+          "text": "记录本人或家属何时提出更新、机构何时确认。若机构还未回复明确结果，可标记为待确认，不假定所有部门的记录自动同步。这仅是信息沟通建议，不确定代理、监护关系或紧急服务权限。",
+          "sourceIds": [
+            "entry",
+            "mz"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "entry",
+      "title": "民政行业标准 MZ/T 244—2025《养老机构出入院服务基本规范》",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668207/12581747.pdf",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "mz",
+      "title": "民政部《养老机构管理办法》（敖汉旗政府公开转载，第66号）",
+      "type": "official",
+      "url": "https://www.ahq.gov.cn/jczwgk/jczwgk_qbj/jczwgk_ylfw/jczwgk_ylfw_ssqk/202410/t20241031_2443177.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

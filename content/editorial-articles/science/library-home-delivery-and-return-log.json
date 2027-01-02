@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "library-home-delivery-and-return-log",
+  "slug": "library-home-delivery-and-return-log",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "公共图书馆送书到家后，归还是否也会自动上门取件？",
+  "summary": "送书和还书仍是不同任务。只有当具体馆的服务说明包含归还方式并实际完成申请时，才可把上门取件记入家庭安排。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "图书借阅",
+    "居家服务"
+  ],
+  "sections": [
+    {
+      "heading": "找真实支持的服务方式",
+      "paragraphs": [
+        {
+          "text": "辽宁省政府2026年介绍网络通借通还平台，明确记录了查书、借还、送书及上门取件的服务；深圳坪山图书馆的公开预借规则列出快递送达与配送至自助网点自取选择。两地做法不同，不意味着所有城市提供到家归还。",
+          "sourceIds": [
+            "lib-ln",
+            "lib-ps"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "读者记录留两栏",
+      "paragraphs": [
+        {
+          "text": "例如借阅一本地方戏曲资料，可记“送书方式、实际收到日期”与“归还方式、待办理状态”。若家人只帮完成借书过程，之后应回到原借阅平台检查实际归还入口，别把收书完成当成以后归还已预约。",
+          "sourceIds": [
+            "lib-ln",
+            "lib-ps"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "注意书籍信息不替代办理结果",
+      "paragraphs": [
+        {
+          "text": "不同平台可能调整适用范围和运送方式，以馆方当次规则及订单状态为准。不用私人联系方式或第三方代办链接代替馆方公开入口。",
+          "sourceIds": [
+            "lib-ln",
+            "lib-ps"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lib-ln",
+      "title": "辽宁省人民政府《辽宁构建图书流通新模式》",
+      "type": "official",
+      "url": "https://www.ln.gov.cn/web/ywdt/zymtkln/2026041408553493510/",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "lib-ps",
+      "title": "深圳市坪山区人民政府《坪山图书馆图书借阅规则》",
+      "type": "official",
+      "url": "https://www.szpsq.gov.cn/zwgk/zdlyxxgk/ggqsydw/tsggwgk/tsggzzd/content/post_12775404.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

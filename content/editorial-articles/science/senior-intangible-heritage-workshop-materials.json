@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-intangible-heritage-workshop-materials",
+  "slug": "senior-intangible-heritage-workshop-materials",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区非遗手作课是听讲座，还是要亲手完成一件作品？",
+  "summary": "非遗活动可能依次介绍文化、演示技巧、让参与者动手和交流作品。老人可先了解活动主要方式、工具材料和是否有现场帮助。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "非遗体验",
+    "社区文化"
+  ],
+  "sections": [
+    {
+      "heading": "同一标题下可能有几段流程",
+      "paragraphs": [
+        {
+          "text": "上海普陀区2026年非遗竹编活动报道介绍了文化故事、操作演示和作品制作；北京丰台区2026年水拓丝巾活动也包括技艺介绍、现场演示和老人创作。不同项目的动手要求可以很不一样，所以应先查实际流程。",
+          "sourceIds": [
+            "craft1",
+            "craft2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用四个问题确认工作方式",
+      "paragraphs": [
+        {
+          "text": "准备报名时可以问：当天只是观看演示，还是每人做一件作品？材料由谁准备？作品是否需要现场完成？跟不上讲解时能否向工作人员请求协助？假如本人只想了解非遗故事，也可以先问是否允许旁听而不制作。",
+          "sourceIds": [
+            "craft1",
+            "craft2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "带什么由当期通知决定",
+      "paragraphs": [
+        {
+          "text": "不要按另一项非遗课程的工具清单自行购买或携带尖锐工具、液体材料等。记下目标活动主办方的材料说明，临时调整由组织者确认。本文提供的是活动流程查询方法，不是技艺操作或用品安全指导。",
+          "sourceIds": [
+            "craft1",
+            "craft2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "craft1",
+      "title": "上海市普陀区民政局：竹编山水进社区，非遗雅趣暖银龄",
+      "type": "official",
+      "url": "https://shpt.gov.cn/dt-putuominzheng/20261209/975038.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "craft2",
+      "title": "北京市丰台区人民政府：德鑫嘉园社区“真丝系真情 重阳传暖意”非遗水拓丝巾手工制作主题活动",
+      "type": "official",
+      "url": "https://www.bjft.gov.cn/xwdt/jcdt/jxdt/202610/t20261022_228110.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

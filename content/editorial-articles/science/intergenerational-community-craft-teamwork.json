@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "intergenerational-community-craft-teamwork",
+  "slug": "intergenerational-community-craft-teamwork",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "祖孙参加社区“一老一小”手工活动，做同一件作品时怎样分工？",
+  "summary": "若活动安排允许共同制作，可以由老人和孩子分别决定愿意完成的部分，保留共同商量、互相展示和轮换的机会，而非把老人自动当成照顾者。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "一老一小",
+    "代际互动"
+  ],
+  "sections": [
+    {
+      "heading": "共同活动不只是坐在同一个房间",
+      "paragraphs": [
+        {
+          "text": "东四街道2026年重阳活动报道呈现老人给孩子传授技艺、孩子参与亲手制作的合作方式。深圳大浪社区非遗文化体验馆在公开案例中也结合展示、手艺传习和亲子互动。两类例子都可以作为理解代际合作的线索。",
+          "sourceIds": [
+            "inter1",
+            "inter2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先确认共同任务，再让两代人选择",
+      "paragraphs": [
+        {
+          "text": "假设活动要求祖孙共作一张传统纹样拼贴，可让两人一起选颜色，分别自行选择一小部分构图或装饰，最后由他们共同决定作品如何呈现。若有人不愿继续，可以请求活动人员帮助调整，不把速度更快的一方固定为代劳者。",
+          "sourceIds": [
+            "inter1",
+            "inter2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "活动之前先了解实际组织方式",
+      "paragraphs": [
+        {
+          "text": "问主办方是否按家庭报名、是否提供共同制作材料、需不需要单独完成作品，以及长幼分别参加的环节有什么。具体玩法由现场工作人员说明；先沟通，避免家属以为同场就必须合作或在所有时间陪同。",
+          "sourceIds": [
+            "inter1",
+            "inter2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "inter1",
+      "title": "北京市东城区人民政府：金晖童趣·九九重阳｜东四街道“一老一小”重阳活动暖意浓",
+      "type": "official",
+      "url": "https://www.bjdch.gov.cn/ywdt/jddt/202610/t20261026_4918402.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "inter2",
+      "title": "深圳市龙华区人民政府：大浪街道大浪社区非遗文化体验馆揭牌",
+      "type": "official",
+      "url": "https://www.szlhq.gov.cn/shiydmh/swgkgzdt/content/mpost_12964733.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

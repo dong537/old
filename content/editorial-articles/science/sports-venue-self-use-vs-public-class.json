@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-venue-self-use-vs-public-class",
+  "slug": "sports-venue-self-use-vs-public-class",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "公共体育场馆的开放场地和公益培训，怎样查各自的入口？",
+  "summary": "场馆对个人开放与组织教学活动可能采用不同安排。若老人只想与朋友交流，不应误将培训名单当作场地预约记录。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公共体育",
+    "活动查询"
+  ],
+  "sections": [
+    {
+      "heading": "两个实际场景",
+      "paragraphs": [
+        {
+          "text": "体育总局2027年开放场馆通知提出把场馆开放与赛事、指导、培训等服务结合；2026年群众体育工作部署也把场地设施、指导员和群众赛事列为不同工作方向。查信息时应先选自己要做的活动类型。",
+          "sourceIds": [
+            "sports2027",
+            "sports2026"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "寻找明确的项目页",
+      "paragraphs": [
+        {
+          "text": "例如老人想观看朋友参加的一场民间比赛，先查比赛公开说明；想参加公开教学，则查主办单位、课程名称、场次以及报名方式；只想约朋友使用普通场地，另看该区域开放说明。不得由同一个场馆名推定三个项目全部可用。",
+          "sourceIds": [
+            "sports2027",
+            "sports2026"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "了解未确认事项",
+      "paragraphs": [
+        {
+          "text": "记录有无本期报名结果、具体活动位置和当日联系人。课程强度及身体适宜性须由参与者根据专业意见另行决定，本文只提供信息查阅方法。",
+          "sourceIds": [
+            "sports2027",
+            "sports2026"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sports2027",
+      "title": "国家体育总局《体育总局公布2027年接受中央资金补助向社会免费或低收费开放公共体育场馆名单》",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/n20001280/n20745751/c30279724/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "sports2026",
+      "title": "体育总局《2026年群众体育工作部署九大重点任务》",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067533/c29449499/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

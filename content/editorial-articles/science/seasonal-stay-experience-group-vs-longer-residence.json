@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "seasonal-stay-experience-group-vs-longer-residence",
+  "slug": "seasonal-stay-experience-group-vs-longer-residence",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "看旅居养老介绍时，体验团与按月居住的产品该分别问什么？",
+  "summary": "短期体验团侧重一段已有组织的活动，较长旅居则应看实际住宿期间的日常服务。不要从体验活动宣传推断长期居住安排。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "旅居养老",
+    "行程服务"
+  ],
+  "sections": [
+    {
+      "heading": "先区分公开资料讲的是现有活动还是计划",
+      "paragraphs": [
+        {
+          "text": "北京市政府2025年旅居养老报道介绍过短期体验团，并提到未来开发更长居产品；2026年民政工作进展公开记录反映继续推介异地养老资源。较早报道中的开发设想不能被看作当前已可办理的服务。",
+          "sourceIds": [
+            "stay-news",
+            "stay-progress"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按本人想了解的事情提问",
+      "paragraphs": [
+        {
+          "text": "如果老人主要想看看某地生活环境，先查是否有当期体验活动及活动日程；如果更关心较长居住，可问实际住宿地点、普通起居安排和原有服务如何衔接。不要把一次旅游参观过程中见到的设施当作长期产品各项内容的说明。",
+          "sourceIds": [
+            "stay-news",
+            "stay-progress"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "只谈服务信息，不作入住承诺",
+      "paragraphs": [
+        {
+          "text": "可把两种产品公开介绍分别保存，标日期、服务方及待确认事项。实际可否参加、服务内容与照护适配由有关机构和本人进一步核实，本文不讨论医疗、补贴或消费承诺。",
+          "sourceIds": [
+            "stay-news",
+            "stay-progress"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stay-news",
+      "title": "首都之窗《旅居养老平台上线机构144家 来自河北、海南、云南等7个省区市》",
+      "type": "official",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202503/t20250312_4032288.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "stay-progress",
+      "title": "北京市民政局《2026年市政府工作报告重点任务、重要民生实事项目二季度进展情况表》",
+      "type": "official",
+      "url": "https://mzj.beijing.gov.cn/art/2026/7/7/art_255_692374.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

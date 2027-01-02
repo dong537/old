@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "archive-original-donation-vs-copying",
+  "slug": "archive-original-donation-vs-copying",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "档案馆征集旧照片时，老人一定要交出原件吗？",
+  "summary": "不同征集活动接受的方式不同，原件捐赠和经同意复制不是同一处理方式。要先看该馆书面说明，再由资料持有人本人选择。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "家庭记忆",
+    "档案征集"
+  ],
+  "sections": [
+    {
+      "heading": "两种既往公开做法",
+      "paragraphs": [
+        {
+          "text": "沈阳市档案馆2026年公告明确写到，在收藏者不愿捐赠原件时，可在取得同意的情况下复制并归还。龙口市档案馆同年公告也列有经本人同意对资料扫描、拍照或复印后归还原件的安排。两地做法只能说明现实存在这种渠道，不代表所有档案馆开放同样选项。",
+          "sourceIds": [
+            "archive-shenyang",
+            "archive-huairou"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "询问应落到一批具体资料",
+      "paragraphs": [
+        {
+          "text": "例如家庭有一张老人婚前工作合影，本人愿意提供地方史资料线索但想保留原件，可以先询问该馆是否接受复制件、希望附哪些文字说明、是否有保留或返还原件的安排。没有明确答复时不要先寄送原件。",
+          "sourceIds": [
+            "archive-shenyang",
+            "archive-huairou"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不代替本人作公开选择",
+      "paragraphs": [
+        {
+          "text": "先保存公开征集通知和询问结果，所有是否提供资料的决定由本人作出。涉及他人照片、权属或后续公开使用的疑问，需向有关机构确认，本文不提供法律解释。",
+          "sourceIds": [
+            "archive-shenyang",
+            "archive-huairou"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "archive-shenyang",
+      "title": "沈阳市档案馆（沈阳市文史研究馆）关于征集反映沈阳城市变迁等档案资料的公告",
+      "type": "official",
+      "url": "https://dag.shenyang.gov.cn/zwgk/tzgg/202608/t20260818_5074506.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "archive-huairou",
+      "title": "龙口市档案馆征集公告",
+      "type": "official",
+      "url": "https://www.longkou.gov.cn/col/col120159/art/2026/art_b9f82f45a76b4e86a4686c54ffd7428b.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

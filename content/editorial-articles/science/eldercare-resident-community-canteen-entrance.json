@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-resident-community-canteen-entrance",
+  "slug": "eldercare-resident-community-canteen-entrance",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构食堂对社区开放时，外部居民从哪里了解用餐安排？",
+  "summary": "养老院内部供餐与面向社区的助餐服务是两种使用场景。外部居民需要查正式开放信息和具体入口，不应因院内有食堂便直接进入。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区助餐",
+    "机构食堂",
+    "开放信息"
+  ],
+  "sections": [
+    {
+      "heading": "先确定有没有对社区开放",
+      "paragraphs": [
+        {
+          "text": "上海2024年老年助餐意见鼓励有条件的养老机构在满足住养老年人用餐基础上对社区开放。辽宁省民政厅2024年公开答复也将开放养老机构助餐服务列为地方助餐模式之一。这是一种可能的供给方式，不是所有养老院食堂的共同开放规则。",
+          "sourceIds": [
+            "shfood",
+            "lndata"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查询对外使用的真正入口",
+      "paragraphs": [
+        {
+          "text": "上海静安区曾介绍一家福利院将内部食堂分门进入后向街道老人提供服务的案例。因此仅有养老机构门牌地址不一定能告诉外部用餐者从哪里进入。可询问社区供餐入口在哪、对外及院内是否分时或分区域使用。",
+          "sourceIds": [
+            "shfood",
+            "shcase"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用当前公布的社区供餐安排",
+      "paragraphs": [
+        {
+          "text": "保存实际食堂公开名称和日期，再联系提供方确认如何使用、开放时段和当日供餐安排。静安案例是既往报道，不提供任何现实供餐承诺。不要自行推定社区居民可进入住养老人的生活区域。",
+          "sourceIds": [
+            "shfood",
+            "shcase"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "shfood",
+      "title": "上海市民政局等《关于推进本市老年助餐服务高质量发展的实施意见》",
+      "type": "official",
+      "url": "https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=240325102611gKH31bj7SlkRjUH8T1t",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "shcase",
+      "title": "静安区人民政府《如何让社区长者食堂长久“飘香”？静安的TA们在不停探索……》",
+      "type": "official",
+      "url": "https://www.shanghai.gov.cn/nw15343/20250126/bd184120a8bb477090bc1f2a6239c5b8.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "lndata",
+      "title": "辽宁省民政厅《省十四届人大二次会议《关于推进我省社区食堂高质量发展的建议》（第1010号）的答复》",
+      "type": "official",
+      "url": "https://mzt.ln.gov.cn/mzt/zfxxgk/fdzdgknr/jyta/srddbjy/sssjrdechy2024n/2024062117084219254/index.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

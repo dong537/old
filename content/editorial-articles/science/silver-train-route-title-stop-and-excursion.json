@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "silver-train-route-title-stop-and-excursion",
+  "slug": "silver-train-route-title-stop-and-excursion",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "银发列车行程里的“途经”和“游览”有什么区别？",
+  "summary": "线路经过某座城市不代表乘客会离车游览。先确认哪些地点实际安排活动，再看是否只是铁路停靠或接驳。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银发旅行",
+    "行程资料"
+  ],
+  "sections": [
+    {
+      "heading": "不是所有站点都是活动地点",
+      "paragraphs": [
+        {
+          "text": "商务部公开发布会说明旅游列车能够按旅行团体需要串联多个地点；2026年有关银川出发旅游专列的政府报道则举出铁路、接驳和景区衔接的产品形态。途经地属于路线说明，游览地属于活动安排，不能直接互换。",
+          "sourceIds": [
+            "railpress",
+            "rail-zlb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "以兴趣选读行程",
+      "paragraphs": [
+        {
+          "text": "如果老人对地方戏曲有兴趣，可以圈出活动清单中明确安排戏曲展演的地点；单看线路经过某个有戏曲历史的城市，不能推断一定安排相关节目。可问产品方是否有每日活动清单、集合地点，以及可否按个人意愿选择某项活动。",
+          "sourceIds": [
+            "railpress",
+            "rail-zlb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "避免让路线图承担太多含义",
+      "paragraphs": [
+        {
+          "text": "把线路图和活动表分开保留。没有列入当次行程的项目就标为未确认；历史报道的具体线路不代表2027年同款产品还在售。",
+          "sourceIds": [
+            "railpress",
+            "rail-zlb"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "railpress",
+      "title": "商务部《关于增开银发旅游列车 促进服务消费发展的行动计划》专题新闻发布会",
+      "type": "official",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcjd/art/2025/art_a190d6364b844dbc98c3a350bad4b577.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "rail-zlb",
+      "title": "中央政府驻澳门联络办公室：2026年银发旅游专列粤港澳方向介绍",
+      "type": "official",
+      "url": "https://www.zlb.gov.cn/20260420/ecaed22e413d4fd597518d546c40151a/c.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

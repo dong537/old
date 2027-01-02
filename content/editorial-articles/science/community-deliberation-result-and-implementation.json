@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "community-deliberation-result-and-implementation",
+  "slug": "community-deliberation-result-and-implementation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区议事会上提出养老文娱建议后，怎样分辨是否已经落实？",
+  "summary": "议题被讨论、方案被确认及项目真正开展是三个不同状态。阅读社区会议纪要时，先找结果和负责跟进的正式渠道，再查看之后发布的实施通知。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "社区议事",
+    "公共服务项目"
+  ],
+  "sections": [
+    {
+      "heading": "一句‘已讨论’不是已经有活动",
+      "paragraphs": [
+        {
+          "text": "中央社会工作部2026年关于南丰县社区协商的公开报道描述了议题收集、会议讨论、结果公示与落实等流程。镜湖区天门山街道公开案例同样将居民诉求收集、协商及落实反馈分开。不同地方机制不同，但可以据此先了解公开材料处于哪一步。",
+          "sourceIds": [
+            "council1",
+            "council2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给一条建议建立状态记录",
+      "paragraphs": [
+        {
+          "text": "假设有老人提议每月增加一次读报交流活动，可记下议题日期、议题内容和公开答复。若后来有组织方确认拟实施，再单独记录负责联系的公开渠道。只有看到后续真实安排或组织者确认已经举办的场次，才能标记为已开始。",
+          "sourceIds": [
+            "council1",
+            "council2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "跟进行动宜围绕同一议题",
+      "paragraphs": [
+        {
+          "text": "若过一段时间仍找不到后续通知，可以向社区正式公开渠道询问这条议题的进展，给出原议题名称和日期，而不重复向所有部门提交相同内容。这里不替代社区决策程序，不提供法律权利、期限或投诉承诺。",
+          "sourceIds": [
+            "council1",
+            "council2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "council1",
+      "title": "中共中央社会工作部：小事楼下议 难题就地解",
+      "type": "official",
+      "url": "https://www.zyshgzb.gov.cn/n1/2026/1022/c462749-40819579.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "council2",
+      "title": "镜湖区人民政府：天门山街道：红色议事听民声，小事难事就地解！光华星城社区激活基层治理活力",
+      "type": "official",
+      "url": "https://www.whjhq.gov.cn/xwdt/jddt/18554578.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

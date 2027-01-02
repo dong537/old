@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-venue-local-name-and-platform-list",
+  "slug": "sports-venue-local-name-and-platform-list",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "在国家全民健身信息服务平台查场馆时，如何辨认同名体育馆？",
+  "summary": "名字相似的体育馆、体育场和全民健身中心可能是独立设施。应同时对照省市、地址及实际运营公示，尤其是老人和家属异地协作查看时。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公共体育",
+    "场馆核对"
+  ],
+  "sections": [
+    {
+      "heading": "平台与地方政府入口可以互相辅助",
+      "paragraphs": [
+        {
+          "text": "体育总局有关信息公开表的通知说明了部分公共体育设施信息会在国家全民健身信息服务平台发布。宝鸡市政府的公共体育场馆公开页面也将读者导向这一查询平台。地方页面和平台目录可成为两条交叉查找线索。",
+          "sourceIds": [
+            "sports-info",
+            "sports-baoji"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要只把截图发给家人",
+      "paragraphs": [
+        {
+          "text": "如果平台查询出现两个名称相似的场馆，在便签上各写所在地、完整名称、地址和官方开放信息入口。需要会面时，再从实际场馆公示确认约见的活动区域。以前去过同名地点不代表这次也是同一处。",
+          "sourceIds": [
+            "sports-info",
+            "sports-baoji"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不把平台名单当作实时状态",
+      "paragraphs": [
+        {
+          "text": "公开表与实际营业日期可能不同，保留当次查询日期。本文不对设施作质量评价，也不判断任何老年人的运动能力或费用待遇。",
+          "sourceIds": [
+            "sports-info",
+            "sports-baoji"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sports-info",
+      "title": "体育总局群众体育司关于填报公共体育场馆免费低收费开放服务基本情况信息公开表的通知",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/qts/n4986/c23738800/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "sports-baoji",
+      "title": "宝鸡市人民政府《公共体育场馆开放信息》",
+      "type": "official",
+      "url": "https://www.baoji.gov.cn/col9816/col9818/col9857/col9867/202407/t20240701_325752.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

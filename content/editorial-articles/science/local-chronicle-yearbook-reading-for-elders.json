@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "local-chronicle-yearbook-reading-for-elders",
+  "slug": "local-chronicle-yearbook-reading-for-elders",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "想和老人一起查家乡变化，地方志与地方年鉴怎么选？",
+  "summary": "地方志通常按较完整历史和主题整理一地资料，年鉴提供某一时期的年度资料。先确认想查的是某个较长历史主题，还是某年发生的变化。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方文化",
+    "老年阅读"
+  ],
+  "sections": [
+    {
+      "heading": "从查找目的入手",
+      "paragraphs": [
+        {
+          "text": "康乐县政府公开的年鉴编纂基本知识说明年鉴系统汇集上一年度资料，与地方志的编写结构和周期有别；苏州数字方志馆公开资料也将志书、年鉴、地情书等作为不同馆藏类型。资料类型不同，检索路径未必相同。",
+          "sourceIds": [
+            "gaz-xian",
+            "gaz-suzhou"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "以老街变迁为例",
+      "paragraphs": [
+        {
+          "text": "如果老人想回忆某一条老街长期的变化，可先在地方志中查街道历史和旧地名；如果记得某一年有一项新建设，则再查对应年鉴，确认该书实际记录的资料年份。年鉴书名年份和记载年度可能相差一年，应以该卷说明为准。",
+          "sourceIds": [
+            "gaz-xian",
+            "gaz-suzhou"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "留下书名和页码",
+      "paragraphs": [
+        {
+          "text": "家人可以为共同阅读保留书名、年份、章节或页码，以及公开电子版入口。资料可补充个人回忆，但不能证明私人身份、户籍或产权等个体事实。",
+          "sourceIds": [
+            "gaz-xian",
+            "gaz-suzhou"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gaz-xian",
+      "title": "甘肃省康乐县政府《年鉴编纂基本知识》",
+      "type": "official",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/xzbmxxgk/bm/klxzb/fdzdgknr/zdgzxxgk/art/2023/art_d32458d8f7974fa7b3fe6fd9698d847c.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "gaz-suzhou",
+      "title": "苏州市地方志编纂委员会办公室《苏州市数字方志馆正式上线》",
+      "type": "official",
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/gzdt/202407/81f5dfe4cb014d28bdec24ee22f7b598.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}
