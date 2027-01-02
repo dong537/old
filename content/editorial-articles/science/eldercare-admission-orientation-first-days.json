@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-admission-orientation-first-days",
+  "slug": "eldercare-admission-orientation-first-days",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "刚入住养老机构时，怎样准备一份生活环境熟悉清单？",
+  "summary": "入住后可以请服务人员介绍本人日常会用到的空间和询问入口，并让老人自行选择先熟悉什么。这不等同于入住前的房间考察。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "入住适应",
+    "生活导览",
+    "日常交流"
+  ],
+  "sections": [
+    {
+      "heading": "从本人最关心的一件事情开始",
+      "paragraphs": [
+        {
+          "text": "《养老机构服务质量基本规范》将熟悉生活环境作为新入住老年人支持事项。重庆市第一社会福利院2026年公开报道也展示了围绕个别老人日常兴趣与交流需要的入住适应安排。家人不妨先问本人此刻最想知道的是哪件事，例如去哪里看报纸、在哪里询问普通活动安排。",
+          "sourceIds": [
+            "basic",
+            "cqfit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把导览内容分成几个具体地点",
+      "paragraphs": [
+        {
+          "text": "可将清单分为本人房间、日常用餐地、喜欢的活动场所和日常询问位置，每项记下工作人员实际介绍的名称与楼层。如果当天只熟悉一个位置，就先留下这一个；其余项目以后由机构协助介绍。不需要为了打勾而一次走完所有空间。",
+          "sourceIds": [
+            "basic",
+            "cqfit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "确认哪些仍需要帮助",
+      "paragraphs": [
+        {
+          "text": "第二次交流时，可问本人是否已经记得喜欢的活动室叫什么、希望工作人员再说明哪些地方。家属不必用背诵路线测试老人；应以本人觉得便利的方式记录实际生活所需。本清单只帮助环境沟通，不替代工作人员的专业安排。",
+          "sourceIds": [
+            "basic",
+            "cqfit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "basic",
+      "title": "灵台县政府公开《养老机构服务质量基本规范（民政部版）》",
+      "type": "official",
+      "url": "https://www.lingtai.gov.cn/zfxxgk/zfbmxxgk/ltxmzj/fdzdgknr/shfllggsydwxxgkml/szzxjlyztfy/fwgf/art/2024/art_0d07cd09285b425dbbc3287e88f01a62.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "cqfit",
+      "title": "重庆市民政局《市第一社会福利院用温暖陪伴，让老人把福利院过成“家”》",
+      "type": "official",
+      "url": "https://mzj.cq.gov.cn/sy_218/bmdt/mzyw/202603/t20260318_15543317.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

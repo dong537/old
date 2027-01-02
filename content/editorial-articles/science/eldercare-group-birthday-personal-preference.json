@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-group-birthday-personal-preference",
+  "slug": "eldercare-group-birthday-personal-preference",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构举办集体生日会时，家人可以先和老人确认哪些纪念偏好？",
+  "summary": "生日会是可选择的文化纪念活动。家人可尊重本人希望庆祝、怎样庆祝或不公开的选择，避免把亲友的习惯代替老人本人意愿。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "生日纪念",
+    "文化活动",
+    "尊重选择"
+  ],
+  "sections": [
+    {
+      "heading": "集体庆祝不只有一种形式",
+      "paragraphs": [
+        {
+          "text": "养老机构等级评定实施指南把生日和纪念活动纳入文娱项目；重庆市第一社会福利院、鹤山市福利服务机构也曾发布集体生日和节庆活动报道。公开历史案例说明这些形式可以存在，并不意味着任意机构每月都会举办同样活动。",
+          "sourceIds": [
+            "rating",
+            "birthday",
+            "cake"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "生日祝福如何表达由本人决定",
+      "paragraphs": [
+        {
+          "text": "可先问老人愿不愿意参加集体活动，想听家人打电话、现场见面，还是更喜欢安静过生日。若愿意送一张贺卡，再问想写哪个称呼和祝福语言。本人不想参加时，可以保留平日的交流方式。",
+          "sourceIds": [
+            "cake",
+            "rating"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把要公开的信息再单独确认",
+      "paragraphs": [
+        {
+          "text": "如果机构准备做纪念册、活动照片或现场介绍，可问清本人愿意公开什么内容，家属不代替本人决定生日日期、年龄或相册展示。与活动工作人员核实当期安排，避免仅凭往年报道推断本次参与形式。",
+          "sourceIds": [
+            "rating",
+            "birthday"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rating",
+      "title": "汉中市民政局《养老机构等级划分与评定》国家标准实施指南（2023版）",
+      "type": "official",
+      "url": "https://mzj.hanzhong.gov.cn/hzmzjwz/yljg/202403/6813c2f9b30c47b5a4a4ed292ca6948c.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "birthday",
+      "title": "鹤山市人民政府《鹤山市民政事务中心养老服务部（社会福利院）用心用情守护长者幸福晚年》",
+      "type": "official",
+      "url": "https://www.heshan.gov.cn/zwgk/xxgk/hssmzj/gzdt/gzdt/content/post_3577117.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "cake",
+      "title": "重庆市民政局《幸福晚年滋味浓！市一福利院举办集体生日宴》",
+      "type": "official",
+      "url": "https://mzj.cq.gov.cn/sy_218/bmdt/mzyw/202401/t20240131_12884019.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

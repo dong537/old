@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-resident-activity-planning-input",
+  "slug": "eldercare-resident-activity-planning-input",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院里的老人如何参与设计自己喜欢的文娱活动？",
+  "summary": "参与并不只有参加既定节目，也可以由本人提出活动主题或帮助设计流程。在机构接受建议时，给老人留下选择退出、修改内容的余地。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "居民参与",
+    "活动策划",
+    "文娱交流"
+  ],
+  "sections": [
+    {
+      "heading": "把老人看作活动设计的参与者",
+      "paragraphs": [
+        {
+          "text": "国家等级评定实施指南2023版在文化娱乐服务组织部分提及入住老人参与活动计划和实施。上海2025—2027年养老机构品质提升行动方案也倡导社会参与与文体活动。由本人提出主题与参加工作人员已安排的节目，是两条不同的参与路径。",
+          "sourceIds": [
+            "rating",
+            "shplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把意见变成便于讨论的小提案",
+      "paragraphs": [
+        {
+          "text": "例如，老人希望举办同年代电影主题交流，可以提出想看的影片类型、想参加讨论还是仅观看、希望一次活动多长。工作人员再结合场地、放映安排和其他参加者意愿决定是否可以实施。不必用活动名称把个人变成必须负责组织的人。",
+          "sourceIds": [
+            "rating",
+            "shplan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给不同意见留出位置",
+      "paragraphs": [
+        {
+          "text": "讨论计划时可问希望加入什么，也可允许“这次不参加”。待机构确认后再将正式活动安排发给本人；老人提出建议不等于活动已经排定。这种方式旨在尊重生活文化兴趣，不作任何训练、治疗或效果承诺。",
+          "sourceIds": [
+            "rating",
+            "shplan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rating",
+      "title": "汉中市民政局《养老机构等级划分与评定》国家标准实施指南（2023版）",
+      "type": "official",
+      "url": "https://mzj.hanzhong.gov.cn/hzmzjwz/yljg/202403/6813c2f9b30c47b5a4a4ed292ca6948c.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "shplan",
+      "title": "上海市民政局《上海市养老机构品质提升三年行动方案（2025—2027年）》",
+      "type": "official",
+      "url": "https://www.shanghai.gov.cn/nw12344/20250206/ef2610ef01d141b48a63b6266d198fd0.html?siteId=1",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

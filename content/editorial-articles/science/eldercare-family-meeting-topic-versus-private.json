@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-family-meeting-topic-versus-private",
+  "slug": "eldercare-family-meeting-topic-versus-private",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院组织家属座谈时，哪些话题适合会上说，哪些应另约单独沟通？",
+  "summary": "共同生活安排可在座谈时讨论，某位老人的私人情况则先征求本人意见，再选择单独沟通。会议不是要求家属公开老人个人资料。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "家属座谈",
+    "信息交流",
+    "个人意愿"
+  ],
+  "sections": [
+    {
+      "heading": "先问清这次座谈的主题",
+      "paragraphs": [
+        {
+          "text": "郑州市公开的养老服务提案答复将家属座谈、定期探访和满意度调查分别纳入沟通工作。赤峰翁牛特旗2026年公开工作机制也将与入住老人、家属沟通分开。机构座谈会可用于共同关心的事情，但不能仅凭会议名称假定有某个统一议程。",
+          "sourceIds": [
+            "zzfamily",
+            "cftalk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把待问内容按公开范围分开",
+      "paragraphs": [
+        {
+          "text": "例如公共阅览室开放信息、共用活动场地安排，可以在面向家属的共同会议里询问；本人希望工作人员如何称呼、与亲友私下联系的方式，则可以先和本人沟通，再请机构提供适合的一对一渠道。不要将私人经历在会中以当事人姓名公开。",
+          "sourceIds": [
+            "zzfamily",
+            "cftalk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "会后确认谁继续处理",
+      "paragraphs": [
+        {
+          "text": "记下会议讨论的事项、有无明确的后续负责部门及答复入口。若有需要本人单独表达的事项，另记为待沟通。赤峰和郑州资料只是公开地方实践，不能用作所有机构必须建立同样会议制度的依据。",
+          "sourceIds": [
+            "zzfamily",
+            "cftalk"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "zzfamily",
+      "title": "郑州市公开《关于促进养老服务机构强化自身建设的提案答复》",
+      "type": "official",
+      "url": "https://public.zhengzhou.gov.cn/D1102X/10256424.jhtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "cftalk",
+      "title": "赤峰市政府《翁牛特旗：聚焦养老服务提质增效 建立养老机构“四必谈”工作机制》",
+      "type": "official",
+      "url": "https://www.chifeng.gov.cn/zwgk/xxgkzl/fdzdgknr/zdlyxxgk/ylfw/ylfwcsjssqk/202605/t20260515_2766300.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

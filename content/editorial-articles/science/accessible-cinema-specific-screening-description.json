@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "accessible-cinema-specific-screening-description",
+  "slug": "accessible-cinema-specific-screening-description",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人想找有口述影像的电影，看到影院介绍后还要核对哪些场次信息？",
+  "summary": "口述影像旨在帮助观众通过声音了解画面内容。是否提供相关服务要落实到具体放映活动和场次，不能只凭影院名称判断。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "电影活动",
+    "无障碍文化"
+  ],
+  "sections": [
+    {
+      "heading": "先看场次介绍",
+      "paragraphs": [
+        {
+          "text": "国家电影局2026年发布面向视障者的无障碍数字电影描述音频相关行业标准；深圳福田区政府同年公布的一场无障碍电影活动明确介绍过配备口述影像和助听字幕。标准发布与单场活动介绍是两类证据，并不证明所有影院都提供上述方式。",
+          "sourceIds": [
+            "film-standard",
+            "film-futian"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "确认本场的实际安排",
+      "paragraphs": [
+        {
+          "text": "例如老人对一个怀旧题材影片感兴趣，可先问影院当日具体场次是否提供口述或助听字幕，适用的获取方式是什么，是否需要另行联系工作人员。别把影片普通宣传图片直接理解为有无障碍音频。",
+          "sourceIds": [
+            "film-standard",
+            "film-futian"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录自己的观影选择",
+      "paragraphs": [
+        {
+          "text": "为家人保存片名、活动时间、实际地点以及场次服务形式，附上主办方公开通知。往年活动只用于理解服务模式，不代表当前还有同一电影或名额。",
+          "sourceIds": [
+            "film-standard",
+            "film-futian"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "film-standard",
+      "title": "国家电影局关于发布电影行业标准 DY/T 17《面向视障者的无障碍数字电影描述音频》3个部分标准的通知",
+      "type": "official",
+      "url": "https://www.chinafilm.gov.cn/xxgk/kjybz/202612/t20261201_1018509.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "film-futian",
+      "title": "深圳福田政府在线《数字化阅读空间丨无障碍电影》活动日历",
+      "type": "official",
+      "url": "https://www.szft.gov.cn/xxgk/hdrl/content/post_13020222.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-artwork-exhibition-submission-status",
+  "slug": "senior-artwork-exhibition-submission-status",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人把书画送去参展，提交作品就会展出吗？",
+  "summary": "投稿、评审、入选和实际展出通常是不同阶段。家属可协助老人核对作品编号或主办方回复，并分别记录投稿状态与展期。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年艺术",
+    "作品展览"
+  ],
+  "sections": [
+    {
+      "heading": "征集是接收，展出是结果",
+      "paragraphs": [
+        {
+          "text": "湛江市政府2026年老年书画摄影展公开报道显示，征集的作品经过分类评审后才择优展出；无锡锡山同年主题书画展也介绍了征稿和精选参展。由此可知，一份投稿材料提交后，尚不能据此宣称作品已经展出。",
+          "sourceIds": [
+            "exhibit1",
+            "exhibit2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一份作品对应一条记录",
+      "paragraphs": [
+        {
+          "text": "假设老人投稿一幅国画，可把作品名称、本人希望使用的署名、交件方式、主办方的接收凭据整理成一张纸。若主办方随后发布入选通知，再追加展览名称、展期和实际展出地点。没有得到回复时应留作待确认，而非根据邻居的入选情况判断。",
+          "sourceIds": [
+            "exhibit1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把作品后续安排单独核实",
+      "paragraphs": [
+        {
+          "text": "询问本届是否需要交原件、是否有展示标签或另行取件安排；没有公告明确的信息就询问该届主办方，不用别处往年展览要求代替。本人不愿公开的私人故事或照片不要放入投稿说明，家庭也不应代替本人同意额外公开。",
+          "sourceIds": [
+            "exhibit1",
+            "exhibit2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "exhibit1",
+      "title": "湛江市人民政府：市老年书画摄影艺术作品展开展",
+      "type": "official",
+      "url": "https://www.zhanjiang.gov.cn/zwgk/zwzt/cw/gj/content/mpost_2216677.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "exhibit2",
+      "title": "无锡市委老干部局：锡山：“光辉历程 时代丹青”主题书画展启幕",
+      "type": "official",
+      "url": "https://wxlgb.wuxi.gov.cn/doc/2026/06/30/4801299.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

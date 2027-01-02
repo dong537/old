@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "postal-home-collection-vs-home-delivery",
+  "slug": "postal-home-collection-vs-home-delivery",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "预约快递上门收寄与送货上门，为什么不能混成一种服务？",
+  "summary": "上门收寄是从寄件人处取走准备寄出的物品，送货上门是向收件人交付物品。家庭应明确要办理哪一类任务。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "便民服务",
+    "寄递"
+  ],
+  "sections": [
+    {
+      "heading": "两件事的方向不同",
+      "paragraphs": [
+        {
+          "text": "2024年适老化无障碍出行服务相关通知鼓励邮政、快递企业提供便利上门收寄；泗阳邮政管理局2026年工作报道关注末端配送与人工取件帮助。两者显示寄件、收件都可能有不同便利方式，但并非一个预约包含全部服务。",
+          "sourceIds": [
+            "postlocal",
+            "transport"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "说明家庭希望做的事情",
+      "paragraphs": [
+        {
+          "text": "比如子女帮老人准备寄出书籍，可向实际承运方查询上门揽收的预约入口、服务区域和时间；如果老人等待别人寄来的书，则查物流进度与交付方式。不要将两个不同包裹的订单记录放在同一条任务下。",
+          "sourceIds": [
+            "postlocal",
+            "transport"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留服务记录，不代填未知状态",
+      "paragraphs": [
+        {
+          "text": "可分别记录“准备寄出、预约待确认”和“等待送达、承运方待回复”。本文不提供禁限寄物品、费用或赔偿建议；具体物品是否可寄和当地服务安排请向正规承运方核实。",
+          "sourceIds": [
+            "postlocal",
+            "transport"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "postlocal",
+      "title": "江苏省邮政管理局《泗阳局稳步推进寄递末端适老化改造工作》",
+      "type": "official",
+      "url": "https://js.spb.gov.cn/jssyzglj/c102398/c102400/202607/ccb00e0e130a4a83a6ae25319898eca0.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "transport",
+      "title": "交通运输部等六部门《关于进一步加强适老化无障碍出行服务工作的通知》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

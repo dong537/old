@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-institution-activity-room-open-time",
+  "slug": "eldercare-institution-activity-room-open-time",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院的兴趣活动室可以随时自主使用吗？怎样问清自由使用和集体活动时段？",
+  "summary": "场地存在、有人组织课程、允许本人在空闲时使用是不同的信息。老人想利用阅览、书画或棋牌空间时，应另行确认活动室具体开放和使用方式。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "兴趣活动室",
+    "自由使用",
+    "日常安排"
+  ],
+  "sections": [
+    {
+      "heading": "先把场地名称与使用事项分开",
+      "paragraphs": [
+        {
+          "text": "养老机构等级评定实施指南描述了阅读、电子阅览、棋牌、书画等空间类型。湖南省民政厅养老服务政策解读也将此类兴趣空间作为了解机构生活环境的信息之一。这些资料表明机构可能设置多种活动空间，但不能直接证明任意空间都一直开放。",
+          "sourceIds": [
+            "rating",
+            "hall"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "根据本人真正想做的事提问",
+      "paragraphs": [
+        {
+          "text": "例如老人希望在没有集体课程的下午安静写字，可以询问书画区域是否有空闲使用时段、材料是否由本人准备、需不需要先和工作人员打招呼。若老人喜欢集体活动，则另查活动计划，不必把工作人员组织的课程当成唯一可使用场地的方式。",
+          "sourceIds": [
+            "rating",
+            "hall"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "分别记下确认结果",
+      "paragraphs": [
+        {
+          "text": "家庭记录可写“场地名称｜本人自主使用安排｜组织活动安排｜核对日期”。尚未得到答复的格子留空。每家机构会根据实际管理安排开放，不用另一家机构的做法推断当前场地能够进入。",
+          "sourceIds": [
+            "rating",
+            "hall"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rating",
+      "title": "汉中市民政局《养老机构等级划分与评定》国家标准实施指南（2023版）",
+      "type": "official",
+      "url": "https://mzj.hanzhong.gov.cn/hzmzjwz/yljg/202403/6813c2f9b30c47b5a4a4ed292ca6948c.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "hall",
+      "title": "湖南省民政厅《湖南省养老服务政策解读》",
+      "type": "official",
+      "url": "https://mzt.hunan.gov.cn/xxgk/zcfg/jd/202311/t20231113_32293624.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

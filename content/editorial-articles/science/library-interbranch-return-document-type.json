@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "library-interbranch-return-document-type",
+  "slug": "library-interbranch-return-document-type",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人借的书可以随便到另一家图书馆归还吗？",
+  "summary": "通借通还通常有适用的成员馆和文献范围。最好先确认借阅记录所属网络及文献类型，再查询附近归还点。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "图书借阅",
+    "文化服务"
+  ],
+  "sections": [
+    {
+      "heading": "通借通还不是无地域限制",
+      "paragraphs": [
+        {
+          "text": "广州公共图书馆统一借阅规则描述了成员馆之间的通借通还服务，同时对未纳入的资料另有安排。深圳坪山区2026年读者规则也列出跨馆归还及不同类型文献借阅规则。可见不同城市、不同类型资源可能有各自限制。",
+          "sourceIds": [
+            "lib-gz",
+            "lib-ps"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先识别手上的那本资料",
+      "paragraphs": [
+        {
+          "text": "老人手上若有一本普通书、一册期刊，应分别查其借出馆与借阅记录，而不是看标题是否在另一个图书馆的馆藏中就带去归还。将读者证所属网络、文献类别、借出馆、拟归还馆写在同一条记录。",
+          "sourceIds": [
+            "lib-gz",
+            "lib-ps"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "确认一处能办的地点",
+      "paragraphs": [
+        {
+          "text": "向该馆的公开读者服务入口确认是否受理这本资料。如平台只显示书籍所属馆，不显示直接归还信息，应另问服务台。本文不解释借阅协议、逾期费用和相关责任；各馆当前规则为准。",
+          "sourceIds": [
+            "lib-gz",
+            "lib-ps"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lib-gz",
+      "title": "广州市天河区政府《广州市公共图书馆统一借阅规则》",
+      "type": "official",
+      "url": "https://www.thnet.gov.cn/thqzdlyxxgkzl/wh/tsggwgk/zcfg/content/post_9081744.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "lib-ps",
+      "title": "深圳市坪山区人民政府《坪山图书馆图书借阅规则》",
+      "type": "official",
+      "url": "https://www.szpsq.gov.cn/zwgk/zdlyxxgk/ggqsydw/tsggwgk/tsggzzd/content/post_12775404.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "community-shared-garden-adoption-handover",
+  "slug": "community-shared-garden-adoption-handover",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "社区共享花园的认领和共同维护，分别意味着什么？",
+  "summary": "认领通常只是社区活动组织中的某段维护安排，不应理解为私人专属花园。老人可以先了解分配周期、公共空间规则和交接方式，再参与。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "共享花园",
+    "社区营造"
+  ],
+  "sections": [
+    {
+      "heading": "先核对花园由谁协调",
+      "paragraphs": [
+        {
+          "text": "上海长宁区2026年社区实例介绍了种植箱按一个种植季轮流认领、下一批居民接力维护的做法。北京市信访办公室2023年公开社区成长伙伴案例也描述居民认领、统一规划和共同维护的思路。并非所有花园都实行同一周期。",
+          "sourceIds": [
+            "garden1",
+            "garden2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把交接问题问在认领前",
+      "paragraphs": [
+        {
+          "text": "例如老人计划外出探亲三周，可以在参加前问：哪段时间由本人维护？外出能否请其他成员接续？园区工具需要怎样归还？不再参加后如何交给下一位？按社区协调人员的安排记录一个简单的维护日历，不需要自行决定公共绿地布局。",
+          "sourceIds": [
+            "garden1",
+            "garden2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "可以选择只参加公共交流",
+      "paragraphs": [
+        {
+          "text": "如果本人不愿承担连续维护，可问社区是否能参加一次园艺交流或观赏活动。不要从‘认养一盆植物’推断自己能永久占用公共区域，也不将历史案例的参与方式复制为本地规则。",
+          "sourceIds": [
+            "garden1",
+            "garden2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "garden1",
+      "title": "上海市长宁区人民政府：社情民意气象站“听”民声，可食花园“种”出社区共治新图景",
+      "type": "official",
+      "url": "https://www.shcn.gov.cn/col6026/20260811/1316578.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "garden2",
+      "title": "北京市信访办公室：工作交流（社区成长伙伴计划案例）",
+      "type": "official",
+      "url": "https://xfb.beijing.gov.cn/xfgz/gzjl/202302/t20230222_2921699.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

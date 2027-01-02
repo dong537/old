@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-record-change-and-cancellation",
+  "slug": "eldercare-record-change-and-cancellation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老院旧名录仍可搜索到，为什么还要查后续变更和取消备案公告？",
+  "summary": "有些旧记录对应已经更名、迁址或停止服务的机构。查找时宜将原始记录与后续公告并列，核对主体和公告时间，不自行推定机构当前营业。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "机构资料",
+    "名称变更",
+    "公告"
+  ],
+  "sections": [
+    {
+      "heading": "旧名单只反映特定时点",
+      "paragraphs": [
+        {
+          "text": "民政部公布的养老机构管理办法涉及机构名称、服务场所等事项变化时的备案信息变更。东莞市民政局在2026年发布了具体机构取消备案的公告，可见旧名录之外还可能有后续公开信息。搜索旧条目并不意味着该机构仍然提供服务。",
+          "sourceIds": [
+            "mz",
+            "dg"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要拿一条取消公告套在整个地区",
+      "paragraphs": [
+        {
+          "text": "东莞同一镇有不同养老机构的独立取消备案公告，两条公告之间不能任意合并。若名字相近，在资料表中分别抄下原名录的完整机构名称和公告中的完整名称，再核对区县、地址与发布机关。不能仅凭“敬老院”“护老院”等通用字样判断是同一处。",
+          "sourceIds": [
+            "dg",
+            "dg2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "整理为可追溯的历史线索",
+      "paragraphs": [
+        {
+          "text": "示例字段是“旧名录日期｜公告日期｜原公告指向的机构｜明确写出的变化”。如果后续没有找到，只写“尚未核到更新”，不要编造停业、迁址或重新营业信息。若要实际预约，应核对相应民政渠道及机构最新答复。",
+          "sourceIds": [
+            "mz",
+            "dg"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mz",
+      "title": "民政部《养老机构管理办法》（敖汉旗政府公开转载，第66号）",
+      "type": "official",
+      "url": "https://www.ahq.gov.cn/jczwgk/jczwgk_qbj/jczwgk_ylfw/jczwgk_ylfw_ssqk/202410/t20241031_2443177.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "dg",
+      "title": "东莞市民政局《关于取消东莞市樟木头真情护老院养老机构备案的公告》",
+      "type": "official",
+      "url": "https://mzj.dg.gov.cn/ztzl/zdlyxxgkzl/yljg/content/post_4597247.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "dg2",
+      "title": "东莞市民政局《关于取消东莞市樟木头镇敬老院养老机构备案的公告》",
+      "type": "official",
+      "url": "https://mzj.dg.gov.cn/zfxxgkml/zdlyxxgk/shgysyjsly/shjzhshflly/content/post_4597243.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

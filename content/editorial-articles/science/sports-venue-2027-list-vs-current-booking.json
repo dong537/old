@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "sports-venue-2027-list-vs-current-booking",
+  "slug": "sports-venue-2027-list-vs-current-booking",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "2027年公共体育场馆开放名单里有一家场馆，怎么确认老人想去的时段？",
+  "summary": "中央公布的年度名单与场馆当日开放及预约情况是两个层次。先核对名单上的场馆全称，再查看它的实际公示与预约信息。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "公共体育",
+    "开放查询"
+  ],
+  "sections": [
+    {
+      "heading": "从年度名单确认是哪一处",
+      "paragraphs": [
+        {
+          "text": "国家体育总局2027年公开场馆名单通知要求场馆显著公示开放时间、收费标准、预约方式等内容；此前开放工作调查也强调及时公布临时闭馆等情况。名单本身是行政公开信息，并非为某天安排了个人名额。",
+          "sourceIds": [
+            "sports2027",
+            "sports2024"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "三步查实际服务",
+      "paragraphs": [
+        {
+          "text": "假设父亲希望星期二去看朋友打乒乓球，先确认完整场馆名和辖区，再查看场馆公告里对应区域及开放时段，最后向该处公开入口了解是否要预约个人或者团体时段。查到某座体育馆不等于其中每个活动区同样开放。",
+          "sourceIds": [
+            "sports2027",
+            "sports2024"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录的是信息，不是运动建议",
+      "paragraphs": [
+        {
+          "text": "用于家庭约见的清单只记名称、活动区、时间、确认日期及入口。本文不解释资金、优惠资格、运动风险或适宜项目，实际费用和服务规则以场馆公告为准。",
+          "sourceIds": [
+            "sports2027",
+            "sports2024"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sports2027",
+      "title": "国家体育总局《体育总局公布2027年接受中央资金补助向社会免费或低收费开放公共体育场馆名单》",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/n20001280/n20745751/c30279724/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "sports2024",
+      "title": "体育总局群众体育司：公共体育场馆开放工作和信息公开",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/qts/n4986/c28337938/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-voluntary-time-record-confirmation",
+  "slug": "eldercare-voluntary-time-record-confirmation",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "互助养老志愿服务里，签到时长和已确认时长为什么可能不同？",
+  "summary": "签到是过程记录，确认后登记的服务时长属于另一环节。读自己的记录时，应核对本地项目规则与具体服务状态，不推断时间币兑换结果。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "互助养老",
+    "志愿服务记录"
+  ],
+  "sections": [
+    {
+      "heading": "记录过程不是最终结果",
+      "paragraphs": [
+        {
+          "text": "北京市民政局在2022年平台建设招募公告中，把签到、签退和服务确认后的时间记录安排列为不同环节。上海市民政局2026年关于沪助养老时光汇的公开说明也介绍了系统升级后的服务时长管理机制。不同地方的平台字段可能有差别。",
+          "sourceIds": [
+            "timebj",
+            "timesh"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "用一次普通服务问清状态",
+      "paragraphs": [
+        {
+          "text": "例如，某志愿者参与社区读报活动，手机开始与结束均已登记，但记录详情仍写着待确认。可以保留项目名称、服务日期、开始与结束信息，向该项目组织方询问是系统漏登记还是尚待确认。不要自行把待确认或作废记录改成累计时间。",
+          "sourceIds": [
+            "timebj"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "看自己的正式记录",
+      "paragraphs": [
+        {
+          "text": "若服务方之后完成确认，再记下正式系统中的显示值；如果存在疑问，请由工作人员说明如何查询。本文仅说明记录区别，不提供时间币折算、赠转、兑换条件或现行政策判断，也不保证不同地区记录可以互通。",
+          "sourceIds": [
+            "timesh",
+            "timebj"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "timebj",
+      "title": "北京市民政局关于面向社会公开招募养老服务时间银行信息管理平台建设和运营机构的公告",
+      "type": "official",
+      "url": "https://mzj.beijing.gov.cn/art/2022/4/27/art_371_628586.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "timesh",
+      "title": "上海市民政局：市十六届人大四次会议第0616号代表建议的答复情况",
+      "type": "official",
+      "url": "https://mzj.sh.gov.cn/MZ_zhuzhan2595_0-2-8-2593/20260608/af62c6e8e9504de6b8c4e1913de689dd.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

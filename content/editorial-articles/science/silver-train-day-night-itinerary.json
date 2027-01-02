@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "silver-train-day-night-itinerary",
+  "slug": "silver-train-day-night-itinerary",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "银发列车写着“昼游夜行”，如何看懂每天的安排？",
+  "summary": "昼游夜行描述常见的旅游列车组织方式。不能直接理解为每个夜晚都在车上或白天所有停靠地都有游览安排。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银发旅行",
+    "行程核对"
+  ],
+  "sections": [
+    {
+      "heading": "读线路特色和逐日表的区别",
+      "paragraphs": [
+        {
+          "text": "商务部关于旅游列车的公开发布会提到多点串联、在途观光等特点；文化和旅游部辽宁省相关报道介绍过一趟跨多地银发专列，采用车随人走、昼游夜行等安排。两处材料都是对产品形态或既往线路的说明，不能套用每一趟车。",
+          "sourceIds": [
+            "railpress",
+            "rail-liaoning"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把每一天拆成可问的字段",
+      "paragraphs": [
+        {
+          "text": "可用旅行第几日、列车运行时段、实际活动地点、晚上住宿地点四栏做记录。假设第三日安排某城市活动，却没写晚间住宿，直接在说明上旁注“待询问住宿安排”，不要根据宣传用语自动填列车。",
+          "sourceIds": [
+            "railpress",
+            "rail-liaoning"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "核对改版后的行程",
+      "paragraphs": [
+        {
+          "text": "保存带有发布日期或版本的行程表，向实际运营方询问尚不清楚的休闲活动安排。若家庭成员担心个体出行适宜性，应另行咨询有关专业人员；本文只帮助查读行程，不提供健康或安全判断。",
+          "sourceIds": [
+            "railpress",
+            "rail-liaoning"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "railpress",
+      "title": "商务部《关于增开银发旅游列车 促进服务消费发展的行动计划》专题新闻发布会",
+      "type": "official",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcjd/art/2025/art_a190d6364b844dbc98c3a350bad4b577.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "rail-liaoning",
+      "title": "文化和旅游部《辽宁今年首趟银发旅游专列大连启程》",
+      "type": "official",
+      "url": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/qg/202603/t20260320_965078.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

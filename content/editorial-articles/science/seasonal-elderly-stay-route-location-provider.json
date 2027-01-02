@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "seasonal-elderly-stay-route-location-provider",
+  "slug": "seasonal-elderly-stay-route-location-provider",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "旅居养老平台上的热门目的地和具体入住机构，该怎么分开查？",
+  "summary": "目的地代表地区或旅行方向，实际入住机构需要另核名称、地点和公开提供的服务。不要把一个地区展示页当作某家机构已经确认接待。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "旅居养老",
+    "服务查询"
+  ],
+  "sections": [
+    {
+      "heading": "区分平台里的两个对象",
+      "paragraphs": [
+        {
+          "text": "北京海淀区政府长者专版问答介绍旅居养老模块可以展示合作省市资源及目的地和机构环境等信息；吉林省民政厅2026年公布了当年新增旅居养老服务机构名单。前者提供资源发现入口，后者记录特定年度的机构信息，两者并非同一名单。",
+          "sourceIds": [
+            "stay-beijing",
+            "stay-jilin"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要只保存地区名称",
+      "paragraphs": [
+        {
+          "text": "例如老人想了解东部山区的短期居住，可以先把意向城市作为筛选条件，再找具体机构的完整名称、实际地点及公开联系方式。若页面只介绍景区或者品牌，尚不能把其写为已经选定的养老服务机构。",
+          "sourceIds": [
+            "stay-beijing",
+            "stay-jilin"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "标注需要向机构进一步询问的内容",
+      "paragraphs": [
+        {
+          "text": "记录计划日期、本人感兴趣的生活环境以及尚未确认的实际服务项目。年度名单和地区推荐内容不表示随时可预订，也不判断老人适合何种旅居形式。",
+          "sourceIds": [
+            "stay-beijing",
+            "stay-jilin"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "stay-beijing",
+      "title": "北京市海淀区政府长者专版关于旅居养老平台的常见问答",
+      "type": "official",
+      "url": "https://zyk.bjhd.gov.cn/slh/cjwd/202505/t20250526_4770627.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "stay-jilin",
+      "title": "吉林省民政厅《2026年吉林省旅居养老服务机构发布名单》",
+      "type": "official",
+      "url": "https://mzt.jl.gov.cn/xxgk_2643/tzgg/202606/t20260615_9648772.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "digital-gazetteer-catalog-vs-fulltext",
+  "slug": "digital-gazetteer-catalog-vs-fulltext",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "地方志数据库里搜到一本书，为什么还找不到老人想看的那段内容？",
+  "summary": "馆藏目录、电子全文与专题展示属于不同类型的资料。查到书名只是发现线索，可继续核对卷目、可访问全文及关键词。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "地方文化",
+    "资料检索"
+  ],
+  "sections": [
+    {
+      "heading": "先辨认自己所在栏目",
+      "paragraphs": [
+        {
+          "text": "苏州市地方志办公室介绍数字方志馆提供馆藏书目与电子阅览等不同功能；湖南数字方志馆则区分文献、地情和人物等展示栏目。只有有全文且支持搜索的资料，才可能通过页面直接找到具体语句。",
+          "sourceIds": [
+            "gaz-suzhou",
+            "gaz-hunan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "从书名转向章节内容",
+      "paragraphs": [
+        {
+          "text": "例如老人提到某时期家乡的传统食品，可先看地方志的书名和目录是否涉及风俗、物产，再到全文或可用阅览页面查关键词。搜索不到时，也可以尝试读目录中的相邻小节，不把零结果当成该历史现象从未存在。",
+          "sourceIds": [
+            "gaz-suzhou",
+            "gaz-hunan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "尊重资料使用方式",
+      "paragraphs": [
+        {
+          "text": "记下具体馆、书名、章节及查阅日期，使用公开允许的阅览形式；需要实体资料时向当地方志机构询问公开服务。本文仅作阅读导航，不建议批量下载或转载馆藏全文。",
+          "sourceIds": [
+            "gaz-suzhou",
+            "gaz-hunan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gaz-suzhou",
+      "title": "苏州市地方志编纂委员会办公室《苏州市数字方志馆正式上线》",
+      "type": "official",
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/gzdt/202407/81f5dfe4cb014d28bdec24ee22f7b598.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "gaz-hunan",
+      "title": "湖南省地方志编纂院《湖南数字方志馆正式上线》",
+      "type": "official",
+      "url": "https://dfz.hunan.gov.cn/dfz/xxgk_71525/gzdt/202404/t20240429_33289840.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "silver-volunteering-request-task-match",
+  "slug": "silver-volunteering-request-task-match",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "银龄志愿服务的需求清单和项目清单，有什么不同？",
+  "summary": "需求清单记录社区遇到的事项，项目清单则反映组织者怎样把需求变成可承担的任务。老人可先查看明确项目、联系正式组织方，再决定参与。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银龄行动",
+    "社区志愿服务"
+  ],
+  "sections": [
+    {
+      "heading": "先辨认清单的用途",
+      "paragraphs": [
+        {
+          "text": "2026年公布的银龄行动通知介绍了老年志愿者参与多种基层服务的方向；杭州滨江区2026年的公开答复还介绍了建立社区需求清单、志愿力量名册和需求匹配试点的办法。一个社区提出需求，表示有事项待解决，不意味着已经招募到人。",
+          "sourceIds": [
+            "silver",
+            "binjiang"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把笼统意向变成可确认任务",
+      "paragraphs": [
+        {
+          "text": "例如邻里活动需要整理公共读物，这是需求。负责方安排某日整理书籍、提供工作区域和接洽人，才是一项更清楚的任务。老人可以先问：谁组织？任务包含什么？是否允许临时调整安排？不把别人的个人联系方式抄进自己准备的清单。",
+          "sourceIds": [
+            "silver",
+            "binjiang"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "记录分工与完成状态",
+      "paragraphs": [
+        {
+          "text": "可以在手边纸上记录需求名称、正式招募入口、组织者回应和自己确认的时间，再把尚未匹配、已接任务、已结束分开。各地做法不同，历史试点不能代替本社区当次确认；不能因为一条需求被公布便认定已有人负责。",
+          "sourceIds": [
+            "binjiang"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "silver",
+      "title": "中共中央社会工作部：四部门联合发文在基层治理和社会服务中深入开展“银龄行动”",
+      "type": "official",
+      "url": "https://www.zyshgzb.gov.cn/n1/2026/1105/c462824-40828246.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "binjiang",
+      "title": "滨江区委社会工作部关于区政协三届五次会议4004号提案的复函",
+      "type": "official",
+      "url": "https://www.hhtz.gov.cn/col/col1229229065/art/2026/art_c65dfa19799542f588807f668e384fe8.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-online-sport-display-2027-formats",
+  "slug": "senior-online-sport-display-2027-formats",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "2027年老年体育健身线上系列活动，作品展示和志愿者报名是同一件事吗？",
+  "summary": "不是。官方介绍的活动含多个线上板块，体育摄影、家庭活动展示和志愿者报名属于不同参与方向。准备参与时应针对选中的板块找当期说明。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "2027老年体育",
+    "线上展示"
+  ],
+  "sections": [
+    {
+      "heading": "先从官方发布理解这个系列活动",
+      "paragraphs": [
+        {
+          "text": "国家体育总局2026年12月发布的2027年线上系列活动介绍将家庭健身展示、体育摄影及志愿者报名等分成多个板块，并在当时公布活动拟持续到2027年3月30日。另有2026年乐享银龄相关介绍说明体育交流展示与志愿活动是不同的内容方向。二者不应混作一次报名。",
+          "sourceIds": [
+            "online1",
+            "online2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给老人保留选择不同入口的机会",
+      "paragraphs": [
+        {
+          "text": "例如，老人只想与亲友分享一张日常活动摄影作品，可先查摄影板块关于提交内容的最新说明；想参与志愿服务的老人则要查看志愿者项目的具体任务和联系入口。不把一个板块显示的作品发布状态当成另一板块的登记结果。",
+          "sourceIds": [
+            "online1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "参与前核实当前活动公告",
+      "paragraphs": [
+        {
+          "text": "以该活动正式主办方或老年人体协公布的当期活动页面为准，核实入口是否仍开放、需要填写什么信息、个人作品是否将公开。若家人协助整理照片，应由老人本人决定分享范围。本文仅说明活动导航，无运动、健康或参赛资格建议。",
+          "sourceIds": [
+            "online1",
+            "online2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "online1",
+      "title": "国家体育总局：2027年全国老年人体育健身线上系列活动即将启动",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067706/c30237226/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "online2",
+      "title": "国家体育总局：12部门联合部署“乐享银龄”系列活动——乐龄健身 乐享健康",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/n20001280/n20001265/n20067706/c29723232/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

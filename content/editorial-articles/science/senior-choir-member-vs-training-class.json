@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-choir-member-vs-training-class",
+  "slug": "senior-choir-member-vs-training-class",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人想加入社区合唱团，为什么要先问是否有固定排练和演出？",
+  "summary": "合唱团常有持续排练、声部分工和团队演出，有的还有遴选与面试；报名参加普通声乐培训并不等于加入团队。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年文艺",
+    "合唱团"
+  ],
+  "sections": [
+    {
+      "heading": "团队活动与一次听课不同",
+      "paragraphs": [
+        {
+          "text": "澄江市2026年公开报道其公益合唱团经推荐、自愿报名和组织遴选组成，并安排持续排练及交流。虹口区文化馆过去的合唱团公告也介绍了固定排练和赛事展演。各团要求由主办方决定，不能用其他团的公告推断本地团规定。",
+          "sourceIds": [
+            "choir1",
+            "choir2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先核实老人真正想参与的方式",
+      "paragraphs": [
+        {
+          "text": "如果老人只是想听课、熟悉歌曲，可以先寻找普通声乐学习活动。如果想长期加入团队，进一步询问排练周期、是否分声部、需不需要准备面试曲目、是否会邀请成员外出演出。把这些问题列出来，再让老人本人决定是否愿意花这些时间。",
+          "sourceIds": [
+            "choir1",
+            "choir2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要将初步登记当成入团",
+      "paragraphs": [
+        {
+          "text": "例如某团通知先递交材料、后组织面试，应分别记录材料提交日期、是否收到回复、面试准备事项和入团结果；若尚未公布结果，标成待确认。这里不提供声乐训练方法，也不宣称历史招募仍开放。",
+          "sourceIds": [
+            "choir2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "choir1",
+      "title": "澄江市文化和旅游局：澄江合唱团首次排练公开信息",
+      "type": "official",
+      "url": "https://www.yncj.gov.cn/cjxzfxxgk/cjswhhlyj/20261130/1691557.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "choir2",
+      "title": "上海市虹口区人民政府：虹口区文化馆合唱团招募啦",
+      "type": "official",
+      "url": "https://www.shhk.gov.cn/xwzx/002014/20250325/391f0a4b-7728-46cf-b697-bafcbcc2fe57.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

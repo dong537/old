@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "hotel-accessible-service-info-separate-room-common-area",
+  "slug": "hotel-accessible-service-info-separate-room-common-area",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "帮老人查酒店的适老信息时，公共区域和实际房间要分开问吗？",
+  "summary": "需要。酒店设施介绍可能涉及公共空间与客房不同部分。先分别核实服务和房间信息，避免把大厅照片当成某个实际房间的配置。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银发旅行",
+    "旅游住宿"
+  ],
+  "sections": [
+    {
+      "heading": "标准信息的对象是旅游饭店服务",
+      "paragraphs": [
+        {
+          "text": "国家标准信息公共服务平台公开《无障碍旅游服务规范 旅游饭店》GB/T 47543—2026 的名称和状态；黑龙江省文化和旅游厅2026年介绍该标准从设施、服务、人员等多个方面着手。这里不解释技术条文，不代表任何酒店已达到该标准。",
+          "sourceIds": [
+            "hotel-standard",
+            "travel-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按具体事件分两组问题",
+      "paragraphs": [
+        {
+          "text": "比如老人希望在旅途中阅读并与家人见面，可询问预订房型的公开介绍与实际房间照片，另问大厅、公共休息区和工作人员问询入口。若网页展示的是公共区域，就不要据此给实际房型填同一项设施；未找到的细节标为待问。",
+          "sourceIds": [
+            "hotel-standard",
+            "travel-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "实际答复与标准宣传分开",
+      "paragraphs": [
+        {
+          "text": "保存酒店官方房型资料、公开答复及核对日期。涉嫌设施安全或个体使用适宜性的问题，需交由实际服务方及专业人员评估。本篇只作旅游饭店的信息整理，不进行质量认证或入住推荐。",
+          "sourceIds": [
+            "hotel-standard",
+            "travel-standards"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hotel-standard",
+      "title": "全国标准信息公共服务平台《无障碍旅游服务规范 旅游饭店》GB/T 47543—2026",
+      "type": "official",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=FzfML5TRxo4%3D&mode=p",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "travel-standards",
+      "title": "黑龙江省文化和旅游厅《4项旅游业国标获批，各有哪些亮点？》",
+      "type": "official",
+      "url": "https://wlt.hlj.gov.cn/wlt/c114253/202605/c00_31941438.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

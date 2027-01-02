@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-sport-event-team-role-and-audience",
+  "slug": "senior-sport-event-team-role-and-audience",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老年体育交流活动里，队员报名和观赛安排为什么要分开？",
+  "summary": "公开体育交流活动可包含不同组队项目，也可能提供观赛形式。老人想亲自参与，首先应查看项目公告；陪伴者和普通观众则应另查观赛安排。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "老年体育",
+    "交流活动"
+  ],
+  "sections": [
+    {
+      "heading": "交流二字不能说明具体形式",
+      "paragraphs": [
+        {
+          "text": "国家体育总局老年人体育工作通知涉及比赛、表演和交流等群众活动形式。2026年全国老年人体育健身大会门球交流活动的官网信息还介绍了不同组队项目和现场观赛安排。可见活动题目相同，里面的参与方式也可能多种多样。",
+          "sourceIds": [
+            "sport1",
+            "sport2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "将本人意愿写在报名问题前",
+      "paragraphs": [
+        {
+          "text": "假设老人想和旧友一起参加一个门球项目，可先问本期设置的组队方式、是由当地队伍统一组织还是接受个人咨询、是否有观赛区域。如果只是陪亲友参观，则单独查观众入口和观看须知，不把选手报到地点当作观众入口。",
+          "sourceIds": [
+            "sport2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "核对本期组织信息",
+      "paragraphs": [
+        {
+          "text": "把公告名称、具体项目、组织者回复和最终确认的参与类型分开放在记录上。旧活动报道只说明曾经出现的安排，不是2027年相同活动的报名凭据。本文不判断个人身体是否适合运动，也不提供训练强度、报名资格或运动安全建议。",
+          "sourceIds": [
+            "sport1",
+            "sport2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sport1",
+      "title": "国家体育总局：关于进一步做好老年人体育工作的通知",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/n315/n20067006/c24218032/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "sport2",
+      "title": "国家体育总局：五届全国老健会门球交流活动在咸宁启幕（湖北）",
+      "type": "official",
+      "url": "https://www.sport.gov.cn/n14471/n14488/n14525/c29638035/content.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "postal-assisted-pickup-staffed-vs-locker",
+  "slug": "postal-assisted-pickup-staffed-vs-locker",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人收快递时，怎样区分快递驿站人工协助和自助快递柜？",
+  "summary": "驿站人工协助和自助柜是不同的取件形式。先根据实际取件通知辨认收件地点和公开帮助渠道，不把自己熟悉的方式当成所有网点都一样。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "便民服务",
+    "寄递"
+  ],
+  "sections": [
+    {
+      "heading": "先读通知上的取件位置",
+      "paragraphs": [
+        {
+          "text": "交通运输等部门2024年适老出行服务通知涉及寄递便利措施。江苏邮政管理部门2026年泗阳工作介绍具体提到柜机操作说明与快递驿站值守人员协助两种方式。它体现了不同末端服务渠道，而不是全国所有柜机都有现场人员。",
+          "sourceIds": [
+            "postlocal",
+            "transport"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "同行两个问题比共享所有消息更有用",
+      "paragraphs": [
+        {
+          "text": "例如老人收到取件消息后，只需先核对具体网点名称、是否写着柜编号，以及有没有公开服务电话。如果是有人值守的驿站，再问人工窗口如何查询；若是自助柜，看当地是否有公开指引或电话协助。无需在群里转发完整含私人信息的取件消息。",
+          "sourceIds": [
+            "postlocal",
+            "transport"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把协助入口记在独立一行",
+      "paragraphs": [
+        {
+          "text": "可在通常使用的网点清单里分别记人工查询入口、柜机服务入口和最近一次核对日期。若有两处同名点位，另记门牌。是否仍有值守、服务是否调整，以当次官方运营方说明为准。",
+          "sourceIds": [
+            "postlocal",
+            "transport"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "postlocal",
+      "title": "江苏省邮政管理局《泗阳局稳步推进寄递末端适老化改造工作》",
+      "type": "official",
+      "url": "https://js.spb.gov.cn/jssyzglj/c102398/c102400/202607/ccb00e0e130a4a83a6ae25319898eca0.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "transport",
+      "title": "交通运输部等六部门《关于进一步加强适老化无障碍出行服务工作的通知》",
+      "type": "official",
+      "url": "https://app.www.gov.cn/govdata/gov/202401/14/511139/article.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

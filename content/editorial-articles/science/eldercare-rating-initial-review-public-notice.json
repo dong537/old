@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-rating-initial-review-public-notice",
+  "slug": "eldercare-rating-initial-review-public-notice",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构等级公示中的“初评”和“复评”怎样区分？",
+  "summary": "初评表不是最终等级证明。查询某家养老机构时，应核对评定阶段、发布机关和后续结果，而不要把申请等级直接写成已取得等级。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "机构等级",
+    "公示阅读",
+    "资料核对"
+  ],
+  "sections": [
+    {
+      "heading": "同一年度可能出现多份结果",
+      "paragraphs": [
+        {
+          "text": "以通辽2026年度公开信息为例，开发区在7月发布初评结果，其表内把机构提出的等级与初评等级分列；市民政局9月则发布经区县上报及市级复评确认后的结果公示。两份文件的名称、日期和程序阶段有明显区别，不能只因年份一致就当成重复文件。",
+          "sourceIds": [
+            "tl1",
+            "tl2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "按发布机关与结果阶段建记录",
+      "paragraphs": [
+        {
+          "text": "可以记录四栏：机构完整名称、发布机关、发布日期、评定阶段。看到“初评”或“拟评定”，先照原文标记，待有后续正式结果再单独添加，而不是覆盖历史记录。附件里的申请等级，也应与实际评定等级分别查看。",
+          "sourceIds": [
+            "tl1",
+            "tl2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查询时保留未确定项",
+      "paragraphs": [
+        {
+          "text": "如果只找到初评公示，可在家庭比较表里写“已见初评；后续结果待查”，并保存官方原页。公示不是当前实时服务状态，更不能说明老人是否适合入住。通辽示例是历史公开文件，查别的地区应以对应评定机关公开说明为准。",
+          "sourceIds": [
+            "tl1",
+            "tl2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tl1",
+      "title": "通辽经济技术开发区民政局《开发区2026年度养老机构等级评定初评结果公示》",
+      "type": "official",
+      "url": "https://kfq.tongliao.gov.cn/zwgk/zfxxgk/fdzdgknr/zdlyxxgk/ylfw/ywblxx/yljgba/202607/t20260731_1063383.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "tl2",
+      "title": "通辽市民政局《2026年度养老机构等级评定公示》",
+      "type": "official",
+      "url": "https://mzj.tongliao.gov.cn/xwzx/tzgg/202609/t20260923_1074251.html?slb=true",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

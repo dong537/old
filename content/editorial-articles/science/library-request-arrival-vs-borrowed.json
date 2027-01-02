@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "library-request-arrival-vs-borrowed",
+  "slug": "library-request-arrival-vs-borrowed",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "图书馆预借申请发出后，老人可以直接去取书吗？",
+  "summary": "预借、图书送达、可取书和已经借出属于不同阶段。建议用实际通知或借阅记录确认取书地点、时间和状态。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "图书借阅",
+    "预约流程"
+  ],
+  "sections": [
+    {
+      "heading": "看清借阅服务使用的动词",
+      "paragraphs": [
+        {
+          "text": "深圳坪山图书馆2026年规则介绍了文献预借、配送到自助网点或快递到家以及送达提醒。广州市天河区2026年读者指南也区分馆内借阅、续借及相关记录。两处资料说明借阅服务由不同阶段组成。",
+          "sourceIds": [
+            "lib-ps",
+            "lib-gz-th"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "举个不必来回跑的例子",
+      "paragraphs": [
+        {
+          "text": "老人想借某本历史书，提交预借后可以先记书名、申请入口和申请日期；如果尚未发现到达通知，不建议将任务标记为可以取。如果通知已到，再核对实际取书网点名称和公开时间，不把最初查到的馆藏地点自动写成取书地点。",
+          "sourceIds": [
+            "lib-ps",
+            "lib-gz-th"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "查到状态才更新记录",
+      "paragraphs": [
+        {
+          "text": "由老人自己选择熟悉的查询方式，家属可以协助记录而不提供陌生代办。具体预借功能在不同平台的名称和规则不同，本文只解释信息阶段，不作书籍可借或续借保证。",
+          "sourceIds": [
+            "lib-ps",
+            "lib-gz-th"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lib-ps",
+      "title": "深圳市坪山区人民政府《坪山图书馆图书借阅规则》",
+      "type": "official",
+      "url": "https://www.szpsq.gov.cn/zwgk/zdlyxxgk/ggqsydw/tsggwgk/tsggzzd/content/post_12775404.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "lib-gz-th",
+      "title": "广州市天河区人民政府《天河区图书馆读者服务指南》",
+      "type": "official",
+      "url": "https://www.thnet.gov.cn/thqzdlyxxgkzl/wh/tsggwgk/dzfwztc/content/post_10896494.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

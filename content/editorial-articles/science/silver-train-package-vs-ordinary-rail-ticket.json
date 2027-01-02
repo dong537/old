@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "silver-train-package-vs-ordinary-rail-ticket",
+  "slug": "silver-train-package-vs-ordinary-rail-ticket",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "银发旅游列车能像普通火车票一样查到所有行程吗？",
+  "summary": "旅游列车是一种围绕旅游线路组织的产品。普通铁路票解决单段交通，旅程包含哪些游览和接驳，需要另查具体产品说明。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银发旅行",
+    "铁路信息"
+  ],
+  "sections": [
+    {
+      "heading": "先找产品，而不是拼普通车次",
+      "paragraphs": [
+        {
+          "text": "商务部专题发布说明将旅游列车描述为可按团体行程定制、串联多个地点的铁路旅游服务；武汉市政府转载的购票说明还介绍了铁路12306旅游专区与铁路旅行社门店等查询路径。找旅游专列时先确认产品名和出发日，再查产品页面。",
+          "sourceIds": [
+            "railpress",
+            "railwuhan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "列一张两栏行程表",
+      "paragraphs": [
+        {
+          "text": "一边写旅程公布的出发站、返回站和沿途停靠地，一边写是否安排接驳、各地活动和整段行程说明。比如一位老人想在同一趟旅行中访问相邻城市，仅查看两张普通车票，无法获知旅游产品安排的城区接送及讲解是否包含。",
+          "sourceIds": [
+            "railpress",
+            "railwuhan"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把未知资料留给实际服务方",
+      "paragraphs": [
+        {
+          "text": "即使专区显示有某条线路，也应查对应日期的产品详情和主办方说明。本文不判断购票资格、费用或能否成团，不推荐具体套餐。",
+          "sourceIds": [
+            "railpress",
+            "railwuhan"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "railpress",
+      "title": "商务部《关于增开银发旅游列车 促进服务消费发展的行动计划》专题新闻发布会",
+      "type": "official",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcjd/art/2025/art_a190d6364b844dbc98c3a350bad4b577.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "railwuhan",
+      "title": "武汉市人民政府《银发列车如何购票？有哪些线路？》",
+      "type": "official",
+      "url": "https://www.wuhan.gov.cn/hdjl/rdhy/202502/t20250225_2538886.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

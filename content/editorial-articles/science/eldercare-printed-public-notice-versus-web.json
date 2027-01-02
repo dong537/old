@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-printed-public-notice-versus-web",
+  "slug": "eldercare-printed-public-notice-versus-web",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "参观养老机构时，现场公示栏和网上简介有哪些不同的查阅用途？",
+  "summary": "网上简介可用于前期了解，现场公示栏或书面说明则可能展示机构具体公开事项。不同渠道的内容应按发布方、更新时间和事项范围分别记录。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "信息公示",
+    "实地查阅",
+    "资料核对"
+  ],
+  "sections": [
+    {
+      "heading": "公开信息有不止一个载体",
+      "paragraphs": [
+        {
+          "text": "民政部2019年的养老服务质量信息公开标准指引是自愿性规范，介绍书面说明、现场公示栏与统一信息平台等信息形式。2025年民政行业标准《养老机构服务信息公开指南》也涉及机构服务信息、组织架构与意见反馈途径。网上宣传页与现场公示不一定呈现完全相同的内容。",
+          "sourceIds": [
+            "info",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "参观时可以先问这些资料在哪里看",
+      "paragraphs": [
+        {
+          "text": "若家庭已经从网上看到某院简介，可请接待人员指出公开信息栏或书面资料入口，询问它们最近一次更新时间与所对应的具体院区。记录来源与日期，不把工作人员的临时口头解释抄成公开文件原文。",
+          "sourceIds": [
+            "info",
+            "guide"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保留差异而不是直接作结论",
+      "paragraphs": [
+        {
+          "text": "当两个载体的活动室安排不同，可把它们并列记录，并请机构确认哪一份说明用于当前院区。不要拍摄含入住者姓名或住址等私人内容的照片，亦不能单凭发现一处差异判断机构违规或服务质量。",
+          "sourceIds": [
+            "info",
+            "guide"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "info",
+      "title": "民政部办公厅《养老服务质量信息公开标准指引》（临沂市民政局公开转载）",
+      "type": "official",
+      "url": "https://mzj.linyi.gov.cn/info/1518/11098.htm",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "guide",
+      "title": "民政行业标准 MZ/T 241—2025《养老机构服务信息公开指南》（深圳市民政局公开PDF）",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668204/12581747.pdf",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

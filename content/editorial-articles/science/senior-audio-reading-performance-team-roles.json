@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "senior-audio-reading-performance-team-roles",
+  "slug": "senior-audio-reading-performance-team-roles",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "老人加入朗读演读团，除了上台朗诵还能询问哪些分工？",
+  "summary": "有的演读团将阅读、节目创作、声音录制和台前表达结合起来。想参加却暂不想上台，可以先询问是否设置文字整理、录音或活动准备等任务。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "银龄阅读",
+    "文艺社团"
+  ],
+  "sections": [
+    {
+      "heading": "演读项目和普通读书活动各有安排",
+      "paragraphs": [
+        {
+          "text": "上海普陀区2026年公益银龄共读项目的公开介绍涉及朗诵技巧、情景剧、声音配音及音频录制等学习内容。南京江北新区同年社区案例也区分公益课程与日常社团活动。具体组织方式可能不同，不能从活动名称断定所有成员都要上舞台。",
+          "sourceIds": [
+            "club1",
+            "club2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先把愿意承担的具体事情列清",
+      "paragraphs": [
+        {
+          "text": "假设某位老人喜欢文字但不愿面对观众，可以询问是否存在选文整理、计时、声音录制或演练准备等工作。只有在组织者确有安排时再决定报名，不在成员名单里自行添加一个不存在的职务。",
+          "sourceIds": [
+            "club2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "参与内容制作也要确认公开边界",
+      "paragraphs": [
+        {
+          "text": "如涉及个人朗读录音或照片，应提前问清是否仅供内部排练，还是会公开展示，并让老人本人作决定。如果模块没有幕后角色，也可以另找普通阅读交流或课程。将自己选择的角色、活动时间和实际负责方记录下来，便于以后继续参与。",
+          "sourceIds": [
+            "club1",
+            "club2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "club1",
+      "title": "南京江北新区管理委员会：沿江街道深耕老年友好社区",
+      "type": "official",
+      "url": "https://njna.nanjing.gov.cn/xwzx/jddt/202606/t20260626_5866519.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "club2",
+      "title": "上海市人民政府：老有所为、老有所乐，普陀这个公益助老项目点亮长者晚年生活",
+      "type": "official",
+      "url": "https://www.shanghai.gov.cn/nw15343/20260826/6998da3cc16a4dc9b19aedb7671fc9d5.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

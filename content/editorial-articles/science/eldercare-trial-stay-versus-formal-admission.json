@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "eldercare-trial-stay-versus-formal-admission",
+  "slug": "eldercare-trial-stay-versus-formal-admission",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "养老机构说的“试住体验”与正式入住有什么不同？",
+  "summary": "试住偏向实际体验和了解生活安排；正式入住则是另一流程阶段。试住期间观察本人感受，确认后续是否及如何继续，不把体验活动直接理解为长期住宿已经安排。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "试住",
+    "入住流程",
+    "机构体验"
+  ],
+  "sections": [
+    {
+      "heading": "从流程中识别目前所在阶段",
+      "paragraphs": [
+        {
+          "text": "民政行业标准MZ/T 244—2025把咨询、试住与正式入住列入出入院流程的不同环节。北京市民政局2026年春节服务信息也单独说明了试住体验项目。家庭可以先问：本次是参观、短托还是了解正式之后的长住安排？这些名字不应混用。",
+          "sourceIds": [
+            "entry",
+            "bjtrial"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "在试住过程中记录真实体验",
+      "paragraphs": [
+        {
+          "text": "例如，老人试过某院活动区和普通用餐安排后想再了解平时的阅读空间，可写下“本次实际体验”“尚未体验”“本人希望了解”三栏。节日活动可能与普通日期不同，应将体验当天的内容和之后常规说明分开。",
+          "sourceIds": [
+            "entry",
+            "bjtrial"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "试住结束后确认下一步",
+      "paragraphs": [
+        {
+          "text": "让老人先说自己愿不愿继续，再向机构查询后续安排、正式入住是否已经确认、是否有其他需要说明的事项。2026年北京春节只是公开案例，不能由历史活动推出今年各地都可试住、一定有房或相同服务条件。",
+          "sourceIds": [
+            "entry",
+            "bjtrial"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "entry",
+      "title": "民政行业标准 MZ/T 244—2025《养老机构出入院服务基本规范》",
+      "type": "official",
+      "url": "https://mzj.sz.gov.cn/attachment/1/1668/1668207/12581747.pdf",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "bjtrial",
+      "title": "北京市民政局《短托、试住、居家服务，北京推出养老“新春大礼包”》",
+      "type": "official",
+      "url": "https://mzj.beijing.gov.cn/art/2026/2/9/art_10834_691026.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}

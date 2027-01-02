@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "elder-oral-history-narration-fact-note",
+  "slug": "elder-oral-history-narration-fact-note",
+  "kind": "knowledge",
+  "status": "published",
+  "title": "记录老人的口述往事，怎样把本人回忆和后来查到的资料分开？",
+  "summary": "整理口述故事时，可以标明讲述者的原话、回忆中的时间范围，以及后来核实到的档案线索。不确定的细节应保留为不确定，而非擅自补全。",
+  "authorLabel": "养老信源编辑整理",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "evidenceAsOf": "2027-01-02",
+  "region": null,
+  "institutionId": null,
+  "tags": [
+    "口述史",
+    "资料整理"
+  ],
+  "sections": [
+    {
+      "heading": "回忆是一种资料，不是所有事实的唯一答案",
+      "paragraphs": [
+        {
+          "text": "中国全民阅读网2026年介绍老少结对录制乡村口述史的实践；无锡市档案馆同年公告则记录有关原住民的口述资料入藏。这两例说明口述、文字整理以及后续保存可以由不同环节完成。",
+          "sourceIds": [
+            "oral1",
+            "oral2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "在稿纸上保留不同信息来源",
+      "paragraphs": [
+        {
+          "text": "例如老人说‘大概上世纪八十年代，村里有了第一辆公共汽车’，可记录为‘本人回忆，年代待核’，而不是改写成某个精确年份。之后若找到公开地方史料，可另写来源名称、时间和与回忆一致或不一致的部分。不要因叙述更顺畅便自行创造地名、人物或年代。",
+          "sourceIds": [
+            "oral1",
+            "oral2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把整理稿再次交给本人看",
+      "paragraphs": [
+        {
+          "text": "向本人区分哪些内容是其原话、哪些是简化表达、哪些是后续资料补充，请其选择要不要保留。可以只做家庭内部纪念稿，不必交给任何公共平台；没有本人同意的公开范围不要扩大。若最终未核实某个细节，保留‘待核’更诚实。",
+          "sourceIds": [
+            "oral1",
+            "oral2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "oral1",
+      "title": "中国全民阅读网：河南：乡村录口述史、城市办老年大学，李翠利和新华书店让银龄阅读不止于书",
+      "type": "official",
+      "url": "https://www.nationalreading.gov.cn/ydzg/dfdt/202605/t20260512_988972.html",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    },
+    {
+      "id": "oral2",
+      "title": "无锡市党史方志办公室（无锡市档案馆）：惠山古镇原住民口述历史资料入藏无锡市档案馆",
+      "type": "official",
+      "url": "https://daj.wuxi.gov.cn/doc/2026/01/19/4719542.shtml",
+      "observedAt": "2027-01-02",
+      "referenceFileName": null
+    }
+  ]
+}
